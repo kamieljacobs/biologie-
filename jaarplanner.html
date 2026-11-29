@@ -115,6 +115,8 @@ tr.nu td.wk{box-shadow:inset 3px 0 0 var(--goud)}
 tr.nu td.wk b{color:var(--goud-text)}
 .nu-tag{display:inline-block;margin-top:4px;font:600 10.5px/1 var(--meta);letter-spacing:.08em;text-transform:uppercase;color:var(--goud-ink);background:var(--goud);border-radius:999px;padding:3px 7px}
 tr.off.nu td{color:var(--text2)}
+tr.flits td{animation:flits .9s ease-out}
+@keyframes flits{0%{box-shadow:inset 0 0 0 999px color-mix(in srgb,var(--goud) 18%,transparent)}100%{box-shadow:none}}
 
 /* Blokkop met themamedaillon */
 .blok h2{align-items:center!important}
@@ -578,6 +580,25 @@ a.chip:hover{background:var(--accent);color:var(--row)}
   .chip{white-space:normal}
   .tabs{scrollbar-width:none}
 }
+
+/* Klassenkolom links (Kamiel 29 nov 2026): altijd zichtbaar welke planner; wisselen houdt dezelfde week in beeld */
+.pl-grid{display:block}
+#klasrail{display:none}
+@media (min-width:1000px){
+  .wrap.pagina{max-width:1320px}
+  .pl-grid{display:grid;grid-template-columns:118px minmax(0,1fr);gap:22px;align-items:start}
+  .pl-main{min-width:0}
+  .pl-main table{min-width:940px}
+  #klasrail{display:flex;flex-direction:column;gap:3px;position:sticky;top:86px;max-height:calc(100vh - 100px);overflow-y:auto;padding:12px 8px;border:1px solid var(--line);border-radius:10px;background:var(--row)}
+  #klasrail .kr-loc{font:600 10.5px/1 var(--meta);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 8px 5px}
+  #klasrail .kr-loc:first-child{margin-top:2px}
+  #klasrail button{all:unset;cursor:pointer;display:block;padding:7px 10px;border-radius:7px;font:600 14px var(--body);color:var(--text2);border-left:2px solid transparent}
+  #klasrail button:hover{background:var(--accent-soft);color:var(--fg)}
+  #klasrail button[aria-current="true"]{background:var(--goud-soft);color:var(--goud-text);border-left-color:var(--goud)}
+  #klasrail button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+  #klasrail .kr-tip{font-size:11.5px;line-height:1.35;color:var(--muted);margin:12px 8px 2px}
+  .pl-main #locatie,.pl-main .tabs{display:none}
+}
 </style>
 <style>body{margin:0}</style>
 </head>
@@ -622,6 +643,19 @@ a.chip:hover{background:var(--accent);color:var(--row)}
   </div>
 </section>
 <div class="wrap pagina">
+<div class="pl-grid">
+<nav id="klasrail" aria-label="Kies je planner">
+  <div class="kr-loc">Nijmegen</div>
+  <button type="button" data-plan="havo4">havo 4</button>
+  <button type="button" data-plan="havo5">havo 5</button>
+  <button type="button" data-plan="vwo45">vwo 4+5</button>
+  <button type="button" data-plan="vwo6">vwo 6</button>
+  <div class="kr-loc">Groesbeek</div>
+  <button type="button" data-plan="havo4gb">havo 4</button>
+  <button type="button" data-plan="vwo45gb">vwo 4+5</button>
+  <p class="kr-tip">Wissel je van klas, dan blijf je op dezelfde week.</p>
+</nav>
+<div class="pl-main">
 <div class="rt-switch locatie" id="locatie" role="group" aria-label="Locatie"><button type="button" data-loc="" aria-pressed="true">Nijmegen</button><button type="button" data-loc="gb" aria-pressed="false">Groesbeek</button></div>
 <div class="tabs" role="tablist" aria-label="Niveau">
   <button class="tab" role="tab" data-tab="havo4" aria-selected="true">havo 4</button>
@@ -642,6 +676,8 @@ a.chip:hover{background:var(--accent);color:var(--row)}
 <div class="notes">
 <h3>Uitgangspunten</h3>
 <ul id="notes"></ul>
+</div>
+</div>
 </div>
 </div>
 <script>
@@ -1175,6 +1211,7 @@ function render(level){
   if(level!=="route") LOC=/gb$/.test(level)?"gb":"";
   document.querySelectorAll(".tab").forEach(t=>{t.setAttribute("aria-selected",String(t.dataset.tab===basis(level)));t.hidden=LOC==="gb"&&t.dataset.tab!=="route"&&!PLANNERS[t.dataset.tab+"gb"]});
   document.querySelectorAll("#locatie button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.loc===LOC)));
+  document.querySelectorAll("#klasrail [data-plan]").forEach(b=>{b.setAttribute("aria-current",String(b.dataset.plan===level));b.hidden=!PLANNERS[b.dataset.plan]});
   // Alleen de tabbalk horizontaal bijschuiven; nooit de pagina zelf verschuiven
   try{const sel=document.querySelector('.tab[aria-selected="true"]'),bar=sel&&sel.parentElement;if(bar){const l=sel.offsetLeft-bar.offsetLeft,r=l+sel.offsetWidth;if(l<bar.scrollLeft)bar.scrollLeft=l;else if(r>bar.scrollLeft+bar.clientWidth)bar.scrollLeft=r-bar.clientWidth}}catch(e){}
   const isRoute=level==="route";
@@ -1204,7 +1241,7 @@ function render(level){
       const wk=`<td class="wk"><b>wk ${isoWeek(d)}</b><br>ma ${dat}${isNu?'<br><span class="nu-tag">deze week</span>':""}</td>`;
       if(r.type==="off"){
         const act=/activiteitenweek/i.test(r.opm), uit=/uitgevallen/i.test(r.opm);
-        out+=`<tr class="${act?"act":"off"}${isNu?" nu":""}"${isNu?' id="dezeweek"':""}>${wk}<td colspan="5"><span class="tag">${act?"Activiteitenweek":uit?"Uitgevallen":"Vakantie"}</span>${esc(r.opm)} · geen les</td></tr>`}
+        out+=`<tr data-dag="${iso(d)}" class="${act?"act":"off"}${isNu?" nu":""}"${isNu?' id="dezeweek"':""}>${wk}<td colspan="5"><span class="tag">${act?"Activiteitenweek":uit?"Uitgevallen":"Vakantie"}</span>${esc(r.opm)} · geen les</td></tr>`}
       else{
         const day=iso(d);
         const isGU=m=>/gewoonuitgelegd/.test(m[2]||""); const rk=m=>(isGU(m)?2:0)+(m[0]==="tool"||m[3]==="extra"?1:0);
@@ -1226,7 +1263,7 @@ function render(level){
         const hw=(hwParts.length?`<label class="tick"><input type="checkbox" class="pl-it" data-key="${esc(hk)}" ${PL.get(hk)?"checked":""}><span>${hwParts.map(esc).join("<br>")}</span></label>`:`<span class="leeg">nog invullen</span>`)+(r.split?`<div class="split">${r.split.split(" · ").map(x=>{const m=x.match(/^(Les|Zelf): (.*)$/);return m?`<span><b>${m[1]==="Les"?"In de les":"Zelf"}</b> ${esc(m[2])}</span>`:esc(x)}).join("")}</div>`:"");
         const par=r.par||`<span class="leeg">nog invullen</span>`;
         const w=weeks.find(x=>iso(x.d)===day), req=w?w.its.filter(i=>!i.extra):[], alles=req.length&&req.every(i=>PL.get(i.k));
-        out+=`<tr class="${r.type||""}${alles?" klaar":""}${isNu?" nu":""}"${isNu?' id="dezeweek"':""}>${wk}<td class="par">${r.par?esc(r.par):par}${dekkingHtml(level,r.par)}</td><td class="doel">${doelHtml(r)}</td><td class="mid">${midHtml}</td><td class="hw">${hw}</td><td class="opm">${esc(r.opm)}</td></tr>`;
+        out+=`<tr data-dag="${day}" class="${r.type||""}${alles?" klaar":""}${isNu?" nu":""}"${isNu?' id="dezeweek"':""}>${wk}<td class="par">${r.par?esc(r.par):par}${dekkingHtml(level,r.par)}</td><td class="doel">${doelHtml(r)}</td><td class="mid">${midHtml}</td><td class="hw">${hw}</td><td class="opm">${esc(r.opm)}</td></tr>`;
       }
     }
     out+=`</tbody></table></div></section>`;
@@ -1247,13 +1284,30 @@ function render(level){
   try{localStorage.setItem("planner-tab",level)}catch(e){}
   try{history.replaceState(null,"","#"+level)}catch(e){}
 }
-document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>render(opLocatie(t.dataset.tab,LOC))));
-document.querySelectorAll("#locatie button").forEach(b=>b.addEventListener("click",()=>{LOC=b.dataset.loc;const cur=document.querySelector('.tab[aria-selected="true"]');const tab=cur?cur.dataset.tab:"havo4";render(opLocatie(tab==="route"||(LOC==="gb"&&!PLANNERS[tab+"gb"])?(tab==="route"?"route":"havo4"):tab,LOC))}));
+// Wisselen van klas/locatie: dezelfde week blijft op dezelfde hoogte in beeld (Kamiel 29 nov 2026)
+function ankerWeek(){
+  const rijen=[...document.querySelectorAll("#planner tr[data-dag]")]; if(!rijen.length) return null;
+  const bar=document.querySelector(".bar"), top=bar?bar.getBoundingClientRect().bottom:0, lijn=top+(innerHeight-top)*0.35;
+  let best=null,afst=1e9;
+  for(const r of rijen){const b=r.getBoundingClientRect(); if(b.top<=lijn&&b.bottom>=lijn) return {dag:r.dataset.dag,top:b.top};
+    const a=Math.min(Math.abs(b.top-lijn),Math.abs(b.bottom-lijn)); if(a<afst){afst=a;best={dag:r.dataset.dag,top:b.top}}}
+  return best;
+}
+function wissel(level){
+  const a=ankerWeek(); render(level); if(!a) return;
+  const rijen=[...document.querySelectorAll("#planner tr[data-dag]")]; if(!rijen.length) return;
+  const r=rijen.find(x=>x.dataset.dag===a.dag)||rijen.find(x=>x.dataset.dag>a.dag)||rijen[rijen.length-1];
+  scrollTo(0,scrollY+r.getBoundingClientRect().top-a.top);
+  r.classList.add("flits"); setTimeout(()=>r.classList.remove("flits"),900);
+}
+document.querySelectorAll("#klasrail [data-plan]").forEach(b=>b.addEventListener("click",()=>wissel(b.dataset.plan)));
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>wissel(opLocatie(t.dataset.tab,LOC))));
+document.querySelectorAll("#locatie button").forEach(b=>b.addEventListener("click",()=>{LOC=b.dataset.loc;const cur=document.querySelector('.tab[aria-selected="true"]');const tab=cur?cur.dataset.tab:"havo4";wissel(opLocatie(tab==="route"||(LOC==="gb"&&!PLANNERS[tab+"gb"])?(tab==="route"?"route":"havo4"):tab,LOC))}));
 let start="havo4";
 try{const h=location.hash.replace("#","");if(PLANNERS[h])start=h;else{const s=localStorage.getItem("planner-tab");if(PLANNERS[s])start=s}}catch(e){}
 render(start);
 fetch("jaarplanner-dekking.json?v=9").then(r=>r.ok?r.json():null).then(d=>{if(!d)return;DEKKING=d;const cur=location.hash.replace("#","");if(PLANNERS[cur]){const y=scrollY;render(cur);scrollTo(0,y)}}).catch(()=>{});
-window.addEventListener("hashchange",()=>{const h=location.hash.replace("#","");if(PLANNERS[h])render(h)});
+window.addEventListener("hashchange",()=>{const h=location.hash.replace("#","");if(PLANNERS[h])wissel(h)});
 // Bij openen meteen naar deze week (niet bij terug/vooruit: dan zet js/terug.js de oude hoogte terug)
 try{const nav=performance.getEntriesByType("navigation")[0];if(!nav||nav.type==="navigate"||nav.type==="reload"&&!sessionStorage.getItem("bk-scroll"))requestAnimationFrame(()=>naarDezeWeek("auto"))}catch(e){}
 </script>
