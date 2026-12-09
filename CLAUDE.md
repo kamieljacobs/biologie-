@@ -4,7 +4,20 @@ Statische site (GitHub Pages, branch `main`, map `/`): `index.html` is de nieuwe
 
 ## Repo slank binnenhalen (Kamiel 3 nov 2026)
 
-De repo is groot (±2,5 GB aan bestanden, waarvan 1,3 GB mp3; boven GitHub's aanbevolen 1 GB). Een gewone clone duurt meer dan 10 minuten. Haal hem daarom slank binnen, zonder audio, beelden en de `bron/`-werkmappen van de films (±3 minuten in plaats van ruim 10):
+De repo is groot (±2,5 GB aan bestanden, waarvan 1,3 GB mp3; boven GitHub's aanbevolen 1 GB). Een gewone clone duurt meer dan 10 minuten.
+
+**Snelste start (9 dec 2026, getest: clone 3 s, checkout 0,5 s):** haal eerst alleen de bestanden in de root binnen en voeg daarna precies de mappen toe die je nodig hebt. De ±3 minuten van de werkwijze hieronder zitten vooral in het uitpakken van ±20.000 film-HTML's die je meestal niet nodig hebt.
+
+```
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/kamieljacobs/biologie- biologie-
+cd biologie-
+git sparse-checkout set --no-cone '/*' '!/*/'
+git checkout main
+git sparse-checkout add '/js/**' '/scripts/**'          # site-werk
+git sparse-checkout add '/films/<hoofdstuk>/<film>/**'  # één film
+```
+
+Overzicht van alle paden zonder iets te downloaden: `git ls-tree -r --name-only HEAD` (alleen namen; nooit `-l`, dat haalt elke blob op). Haal hem daarom slank binnen, zonder audio, beelden en de `bron/`-werkmappen van de films (±3 minuten in plaats van ruim 10):
 
 ```
 git clone --depth 1 --filter=blob:none --no-checkout https://github.com/kamieljacobs/biologie- biologie-
