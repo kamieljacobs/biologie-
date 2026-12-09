@@ -1,0 +1,143 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5b-draagster/audio/0-0.mp3",
+   "duur": 20
+  },
+  {
+   "nr": "1",
+   "titel": "De draagster",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5b-draagster/audio/1-1.mp3",
+   "duur": 123
+  },
+  {
+   "nr": "2",
+   "titel": "Waarom vooral mannen?",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2",
+    "h2-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5b-draagster/audio/2-2.mp3",
+   "duur": 110
+  },
+  {
+   "nr": "2b",
+   "titel": "Voor vwo: DNA buiten de kern",
+   "vwo": true,
+   "segmenten": [
+    "h2b-1",
+    "h2b-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5b-draagster/audio/3-2b.mp3",
+   "duur": 72
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5b-draagster/audio/4-3.mp3",
+   "duur": 59
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Opa is kleurenblind. Zijn dochter ziet gewoon alle kleuren. Toch kan haar zoon kleurenblind zijn, net als opa. Hoe kan een eigenschap zo een generatie overslaan?\n\nIn deze aflevering twee dingen. Eén: wat een draagster is, en hoe groot de kans is voor haar zoon. Twee: waarom mannen het zoveel vaker hebben.",
+   "stem": "Opa is kleurenblind. Zijn dochter ziet gewoon alle kleuren. Toch kan haar zoon kleurenblind zijn, net als opa. Hoe kan een eigenschap zo een generatie overslaan?\n\nIn deze aflevering twee dingen. Eén: wat een draagster is, en hoe groot de kans is voor haar zoon. Twee: waarom mannen het zoveel vaker hebben.",
+   "stilte": 0,
+   "generation_id": "8MKAeHiFBSnLboZXuxPW"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. De draagster.\n\nIn de vorige aflevering hoorde je het al. De genen voor rood en groen zien liggen op het X-chromosoom. En een man heeft daarvan maar één allel.\n\nEerst de letters. Het allel dat goed werkt, noteer je als A. Het allel dat niet goed werkt, als a. Omdat het gen op de X ligt, schrijf je die letter bij de X. Xᴬ is dus een X met het allel dat werkt. Xᵃ is een X met het allel dat niet werkt. Bij de Y schrijf je geen letter, want daar ligt dit gen niet op.\n\nEen vrouw met Xᴬ en Xᵃ ziet normaal, want A is dominant. Maar ze kan de a wel doorgeven. Zo'n vrouw heet een draagster. Anders gezegd: ze heeft het allel bij zich, zonder dat ze er zelf iets van merkt.\n\nKan een man draagster zijn?",
+   "stem": "Deel één. De draagster.\n\nIn de vorige aflevering hoorde je het al. De genen voor rood en groen zien liggen op het iks-chromosoom. En een man heeft daarvan maar één allel.\n\nEerst de letters. Het allel dat goed werkt, noteer je als grote A. Het allel dat niet goed werkt, als kleine a. Omdat het gen op de iks ligt, schrijf je die letter bij de iks. Iks grote A is dus een iks met het allel dat werkt. Iks kleine a is een iks met het allel dat niet werkt. Bij de ei schrijf je geen letter, want daar ligt dit gen niet op.\n\nEen vrouw met iks grote A en iks kleine a ziet normaal, want grote A is dominant. Maar ze kan de kleine a wel doorgeven. Zo'n vrouw heet een draagster. Anders gezegd: ze heeft het allel bij zich, zonder dat ze er zelf iets van merkt.\n\nKan een man draagster zijn?",
+   "stilte": 3,
+   "generation_id": "FVgUab94y2jbWxjFg7Gw"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Nee. Hij heeft maar één X. Heeft hij de a, dan is hij kleurenblind.\n\nStel: een draagster krijgt kinderen met een man die normaal ziet. Zijn genotype is XᴬY.\n\nDenk even na. Ze krijgen een zoon. Hoe groot is de kans dat hij kleurenblind is: een kwart, of een half?",
+   "stem": "Nee. Hij heeft maar één iks. Heeft hij de kleine a, dan is hij kleurenblind.\n\nStel: een draagster krijgt kinderen met een man die normaal ziet. Zijn genotype is iks grote A ei.\n\nDenk even na. Ze krijgen een zoon. Hoe groot is de kans dat hij kleurenblind is: een kwart, of een half?",
+   "stilte": 4,
+   "generation_id": "98rUyqdUBsFNloUjD5np"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Een half. De zoon krijgt de Y van zijn vader. Van zijn moeder krijgt hij haar Xᴬ of haar Xᵃ. Elk met een kans van een half. Krijgt hij haar Xᵃ, dan is hij kleurenblind.\n\nVeel mensen denken: de vader ziet normaal, dus zijn kinderen ook. Maar een vader geeft zijn X niet aan een zoon. Voor de zoon telt alleen de X van zijn moeder.\n\nEn de dochters? Die krijgen van hun vader altijd Xᴬ. Ze zien dus allemaal normaal. Maar de helft van hen is draagster.\n\nLet op wat een vraag bedoelt. Van de zonen is de helft kleurenblind. Maar ongeveer de helft van de kinderen is een zoon. Van alle kinderen is dus maar ongeveer een kwart kleurenblind. De kans voor een zoon is iets anders dan de kans voor een kind.\n\nKort gezegd: een draagster ziet normaal, maar elke zoon van haar heeft een kans van een half om kleurenblind te zijn.",
+   "stem": "Een half. De zoon krijgt de ei van zijn vader. Van zijn moeder krijgt hij haar iks grote A of haar iks kleine a. Elk met een kans van een half. Krijgt hij haar iks kleine a, dan is hij kleurenblind.\n\nVeel mensen denken: de vader ziet normaal, dus zijn kinderen ook. Maar een vader geeft zijn iks niet aan een zoon. Voor de zoon telt alleen de iks van zijn moeder.\n\nEn de dochters? Die krijgen van hun vader altijd iks grote A. Ze zien dus allemaal normaal. Maar de helft van hen is draagster.\n\nLet op wat een vraag bedoelt. Van de zonen is de helft kleurenblind. Maar ongeveer de helft van de kinderen is een zoon. Van alle kinderen is dus maar ongeveer een kwart kleurenblind. De kans voor een zoon is iets anders dan de kans voor een kind.\n\nKort gezegd: een draagster ziet normaal, maar elke zoon van haar heeft een kans van een half om kleurenblind te zijn.",
+   "stilte": 0,
+   "generation_id": "7t7cvqDs66smI0zh3XsM"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Waarom vooral mannen?\n\nEen man is kleurenblind met één a. Een vrouw pas met twee: één van haar moeder, én één van haar vader. Dan moet haar vader zelf kleurenblind zijn. De kans daarop is veel kleiner, maar het kan wel.\n\nEn onthoud dit: een vader geeft zijn X nooit aan een zoon. Wel aan elke dochter.\n\nDenk even na. Opa is kleurenblind. Oma heeft geen allel a. Is hun dochter draagster: misschien, of zeker?",
+   "stem": "Deel twee. Waarom vooral mannen?\n\nEen man is kleurenblind met één kleine a. Een vrouw pas met twee: één van haar moeder, en één van haar vader. Dan moet haar vader zelf kleurenblind zijn. De kans daarop is veel kleiner, maar het kan wel.\n\nEn onthoud dit: een vader geeft zijn iks nooit aan een zoon. Wel aan elke dochter.\n\nDenk even na. Opa is kleurenblind. Oma heeft geen allel kleine a. Is hun dochter draagster: misschien, of zeker?",
+   "stilte": 4,
+   "generation_id": "clH2vCgAeeYU2r6PfB6Q"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Zeker. Opa heeft maar één X, en dat is een Xᵃ. Die geeft hij aan elke dochter. Zijn dochter is dus zeker draagster. En elke zoon van haar heeft een kans van een half om kleurenblind te zijn, net als opa. Zo slaat de eigenschap een generatie over: van opa, via zijn dochter, naar een kleinzoon.\n\nEen ziekte die op dezelfde manier erft, is hemofilie. Hemofilie is een stoornis in de bloedstolling. Anders gezegd: het bloed stolt slecht. Koningin Victoria van Engeland was draagster. Haar zoon Leopold had hemofilie. Via twee van haar dochters kwam het allel in de koningshuizen van Rusland en Spanje terecht. Daar kregen weer prinsen hemofilie.\n\nHad koningin Victoria zelf hemofilie, denk je?",
+   "stem": "Zeker. Opa heeft maar één iks, en dat is een iks kleine a. Die geeft hij aan elke dochter. Zijn dochter is dus zeker draagster. En elke zoon van haar heeft een kans van een half om kleurenblind te zijn, net als opa. Zo slaat de eigenschap een generatie over: van opa, via zijn dochter, naar een kleinzoon.\n\nEen ziekte die op dezelfde manier erft, is hemofilie. Hemofilie is een stoornis in de bloedstolling. Anders gezegd: het bloed stolt slecht. Koningin Victoria van Engeland was draagster. Haar zoon Leopold had hemofilie. Via twee van haar dochters kwam het allel in de koningshuizen van Rusland en Spanje terecht. Daar kregen weer prinsen hemofilie.\n\nHad koningin Victoria zelf hemofilie, denk je?",
+   "stilte": 3,
+   "generation_id": "ZTdMUbelSHU7zwbwnWhd"
+  },
+  {
+   "id": "h2-3",
+   "tekst": "Nee. Ze was draagster. Haar tweede X had een allel dat wel werkte.\n\nEr bestaan ook zeldzame aandoeningen waarbij het afwijkende allel op de X dominant is. Een vader met zo'n aandoening geeft het allel aan al zijn dochters, en aan geen van zijn zonen. Een moeder met één zo'n allel geeft het aan de helft van haar kinderen. Omdat vrouwen twee X-chromosomen hebben, komt zo'n aandoening juist vaker voor bij vrouwen.\n\nKort gezegd: een recessief allel op de X treft vooral mannen, en gaat van opa via zijn dochter naar een kleinzoon.",
+   "stem": "Nee. Ze was draagster. Haar tweede iks had een allel dat wel werkte.\n\nEr bestaan ook zeldzame aandoeningen waarbij het afwijkende allel op de iks dominant is. Een vader met zo'n aandoening geeft het allel aan al zijn dochters, en aan geen van zijn zonen. Een moeder met één zo'n allel geeft het aan de helft van haar kinderen. Omdat vrouwen twee iks-chromosomen hebben, komt zo'n aandoening juist vaker voor bij vrouwen.\n\nKort gezegd: een recessief allel op de iks treft vooral mannen, en gaat van opa via zijn dochter naar een kleinzoon.",
+   "stilte": 0,
+   "generation_id": "rE2jUl0mgXGEkS5dXdKE"
+  },
+  {
+   "id": "h2b-1",
+   "tekst": "Dit stukje is voor vwo. Er is ook DNA buiten de kern.\n\nMitochondriën, de energiecentrales van je cel, hebben hun eigen DNA: een klein ringetje met zevenendertig genen. Dat heet mitochondriaal DNA.\n\nEen eicel heeft zo'n honderdduizend mitochondriën. Een zaadcel heeft er hooguit zo'n honderd. En die worden na de bevruchting afgebroken. Al jouw mitochondriën komen dus van je moeder.\n\nDenk even na. Een man heeft een aandoening door een fout in zijn mitochondriaal DNA. Wie van zijn kinderen krijgt die aandoening: geen enkel kind, of al zijn kinderen?",
+   "stem": "Dit stukje is voor vwo. Er is ook deeënaa buiten de kern.\n\nMitochondriën, de energiecentrales van je cel, hebben hun eigen deeënaa: een klein ringetje met zevenendertig genen. Dat heet mitochondriaal deeënaa.\n\nEen eicel heeft zo'n honderdduizend mitochondriën. Een zaadcel heeft er hooguit zo'n honderd. En die worden na de bevruchting afgebroken. Al jouw mitochondriën komen dus van je moeder.\n\nDenk even na. Een man heeft een aandoening door een fout in zijn mitochondriaal deeënaa. Wie van zijn kinderen krijgt die aandoening: geen enkel kind, of al zijn kinderen?",
+   "stilte": 4,
+   "generation_id": "y8Q5kwmW3BILYSdjeJ03"
+  },
+  {
+   "id": "h2b-2",
+   "tekst": "Geen enkel kind. Een vader geeft geen mitochondriën door. Een moeder met zo'n fout geeft haar mitochondriën wel aan al haar kinderen, zonen én dochters. Hoe ziek een kind wordt, kan wel verschillen. Niet elk kind krijgt evenveel mitochondriën met de fout.\n\nDat is dus anders dan overerving via het X-chromosoom. Daar gaat het om een gen in de kern, en verschillen zonen en dochters. Mitochondriaal DNA zit buiten de kern, en gaat alleen via de moeder. Zo kun je langs de moederlijn heel ver terug in de tijd: van moeder naar oma, naar overgrootmoeder.",
+   "stem": "Geen enkel kind. Een vader geeft geen mitochondriën door. Een moeder met zo'n fout geeft haar mitochondriën wel aan al haar kinderen, zonen en dochters. Hoe ziek een kind wordt, kan wel verschillen. Niet elk kind krijgt evenveel mitochondriën met de fout.\n\nDat is dus anders dan overerving via het iks-chromosoom. Daar gaat het om een gen in de kern, en verschillen zonen en dochters. Mitochondriaal deeënaa zit buiten de kern, en gaat alleen via de moeder. Zo kun je langs de moederlijn heel ver terug in de tijd: van moeder naar oma, naar overgrootmoeder.",
+   "stilte": 0,
+   "generation_id": "GEyBgi1miSuAxMzQyH9L"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de vraag van het begin. Hoe kan opa's kleurenblindheid een generatie overslaan? Opa gaf zijn Xᵃ aan zijn dochter. Zij ziet normaal, want haar andere X werkt. Maar ze is draagster. Elke zoon van haar krijgt haar Xᴬ of haar Xᵃ. Zo komt de eigenschap van opa terug bij een kleinzoon.\n\nDrie dingen om te onthouden.\nEén: een draagster heeft één Xᵃ en ziet normaal. Elke zoon van haar heeft een kans van een half.\nTwee: een vader geeft zijn X aan elke dochter, en nooit aan een zoon.\nDrie: daarom treft een recessief allel op de X vooral mannen.\n\nEn nu jij. Leg in één zin hardop uit hoe een kleinzoon de kleurenblindheid van zijn opa kan krijgen, terwijl zijn moeder normaal ziet. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Hoe kan opa's kleurenblindheid een generatie overslaan? Opa gaf zijn iks kleine a aan zijn dochter. Zij ziet normaal, want haar andere iks werkt. Maar ze is draagster. Elke zoon van haar krijgt haar iks grote A of haar iks kleine a. Zo komt de eigenschap van opa terug bij een kleinzoon.\n\nDrie dingen om te onthouden.\nEén: een draagster heeft één iks kleine a en ziet normaal. Elke zoon van haar heeft een kans van een half.\nTwee: een vader geeft zijn iks aan elke dochter, en nooit aan een zoon.\nDrie: daarom treft een recessief allel op de iks vooral mannen.\n\nEn nu jij. Leg in één zin hardop uit hoe een kleinzoon de kleurenblindheid van zijn opa kan krijgen, terwijl zijn moeder normaal ziet. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "FfOxenU7xe3HKwRVA1Vz"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Wil je de stamboom van opa zien groeien? Kijk dan de film Overerving via het X-chromosoom.",
+   "stem": "Wil je de stamboom van opa zien groeien? Kijk dan de film Overerving via het iks-chromosoom.",
+   "stilte": 0,
+   "generation_id": "ZGDLeJXjW3tfqwyh2VG7"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/cOEno8gxse8pGyFvDe22"
+}

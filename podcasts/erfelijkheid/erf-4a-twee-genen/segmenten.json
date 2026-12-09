@@ -1,0 +1,151 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4a-twee-genen/audio/0-0.mp3",
+   "duur": 30
+  },
+  {
+   "nr": "1",
+   "titel": "Twee genen, twee chromosoomparen",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4a-twee-genen/audio/1-1.mp3",
+   "duur": 104
+  },
+  {
+   "nr": "2",
+   "titel": "Vier soorten gameten",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2",
+    "h2-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4a-twee-genen/audio/2-2.mp3",
+   "duur": 110
+  },
+  {
+   "nr": "2b",
+   "titel": "Voor vwo: negen, drie, drie, één",
+   "vwo": true,
+   "segmenten": [
+    "h2b-1",
+    "h2b-2",
+    "h2b-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4a-twee-genen/audio/3-2b.mp3",
+   "duur": 97
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4a-twee-genen/audio/4-3.mp3",
+   "duur": 61
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een erwtenplant groeide uit een gele, ronde erwt. Zijn ouders hadden gele, ronde erwten, of groene, gerimpelde. Je opent een paar peulen van deze plant. Daarin zitten gele, ronde erwten, en groene, gerimpelde. Maar ook gele, gerimpelde. En groene, ronde. Die combinaties hadden de grootouders niet. Hoe kan dat?\n\nIn deze aflevering twee dingen. Eén: hoe je twee genen tegelijk volgt. Twee: waarom zo'n plant vier soorten gameten maakt.",
+   "stem": "Een ertenplant groeide uit een gele, ronde ert. Zijn ouders hadden gele, ronde erten, of groene, gerimpelde. Je opent een paar peulen van deze plant. Daarin zitten gele, ronde erten, en groene, gerimpelde. Maar ook gele, gerimpelde. En groene, ronde. Die combinaties hadden de grootouders niet. Hoe kan dat?\n\nIn deze aflevering twee dingen. Eén: hoe je twee genen tegelijk volgt. Twee: waarom zo'n plant vier soorten ga-MEE-ten maakt.",
+   "stilte": 0,
+   "generation_id": "5euCvGVJRW6Iz2Z3Seyh"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Twee genen, twee chromosoomparen.\n\nTot nu toe volgde je steeds één gen. Nu volg je er twee tegelijk: het gen voor de kleur van de erwt, en het gen voor de vorm.\n\nEerst de letters. Het allel voor geel noem je G. Het allel voor groen noem je g. Geel is dominant. Bij de vorm gaat het net zo. Rond is R, gerimpeld is r. Ook rond is dominant.\n\nDe ouders van deze plant waren raszuiver. Ze hadden van elk gen twee dezelfde allelen. De gele, ronde ouder gaf dus G en R door. De groene, gerimpelde ouder gaf g en r. Deze plant heeft dus van elk gen twee verschillende allelen. Hij is heterozygoot voor allebei de genen.\n\nWelke twee allelen voor kleur heeft deze plant, denk je?",
+   "stem": "Deel één. Twee genen, twee chromosoomparen.\n\nTot nu toe volgde je steeds één gen. Nu volg je er twee tegelijk: het gen voor de kleur van de ert, en het gen voor de vorm.\n\nEerst de letters. Het allel voor geel noem je grote G. Het allel voor groen noem je kleine g. Geel is dominant. Bij de vorm gaat het net zo. Rond is grote R, gerimpeld is kleine r. Ook rond is dominant.\n\nDe ouders van deze plant waren raszuiver. Ze hadden van elk gen twee dezelfde allelen. De gele, ronde ouder gaf dus grote G en grote R door. De groene, gerimpelde ouder gaf kleine g en kleine r. Deze plant heeft dus van elk gen twee verschillende allelen. Hij is heterozygoot voor allebei de genen.\n\nWelke twee allelen voor kleur heeft deze plant, denk je?",
+   "stilte": 3,
+   "generation_id": "yyegK2IXtlSTi6EMc4ol"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Een G van de ene ouder, en een g van de andere.\n\nNu de plek van die genen. Het gen voor kleur ligt op een ander chromosoom dan het gen voor vorm. In elke cel volg je dus twee chromosoomparen. Een paar met het kleurgen: op het ene chromosoom G, op het andere g. En een paar met het vormgen: op het ene R, op het andere r.\n\nDenk even na. Een gameet krijgt van elk paar één chromosoom. Wat krijgt een gameet dan: twee allelen voor kleur, of één voor kleur en één voor vorm?",
+   "stem": "Een grote G van de ene ouder, en een kleine g van de andere.\n\nNu de plek van die genen. Het gen voor kleur ligt op een ander chromosoom dan het gen voor vorm. In elke cel volg je dus twee chromosoomparen. Een paar met het kleurgen: op het ene chromosoom grote G, op het andere kleine g. En een paar met het vormgen: op het ene grote R, op het andere kleine r.\n\nDenk even na. Een ga-MEET krijgt van elk paar één chromosoom. Wat krijgt een ga-MEET dan: twee allelen voor kleur, of één voor kleur en één voor vorm?",
+   "stilte": 4,
+   "generation_id": "GB4nWG8qNDVM2vp7Se2x"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Eén voor kleur en één voor vorm. Een gameet heeft van elk gen één allel. Bij de bevruchting komen er dan weer twee bij elkaar.\n\nKort gezegd: deze plant is heterozygoot voor twee genen, en die twee genen liggen op verschillende chromosoomparen.",
+   "stem": "Eén voor kleur en één voor vorm. Een ga-MEET heeft van elk gen één allel. Bij de bevruchting komen er dan weer twee bij elkaar.\n\nKort gezegd: deze plant is heterozygoot voor twee genen, en die twee genen liggen op verschillende chromosoomparen.",
+   "stilte": 0,
+   "generation_id": "M3Bp8floa4hMcWV0E5vD"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Vier soorten gameten.\n\nHoeveel soorten gameten kan deze plant maken? Twee, of vier? Denk even na.",
+   "stem": "Deel twee. Vier soorten ga-MEE-ten.\n\nHoeveel soorten ga-MEE-ten kan deze plant maken? Twee, of vier? Denk even na.",
+   "stilte": 4,
+   "generation_id": "UFJr9eJuYlMf8GSGwWct"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Vier. En dat komt door de meiose.\n\nBij de meiose gaan de chromosoomparen in het midden van de cel liggen. Hoe elk paar daar ligt, is toeval. Stel: de chromosomen met G en met R liggen aan dezelfde kant. Dan krijgen de gameten G met R, of g met r. Maar het kan ook andersom. Dan krijgen de gameten G met r, of g met R.\n\nAllebei de liggingen zijn even waarschijnlijk. Tel je de gameten van honderden cellen, dan vind je vier soorten. Elke soort is ongeveer een kwart.\n\nDit heet onafhankelijke overerving. Anders gezegd: de allelen voor kleur en de allelen voor vorm worden los van elkaar verdeeld. Wat een gameet voor kleur krijgt, zegt niets over zijn allel voor vorm.\n\nEen gameet heeft G gekregen. Krijgt hij dan zeker ook R?",
+   "stem": "Vier. En dat komt door de meiose.\n\nBij de meiose gaan de chromosoomparen in het midden van de cel liggen. Hoe elk paar daar ligt, is toeval. Stel: de chromosomen met grote G en met grote R liggen aan dezelfde kant. Dan krijgen de ga-MEE-ten grote G met grote R, of kleine g met kleine r. Maar het kan ook andersom. Dan krijgen de ga-MEE-ten grote G met kleine r, of kleine g met grote R.\n\nAllebei de liggingen zijn even waarschijnlijk. Tel je de ga-MEE-ten van honderden cellen, dan vind je vier soorten. Elke soort is ongeveer een kwart.\n\nDit heet onafhankelijke overerving. Anders gezegd: de allelen voor kleur en de allelen voor vorm worden los van elkaar verdeeld. Wat een ga-MEET voor kleur krijgt, zegt niets over zijn allel voor vorm.\n\nEen ga-MEET heeft grote G gekregen. Krijgt hij dan zeker ook grote R?",
+   "stilte": 3,
+   "generation_id": "87Nnj0wLTLADsLLlRebd"
+  },
+  {
+   "id": "h2-3",
+   "tekst": "Nee. De kans op R is een half, net als de kans op r.\n\nVeel mensen denken dat de allelen van één ouder bij elkaar blijven. Dat de G en de R van de gele, ronde ouder altijd samen meegaan. Maar zo werkt het niet. Ze liggen op verschillende chromosomen, en die worden los van elkaar verdeeld.\n\nEn daar zit het antwoord op de puzzel. Gameten met G en r, of met g en R: die maakten de grootouders niet. Deze plant maakt ze wel. Zo ontstaan gele, gerimpelde en groene, ronde erwten.\n\nKort gezegd: genen op verschillende chromosomen worden onafhankelijk verdeeld. Daardoor maakt de plant vier soorten gameten, en komen er nieuwe combinaties.",
+   "stem": "Nee. De kans op grote R is een half, net als de kans op kleine r.\n\nVeel mensen denken dat de allelen van één ouder bij elkaar blijven. Dat de grote G en de grote R van de gele, ronde ouder altijd samen meegaan. Maar zo werkt het niet. Ze liggen op verschillende chromosomen, en die worden los van elkaar verdeeld.\n\nEn daar zit het antwoord op de puzzel. Ga-MEE-ten met grote G en kleine r, of met kleine g en grote R: die maakten de grootouders niet. Deze plant maakt ze wel. Zo ontstaan gele, gerimpelde en groene, ronde erten.\n\nKort gezegd: genen op verschillende chromosomen worden onafhankelijk verdeeld. Daardoor maakt de plant vier soorten ga-MEE-ten, en komen er nieuwe combinaties.",
+   "stilte": 0,
+   "generation_id": "RIzHxu9OBrwXttyyTg7D"
+  },
+  {
+   "id": "h2b-1",
+   "tekst": "Dit stukje is voor vwo. Wat zit er in de peulen als de plant zichzelf bestuift?\n\nStuifmeel en eicellen hebben elk vier soorten gameten. Hoeveel combinaties zijn er dan: acht, of zestien?",
+   "stem": "Dit stukje is voor vwo. Wat zit er in de peulen als de plant zichzelf bestuift?\n\nStuifmeel en eicellen hebben elk vier soorten ga-MEE-ten. Hoeveel combinaties zijn er dan: acht, of zestien?",
+   "stilte": 3,
+   "generation_id": "npwLr7xHcXY0H5y8AQ7b"
+  },
+  {
+   "id": "h2b-2",
+   "tekst": "Zestien. Vier keer vier.\n\nZo'n kruising, waarbij je twee genen tegelijk volgt, heet een dihybride kruising. Je hoeft geen zestien vakjes te tekenen: je kunt het per gen redeneren.\n\nEerst de kleur: drie kwart van de erwten is geel. Dat ken je uit de vorige film. Dan de vorm: ook drie kwart is rond. De genen zijn onafhankelijk. Dus mag je de kansen vermenigvuldigen. Geel én rond: drie kwart keer drie kwart. Dat is negen zestiende. Dat vermenigvuldigen heet de productregel.\n\nDenk even na. Hoe groot is de kans op een groene, gerimpelde erwt?",
+   "stem": "Zestien. Vier keer vier.\n\nZo'n kruising, waarbij je twee genen tegelijk volgt, heet een dihybride kruising. Je hoeft geen zestien vakjes te tekenen: je kunt het per gen redeneren.\n\nEerst de kleur: drie kwart van de erten is geel. Dat ken je uit de vorige film. Dan de vorm: ook drie kwart is rond. De genen zijn onafhankelijk. Dus mag je de kansen vermenigvuldigen. Geel en rond: drie kwart keer drie kwart. Dat is negen zestiende. Dat vermenigvuldigen heet de productregel.\n\nDenk even na. Hoe groot is de kans op een groene, gerimpelde ert?",
+   "stilte": 4,
+   "generation_id": "WIjjnIEPXizc4iCfLgCZ"
+  },
+  {
+   "id": "h2b-3",
+   "tekst": "Een zestiende. Groen heeft een kans van een kwart. Gerimpeld ook. Een kwart keer een kwart is een zestiende.\n\nDe twee nieuwe combinaties krijgen elk drie zestiende: drie kwart keer een kwart. Samen geeft dat negen staat tot drie staat tot drie staat tot één. Mendel telde ruim vijfhonderdvijftig erwten, en kwam heel dicht bij die verhouding.\n\nKruis je de plant terug met een groene, gerimpelde plant, die alleen g en r doorgeeft? Dan komen de vier soorten gameten van de eerste plant direct terug in de erwten: één staat tot één staat tot één staat tot één.\n\nKort gezegd: twee onafhankelijke genen geven negen staat tot drie staat tot drie staat tot één. Met de productregel reken je dat per gen uit.",
+   "stem": "Een zestiende. Groen heeft een kans van een kwart. Gerimpeld ook. Een kwart keer een kwart is een zestiende.\n\nDe twee nieuwe combinaties krijgen elk drie zestiende: drie kwart keer een kwart. Samen geeft dat negen staat tot drie staat tot drie staat tot één. Mendel telde ruim vijfhonderdvijftig erten, en kwam heel dicht bij die verhouding.\n\nKruis je de plant terug met een groene, gerimpelde plant, die alleen kleine g en kleine r doorgeeft? Dan komen de vier soorten ga-MEE-ten van de eerste plant direct terug in de erten: één staat tot één staat tot één staat tot één.\n\nKort gezegd: twee onafhankelijke genen geven negen staat tot drie staat tot drie staat tot één. Met de productregel reken je dat per gen uit.",
+   "stilte": 0,
+   "generation_id": "mBJw1MAYtwpXURqU8Pgm"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de vraag van het begin. Hoe kan een plant gele, gerimpelde erwten krijgen, terwijl de grootouders die niet hadden? Omdat het gen voor kleur en het gen voor vorm op verschillende chromosomen liggen. Bij de meiose worden ze los van elkaar verdeeld. Zo maakt de plant ook gameten met G en r, en met g en R.\n\nDrie dingen om te onthouden.\nEén: een plant die heterozygoot is voor twee genen, maakt vier soorten gameten, elk ongeveer een kwart.\nTwee: dat komt doordat de chromosoomparen bij de meiose toevallig liggen. Dat heet onafhankelijke overerving.\nDrie: zo ontstaan combinaties die de grootouders niet hadden.\n\nEn nu jij. Leg in één zin hardop uit waarom deze plant vier soorten gameten maakt, en niet twee. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Hoe kan een plant gele, gerimpelde erten krijgen, terwijl de grootouders die niet hadden? Omdat het gen voor kleur en het gen voor vorm op verschillende chromosomen liggen. Bij de meiose worden ze los van elkaar verdeeld. Zo maakt de plant ook ga-MEE-ten met grote G en kleine r, en met kleine g en grote R.\n\nDrie dingen om te onthouden.\nEén: een plant die heterozygoot is voor twee genen, maakt vier soorten ga-MEE-ten, elk ongeveer een kwart.\nTwee: dat komt doordat de chromosoomparen bij de meiose toevallig liggen. Dat heet onafhankelijke overerving.\nDrie: zo ontstaan combinaties die de grootouders niet hadden.\n\nEn nu jij. Leg in één zin hardop uit waarom deze plant vier soorten ga-MEE-ten maakt, en niet twee. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "prANG73DwxAfWyAS6E8j"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Wil je de chromosomen in de cel zien liggen? Kijk dan de film Dihybride kruising en gekoppelde overerving.",
+   "stem": "Wil je de chromosomen in de cel zien liggen? Kijk dan de film Dihybride kruising en gekoppelde overerving.",
+   "stilte": 0,
+   "generation_id": "fwTOdMquE1dOmmg4yzaI"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/cOEno8gxse8pGyFvDe22"
+}

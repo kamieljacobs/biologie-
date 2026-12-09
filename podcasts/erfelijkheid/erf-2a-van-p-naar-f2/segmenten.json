@@ -1,0 +1,117 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-2a-van-p-naar-f2/audio/0-0.mp3",
+   "duur": 21
+  },
+  {
+   "nr": "1",
+   "titel": "Van P naar F1",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-2a-van-p-naar-f2/audio/1-1.mp3",
+   "duur": 108
+  },
+  {
+   "nr": "2",
+   "titel": "De F2",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2",
+    "h2-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-2a-van-p-naar-f2/audio/2-2.mp3",
+   "duur": 92
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-2a-van-p-naar-f2/audio/3-3.mp3",
+   "duur": 53
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Gregor Mendel kruiste een paarse erwtenplant met een witte. Alle nakomelingen bloeiden paars. Het wit leek verdwenen. Maar een generatie later kwam het terug. Waar was het gebleven?\n\nIn deze aflevering: twee dingen. Eén: hoe Mendel kruiste, van P naar F1. Twee: wat er gebeurde in de F2.",
+   "stem": "Gregor Mendel kruiste een paarse ertenplant met een witte. Alle nakomelingen bloeiden paars. Het wit leek verdwenen. Maar een generatie later kwam het terug. Waar was het gebleven?\n\nIn deze aflevering: twee dingen. Eén: hoe Mendel kruiste, van P naar F-één. Twee: wat er gebeurde in de F-twee.",
+   "stilte": 0,
+   "generation_id": "GorikuyEQQRl1L7SRFQn"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Van P naar F1.\n\nBij mensen kun je niet uitproberen hoe eigenschappen overerven. Mendel kon het wel, met erwten. Een erwtenbloem bestuift zichzelf. Meeldraden en stamper zitten samen ingesloten in de bloem. Het stuifmeel komt zo op de eigen stamper, nog voordat de bloem opengaat.\n\nMendel begon met raszuivere planten. Generatie na generatie gaven die alleen paars, of alleen wit. Raszuiver betekent dus: de plant geeft altijd dezelfde kleur door, want hij is homozygoot. De paarse is twee keer grote A. De witte is twee keer kleine a.\n\nHoe weet je dat een raszuivere witte plant homozygoot is, denk je?",
+   "stem": "Deel één. Van P naar F-één.\n\nBij mensen kun je niet uitproberen hoe eigenschappen overerven. Mendel kon het wel, met erten. Een ertenbloem bestuift zichzelf. Meeldraden en stamper zitten samen ingesloten in de bloem. Het stuifmeel komt zo op de eigen stamper, nog voordat de bloem opengaat.\n\nMendel begon met raszuivere planten. Generatie na generatie gaven die alleen paars, of alleen wit. Raszuiver betekent dus: de plant geeft altijd dezelfde kleur door, want hij is homozygoot. De paarse is twee keer grote A. De witte is twee keer kleine a.\n\nHoe weet je dat een raszuivere witte plant homozygoot is, denk je?",
+   "stilte": 3,
+   "generation_id": "yN31iIOlWEGt9VsFrXgf"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Wit is recessief. Een witte plant kan dus alleen twee keer kleine a hebben.\n\nMendel kruiste ze met de hand. Uit een jonge paarse bloem haalde hij de meeldraden weg. Zo kon die bloem zichzelf niet meer bestuiven. Daarna bracht hij stuifmeel van een witte bloem op de stamper.\n\nDie ouders heten de P-generatie, van het Latijnse woord voor ouders. Hun nakomelingen heten de F1, van het woord voor kinderen. De F1 zijn dus de kinderen van de P-generatie. Alle F1-planten bloeiden paars.\n\nDenk even na. Waarom bloeiden alle F1-planten paars?",
+   "stem": "Wit is recessief. Een witte plant kan dus alleen twee keer kleine a hebben.\n\nMendel kruiste ze met de hand. Uit een jonge paarse bloem haalde hij de meeldraden weg. Zo kon die bloem zichzelf niet meer bestuiven. Daarna bracht hij stuifmeel van een witte bloem op de stamper.\n\nDie ouders heten de P-generatie, van het Latijnse woord voor ouders. Hun nakomelingen heten de F-één, van het woord voor kinderen. De F-één zijn dus de kinderen van de P-generatie. Alle F-één-planten bloeiden paars.\n\nDenk even na. Waarom bloeiden alle F-één-planten paars?",
+   "stilte": 4,
+   "generation_id": "JIR3fvsY6j9bXQ6ejhPh"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Elke F1-plant kreeg een grote A van de paarse ouder en een kleine a van de witte. Ze zijn dus allemaal grote A, kleine a. En grote A is dominant, dus ze bloeien paars.\n\nJe let hier op één eigenschap: de bloemkleur. Een kruising waarbij je op één eigenschap let, heet een monohybride kruising.\n\nKort gezegd: twee raszuivere ouders vormen de P-generatie, en hun kinderen, de F1, zijn allemaal heterozygoot.",
+   "stem": "Elke F-één-plant kreeg een grote A van de paarse ouder en een kleine a van de witte. Ze zijn dus allemaal grote A, kleine a. En grote A is dominant, dus ze bloeien paars.\n\nJe let hier op één eigenschap: de bloemkleur. Een kruising waarbij je op één eigenschap let, heet een monohybride kruising.\n\nKort gezegd: twee raszuivere ouders vormen de P-generatie, en hun kinderen, de F-één, zijn allemaal heterozygoot.",
+   "stilte": 0,
+   "generation_id": "pc78pgU2rkvl31ubO6e6"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. De F2.\n\nDan de stap die het verschil maakt. Mendel kruiste de F1-planten met elkaar. Bij erwten is dat makkelijk: hij liet ze zichzelf bestuiven. Stuifmeel en eicel komen dan allebei van een plant met grote A, kleine a.\n\nHun nakomelingen zijn de tweede generatie: de F2. Dus: P zijn de ouders. F1 zijn hun kinderen. En F2 zijn de kinderen van de F1. Zie het als grootouders, ouders en kleinkinderen.\n\nVan wie is de F2 de kinderen: van de P-generatie, of van de F1?",
+   "stem": "Deel twee. De F-twee.\n\nDan de stap die het verschil maakt. Mendel kruiste de F-één-planten met elkaar. Bij erten is dat makkelijk: hij liet ze zichzelf bestuiven. Stuifmeel en eicel komen dan allebei van een plant met grote A, kleine a.\n\nHun nakomelingen zijn de tweede generatie: de F-twee. Dus: P zijn de ouders. F-één zijn hun kinderen. En F-twee zijn de kinderen van de F-één. Zie het als grootouders, ouders en kleinkinderen.\n\nVan wie is de F-twee de kinderen: van de P-generatie, of van de F-één?",
+   "stilte": 3,
+   "generation_id": "8KJiv20h0gJRcM2jdICd"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Van de F1.\n\nBij dieren gaat dat anders. Een muis bevrucht zichzelf niet. Dan kruis je twee F1-muizen met elkaar: broer met zus. Een fokker vermijdt zulke inteelt. Maar in een proef weet je zo zeker dat beide ouders heterozygoot zijn.\n\nDenk even na. Hoe zien de nakomelingen van twee F1-planten eruit? Allemaal paars, of ook een deel wit?",
+   "stem": "Van de F-één.\n\nBij dieren gaat dat anders. Een muis bevrucht zichzelf niet. Dan kruis je twee F-één-muizen met elkaar: broer met zus. Een fokker vermijdt zulke inteelt. Maar in een proef weet je zo zeker dat beide ouders heterozygoot zijn.\n\nDenk even na. Hoe zien de nakomelingen van twee F-één-planten eruit? Allemaal paars, of ook een deel wit?",
+   "stilte": 4,
+   "generation_id": "zWhKxlQX5raF3BZnWNqf"
+  },
+  {
+   "id": "h2-3",
+   "tekst": "Ook een deel wit. In de F2 kwam wit terug. Mendel telde zevenhonderdvijf paarse planten. En tweehonderdvierentwintig witte. Dat is ongeveer drie op één: drie paars op één wit.\n\nVeel mensen denken dat het wit in de F1 verdwenen was. Maar dat klopt niet. Het allel kleine a was er nog. Het zat verborgen in elke F1-plant, naast een grote A.\n\nKort gezegd: kruis je twee F1-planten met elkaar, dan komt het recessieve fenotype terug, in de verhouding drie op één.",
+   "stem": "Ook een deel wit. In de F-twee kwam wit terug. Mendel telde zevenhonderdvijf paarse planten. En tweehonderdvierentwintig witte. Dat is ongeveer drie op één: drie paars op één wit.\n\nVeel mensen denken dat het wit in de F-één verdwenen was. Maar dat klopt niet. Het allel kleine a was er nog. Het zat verborgen in elke F-één-plant, naast een grote A.\n\nKort gezegd: kruis je twee F-één-planten met elkaar, dan komt het recessieve fenotype terug, in de verhouding drie op één.",
+   "stilte": 0,
+   "generation_id": "GOwub7JNsnQnzQqMQf4s"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de vraag van het begin. Waar was het wit gebleven? Het zat verborgen in de F1, als recessief allel. In de F2 kregen sommige planten van allebei de ouders een kleine a, en bloeiden weer wit.\n\nDrie dingen om te onthouden.\nEén: P zijn de ouders, F1 hun kinderen, F2 de kinderen van de F1.\nTwee: twee raszuivere ouders geven een F1 die helemaal heterozygoot is.\nDrie: in de F2 komt het recessieve fenotype terug, ongeveer drie op één.\n\nEn nu jij. Leg in één zin hardop uit waarom wit in de F1 ontbreekt en in de F2 terugkomt. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Waar was het wit gebleven? Het zat verborgen in de F-één, als recessief allel. In de F-twee kregen sommige planten van allebei de ouders een kleine a, en bloeiden weer wit.\n\nDrie dingen om te onthouden.\nEén: P zijn de ouders, F-één hun kinderen, F-twee de kinderen van de F-één.\nTwee: twee raszuivere ouders geven een F-één die helemaal heterozygoot is.\nDrie: in de F-twee komt het recessieve fenotype terug, ongeveer drie op één.\n\nEn nu jij. Leg in één zin hardop uit waarom wit in de F-één ontbreekt en in de F-twee terugkomt. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "5q3SgYc4HvTx3HY9mN4p"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Waarom het precies drie op één is, ontdek je in de volgende aflevering. En in de film Monohybride kruisingen zie je Mendels proef met de erwtenbloemen.",
+   "stem": "Waarom het precies drie op één is, ontdek je in de volgende aflevering. En in de film Monohybride kruisingen zie je Mendels proef met de ertenbloemen.",
+   "stilte": 0,
+   "generation_id": "8Fv26mflpRuvxRQp49DG"
+  }
+ ]
+}

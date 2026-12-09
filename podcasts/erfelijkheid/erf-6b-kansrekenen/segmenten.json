@@ -1,0 +1,151 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-6b-kansrekenen/audio/0-0.mp3",
+   "duur": 21
+  },
+  {
+   "nr": "1",
+   "titel": "Twee derde, niet een half",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-6b-kansrekenen/audio/1-1.mp3",
+   "duur": 84
+  },
+  {
+   "nr": "2",
+   "titel": "Twee rekenregels",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2",
+    "h2-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-6b-kansrekenen/audio/2-2.mp3",
+   "duur": 89
+  },
+  {
+   "nr": "3",
+   "titel": "Terug naar de spreekkamer",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2",
+    "h3-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-6b-kansrekenen/audio/3-3.mp3",
+   "duur": 71
+  },
+  {
+   "nr": "4",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h4-1",
+    "h4-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-6b-kansrekenen/audio/4-4.mp3",
+   "duur": 53
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een gezonde vrouw heeft een broer met taaislijmziekte. Haar ouders zijn allebei drager. Hoe groot is de kans dat zij ook drager is? Een half, zeg je misschien. Dat is het niet.\n\nIn deze aflevering twee dingen. Eén: waarom de kans twee derde is. Twee: twee rekenregels, en daarmee de kans voor haar kind.",
+   "stem": "Een gezonde vrouw heeft een broer met taaislijmziekte. Haar ouders zijn allebei drager. Hoe groot is de kans dat zij ook drager is? Een half, zeg je misschien. Dat is het niet.\n\nIn deze aflevering twee dingen. Eén: waarom de kans twee derde is. Twee: twee rekenregels, en daarmee de kans voor haar kind.",
+   "stilte": 0,
+   "generation_id": "0X8IXySNvc8prhvby9yO"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Twee derde, niet een half.\n\nIn de vorige aflevering ontdekte je: taaislijmziekte is recessief, en de ouders van de vrouw zijn allebei Aa.\n\nDenk aan vier kinderen van twee dragers, precies volgens de verwachting. Elk kind krijgt van elke ouder één allel. Eén kind is AA. Twee kinderen zijn Aa. En één kind is aa: dat kind is ziek.\n\nDenk even na. Wat weet je over de vrouw, dat je hierbij moet gebruiken?",
+   "stem": "Deel één. Twee derde, niet een half.\n\nIn de vorige aflevering ontdekte je: taaislijmziekte is recessief, en de ouders van de vrouw zijn allebei grote A kleine a.\n\nDenk aan vier kinderen van twee dragers, precies volgens de verwachting. Elk kind krijgt van elke ouder één allel. Eén kind is grote A grote A. Twee kinderen zijn grote A kleine a. En één kind is kleine a kleine a: dat kind is ziek.\n\nDenk even na. Wat weet je over de vrouw, dat je hierbij moet gebruiken?",
+   "stilte": 4,
+   "generation_id": "NYegFJ8EOCAYO87gz0Xr"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Dat ze gezond is. Ze kan dus niet het zieke kind zijn. Haal dat kind weg. Er blijven er drie over. Twee daarvan zijn drager. Twee van de drie: de kans is twee derde.\n\nVeel mensen zeggen: een half, want van twee dragers is de helft van de kinderen drager. Dat klopt voor álle kinderen. Maar over de vrouw weet je meer: ze is gezond. Die kennis haalt het zieke kind uit de som.\n\nIn de film worden driehonderd kinderen gesimuleerd. Daar komt hetzelfde uit: van de gezonde kinderen is ongeveer twee derde drager.\n\nHaar oudste broer is ook gezond. Hoe groot is de kans dat hij drager is?",
+   "stem": "Dat ze gezond is. Ze kan dus niet het zieke kind zijn. Haal dat kind weg. Er blijven er drie over. Twee daarvan zijn drager. Twee van de drie: de kans is twee derde.\n\nVeel mensen zeggen: een half, want van twee dragers is de helft van de kinderen drager. Dat klopt voor alle kinderen. Maar over de vrouw weet je meer: ze is gezond. Die kennis haalt het zieke kind uit de som.\n\nIn de film worden driehonderd kinderen gesimuleerd. Daar komt hetzelfde uit: van de gezonde kinderen is ongeveer twee derde drager.\n\nHaar oudste broer is ook gezond. Hoe groot is de kans dat hij drager is?",
+   "stilte": 3,
+   "generation_id": "BvR0aQVCcbnJ4vAgq92P"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Ook twee derde. Voor hem geldt precies hetzelfde.\n\nKort gezegd: een gezond kind van twee dragers is met kans twee derde drager. Haal eerst weg wat je al weet.",
+   "stem": "Ook twee derde. Voor hem geldt precies hetzelfde.\n\nKort gezegd: een gezond kind van twee dragers is met kans twee derde drager. Haal eerst weg wat je al weet.",
+   "stilte": 0,
+   "generation_id": "cAHq5f236APPU0SNX8Hm"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Twee rekenregels.\n\nDe eerste regel. Moeten twee dingen allebei gebeuren, en hangen ze niet van elkaar af? Dan vermenigvuldig je de kansen. Dat heet de productregel. Anders gezegd: bij 'en' vermenigvuldig je. Een voorbeeld. Twee dragers krijgen eerst een ziek kind, en daarna nog een. De kans is een kwart keer een kwart. Dat is een zestiende.\n\nDe tweede regel. Mag het ene óf het andere gebeuren, en kunnen ze niet allebei tegelijk? Dan tel je de kansen op. Dat heet de somregel. Anders gezegd: bij 'of' tel je op. Een kind van twee dragers is gezond als het AA is, of Aa. AA heeft een kans van een kwart. Aa een kans van een half. Samen is dat drie kwart.\n\nBij 'en': optellen of vermenigvuldigen?",
+   "stem": "Deel twee. Twee rekenregels.\n\nDe eerste regel. Moeten twee dingen allebei gebeuren, en hangen ze niet van elkaar af? Dan vermenigvuldig je de kansen. Dat heet de productregel. Anders gezegd: bij 'en' vermenigvuldig je. Een voorbeeld. Twee dragers krijgen eerst een ziek kind, en daarna nog een. De kans is een kwart keer een kwart. Dat is een zestiende.\n\nDe tweede regel. Mag het ene of het andere gebeuren, en kunnen ze niet allebei tegelijk? Dan tel je de kansen op. Dat heet de somregel. Anders gezegd: bij 'of' tel je op. Een kind van twee dragers is gezond als het grote A grote A is, of grote A kleine a. Grote A grote A heeft een kans van een kwart. Grote A kleine a een kans van een half. Samen is dat drie kwart.\n\nBij 'en': optellen of vermenigvuldigen?",
+   "stilte": 3,
+   "generation_id": "X0OE5bFZV68JCGnvDAUN"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Vermenigvuldigen. Optellen doe je bij 'of'.\n\nDenk even na. Twee dragers hebben al een kind met taaislijmziekte. Is de kans voor hun volgende kind dan kleiner dan een kwart, of gewoon een kwart?",
+   "stem": "Vermenigvuldigen. Optellen doe je bij 'of'.\n\nDenk even na. Twee dragers hebben al een kind met taaislijmziekte. Is de kans voor hun volgende kind dan kleiner dan een kwart, of gewoon een kwart?",
+   "stilte": 4,
+   "generation_id": "aP4JTKXDJnHA9WasqVYT"
+  },
+  {
+   "id": "h2-3",
+   "tekst": "Gewoon een kwart. Elk kind is een nieuwe trekking. Wat bij het eerste kind gebeurde, verandert niets aan het volgende. Toeval heeft geen geheugen.\n\nKort gezegd: bij 'en' vermenigvuldig je, bij 'of' tel je op. En elk kind is een nieuwe trekking.",
+   "stem": "Gewoon een kwart. Elk kind is een nieuwe trekking. Wat bij het eerste kind gebeurde, verandert niets aan het volgende. Toeval heeft geen geheugen.\n\nKort gezegd: bij 'en' vermenigvuldig je, bij 'of' tel je op. En elk kind is een nieuwe trekking.",
+   "stilte": 0,
+   "generation_id": "QBkHSdSrMjGzMGL5HYGm"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Deel drie. Terug naar de spreekkamer.\n\nDe partner van de vrouw heeft zich laten testen. Hij is drager: Aa. Hoe groot is de kans dat hun kind taaislijmziekte krijgt? Denk even na.",
+   "stem": "Deel drie. Terug naar de spreekkamer.\n\nDe partner van de vrouw heeft zich laten testen. Hij is drager: grote A kleine a. Hoe groot is de kans dat hun kind taaislijmziekte krijgt? Denk even na.",
+   "stilte": 4,
+   "generation_id": "X1dSKYUfSnwfZnx77fGr"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Een zesde. Drie dingen moeten allemaal gebeuren. Eén: de vrouw moet drager zijn. Die kans is twee derde. Twee: zij moet dan een a doorgeven. Die kans is een half. Drie: haar partner moet ook een a doorgeven. Ook een half. Het moet allemaal gebeuren, dus vermenigvuldig je. Twee derde keer een half is een derde. En een derde keer een half is een zesde.\n\nMet zulke berekeningen werkt een klinisch geneticus. Anders gezegd: een arts voor erfelijkheid. Met een dragerschapstest kan de vrouw laten onderzoeken of ze echt drager is. Is ze het niet, dan krijgt haar kind de ziekte niet.\n\nStel dat ze wel drager blijkt. Hoe groot is de kans voor haar kind dan?",
+   "stem": "Een zesde. Drie dingen moeten allemaal gebeuren. Eén: de vrouw moet drager zijn. Die kans is twee derde. Twee: zij moet dan een kleine a doorgeven. Die kans is een half. Drie: haar partner moet ook een kleine a doorgeven. Ook een half. Het moet allemaal gebeuren, dus vermenigvuldig je. Twee derde keer een half is een derde. En een derde keer een half is een zesde.\n\nMet zulke berekeningen werkt een klinisch geneticus. Anders gezegd: een arts voor erfelijkheid. Met een dragerschapstest kan de vrouw laten onderzoeken of ze echt drager is. Is ze het niet, dan krijgt haar kind de ziekte niet.\n\nStel dat ze wel drager blijkt. Hoe groot is de kans voor haar kind dan?",
+   "stilte": 3,
+   "generation_id": "C4H5IQrOb8syS1T5WKmH"
+  },
+  {
+   "id": "h3-3",
+   "tekst": "Een kwart. Twee dragers: een half keer een half.\n\nKort gezegd: de kans is een zesde. Na een test wordt dat een kwart, of nul.",
+   "stem": "Een kwart. Twee dragers: een half keer een half.\n\nKort gezegd: de kans is een zesde. Na een test wordt dat een kwart, of nul.",
+   "stilte": 0,
+   "generation_id": "2tiSl3111wCMpYiLyFQT"
+  },
+  {
+   "id": "h4-1",
+   "tekst": "Terug naar de vraag van het begin. Hoe groot is de kans dat de vrouw drager is? Twee derde. Want ze is gezond, en van de gezonde kinderen van twee dragers is twee derde drager. En de kans dat haar kind ziek wordt, is een zesde.\n\nDrie dingen om te onthouden.\nEén: haal eerst weg wat je al weet. Een gezond kind van twee dragers is met kans twee derde drager.\nTwee: bij 'en' vermenigvuldig je, bij 'of' tel je op.\nDrie: toeval heeft geen geheugen. Elk kind heeft weer dezelfde kans.\n\nEn nu jij. Leg in één zin hardop uit waarom de kans dat de vrouw drager is twee derde is, en geen half. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Hoe groot is de kans dat de vrouw drager is? Twee derde. Want ze is gezond, en van de gezonde kinderen van twee dragers is twee derde drager. En de kans dat haar kind ziek wordt, is een zesde.\n\nDrie dingen om te onthouden.\nEén: haal eerst weg wat je al weet. Een gezond kind van twee dragers is met kans twee derde drager.\nTwee: bij 'en' vermenigvuldig je, bij 'of' tel je op.\nDrie: toeval heeft geen geheugen. Elk kind heeft weer dezelfde kans.\n\nEn nu jij. Leg in één zin hardop uit waarom de kans dat de vrouw drager is twee derde is, en geen half. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "k0s9I38RINqyPcveIEvQ"
+  },
+  {
+   "id": "h4-2",
+   "tekst": "Wil je de driehonderd kinderen gesorteerd zien worden? Kijk dan de film Stambomen en kansrekenen.",
+   "stem": "Wil je de driehonderd kinderen gesorteerd zien worden? Kijk dan de film Stambomen en kansrekenen.",
+   "stilte": 0,
+   "generation_id": "p0ovluA9YV7TFfGm15W6"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/cOEno8gxse8pGyFvDe22"
+}

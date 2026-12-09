@@ -1,0 +1,118 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5a-x-chromosoom/audio/0-0.mp3",
+   "duur": 27
+  },
+  {
+   "nr": "1",
+   "titel": "Jongen of meisje?",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5a-x-chromosoom/audio/1-1.mp3",
+   "duur": 87
+  },
+  {
+   "nr": "2",
+   "titel": "De X en kleur zien",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2",
+    "h2-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5a-x-chromosoom/audio/2-2.mp3",
+   "duur": 101
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-5a-x-chromosoom/audio/3-3.mp3",
+   "duur": 60
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een opa sorteert aardbeien. Hij gooit de rijpe en de groene door elkaar. Rood en groen lijken voor hem op elkaar: hij is rood-groen kleurenblind. Dat heeft ongeveer één op de twaalf mannen. Bij vrouwen is het maar één op de tweehonderd. Waarom vooral mannen?\n\nIn deze aflevering twee dingen. Eén: hoe bepaald wordt of je een jongen of een meisje wordt. Twee: waarom een gen op het X-chromosoom bij mannen anders uitpakt.",
+   "stem": "Een opa sorteert aardbeien. Hij gooit de rijpe en de groene door elkaar. Rood en groen lijken voor hem op elkaar: hij is rood-groen kleurenblind. Dat heeft ongeveer één op de twaalf mannen. Bij vrouwen is het maar één op de tweehonderd. Waarom vooral mannen?\n\nIn deze aflevering twee dingen. Eén: hoe bepaald wordt of je een jongen of een meisje wordt. Twee: waarom een gen op het iks-chromosoom bij mannen anders uitpakt.",
+   "stilte": 0,
+   "generation_id": "2OYyMyRcyyuIab6BQbmL"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Jongen of meisje?\n\nIn je cellen zitten chromosomen in paren. Eén paar bepaalt of je een jongen of een meisje wordt. Dat paar heet de geslachtschromosomen. Anders gezegd: het chromosoompaar dat over je geslacht gaat.\n\nEen vrouw heeft twee X-chromosomen. Een man heeft één X-chromosoom en één Y-chromosoom.\n\nWelke geslachtschromosomen heeft een man: twee X-chromosomen, of een X en een Y?",
+   "stem": "Deel één. Jongen of meisje?\n\nIn je cellen zitten chromosomen in paren. Eén paar bepaalt of je een jongen of een meisje wordt. Dat paar heet de geslachtschromosomen. Anders gezegd: het chromosoompaar dat over je geslacht gaat.\n\nEen vrouw heeft twee iks-chromosomen. Een man heeft één iks-chromosoom en één ei-chromosoom.\n\nWelke geslachtschromosomen heeft een man: twee iks-chromosomen, of een iks en een ei?",
+   "stilte": 3,
+   "generation_id": "Rq1ehwOod3D9bp2tkdxs"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Een X en een Y.\n\nBij de meiose krijgt elke eicel één X. Een vrouw heeft ook niets anders om door te geven. Bij de zaadcellen is het anders. De helft krijgt een X. De andere helft krijgt een Y.\n\nBevrucht een zaadcel met een X de eicel? Dan wordt het een meisje. Brengt de zaadcel een Y mee, dan wordt het een jongen. De kans op een jongen is dus ongeveer een half.\n\nVeel mensen denken dat de moeder bepaalt of het een jongen of een meisje wordt. Maar de eicel brengt altijd een X mee. Het verschil zit in de zaadcel. Die bepaalt dus meestal het geslacht.\n\nDenk even na. Van wie krijgt een jongen zijn X-chromosoom: van zijn vader, of van zijn moeder?",
+   "stem": "Een iks en een ei.\n\nBij de meiose krijgt elke eicel één iks. Een vrouw heeft ook niets anders om door te geven. Bij de zaadcellen is het anders. De helft krijgt een iks. De andere helft krijgt een ei.\n\nBevrucht een zaadcel met een iks de eicel? Dan wordt het een meisje. Brengt de zaadcel een ei mee, dan wordt het een jongen. De kans op een jongen is dus ongeveer een half.\n\nVeel mensen denken dat de moeder bepaalt of het een jongen of een meisje wordt. Maar de eicel brengt altijd een iks mee. Het verschil zit in de zaadcel. Die bepaalt dus meestal het geslacht.\n\nDenk even na. Van wie krijgt een jongen zijn iks-chromosoom: van zijn vader, of van zijn moeder?",
+   "stilte": 4,
+   "generation_id": "3OOTrfIuI8R89KiJPvcq"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Van zijn moeder. Altijd. Van zijn vader krijgt hij juist de Y. Een dochter krijgt van elke ouder één X.\n\nKort gezegd: een vrouw is XX, een man XY. Een zoon krijgt zijn X altijd van zijn moeder.",
+   "stem": "Van zijn moeder. Altijd. Van zijn vader krijgt hij juist de ei. Een dochter krijgt van elke ouder één iks.\n\nKort gezegd: een vrouw is iks iks, een man iks ei. Een zoon krijgt zijn iks altijd van zijn moeder.",
+   "stilte": 0,
+   "generation_id": "L2DI5AlZuu9Rmg1eCaeC"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. De X en kleur zien.\n\nHet X-chromosoom is groot. Er liggen zo'n duizend genen op. Het Y-chromosoom is veel kleiner, met veel minder genen. De meeste genen van de X liggen dus niet op de Y.\n\nEen paar van die genen gaan over kleur zien. In het netvlies, achter in je oog, zitten zintuigcellen voor kleur. Die heten kegeltjes. Anders gezegd: de kleursensoren van je oog. Er zijn drie soorten kegeltjes. Elke soort heeft een eigen lichtgevoelig eiwit: voor blauw, voor groen of voor rood licht.\n\nHoeveel soorten kegeltjes heb je?",
+   "stem": "Deel twee. De iks en kleur zien.\n\nHet iks-chromosoom is groot. Er liggen zo'n duizend genen op. Het ei-chromosoom is veel kleiner, met veel minder genen. De meeste genen van de iks liggen dus niet op de ei.\n\nEen paar van die genen gaan over kleur zien. In het netvlies, achter in je oog, zitten zintuigcellen voor kleur. Die heten kegeltjes. Anders gezegd: de kleursensoren van je oog. Er zijn drie soorten kegeltjes. Elke soort heeft een eigen lichtgevoelig eiwit: voor blauw, voor groen of voor rood licht.\n\nHoeveel soorten kegeltjes heb je?",
+   "stilte": 3,
+   "generation_id": "eKOfzAuG2rRJ8E2jXYxZ"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Drie. Voor blauw, groen en rood licht.\n\nDe genen voor het groene en het rode eiwit liggen naast elkaar op de X. Het gen voor het blauwe eiwit ligt op een ander chromosoom. Werkt het gen voor het rode of het groene eiwit niet goed? Dan reageren twee soorten kegeltjes bijna hetzelfde. Rood en groen lijken dan op elkaar.\n\nHier is het belangrijke punt. Een vrouw heeft twee X-chromosomen. Van elk gen op de X heeft ze dus twee allelen. Een man heeft maar één X. Van de meeste genen op zijn X heeft hij maar één allel.\n\nDenk even na. Een vrouw heeft één allel voor het rode eiwit dat goed werkt, en één dat niet goed werkt. Ziet zij rood en groen als verschillende kleuren?",
+   "stem": "Drie. Voor blauw, groen en rood licht.\n\nDe genen voor het groene en het rode eiwit liggen naast elkaar op de iks. Het gen voor het blauwe eiwit ligt op een ander chromosoom. Werkt het gen voor het rode of het groene eiwit niet goed? Dan reageren twee soorten kegeltjes bijna hetzelfde. Rood en groen lijken dan op elkaar.\n\nHier is het belangrijke punt. Een vrouw heeft twee iks-chromosomen. Van elk gen op de iks heeft ze dus twee allelen. Een man heeft maar één iks. Van de meeste genen op zijn iks heeft hij maar één allel.\n\nDenk even na. Een vrouw heeft één allel voor het rode eiwit dat goed werkt, en één dat niet goed werkt. Ziet zij rood en groen als verschillende kleuren?",
+   "stilte": 4,
+   "generation_id": "6bSNHT9gKbNJoVfk3UV1"
+  },
+  {
+   "id": "h2-3",
+   "tekst": "Ja. Het allel dat goed werkt, is dominant. Het vangt de fout op. Een man heeft geen tweede allel dat de fout kan opvangen. Eén allel dat niet werkt, is bij hem genoeg om kleurenblind te zijn.\n\nKort gezegd: de genen voor het rode en het groene eiwit liggen op de X. Een man heeft daarvan maar één allel, een vrouw twee.",
+   "stem": "Ja. Het allel dat goed werkt, is dominant. Het vangt de fout op. Een man heeft geen tweede allel dat de fout kan opvangen. Eén allel dat niet werkt, is bij hem genoeg om kleurenblind te zijn.\n\nKort gezegd: de genen voor het rode en het groene eiwit liggen op de iks. Een man heeft daarvan maar één allel, een vrouw twee.",
+   "stilte": 0,
+   "generation_id": "fEHnrEYLfsVK3DszAbNk"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de vraag van het begin. Waarom zijn vooral mannen kleurenblind? Omdat de genen voor rood en groen zien op het X-chromosoom liggen. Een man heeft maar één X. Eén allel dat niet werkt, is voor hem genoeg. Een vrouw heeft er twee nodig, en dat is veel zeldzamer.\n\nDrie dingen om te onthouden.\nEén: een vrouw is XX, een man XY. De zaadcel bepaalt meestal het geslacht.\nTwee: een zoon krijgt zijn X altijd van zijn moeder.\nDrie: een man heeft van de meeste genen op de X maar één allel. Er is geen tweede allel dat een fout opvangt.\n\nEn nu jij. Leg in één zin hardop uit waarom kleurenblindheid vaker bij jongens voorkomt dan bij meisjes. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Waarom zijn vooral mannen kleurenblind? Omdat de genen voor rood en groen zien op het iks-chromosoom liggen. Een man heeft maar één iks. Eén allel dat niet werkt, is voor hem genoeg. Een vrouw heeft er twee nodig, en dat is veel zeldzamer.\n\nDrie dingen om te onthouden.\nEén: een vrouw is iks iks, een man iks ei. De zaadcel bepaalt meestal het geslacht.\nTwee: een zoon krijgt zijn iks altijd van zijn moeder.\nDrie: een man heeft van de meeste genen op de iks maar één allel. Er is geen tweede allel dat een fout opvangt.\n\nEn nu jij. Leg in één zin hardop uit waarom kleurenblindheid vaker bij jongens voorkomt dan bij meisjes. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "AxkZBWoAzcUv1nmdxSK5"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "In de volgende aflevering: hoe het van opa, via zijn dochter, bij een kleinzoon terechtkomt. Wil je zien hoe opa de aardbeien ziet? Kijk dan de film Overerving via het X-chromosoom.",
+   "stem": "In de volgende aflevering: hoe het van opa, via zijn dochter, bij een kleinzoon terechtkomt. Wil je zien hoe opa de aardbeien ziet? Kijk dan de film Overerving via het iks-chromosoom.",
+   "stilte": 0,
+   "generation_id": "FzAknAPnKePpwvYdmECH"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/cOEno8gxse8pGyFvDe22"
+}

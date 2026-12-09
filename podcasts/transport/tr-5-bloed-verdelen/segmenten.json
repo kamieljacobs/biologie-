@@ -1,0 +1,134 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/transport/tr-5-bloed-verdelen/audio/0-0.mp3",
+   "duur": 21
+  },
+  {
+   "nr": "1",
+   "titel": "Kranen in je vaten",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/transport/tr-5-bloed-verdelen/audio/1-1.mp3",
+   "duur": 85
+  },
+  {
+   "nr": "2",
+   "titel": "Waar gaat het bloed heen?",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/transport/tr-5-bloed-verdelen/audio/2-2.mp3",
+   "duur": 63
+  },
+  {
+   "nr": "2b",
+   "titel": "Voor vwo: je bloeddruk op peil",
+   "vwo": true,
+   "segmenten": [
+    "h2b-1",
+    "h2b-2"
+   ],
+   "bestand": "podcasts/transport/tr-5-bloed-verdelen/audio/3-2b.mp3",
+   "duur": 67
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/transport/tr-5-bloed-verdelen/audio/4-3.mp3",
+   "duur": 45
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Hard sporten vlak na een grote maaltijd voelt vaak niet fijn. Waarom eigenlijk?\n\nIn deze aflevering: twee dingen. Eén: hoe je lichaam het bloed verdeelt. Twee: waar het bloed heen gaat als je hard sport.\n\nIn de vorige aflevering hoorde je hoe je hart bij een sprint vier keer zoveel bloed rondpompt. Nu: waar gaat al dat bloed naartoe?",
+   "stem": "Hard sporten vlak na een grote maaltijd voelt vaak niet fijn. Waarom eigenlijk?\n\nIn deze aflevering: twee dingen. Eén: hoe je lichaam het bloed verdeelt. Twee: waar het bloed heen gaat als je hard sport.\n\nIn de vorige aflevering hoorde je hoe je hart bij een sprint vier keer zoveel bloed rondpompt. Nu: waar gaat al dat bloed naartoe?",
+   "stilte": 0,
+   "generation_id": "p7akuI0T1dA8vO8WgPiD"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Kranen in je vaten.\n\nKrijgen al je organen bij een sprint vier keer zoveel bloed? Nee. Je lichaam verdeelt het.\n\nIn de wand van kleine slagaders zit een ring van glad spierweefsel. Trekt die ring samen, dan wordt het vat nauwer. Er stroomt dan minder bloed door. Dat heet vaatvernauwing. Ontspant de ring, dan wordt het vat wijder. Dat heet vaatverwijding. Zo'n ring werkt dus als een kraan: dichter, of verder open.\n\nTrekt de ring van glad spierweefsel samen: stroomt er dan meer of minder bloed door het vat?",
+   "stem": "Deel één. Kranen in je vaten.\n\nKrijgen al je organen bij een sprint vier keer zoveel bloed? Nee. Je lichaam verdeelt het.\n\nIn de wand van kleine slagaders zit een ring van glad spierweefsel. Trekt die ring samen, dan wordt het vat nauwer. Er stroomt dan minder bloed door. Dat heet vaatvernauwing. Ontspant de ring, dan wordt het vat wijder. Dat heet vaatverwijding. Zo'n ring werkt dus als een kraan: dichter, of verder open.\n\nTrekt de ring van glad spierweefsel samen: stroomt er dan meer of minder bloed door het vat?",
+   "stilte": 3,
+   "generation_id": "h598glUGR9hj38Gnp4jr"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Minder. Het vat wordt nauwer: vaatvernauwing.\n\nHoe weet een vat wanneer het open moet? In een werkende spier daalt de zuurstof. En er komen meer koolstofdioxide en zuur. Die stoffen laten de kleine slagaders in die spier verwijden. De spier zet zijn eigen kraan dus open.\n\nTegelijk vernauwen de kleine slagaders in je darmen en nieren. Dat komt door het orthosympathische zenuwstelsel, en door adrenaline.\n\nDenk even na. Waarom is het slim dat de spier zelf de kraan openzet, met de stoffen die hij maakt?",
+   "stem": "Minder. Het vat wordt nauwer: vaatvernauwing.\n\nHoe weet een vat wanneer het open moet? In een werkende spier daalt de zuurstof. En er komen meer koolstofdie-oxide en zuur. Die stoffen laten de kleine slagaders in die spier verwijden. De spier zet zijn eigen kraan dus open.\n\nTegelijk vernauwen de kleine slagaders in je darmen en nieren. Dat komt door het orthosympathische zenuwstelsel, en door adrenaline.\n\nDenk even na. Waarom is het slim dat de spier zelf de kraan openzet, met de stoffen die hij maakt?",
+   "stilte": 4,
+   "generation_id": "y711i9csKNcdeYlFsQz8"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Omdat zo precies de spier die werkt meer bloed krijgt. Waar de zuurstof daalt, gaat de kraan open. Een spier die stilligt, maakt die stoffen niet.\n\nKort gezegd: kleine slagaders met een ring van glad spierweefsel werken als kranen die het bloed verdelen.",
+   "stem": "Omdat zo precies de spier die werkt meer bloed krijgt. Waar de zuurstof daalt, gaat de kraan open. Een spier die stilligt, maakt die stoffen niet.\n\nKort gezegd: kleine slagaders met een ring van glad spierweefsel werken als kranen die het bloed verdelen.",
+   "stilte": 0,
+   "generation_id": "FH888WwvoSgz7VHhASpL"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Waar gaat het bloed heen?\n\nBij een zware inspanning gaat ongeveer vier vijfde van het bloed dat je hart wegpompt naar je spieren. Van elke vijf liter dus vier liter. Je darmen krijgen veel minder.\n\nTerug naar de vraag van het begin. Na een grote maaltijd zijn je darmen aan het verteren. Denk even na. Waarom voelt hard sporten dan vaak niet fijn?",
+   "stem": "Deel twee. Waar gaat het bloed heen?\n\nBij een zware inspanning gaat ongeveer vier vijfde van het bloed dat je hart wegpompt naar je spieren. Van elke vijf liter dus vier liter. Je darmen krijgen veel minder.\n\nTerug naar de vraag van het begin. Na een grote maaltijd zijn je darmen aan het verteren. Denk even na. Waarom voelt hard sporten dan vaak niet fijn?",
+   "stilte": 4,
+   "generation_id": "00S59Z4CEH7C01vDCxsU"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Omdat je darmen bij inspanning veel minder bloed krijgen, terwijl ze juist aan het werk zijn. De kraan naar je darmen gaat dicht, en die naar je spieren gaat open.\n\nNiet elk orgaan gaat dicht. Je hersenvaten houden hun doorbloeding zelf ongeveer gelijk. Je hersenen krijgen dus ongeveer evenveel als in rust. Veel mensen denken dat bij inspanning alle organen meer bloed krijgen. Maar het extra bloed gaat vooral naar je spieren.\n\nEn als je het warm krijgt, gaat er ook extra bloed naar je huid. Zo raak je warmte kwijt. Daar word je rood van.\n\nKort gezegd: bij inspanning gaat het meeste bloed naar je spieren, je darmen krijgen minder, en je hersenen ongeveer evenveel.",
+   "stem": "Omdat je darmen bij inspanning veel minder bloed krijgen, terwijl ze juist aan het werk zijn. De kraan naar je darmen gaat dicht, en die naar je spieren gaat open.\n\nNiet elk orgaan gaat dicht. Je hersenvaten houden hun doorbloeding zelf ongeveer gelijk. Je hersenen krijgen dus ongeveer evenveel als in rust. Veel mensen denken dat bij inspanning alle organen meer bloed krijgen. Maar het extra bloed gaat vooral naar je spieren.\n\nEn als je het warm krijgt, gaat er ook extra bloed naar je huid. Zo raak je warmte kwijt. Daar word je rood van.\n\nKort gezegd: bij inspanning gaat het meeste bloed naar je spieren, je darmen krijgen minder, en je hersenen ongeveer evenveel.",
+   "stilte": 0,
+   "generation_id": "Z3bIhXIsVu8dmUpLC65i"
+  },
+  {
+   "id": "h2b-1",
+   "tekst": "Dit stukje is voor vwo. Ook je bloeddruk wordt geregeld.\n\nIn de wand van de aortaboog en de halsslagaders zitten receptoren die meten hoe ver de wand uitrekt. Dat zijn drukreceptoren, ook wel baroreceptoren. Een drukreceptor is dus een rekmeter in de vaatwand.\n\nSta je snel op? Dan zakt er bloed naar je benen. De druk naar je hoofd daalt. De drukreceptoren rekken minder uit. Ze sturen minder impulsen naar het verlengde merg, in je hersenstam. Het regelcentrum daar zet je hart sneller. En het vernauwt de vaten in je benen en buik. De druk stijgt weer.\n\nDenk even na. Stijgt de druk juist te ver, wat doet het regelcentrum dan?",
+   "stem": "Dit stukje is voor vwo. Ook je bloeddruk wordt geregeld.\n\nIn de wand van de aortaboog en de halsslagaders zitten reseptoren die meten hoe ver de wand uitrekt. Dat zijn drukreceptoren, ook wel baroreceptoren. Een drukreceptor is dus een rekmeter in de vaatwand.\n\nSta je snel op? Dan zakt er bloed naar je benen. De druk naar je hoofd daalt. De drukreceptoren rekken minder uit. Ze sturen minder impulsen naar het verlengde merg, in je hersenstam. Het regelcentrum daar zet je hart sneller. En het vernauwt de vaten in je benen en buik. De druk stijgt weer.\n\nDenk even na. Stijgt de druk juist te ver, wat doet het regelcentrum dan?",
+   "stilte": 4,
+   "generation_id": "OtJ7qs3bN4eS67LAXfQ3"
+  },
+  {
+   "id": "h2b-2",
+   "tekst": "Het omgekeerde. Het gevolg remt de oorzaak. Dat heet negatieve terugkoppeling. Zo blijft je bloeddruk vrij constant. Dat heet homeostase. En dat duizelige gevoel bij snel opstaan? Dat is deze regeling, die een fractie te laat komt.\n\nKort gezegd: drukreceptoren meten de bloeddruk, en via negatieve terugkoppeling houdt het verlengde merg die vrij constant.",
+   "stem": "Het omgekeerde. Het gevolg remt de oorzaak. Dat heet negatieve terugkoppeling. Zo blijft je bloeddruk vrij constant. Dat heet homeostase. En dat duizelige gevoel bij snel opstaan? Dat is deze regeling, die een fractie te laat komt.\n\nKort gezegd: drukreceptoren meten de bloeddruk, en via negatieve terugkoppeling houdt het verlengde merg die vrij constant.",
+   "stilte": 0,
+   "generation_id": "ZPvK7kVKiXfyDyvz0dNO"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de grote maaltijd. Waarom voelt hard sporten dan niet fijn? Omdat bij inspanning de kleine slagaders naar je darmen vernauwen. Het meeste bloed gaat naar je spieren.\n\nTwee dingen om te onthouden.\nEén: een ring van glad spierweefsel in kleine slagaders zorgt voor vaatvernauwing en vaatverwijding.\nTwee: bij inspanning verwijden de vaten in je spieren, en vernauwen ze in je darmen en nieren. Je hersenen krijgen ongeveer evenveel.\n\nEn nu jij. Leg in één zin hardop uit hoe een werkende spier zelf meer bloed krijgt. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de grote maaltijd. Waarom voelt hard sporten dan niet fijn? Omdat bij inspanning de kleine slagaders naar je darmen vernauwen. Het meeste bloed gaat naar je spieren.\n\nTwee dingen om te onthouden.\nEén: een ring van glad spierweefsel in kleine slagaders zorgt voor vaatvernauwing en vaatverwijding.\nTwee: bij inspanning verwijden de vaten in je spieren, en vernauwen ze in je darmen en nieren. Je hersenen krijgen ongeveer evenveel.\n\nEn nu jij. Leg in één zin hardop uit hoe een werkende spier zelf meer bloed krijgt. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "Klu3METUDHIwuj6pbCnR"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Wil je de kranen in je vaten open en dicht zien gaan? Kijk dan de film Het hart onder controle.",
+   "stem": "Wil je de kranen in je vaten open en dicht zien gaan? Kijk dan de film Het hart onder controle.",
+   "stilte": 0,
+   "generation_id": "mVeysWO76bdavur7z4QW"
+  }
+ ]
+}

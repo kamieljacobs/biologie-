@@ -1,0 +1,168 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/0-0.mp3",
+   "duur": 22
+  },
+  {
+   "nr": "1",
+   "titel": "Twee genen op één chromosoom",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2",
+    "h1-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/1-1.mp3",
+   "duur": 95
+  },
+  {
+   "nr": "2",
+   "titel": "Welke allelen liggen samen?",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/2-2.mp3",
+   "duur": 75
+  },
+  {
+   "nr": "2b",
+   "titel": "Voor vwo: kruisen met gekoppelde genen",
+   "vwo": true,
+   "segmenten": [
+    "h2b-1",
+    "h2b-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/3-2b.mp3",
+   "duur": 72
+  },
+  {
+   "nr": "2c",
+   "titel": "Voor vwo: crossing-over",
+   "vwo": true,
+   "segmenten": [
+    "h2c-1",
+    "h2c-2",
+    "h2c-3"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/4-2c.mp3",
+   "duur": 93
+  },
+  {
+   "nr": "3",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/erfelijkheid/erf-4b-gekoppelde-genen/audio/5-3.mp3",
+   "duur": 51
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een fruitvliegje kan grijs zijn of zwart. En het kan normale vleugels hebben, of stompe. Kruis je zulke vliegjes, dan komen er veel minder nieuwe combinaties dan bij de erwten. Hoe kan dat?\n\nIn deze aflevering twee dingen. Eén: wat er gebeurt als twee genen op hetzelfde chromosoom liggen. Twee: hoe je weet welke allelen bij elkaar liggen.",
+   "stem": "Een fruitvliegje kan grijs zijn of zwart. En het kan normale vleugels hebben, of stompe. Kruis je zulke vliegjes, dan komen er veel minder nieuwe combinaties dan bij de erten. Hoe kan dat?\n\nIn deze aflevering twee dingen. Eén: wat er gebeurt als twee genen op hetzelfde chromosoom liggen. Twee: hoe je weet welke allelen bij elkaar liggen.",
+   "stilte": 0,
+   "generation_id": "Rn9f271Ki5B5Jmw1iFfo"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Twee genen op één chromosoom.\n\nIn de vorige aflevering lagen het kleurgen en het vormgen van de erwt op verschillende chromosomen. Daardoor maakte de plant vier soorten gameten.\n\nBij het fruitvliegje volg je ook twee genen. De kleur van het lijf: grijs of zwart. En de vleugels: normaal of stomp. Grijs en normaal zijn dominant. Maar deze twee genen liggen op hetzelfde chromosoom.\n\nNeem een vliegje dat voor allebei de genen heterozygoot is. Op het ene chromosoom ligt het allel voor grijs naast het allel voor normale vleugels. Op het homologe chromosoom ligt zwart naast stomp. Vergelijk een chromosoom met een treintje, en de allelen met wagons. Wagons van één treintje rijden samen mee.\n\nDenk even na. Bij de meiose gaat elk chromosoom in zijn geheel naar een gameet. Hoeveel soorten gameten maakt dit vliegje dan: vier, of twee?",
+   "stem": "Deel één. Twee genen op één chromosoom.\n\nIn de vorige aflevering lagen het kleurgen en het vormgen van de ert op verschillende chromosomen. Daardoor maakte de plant vier soorten ga-MEE-ten.\n\nBij het fruitvliegje volg je ook twee genen. De kleur van het lijf: grijs of zwart. En de vleugels: normaal of stomp. Grijs en normaal zijn dominant. Maar deze twee genen liggen op hetzelfde chromosoom.\n\nNeem een vliegje dat voor allebei de genen heterozygoot is. Op het ene chromosoom ligt het allel voor grijs naast het allel voor normale vleugels. Op het homologe chromosoom ligt zwart naast stomp. Vergelijk een chromosoom met een treintje, en de allelen met wagons. Wagons van één treintje rijden samen mee.\n\nDenk even na. Bij de meiose gaat elk chromosoom in zijn geheel naar een ga-MEET. Hoeveel soorten ga-MEE-ten maakt dit vliegje dan: vier, of twee?",
+   "stilte": 4,
+   "generation_id": "BnIOC0KUxErhdqqoXWbd"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Twee. Gameten met grijs en normaal, en gameten met zwart en stomp. Elk de helft.\n\nAllelen die samen op één chromosoom liggen, gaan meestal samen mee. Zulke genen heten gekoppelde genen. Anders gezegd: genen die als wagons van hetzelfde treintje samen reizen.\n\nZijn het kleurgen en het vormgen van de erwt gekoppeld, denk je?",
+   "stem": "Twee. Ga-MEE-ten met grijs en normaal, en ga-MEE-ten met zwart en stomp. Elk de helft.\n\nAllelen die samen op één chromosoom liggen, gaan meestal samen mee. Zulke genen heten gekoppelde genen. Anders gezegd: genen die als wagons van hetzelfde treintje samen reizen.\n\nZijn het kleurgen en het vormgen van de ert gekoppeld, denk je?",
+   "stilte": 3,
+   "generation_id": "0DpModOI1HGAKabfyzDH"
+  },
+  {
+   "id": "h1-3",
+   "tekst": "Nee. Die liggen op verschillende chromosomen. Ze worden onafhankelijk verdeeld.\n\nKort gezegd: gekoppelde genen liggen op hetzelfde chromosoom. Daarom maakt dit vliegje maar twee soorten gameten, en geen vier.",
+   "stem": "Nee. Die liggen op verschillende chromosomen. Ze worden onafhankelijk verdeeld.\n\nKort gezegd: gekoppelde genen liggen op hetzelfde chromosoom. Daarom maakt dit vliegje maar twee soorten ga-MEE-ten, en geen vier.",
+   "stilte": 0,
+   "generation_id": "2KvIyljK5NyK6KlIRdEW"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Welke allelen liggen samen?\n\nDat lees je af aan de ouders. Stel: de ouders van het vliegje waren raszuiver. De ene was grijs met normale vleugels, de andere zwart met stompe. Dan kreeg het vliegje één chromosoom met grijs en normaal, en één met zwart en stomp.\n\nMaar stel dat de ouders grijs met stompe vleugels waren, en zwart met normale. Dan liggen grijs en stomp bij elkaar. En zwart en normaal.\n\nDenk even na. Welke twee soorten gameten maakt dat tweede vliegje?",
+   "stem": "Deel twee. Welke allelen liggen samen?\n\nDat lees je af aan de ouders. Stel: de ouders van het vliegje waren raszuiver. De ene was grijs met normale vleugels, de andere zwart met stompe. Dan kreeg het vliegje één chromosoom met grijs en normaal, en één met zwart en stomp.\n\nMaar stel dat de ouders grijs met stompe vleugels waren, en zwart met normale. Dan liggen grijs en stomp bij elkaar. En zwart en normaal.\n\nDenk even na. Welke twee soorten ga-MEE-ten maakt dat tweede vliegje?",
+   "stilte": 4,
+   "generation_id": "B6lK1YD2xGTh71w0PIgI"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Gameten met grijs en stomp, en gameten met zwart en normaal.\n\nHier is het belangrijke punt. Beide vliegjes hebben hetzelfde genotype: van elk gen een dominant en een recessief allel. Alleen de verdeling over de chromosomen verschilt. En juist die bepaalt welke gameten er komen.\n\nVeel mensen denken: gekoppeld betekent dat het ene gen het andere bestuurt. Een grijs vliegje heeft dan altijd normale vleugels. Maar dat klopt niet. Gekoppeld zegt alleen iets over de plek: de genen liggen op hetzelfde chromosoom.\n\nKort gezegd: welke allelen samen op één chromosoom liggen, lees je af aan de ouders. Die gaan samen naar een gameet.",
+   "stem": "Ga-MEE-ten met grijs en stomp, en ga-MEE-ten met zwart en normaal.\n\nHier is het belangrijke punt. Beide vliegjes hebben hetzelfde genotype: van elk gen een dominant en een recessief allel. Alleen de verdeling over de chromosomen verschilt. En juist die bepaalt welke ga-MEE-ten er komen.\n\nVeel mensen denken: gekoppeld betekent dat het ene gen het andere bestuurt. Een grijs vliegje heeft dan altijd normale vleugels. Maar dat klopt niet. Gekoppeld zegt alleen iets over de plek: de genen liggen op hetzelfde chromosoom.\n\nKort gezegd: welke allelen samen op één chromosoom liggen, lees je af aan de ouders. Die gaan samen naar een ga-MEET.",
+   "stilte": 0,
+   "generation_id": "uXyW7rUcknFYwmtDCRiG"
+  },
+  {
+   "id": "h2b-1",
+   "tekst": "Dit stukje is voor vwo. Hoe herken je gekoppelde genen in een kruising?\n\nNeem het eerste vliegje: grijs naast normaal, zwart naast stomp. Kruis het met een zwart vliegje met stompe vleugels, dat alleen zwart en stomp doorgeeft. Er komen twee soorten jongen: grijs met normale vleugels, en zwart met stompe. Eén staat tot één. Bij de erwten gaf zo'n terugkruising vier soorten. Twee soorten in plaats van vier: zo herken je gekoppelde genen.\n\nKruis je twee van die vliegjes met elkaar, dan maakt elk maar twee soorten gameten. Dat geeft drie grijs met normale vleugels op één zwart met stompe. Drie staat tot één, geen negen, drie, drie, één. De productregel per gen werkt hier dus niet.\n\nDenk even na. Nu het tweede vliegje, met grijs naast stomp. Je kruist het met een zwart vliegje met stompe vleugels. Welke jongen krijg je: grijs-normaal en zwart-stomp, of grijs-stomp en zwart-normaal?",
+   "stem": "Dit stukje is voor vwo. Hoe herken je gekoppelde genen in een kruising?\n\nNeem het eerste vliegje: grijs naast normaal, zwart naast stomp. Kruis het met een zwart vliegje met stompe vleugels, dat alleen zwart en stomp doorgeeft. Er komen twee soorten jongen: grijs met normale vleugels, en zwart met stompe. Eén staat tot één. Bij de erten gaf zo'n terugkruising vier soorten. Twee soorten in plaats van vier: zo herken je gekoppelde genen.\n\nKruis je twee van die vliegjes met elkaar, dan maakt elk maar twee soorten ga-MEE-ten. Dat geeft drie grijs met normale vleugels op één zwart met stompe. Drie staat tot één, geen negen, drie, drie, één. De productregel per gen werkt hier dus niet.\n\nDenk even na. Nu het tweede vliegje, met grijs naast stomp. Je kruist het met een zwart vliegje met stompe vleugels. Welke jongen krijg je: grijs-normaal en zwart-stomp, of grijs-stomp en zwart-normaal?",
+   "stilte": 4,
+   "generation_id": "50A2md1sfNIgDcefdcpm"
+  },
+  {
+   "id": "h2b-2",
+   "tekst": "Grijs met stompe vleugels, en zwart met normale. Bij gekoppelde genen ga je dus eerst na welke allelen samen op één chromosoom liggen.",
+   "stem": "Grijs met stompe vleugels, en zwart met normale. Bij gekoppelde genen ga je dus eerst na welke allelen samen op één chromosoom liggen.",
+   "stilte": 0,
+   "generation_id": "YSTJA66LBN7CV7V2qWAy"
+  },
+  {
+   "id": "h2c-1",
+   "tekst": "Ook dit stukje is voor vwo. Bij echte fruitvliegjes komen er bij zo'n terugkruising toch een paar nieuwe combinaties: grijs met stompe vleugels, of zwart met normale. Hoe kan dat?\n\nBij de meiose liggen de homologe chromosomen dicht tegen elkaar. Elk bestaat dan uit twee chromatiden. Een chromatide van het ene chromosoom en een chromatide van het andere kunnen op dezelfde plek breken, en een stuk uitwisselen. Dat heet crossing-over. Anders gezegd: twee treintjes ruilen hun achterste wagons.\n\nTussen welke chromatiden gebeurt crossing-over: van hetzelfde chromosoom, of van de twee homologe chromosomen?",
+   "stem": "Ook dit stukje is voor vwo. Bij echte fruitvliegjes komen er bij zo'n terugkruising toch een paar nieuwe combinaties: grijs met stompe vleugels, of zwart met normale. Hoe kan dat?\n\nBij de meiose liggen de homologe chromosomen dicht tegen elkaar. Elk bestaat dan uit twee chromatiden. Een chromatide van het ene chromosoom en een chromatide van het andere kunnen op dezelfde plek breken, en een stuk uitwisselen. Dat heet crossing-over. Anders gezegd: twee treintjes ruilen hun achterste wagons.\n\nTussen welke chromatiden gebeurt crossing-over: van hetzelfde chromosoom, of van de twee homologe chromosomen?",
+   "stilte": 3,
+   "generation_id": "qTDXxWjekbD3mfepNZBn"
+  },
+  {
+   "id": "h2c-2",
+   "tekst": "Van de twee homologe chromosomen. Alleen dan komt er een nieuwe combinatie van allelen.\n\nValt die uitwisseling tussen de twee genen, dan ontstaan twee nieuwe chromatiden. Eén met grijs naast stomp, en één met zwart naast normaal. Uit zo'n cel komen vier gameten: twee met de oude combinatie, en twee met een nieuwe. Gameten en jongen met een nieuwe combinatie heten recombinanten. Anders gezegd: jongen met een nieuwe mix.\n\nDenk even na. Waarom blijven de recombinanten dan toch in de minderheid?",
+   "stem": "Van de twee homologe chromosomen. Alleen dan komt er een nieuwe combinatie van allelen.\n\nValt die uitwisseling tussen de twee genen, dan ontstaan twee nieuwe chromatiden. Eén met grijs naast stomp, en één met zwart naast normaal. Uit zo'n cel komen vier ga-MEE-ten: twee met de oude combinatie, en twee met een nieuwe. Ga-MEE-ten en jongen met een nieuwe combinatie heten recombinanten. Anders gezegd: jongen met een nieuwe mix.\n\nDenk even na. Waarom blijven de recombinanten dan toch in de minderheid?",
+   "stilte": 4,
+   "generation_id": "P9dcFxU5DGpvC3rskw1B"
+  },
+  {
+   "id": "h2c-3",
+   "tekst": "Omdat niet in elke cel een uitwisseling precies tussen deze twee genen valt. Cellen zonder zo'n uitwisseling maken alleen gameten met de oude combinaties. Crossing-over verbreekt de koppeling dus af en toe.\n\nKort gezegd: gekoppelde genen geven vooral oude combinaties. De paar nieuwe combinaties komen door crossing-over.",
+   "stem": "Omdat niet in elke cel een uitwisseling precies tussen deze twee genen valt. Cellen zonder zo'n uitwisseling maken alleen ga-MEE-ten met de oude combinaties. Crossing-over verbreekt de koppeling dus af en toe.\n\nKort gezegd: gekoppelde genen geven vooral oude combinaties. De paar nieuwe combinaties komen door crossing-over.",
+   "stilte": 0,
+   "generation_id": "uqU4hcA94XMYZyG0WTnw"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Terug naar de vraag van het begin. Waarom komen er bij fruitvliegjes zo weinig nieuwe combinaties? Omdat de genen voor kleur en vleugels op hetzelfde chromosoom liggen. Ze gaan meestal samen naar een gameet.\n\nDrie dingen om te onthouden.\nEén: genen op hetzelfde chromosoom heten gekoppelde genen.\nTwee: een vliegje dat voor twee gekoppelde genen heterozygoot is, maakt vooral twee soorten gameten, geen vier.\nDrie: welke allelen samen liggen, lees je af aan de ouders.\n\nEn nu jij. Leg in één zin hardop uit waarom een erwt vier soorten gameten maakt, en een fruitvliegje vooral twee. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stem": "Terug naar de vraag van het begin. Waarom komen er bij fruitvliegjes zo weinig nieuwe combinaties? Omdat de genen voor kleur en vleugels op hetzelfde chromosoom liggen. Ze gaan meestal samen naar een ga-MEET.\n\nDrie dingen om te onthouden.\nEén: genen op hetzelfde chromosoom heten gekoppelde genen.\nTwee: een vliegje dat voor twee gekoppelde genen heterozygoot is, maakt vooral twee soorten ga-MEE-ten, geen vier.\nDrie: welke allelen samen liggen, lees je af aan de ouders.\n\nEn nu jij. Leg in één zin hardop uit waarom een ert vier soorten ga-MEE-ten maakt, en een fruitvliegje vooral twee. Alsof je het vertelt aan iemand die er nog nooit van gehoord heeft.",
+   "stilte": 4,
+   "generation_id": "oNTtik7PSiU9CoCLOT5K"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Wil je de chromosomen in de vlieg zien ruilen? Kijk dan de film Dihybride kruising en gekoppelde overerving.",
+   "stem": "Wil je de chromosomen in de vlieg zien ruilen? Kijk dan de film Dihybride kruising en gekoppelde overerving.",
+   "stilte": 0,
+   "generation_id": "Xv8Up4Zan90PNrg5zu4H"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/cOEno8gxse8pGyFvDe22"
+}
