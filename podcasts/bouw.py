@@ -5,9 +5,9 @@ Gebruik:  python3 podcasts/bouw.py <map van de aflevering> <map met ruwe takes>
   - <aflevering>/segmenten.json: hoofdstukken (nr, titel, vwo, segmenten) en segmenten (id, tekst, stilte)
   - <ruwe takes>/<segment-id>.mp3: één take per segment (buiten de repo bewaren)
 
-Opbouw per hoofdstuk (Kamiel 20 nov 2026: geen piepje):
-  hoofdstuk 0: intromuziek (podcasts/geluid/intro.mp3), 0,4 s stilte
-  volgende hoofdstukken: overgangsmuziekje (podcasts/geluid/overgang.mp3), 0,4 s stilte
+Opbouw per hoofdstuk (Kamiel 20 nov 2026: geen piepje; 9 dec 2026: ook geen intromuziek
+en geen overgangsdeuntje meer, 'begin maar gewoon meteen'):
+  0,25 s stilte, dan meteen de stem
   segmenten; na een denkvraag alleen stilte (veld 'stilte', in seconden), dan 0,3 s extra
   1,2 s staart; loudnorm −16 LUFS / −1,5 dBTP; mono 64 kbit/s
 Schrijft <aflevering>/audio/<i>-<nr>.mp3 en zet 'bestand' en 'duur' terug in segmenten.json.
@@ -32,8 +32,7 @@ def main(afl, ruw):
         ins = []
         def add(a):
             ins.append(a)
-        add(['-i', os.path.join(GELUID, 'intro.mp3' if i == 0 else 'overgang.mp3')])
-        add(stilte(0.4))
+        add(stilte(0.25))
         for sid in h['segmenten']:
             add(['-i', os.path.join(ruw, sid + '.mp3')])
             if S[sid].get('stilte'):

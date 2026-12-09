@@ -21,14 +21,14 @@ Wat het onderzoek zegt (kort):
 
 ## 2. De vaste vorm van een aflevering
 
-**Lengte:** 6–10 minuten, in **hoofdstukken van 1,5–3 minuten**. Elk hoofdstuk is een eigen mp3, zodat 'volgende' op het vergrendelscherm naar het volgende hoofdstuk springt en de havo-stand vwo-hoofdstukken kan overslaan.
+**Lengte (Kamiel 9 dec 2026: 'meerdere korte podcasts'):** **4–6 minuten** per aflevering, liever meer korte afleveringen dan één lange; hoofdstukken van 1–2,5 minuten. (Cellen en Voortplanting zijn nog in de oude lengte van 8–11 min gemaakt.) Elk hoofdstuk is een eigen mp3, zodat 'volgende' op het vergrendelscherm naar het volgende hoofdstuk springt en de havo-stand vwo-hoofdstukken kan overslaan.
 
-1. **Opening (≤ 30 s)** — één prikkelende vraag of verrassend feit uit het leven van de leerling, dan de wegwijzer: 'In deze aflevering: drie dingen. …'.
-2. **Hoofdstukken (3–4)** — elk begint met de titel hardop ('Deel twee: de tocht.') en eindigt met **één zin samenvatting**.
+1. **Opening (≤ 20 s)** — begint meteen, zonder muziek: één prikkelende vraag of verrassend feit uit het leven van de leerling, dan de wegwijzer: 'In deze aflevering: drie dingen. …'.
+2. **Hoofdstukken (2–3)** — elk begint met de titel hardop ('Deel twee: de tocht.') en eindigt met **één zin samenvatting**.
 3. **Denkmomenten** — klein: na elk nieuw begrip een korte vraag met ± 3 s stilte (zie Begripsblok, §3). Groot: één per hoofdstuk, over het verband ('waarom …?'): 'Denk even na: …?' → ± 4 s stilte (in de mp3, geen tikken nodig, geen piepje) → antwoord met uitleg. Hooguit twee keuzes ('of …, of …'); drie opties onthoud je niet zonder scherm.
 4. **Misvatting** — minstens één per aflevering hardop: 'Veel mensen denken … Maar …'.
 5. **Vwo-hoofdstuk** — vwo-stof in een eigen hoofdstuk, gemarkeerd 'vwo'; de speler slaat het over in de havo-stand. Havo-hoofdstukken mogen er niet op leunen.
-6. **Afsluiting (± 45 s)** — terug naar de openingsvraag, dan 'Drie dingen om te onthouden', dan één **ophaalvraag**: 'Leg het nu in één zin hardop uit aan iemand die er niets van weet.' Tot slot de verwijzing naar de film ('In de film Bevruchting zie je het gebeuren').
+6. **Afsluiting (± 30 s)** — terug naar de openingsvraag, dan 'Drie dingen om te onthouden', dan één **ophaalvraag**: 'Leg het nu in één zin hardop uit aan iemand die er niets van weet.' Tot slot de verwijzing naar de film ('In de film Bevruchting zie je het gebeuren').
 
 ## 3. Schrijven voor het oor
 
@@ -54,7 +54,7 @@ Geen nagemaakte stem van een echt persoon; wel deze stijlkenmerken:
 ## 4. Geluid
 
 - Eén stem, rustig tempo (iets langzamer dan in de films), echte pauzes tussen de hoofdstukken.
-- **Geen muziek onder de stem** (extra belasting zonder beeld). Wel **intromuziek** (± 2,5 s; Kamiel 20 nov 2026: 'mag nog korter', `geluid/intro.mp3`: begin van ElevenLabs Music-variant B, zacht uitlopend; Kamiel 20 nov 2026: 'B en dan seconde of 4') aan het begin en een **kort stukje** (± 1,8 s, `geluid/overgang.mp3`: slotakkoord van dezelfde muziek) bij elk volgend hoofdstuk. Ruwe muziek (10 s, flow cOEno8gxse8pGyFvDe22) buiten de repo. **Geen piepje** (Kamiel 20 nov 2026: 'dat piepje wil ik niet'): na een denkvraag alleen stilte.
+- **Geen muziek en geen geluidjes** (Kamiel 9 dec 2026: 'dat deuntje met het beginding, doe dat maar niet, begin maar gewoon meteen'): geen intromuziek, geen overgangsdeuntje tussen hoofdstukken, geen piepje. Elk hoofdstuk begint na 0,25 s stilte meteen met de stem; na een denkvraag alleen stilte. (De oude `geluid/intro.mp3` en `overgang.mp3` blijven alleen als archief staan.)
 - Samenstellen met `python3 podcasts/bouw.py <aflevering> <map met ruwe takes>`.
 - mp3 mono 64 kbit/s, gemasterd op −16 LUFS / −1,5 dBTP (als de films). ± 0,5 MB per minuut, dus een aflevering ± 5 MB.
 
