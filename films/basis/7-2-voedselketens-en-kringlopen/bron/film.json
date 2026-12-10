@@ -1,0 +1,68 @@
+{
+ "slug": "7-2-voedselketens-en-kringlopen",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=7-2",
+ "title": "Voedselketens, -webben en kringlopen",
+ "sub": "wie eet wie, en waar blijft het blad?",
+ "puzzle": "De klas hangt in de herfst een netje met tien bladeren in de poel. In de lente zit er nog maar een beetje in. Waar is het blad gebleven?",
+ "meta": "blok 7 samenleven · 7.2",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 7 Samenleven",
+ "lead": "Planten en algen maken hun eigen voedsel met licht: dat zijn producenten. Dieren eten andere organismen: consumenten. In een voedselketen wijst de pijl van wie gegeten wordt naar wie eet. De meeste dieren eten meer dan één soort, dus de ketens lopen door elkaar tot een voedselweb. Bacteriën en schimmels breken dode resten af tot mineralen en koolstofdioxide: reducenten. Zo gaan stoffen rond in een kringloop, maar licht moet er steeds bij.",
+ "endHaak": "een dichte glazen bol met leven erin: wat moet er minstens in?",
+ "minis": {
+  "Hoofdstuk 1 — Wie eet wie?": "Waar wijst de pijl in een voedselketen?",
+  "Hoofdstuk 2 — Wat zit er nog in het netje?": "Wie breekt dood blad af?",
+  "Samenvatting": "Wat gaat rond, en wat niet?",
+  "Raadsel": "Wat moet er minstens in een dichte bol?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, een klasgenoot en de docent. Kleurtaal: producent groen, consument koraal, reducent oker, voedselpijl goud (van gegeten naar eter), licht teal, warmte koraal. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q09": {
+   "q": "Stel: alle kikkervisjes verdwijnen uit de poel. Wat gebeurt er met de algen?",
+   "options": [
+    "Minder algen, want ze missen dan hun voedsel.",
+    "Meer algen, want ze worden minder vaak gegeten.",
+    "Niets, want alleen de kikkervisjes zijn dan weg."
+   ],
+   "correct": 1,
+   "explain": "b. De pijl gaat van de alg naar het kikkervisje: het kikkervisje eet de alg, niet andersom. Zonder kikkervisjes worden de algen minder gegeten. En de waterkever eet dan vaker muggenlarven: één soort minder verandert meer dan die ene soort."
+  },
+  "q12": {
+   "q": "Tien bladeren gingen het netje in. Waar is de rest gebleven?",
+   "options": [
+    "Kleine diertjes, bacteriën en schimmels aten het op.",
+    "Het is vanzelf weggerot, daar is niets voor nodig.",
+    "De waterplanten hebben het opgezogen als voedsel."
+   ],
+   "correct": 0,
+   "explain": "a. Blad rot niet vanzelf weg. Kleine diertjes knippen het in stukjes, bacteriën en schimmels (reducenten) breken de resten verder af tot mineralen en koolstofdioxide. Planten eten geen blad: hun voedsel maken ze zelf, met licht."
+  }
+ },
+ "glossary": [
+  {
+   "t": "producent",
+   "d": "Organisme dat zijn eigen voedsel maakt met licht (planten, algen)."
+  },
+  {
+   "t": "consument",
+   "d": "Organisme dat andere organismen eet."
+  },
+  {
+   "t": "reducent",
+   "d": "Organisme dat dode resten afbreekt tot mineralen (bacteriën, schimmels)."
+  },
+  {
+   "t": "voedselketen",
+   "d": "Rij organismen waarbij elke soort de vorige eet."
+  },
+  {
+   "t": "voedselweb",
+   "d": "Alle voedselketens op een plek, die door elkaar lopen."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> In een sloot eet een eend kroos, en een vos eet de eend. Hoe teken je de voedselketen?<br>a. vos → eend → kroos<br>b. kroos → eend → vos<br>c. eend → kroos → vos <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. De pijl wijst van wie gegeten wordt naar wie eet: hij volgt het voedsel. Kroos is de producent, eend en vos zijn consumenten.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Welke organismen zijn reducenten?<br>a. bacteriën en schimmels<br>b. algen en waterplanten<br>c. reigers en kikkers <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>a. Bacteriën en schimmels breken dode resten af tot mineralen en koolstofdioxide. Algen en waterplanten zijn producenten, reigers en kikkers consumenten.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een klasgenoot zegt: 'Een plant haalt zijn voedsel uit de bodem.' Klopt dat? Leg uit. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Nee (1p). Een plant maakt zijn voedsel (glucose) zelf, met licht. Uit de bodem of het water haalt hij water en mineralen, maar dat is geen voedsel (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 7 Samenleven, bouwsteen 7.2. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis: fotosynthese en verbranding (blok 4), ecosysteem met biotische en abiotische factoren (7.1). Bewust niet: energiepiramide met getallen (alleen één zin over warmte), trofische niveaus, de stikstofkringloop in detail.</p>\n<h3>Hoe de film het uitlegt</h3>\n<ul><li><b>Cold open</b> (Macro, de poel in het park): in de herfst hangt de klas een netje met tien bladeren in de poel; in de lente zit er nog maar een beetje in. Zo meten onderzoekers ook hoe snel blad in een poel wordt afgebroken.</li>\n<li><b>Hoofdstuk 1 Wie eet wie?</b> Een snelle reeks beelden: algen op een waterplant, een kikkervisje, een waterkever, een reiger. Algen maken zelf voedsel met licht (producent), dieren eten andere organismen (consumenten). De vier op een rij; na 'Dus waar gaat hij heen?' is er een korte stilte zodat de leerling zelf de pijlrichting bedenkt, daarna tekent de eerste gouden pijl zich van alg naar kikkervisje. Muggenlarve, vis en kikker maken er een voedselweb van. Vraag 1: de kikkervisjes verdwijnen; wat gebeurt er met de algen? (misvattingen: de pijl lezen als 'wie wordt gegeten', en 'er verandert alleen iets bij die ene soort').</li>\n<li><b>Hoofdstuk 2 Wat zit er nog in het netje?</b> De docent leegt het netje in een witte bak. Vraag 2: waar is de rest? (misvattingen: blad rot vanzelf weg; planten halen hun voedsel uit de bodem). Kleine diertjes (waterpissebedden) knippen het blad in stukjes; bacteriën en schimmels breken het verder af tot mineralen en koolstofdioxide (reducenten). Algen en waterplanten nemen die stoffen weer op: een kringloop. Energie gaat niet rond: bij elke stap gaat veel energie verloren als warmte, dus er moet steeds nieuw licht bij.</li>\n<li><b>Raadsel</b> een dichte glazen bol waar jarenlang alleen licht in komt: welke soorten organismen moeten er minstens in, en waarom? Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar.</li></ul>\n<p>Kleurtaal: producent groen, consument koraal, reducent oker (de rand van elk rondje), voedselpijl goud en altijd van gegeten naar eter, mineralen als lichte ruitjes, koolstofdioxide als grijze stipjes, licht teal, warmte koraal. Rondjes in keten en web zijn niet op schaal.</p>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Bron</th></tr>\n<tr><td>Bladafbraak in een poel</td><td>'In de lente zit er nog maar een beetje in'</td><td>In poelen is de helft van het blad na 32–75 dagen afgebroken (Dekanová e.a. 2023); zie bron/bronnen.md</td></tr>\n<tr><td>Wie breekt blad af</td><td>kleine diertjes, bacteriën en schimmels</td><td>Hieber &amp; Gessner 2002; Dekanová e.a. 2023</td></tr>\n<tr><td>Pijlrichting</td><td>van gegeten naar eter</td><td>OpenStax Biology 2e, 46.1</td></tr>\n<tr><td>Energie</td><td>bij elke stap veel verloren als warmte</td><td>OpenStax 46.1 en 46.3</td></tr>\n<tr><td>Maten</td><td>kikkervisje ± 3 cm, waterkever ± 3,5 cm, reiger ± 90 cm, waterpissebed ± 1 cm</td><td>zie bron/bronnen.md</td></tr></table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>'Meer algen als de kikkervisjes weg zijn' is een vereenvoudigde verwachting: er zijn meer algeneters (slakken, muggenlarven), en algen hangen ook af van licht en mineralen.</li>\n<li>De kleine diertjes die blad in stukjes knippen (waterpissebedden, vlokreeftjes) zijn consumenten (afvaleters), geen reducenten; in beken en poelen doen zij een groot deel van het werk. Alleen bacteriën en schimmels heten in de film reducent.</li>\n<li>De reiger eet vooral vis en kikkers; een waterkever eet hij ook, maar minder vaak.</li>\n<li>Een deel van het blad zit daarna in nieuw groen: de stoffen (koolstof, mineralen) gaan via de reducenten terug naar de planten.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina en het werkblad (ophalen, aanvulkaarten, raadsel).</li>\n<li>Een voedselweb met touwtjes: elke leerling is een organisme van de poel met een kaartje; geef met een bol wol door wie wie eet (wol van gegeten naar eter). Knip daarna één touwtje door of laat een 'soort' gaan zitten: wie voelt dat aan zijn touw?</li>\n<li>Hang zelf in de herfst een netje met tien bladeren in een sloot of poel bij school en haal het een paar maanden later op.</li></ul>\n</section>\n"
+}

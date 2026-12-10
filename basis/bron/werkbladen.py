@@ -144,7 +144,60 @@ def laag_html(o, antwoorden):
     return h + '</div>'
 
 
+def uitleg_html(o, antwoorden):
+    h = f'<div class="kaart"><h3>{E(o["titel"])}</h3><p>{E(o["opdracht"])}</p>'
+    if not antwoorden:
+        if o.get('zinsstarters'):
+            h += '<p class="starters">Zinsstarters: ' + ''.join(f'<i>{E(z)}</i>' for z in o['zinsstarters']) + '</p>'
+        if o.get('begrippen'):
+            h += '<p class="starters">Denk aan: <b>' + E(', '.join(b['naam'] for b in o['begrippen'])) + '</b></p>'
+        h += '<div class="lijnen">' + '<div></div>' * o.get('regels', 6) + '</div>'
+        if o.get('checklist'):
+            h += '<ul class="check">' + ''.join(f'<li>{E(c)}</li>' for c in o['checklist']) + '</ul>'
+    else:
+        h += '<div class="model">' + ''.join(f'<p>{E(p)}</p>' for p in o.get('model', [])) + '</div>'
+        if o.get('checklist'):
+            h += '<p class="hulp" style="margin-top:2mm">Let bij het nakijken op: ' + E(' · '.join(o['checklist'])) + '</p>'
+    return h + '</div>'
+
+
+def oef_html(o, antwoorden):
+    return uitleg_html(o, antwoorden) if o['soort'] == 'uitleg' else laag_html(o, antwoorden)
+
+
+def expert_pagina(d, antwoorden):
+    url = SITE + f'expert.html?b={d["blok"]}'
+    h = '<div class="kop"><div>'
+    h += f'<div class="meta">Basis biologie · Blok {d["blok"]} · Expert{" · antwoordblad" if antwoorden else " · werkblad"}</div>'
+    h += f'<h1>{E(d["titel"])}</h1><p class="intro">{E(d["intro"])}</p>'
+    h += '<div class="naam"><span>Naam:</span><span>Klas:</span><span>Datum:</span></div>' if not antwoorden else '<p><span class="antwoord-kop">ANTWOORDEN</span></p>'
+    h += f'</div><div><img src="{qr_data(url)}" alt=""><div class="qrtekst">Online oefenen</div></div></div>'
+    for k, op in enumerate(d.get('opdrachten', [])):
+        h += f'<section class="mag-breken"{" style=\"break-before:page\"" if k else ""}><h2><span class="nr">★{k+1}</span>{E(op["titel"])}</h2>'
+        h += ''.join(f'<p>{E(t)}</p>' for t in op.get('context', []))
+        if op.get('svg'):
+            h += f'<div class="teken klein" style="margin:0 auto 2mm"><svg viewBox="0 0 {op.get("breed",640)} {op.get("hoog",400)}">{op["svg"]}</svg></div>'
+        h += ''.join(oef_html(o, antwoorden) for o in op.get('oefeningen', []))
+        if op.get('brug') and not antwoorden:
+            h += f'<p class="hulp">Verder in havo 4 / vwo 4: {E(op["brug"]["titel"])} (film op de site). {E(op["brug"]["tekst"])}</p>'
+        h += '</section>'
+    p = d.get('proefje')
+    if p:
+        h += f'<section class="mag-breken" style="break-before:page"><h2><span class="nr">⚗</span>Mini-proefje: {E(p["titel"])}</h2><p>{E(p["doel"])}</p>'
+        if not antwoorden:
+            h += '<p><b>Dit heb je nodig:</b> ' + E('; '.join(p['spullen'])) + '.</p>'
+            if p.get('veilig'):
+                h += '<p class="hulp"><b>Let op:</b> ' + E(' '.join(p['veilig'])) + '</p>'
+            if p.get('voorspel'):
+                h += f'<div class="raadsel">Voorspel eerst: {E(p["voorspel"])}</div><div class="lijnen"><div></div><div></div></div>'
+            h += '<ol style="font-size:10.5pt;margin:2mm 0">' + ''.join(f'<li>{E(x)}</li>' for x in p['stappen']) + '</ol>'
+        h += ''.join(oef_html(o, antwoorden) for o in p.get('oefeningen', [])) + '</section>'
+    return h
+
+
 def pagina(d, antwoorden):
+    if d['id'].startswith('expert'):
+        return expert_pagina(d, antwoorden)
     blok = d['id'].startswith('blok')
     url = SITE + (f'blok.html?b={d["blok"]}' if blok else f'bouwsteen.html?b={d["id"]}')
     code = '' if blok else f' · Bouwsteen {d["code"]}'

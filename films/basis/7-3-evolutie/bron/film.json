@@ -1,0 +1,62 @@
+{
+ "slug": "7-3-evolutie",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=7-3",
+ "title": "Evolutie: variatie en selectie",
+ "sub": "vinken, een droog jaar en hun snavels",
+ "puzzle": "Na één droog jaar had een groep vinken andere snavels. Hoe kan dat?",
+ "meta": "blok 7 samenleven · 7.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 7 Samenleven",
+ "lead": "Op een klein eiland in de Galápagos meten onderzoekers al jaren bijna elke middelste grondvink. Geen twee vinken zijn gelijk: sommige hebben een lage snavel, andere een hoge. In het droge jaar 1977 bleven alleen grote, harde zaden over. Je ziet wie die droogte vaker overleeft, hoe de jongen eruitzien, en waarom niet één vink veranderde, maar de groep.",
+ "endHaak": "waarom werkt een antibioticum later niet meer goed als je te vroeg stopt met de kuur?",
+ "minis": {
+  "Hoofdstuk 1 — Variatie en een droog jaar": "Zijn twee vinken gelijk?",
+  "Hoofdstuk 2 — De volgende generatie": "Waar komen de hoge snavels vandaan?",
+  "Samenvatting": "Welke drie stappen zie je?",
+  "Raadsel": "Waarom werkt het antibioticum niet meer?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling en de docent, en een figurant in het raadsel. Vinken: middelste grondvink uit de dierenbibliotheek, ± 12 cm. Het voorbeeld is het veldonderzoek op Daphne Major (droogte 1977). Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q09": {
+   "q": "Welke vinken overleven die droogte vaker?",
+   "correct": 2,
+   "explain": "c. Een hoge snavel kraakt een groot, hard zaad sneller open; met een lage snavel lukt het bijna niet, ook als de vink hard vecht. Sterk zijn helpt dus niet (a), en een vink kan zijn snavel niet hoger maken door te oefenen (b)."
+  },
+  "q15": {
+   "q": "Waar komen die hoge snavels vandaan?",
+   "correct": 1,
+   "explain": "b. Er waren al vinken met een hoge snavel, door verschillen in het DNA. De droogte liet er alleen meer van overleven. Mutaties ontstaan toevallig, niet omdat ze nodig zijn (a), en wat een vink in zijn leven doet (hard kraken) erven zijn jongen niet (c)."
+  }
+ },
+ "glossary": [
+  {
+   "t": "variatie",
+   "d": "Verschillen tussen individuen van één soort, zoals lage en hoge snavels."
+  },
+  {
+   "t": "natuurlijke selectie",
+   "d": "Individuen die beter passen bij hun omgeving overleven vaker en krijgen meer jongen."
+  },
+  {
+   "t": "populatie",
+   "d": "Alle individuen van één soort op één plek, bijvoorbeeld alle middelste grondvinken op één eiland."
+  },
+  {
+   "t": "mutatie",
+   "d": "Een kleine verandering in het DNA. Zo ontstaan nieuwe varianten, toevallig."
+  },
+  {
+   "t": "evolutie",
+   "d": "Het veranderen van een soort over veel generaties."
+  },
+  {
+   "t": "aanpassing",
+   "d": "Een eigenschap die helpt om in een omgeving te overleven en jongen te krijgen."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> In een groep slakken hebben sommige een donker huisje en andere een licht huisje. Hoe heet dat verschil?<br>a. aanpassing<br>b. variatie<br>c. mutatie <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Verschillen tussen individuen van één soort heten variatie. Een mutatie is een verandering in het DNA waardoor een nieuwe variant kan ontstaan; een aanpassing is een eigenschap die helpt om in een omgeving te overleven.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een giraffe rekt elke dag haar nek om bij hoge blaadjes te komen. Wat erven haar jongen?<br>a. een langere nek, omdat zij hem heeft uitgerekt<br>b. de allelen die zij zelf al had<br>c. een langere nek, omdat ze die nodig hebben <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Jongen erven alleen het DNA van hun ouders. Wat een dier in zijn leven doet (rekken, oefenen), verandert zijn DNA niet. En een eigenschap ontstaat niet omdat hij nodig is.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Na de droogte van 1977 hadden de jongen van de vinken op het eiland gemiddeld een hogere snavel dan de vinken van vóór de droogte. Leg uit hoe dat kan. Gebruik de woorden variatie en natuurlijke selectie. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Er was variatie: sommige vinken hadden al een hoge snavel (1p). Door natuurlijke selectie overleefden vinken met een hoge snavel vaker, want die konden de harde zaden kraken; zij kregen jongen en gaven hun snavel door (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 7 Samenleven, bouwsteen 7.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis uit blok 6: DNA, genen, en dat kinderen verschillen door een andere mix. De film gebruikt het begrip populatie uit 7.1. Geen Hardy-Weinberg, geen allelfrequentie, geen soortvorming en geen stambomen; die komen in de evolutiereeks van de bovenbouw.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Combinatie na twee blinde rondes: een doorlopende camerareis van de poel in het park naar Daphne Major (Galápagos). Look Schema, Macro voor de poel en het eiland. De eigenschap in focus (de snavelhoogte) is goud.</p>\n<ul><li><b>Cold open</b> Van de poel naar een kaal eiland in de oceaan. Na één droog jaar had de groep vinken andere snavels: hoe kan dat?</li>\n<li><b>H1 Variatie en een droog jaar</b> De docent vraagt bij een foto of twee vinken gelijk zijn. Langs een rij van tien vinken: lage en hoge snavels (variatie), deels door het DNA. Het jaar 1977: alleen grote, harde zaden blijven over. Vraag 1 (antwoord c): vinken met een hoge snavel overleven vaker. Twee verklaringen vallen zichtbaar af: de sterkste wint, en oefenen maakt de snavel hoger. Natuurlijke selectie.</li>\n<li><b>H2 De volgende generatie</b> De jongen hebben gemiddeld iets hogere snavels, met nog steeds variatie; de groep (populatie) is veranderd, geen vink. Vraag 2 van de docent (antwoord b): de hoge snavels waren er al. Mutatie in één zin; twee verklaringen vallen af (mutatie omdat het nodig is, geoefend is geërfd). Evolutie over veel generaties, aanpassing.</li>\n<li><b>Samenvatting en raadsel</b> Variatie, selectie, doorgeven. Raadsel: een antibioticumkuur te vroeg gestopt.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>In de film</th><th>Bron en toelichting</th></tr>\n<tr><td>Droogte op Daphne Major in 1977; kleine zachte zaden op, grote harde zaden over</td><td>Open University (OpenLearn) en PBS Evolution; zie bron/bronnen.md</td></tr>\n<tr><td>De meeste vinken stierven; overlevers hadden gemiddeld hogere snavels</td><td>± 1400 → enkele honderden; gemiddeld 9,2 → 9,9 mm (OpenLearn); de film noemt geen getal</td></tr>\n<tr><td>Jongen in 1978 gemiddeld iets hogere snavels</td><td>± 9,7 mm tegen 9,2 mm (OpenLearn); de sitefilm Natuurlijke selectie noemt ± 4 procent</td></tr>\n<tr><td>Vink ± 12 cm, snavel ± 9–10 mm hoog</td><td>alleen beeldschaal; zie bron/bronnen.md</td></tr>\n<tr><td>Mutaties toevallig, populaties evolueren, geen doel</td><td>UC Berkeley Understanding Evolution, OpenStax Biology 2e 19.3</td></tr></table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Snavelhoogte hangt af van veel genen; de film zegt alleen 'een deel zit in het DNA'.</li>\n<li>'De meeste vinken sterven' zonder getal; in de rij verdwijnen er zes van de tien (in werkelijkheid overleefde maar een klein deel).</li>\n<li>De film noemt de onderzoekers (Peter en Rosemary Grant) niet bij naam.</li>\n<li>Na natte jaren deden juist kleinere snavels het beter; de film zegt alleen 'wat helpt, hangt af van de omgeving'.</li></ul>\n<h3>Lessuggesties</h3>\n<p>Gebruik de bouwsteenpagina en het werkblad van 7.3. Doe-ding: het 'snoepjes-op-een-kleed'-selectiespel: strooi gekleurde snoepjes of papiertjes op een bont kleed, laat leerlingen 15 seconden 'roofdier' zijn, tel welke kleuren overblijven en laat de overlevers 'jongen krijgen' (verdubbelen). Na drie rondes: welke kleur is de gewone geworden, en welk snoepje is veranderd? (Geen enkel.)</p>\n<p>Raadsel: het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar.</p>\n</section>\n"
+}

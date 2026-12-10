@@ -1,0 +1,414 @@
+{
+ "id": "7-1",
+ "code": "7.1",
+ "blok": 7,
+ "blokTitel": "Samenleven",
+ "titel": "Ecosysteem: biotisch en abiotisch",
+ "intro": "Wat leeft er in de poel, en wat niet? En wat hebben ze met elkaar te maken?",
+ "film": {
+  "href": "films/basis/7-1-ecosysteem.html",
+  "titel": "Ecosysteem: biotisch en abiotisch",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Waar past een soort?",
+   "href": "films/ecologie/2-waar-past-een-soort.html",
+   "tekst": "Een langere film (havo 4 / vwo 4) over abiotische en biotische factoren."
+  }
+ ],
+ "begrippen": [
+  "ecosysteem",
+  "biotische factor",
+  "abiotische factor",
+  "populatie",
+  "levensgemeenschap"
+ ],
+ "terugblik": {
+  "titel": "Eerst even terug: blok 1 en 4",
+  "tekst": "Drie vragen uit eerdere blokken. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 1.2, 4.1 en 4.2.",
+  "vragen": [
+   {
+    "vraag": "Alle meerkoeten op één meer samen noem je een … (1.2)",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "organisme",
+      "uitleg": "Een organisme is één individu, bijvoorbeeld één meerkoet."
+     },
+     {
+      "t": "weefsel",
+      "uitleg": "Een weefsel is een groep cellen in één lichaam."
+     },
+     {
+      "t": "populatie",
+      "uitleg": "Goed. Eén soort op één plek."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat maakt een plant bij fotosynthese? (4.1)",
+    "goed": 1,
+    "opties": [
+     {
+      "t": "koolstofdioxide en water",
+      "uitleg": "Dat zijn de stoffen die de plant opneemt."
+     },
+     {
+      "t": "glucose en zuurstof",
+      "uitleg": "Goed. Met licht als energie."
+     },
+     {
+      "t": "mineralen en warmte",
+      "uitleg": "Mineralen neemt een plant op, hij maakt ze niet."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat komt er vrij bij verbranding in je cellen? (4.2)",
+    "goed": 0,
+    "opties": [
+     {
+      "t": "koolstofdioxide, water en energie",
+      "uitleg": "Goed. Glucose en zuurstof worden verbrand."
+     },
+     {
+      "t": "glucose, zuurstof en energie",
+      "uitleg": "Dat zijn de stoffen die je cellen gebruiken, niet wat er vrijkomt."
+     },
+     {
+      "t": "zuurstof, water en mineralen",
+      "uitleg": "Zuurstof wordt verbruikt, niet gemaakt."
+     }
+    ]
+   }
+  ]
+ },
+ "ophalen": [
+  {
+   "vraag": "Wat is een abiotische factor?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Iets niet-levends, zoals licht",
+     "uitleg": "Goed. Ook temperatuur, water, zuurstof en de bodem."
+    },
+    {
+     "t": "Een dier dat een ander dier eet",
+     "uitleg": "Dat is iets levends: een biotische factor."
+    },
+    {
+     "t": "Een plant die zuurstof maakt",
+     "uitleg": "Een plant leeft: biotisch. De zuurstof zelf is wel abiotisch."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat is een populatie?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Alle dieren in deze poel",
+     "uitleg": "Dat zijn veel soorten. Een populatie is één soort."
+    },
+    {
+     "t": "Eén kikker met zijn jongen",
+     "uitleg": "Een populatie is groter: alle individuen van één soort op één plek."
+    },
+    {
+     "t": "Alle kikkers in deze poel",
+     "uitleg": "Goed. Eén soort op één plek."
+    }
+   ]
+  },
+  {
+   "vraag": "Welke is een biotische factor voor een kikker?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "De temperatuur van het water",
+     "uitleg": "Temperatuur leeft niet: abiotisch."
+    },
+    {
+     "t": "Een reiger die kikkers eet",
+     "uitleg": "Goed. Een vijand is levend: biotisch."
+    },
+    {
+     "t": "Het licht van de zon",
+     "uitleg": "Licht leeft niet: abiotisch."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat hoort bij een ecosysteem?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "De organismen én hun omgeving",
+     "uitleg": "Goed. Levend en niet-levend samen."
+    },
+    {
+     "t": "Alleen de dieren en planten",
+     "uitleg": "Ook water, licht en temperatuur horen erbij."
+    },
+    {
+     "t": "Alleen de populatie van één soort",
+     "uitleg": "Een ecosysteem heeft alle soorten én de niet-levende omgeving."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "71-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<path d=\"M20,190 Q120,180 170,200 L470,200 Q520,180 620,190 L620,420 L20,420 Z\" style=\"fill:rgba(120,95,70,.25);stroke:none\"/><path d=\"M170,200 Q320,380 470,200 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M180,210 h280\" style=\"stroke:#5BA4C9;stroke-width:1.5;stroke-dasharray:6 6;opacity:.6\"/><path d=\"M230,300 Q320,350 410,300 Q320,330 230,300 Z\" style=\"fill:rgba(120,95,70,.55);stroke:none\"/><circle cx=\"560\" cy=\"60\" r=\"26\" style=\"fill:rgba(91,164,201,.25);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M592.0,60.0 L602.0,60.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M582.6,82.6 L589.7,89.7\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M560.0,92.0 L560.0,102.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M537.4,82.6 L530.3,89.7\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M528.0,60.0 L518.0,60.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M537.4,37.4 L530.3,30.3\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M560.0,28.0 L560.0,18.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M582.6,37.4 L589.7,30.3\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M110,192 Q116,132.0 107,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M120,192 Q126,132.0 120,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M130,192 Q136,132.0 133,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><ellipse cx=\"123\" cy=\"90.0\" rx=\"5\" ry=\"16\" style=\"fill:rgba(140,100,60,.6);stroke:#8A6A40;stroke-width:1.5\"/><g transform=\"translate(500,182) scale(1.0)\"><path d=\"M-30,6 Q-28,-16 -4,-18 Q14,-20 24,-8 Q32,0 28,8 Q10,14 -30,6 Z\" style=\"fill:rgba(125,179,90,.35);stroke:#7DB35A;stroke-width:2\"/><circle cx=\"18\" cy=\"-14\" r=\"5\" style=\"fill:#fff;stroke:#7DB35A;stroke-width:1.5\"/><circle cx=\"19\" cy=\"-14\" r=\"2\" style=\"fill:#222\"/><path d=\"M-22,6 Q-32,18 -14,20 M4,10 Q10,22 22,20\" style=\"fill:none;stroke:#7DB35A;stroke-width:2.5\"/></g><path d=\"M310,318 Q300,270 316,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M330,318 Q328,270 336,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M348,318 Q354,270 354,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><rect x=\"268\" y=\"214\" width=\"10\" height=\"56\" rx=\"5\" style=\"fill:rgba(255,255,255,.5);stroke:#5BA4C9;stroke-width:1.8\"/><circle cx=\"273\" cy=\"274\" r=\"8\" style=\"fill:rgba(91,164,201,.6);stroke:#5BA4C9;stroke-width:1.8\"/>",
+   "breed": 640,
+   "hoog": 430,
+   "opdracht": "De poel in het park. Voorgedaan: de kikker leeft, dus hij is een biotische factor. De zon leeft niet: het licht is een abiotische factor.",
+   "stappen": [
+    {
+     "vraag": "Het water in de poel: biotisch of abiotisch?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "biotisch",
+        "abiotisch",
+        "alleen de kikker heeft er iets aan"
+       ],
+       "antwoord": "abiotisch"
+      }
+     ],
+     "uitleg": "Water leeft niet, maar is wel heel belangrijk voor alles wat in de poel leeft: een abiotische factor."
+    }
+   ]
+  },
+  {
+   "id": "71-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<path d=\"M20,190 Q120,180 170,200 L470,200 Q520,180 620,190 L620,420 L20,420 Z\" style=\"fill:rgba(120,95,70,.25);stroke:none\"/><path d=\"M170,200 Q320,380 470,200 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M180,210 h280\" style=\"stroke:#5BA4C9;stroke-width:1.5;stroke-dasharray:6 6;opacity:.6\"/><path d=\"M230,300 Q320,350 410,300 Q320,330 230,300 Z\" style=\"fill:rgba(120,95,70,.55);stroke:none\"/><circle cx=\"560\" cy=\"60\" r=\"26\" style=\"fill:rgba(91,164,201,.25);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M592.0,60.0 L602.0,60.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M582.6,82.6 L589.7,89.7\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M560.0,92.0 L560.0,102.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M537.4,82.6 L530.3,89.7\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M528.0,60.0 L518.0,60.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M537.4,37.4 L530.3,30.3\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M560.0,28.0 L560.0,18.0\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M582.6,37.4 L589.7,30.3\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M110,192 Q116,132.0 107,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M120,192 Q126,132.0 120,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M130,192 Q136,132.0 133,72\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><ellipse cx=\"123\" cy=\"90.0\" rx=\"5\" ry=\"16\" style=\"fill:rgba(140,100,60,.6);stroke:#8A6A40;stroke-width:1.5\"/><g transform=\"translate(500,182) scale(1.0)\"><path d=\"M-30,6 Q-28,-16 -4,-18 Q14,-20 24,-8 Q32,0 28,8 Q10,14 -30,6 Z\" style=\"fill:rgba(125,179,90,.35);stroke:#7DB35A;stroke-width:2\"/><circle cx=\"18\" cy=\"-14\" r=\"5\" style=\"fill:#fff;stroke:#7DB35A;stroke-width:1.5\"/><circle cx=\"19\" cy=\"-14\" r=\"2\" style=\"fill:#222\"/><path d=\"M-22,6 Q-32,18 -14,20 M4,10 Q10,22 22,20\" style=\"fill:none;stroke:#7DB35A;stroke-width:2.5\"/></g><path d=\"M310,318 Q300,270 316,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M330,318 Q328,270 336,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><path d=\"M348,318 Q354,270 354,230\" style=\"fill:none;stroke:#7DB35A;stroke-width:3\"/><rect x=\"268\" y=\"214\" width=\"10\" height=\"56\" rx=\"5\" style=\"fill:rgba(255,255,255,.5);stroke:#5BA4C9;stroke-width:1.8\"/><circle cx=\"273\" cy=\"274\" r=\"8\" style=\"fill:rgba(91,164,201,.6);stroke:#5BA4C9;stroke-width:1.8\"/>",
+   "breed": 640,
+   "hoog": 430,
+   "opdracht": "Biotisch of abiotisch? Of hoort het er niet bij?",
+   "stappen": [
+    {
+     "vraag": "Het riet aan de oever",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "biotisch",
+        "abiotisch",
+        "hoort niet bij het ecosysteem"
+       ],
+       "antwoord": "biotisch"
+      }
+     ],
+     "uitleg": "Riet is een plant: levend, dus biotisch."
+    },
+    {
+     "vraag": "De temperatuur van het water",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "biotisch",
+        "hoort niet bij het ecosysteem",
+        "abiotisch"
+       ],
+       "antwoord": "abiotisch"
+      }
+     ],
+     "uitleg": "Temperatuur leeft niet: abiotisch. Toch bepaalt hij veel, bv. of de kikker actief is."
+    },
+    {
+     "vraag": "Het licht van de zon",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hoort niet bij het ecosysteem",
+        "abiotisch",
+        "biotisch"
+       ],
+       "antwoord": "abiotisch"
+      }
+     ],
+     "uitleg": "Licht hoort ook bij het ecosysteem. Het is een abiotische factor: zonder licht groeien de waterplanten niet."
+    },
+    {
+     "vraag": "Een reiger (niet getekend) die in de poel kikkers vangt",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "biotisch",
+        "abiotisch",
+        "hoort niet bij het ecosysteem"
+       ],
+       "antwoord": "biotisch"
+      }
+     ],
+     "uitleg": "Voor de kikkers is de reiger een biotische factor: een vijand."
+    }
+   ]
+  },
+  {
+   "id": "71-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Welk woord past bij de beschrijving? Kies uit populatie, levensgemeenschap en ecosysteem.",
+   "stappen": [
+    {
+     "vraag": "Alle kikkers in de poel",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "levensgemeenschap",
+        "ecosysteem",
+        "populatie"
+       ],
+       "antwoord": "populatie"
+      }
+     ],
+     "uitleg": "Eén soort op één plek: een populatie."
+    },
+    {
+     "vraag": "Alle planten, dieren, algen en bacteriën in de poel samen",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "populatie",
+        "levensgemeenschap",
+        "ecosysteem"
+       ],
+       "antwoord": "levensgemeenschap"
+      }
+     ],
+     "uitleg": "Alle populaties samen: de levensgemeenschap. Zonder de niet-levende dingen."
+    },
+    {
+     "vraag": "Alles in de poel: alle organismen én het water, het licht en de temperatuur",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ecosysteem",
+        "populatie",
+        "levensgemeenschap"
+       ],
+       "antwoord": "ecosysteem"
+      }
+     ],
+     "uitleg": "Levend en niet-levend samen: het ecosysteem."
+    },
+    {
+     "vraag": "In de winter is het water koud. Wat doet de kikker in het koude water?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hij zwemt sneller rond",
+        "hij eet juist meer",
+        "hij wordt traag en rust"
+       ],
+       "antwoord": "hij wordt traag en rust"
+      }
+     ],
+     "uitleg": "Een koud lichaam werkt traag. De kikker rust, bijvoorbeeld op de bodem."
+    },
+    {
+     "vraag": "Waterplanten maken zuurstof in het water. Wat laat dat zien?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zuurstof is een biotische factor",
+        "organismen veranderen ook abiotische factoren",
+        "planten horen niet bij het ecosysteem"
+       ],
+       "antwoord": "organismen veranderen ook abiotische factoren"
+      }
+     ],
+     "uitleg": "Zuurstof leeft niet (abiotisch), maar de planten maken hem: organismen veranderen hun omgeving ook."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "In een bos worden veel hoge bomen gekapt. Een jaar later groeien op de bosgrond ineens veel meer bloemen en struikjes. (1) Hoe kan dat? (2) Noem een biotische en een abiotische factor die veranderd is.",
+  "zinsstarters": [
+   "De bomen …",
+   "Op de bosgrond …",
+   "Daardoor …"
+  ],
+  "oefening": {
+   "id": "71-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "wat er weg is",
+     "varianten": [
+      "bomen weg",
+      "boom weg",
+      "minder bomen",
+      "gekapt",
+      "kappen",
+      "kap",
+      "omgehakt",
+      "verdwe",
+      "geen bomen",
+      "zijn weg",
+      "bomen staan er niet"
+     ]
+    },
+    {
+     "naam": "wat er meer is",
+     "varianten": [
+      "meer licht",
+      "meer zon",
+      "licht",
+      "zonlicht",
+      "schaduw",
+      "warmer",
+      "temperatuur",
+      "vocht"
+     ]
+    },
+    {
+     "naam": "gevolg voor de planten",
+     "varianten": [
+      "fotosynthese",
+      "voedsel maken",
+      "meer voedsel",
+      "beter groeien",
+      "groeien beter",
+      "meer energie",
+      "glucose",
+      "groeien meer",
+      "kunnen groeien",
+      "meer groei",
+      "gaan groeien"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik noem wat er veranderd is.",
+    "Ik zeg welke factor biotisch is en welke abiotisch.",
+    "Ik leg uit waarom de bloemen beter groeien."
+   ],
+   "model": [
+    "De hoge bomen zijn weg. Bomen zijn levend: een biotische factor die veranderd is.",
+    "Daardoor komt er veel meer licht op de bosgrond. Licht is een abiotische factor.",
+    "Met meer licht kunnen de kleine planten meer fotosynthese doen: ze maken meer voedsel en groeien beter. Zo verandert één factor het hele ecosysteem. Ook de temperatuur of het vocht kan veranderen."
+   ]
+  }
+ }
+}

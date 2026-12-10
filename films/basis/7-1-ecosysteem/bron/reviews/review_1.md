@@ -1,0 +1,3 @@
+# Frisse beeldreview 7.1 (11 dec 2026)
+
+Blinde reviewer, alleen beeld. Gevonden en verwerkt: raadsel s19 toonde het kappen niet (nu dicht bos → stronken); docent zonder winterjas in s17 (nu filmeigen winterset, mutsen); arm van de docent over een leerling in s03 (meer ruimte, klembord); dubbele/losse chips in s05; kikker in de zoomcirkel te klein/donker en niet half in de modder (s13–s14); antwoordlabel over het riet en slecht leesbare 'zuurstof' (s16); waterplanten te dun; labels door kaderlijnen (s08–s11); 'temperatuur water' (s12); bodem onder y 880; rand kikkercirkel groen (s18). Vragen uit: geen lek.

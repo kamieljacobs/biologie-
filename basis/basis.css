@@ -79,3 +79,18 @@
   #basis-hier[data-soort=blok] .oe-schema .oe-teken svg{min-width:960px}
   #basis-hier .oe-schema .oe-teken::after{content:'← schuif de tekening opzij →';display:block;text-align:center;font:600 11px var(--meta,monospace);color:var(--text3);margin-top:4px;position:sticky;left:0}
 }
+/* expertpagina en mini-proefje */
+.bs-context{margin:0 0 10px;color:var(--text);font-size:16.5px;line-height:1.5}
+.bs-figuur{margin:6px 0 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.bs-figuur svg{width:100%;height:auto;max-height:420px;display:block}
+.bs-inhoud .oe-kaart+.oe-kaart{margin-top:14px}
+.bs-brug{border-color:var(--goud,#D4A84A)}
+.bs-brug .mono{color:var(--goud,#D4A84A)}
+.bs-proef{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:10px}
+.bs-proef ul,.bs-veilig ul{margin:6px 0 0;padding-left:20px}
+.bs-veilig{border-left:3px solid #D9734E;padding-left:12px}
+.bs-veilig .mono{color:#D9734E}
+.bs-voorspel{padding:10px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.bs-stappen{margin:10px 0 14px;padding-left:22px;line-height:1.55}
+.bs-stappen li{margin-bottom:4px}
+@media (max-width:640px){.bs-proef{grid-template-columns:1fr}}

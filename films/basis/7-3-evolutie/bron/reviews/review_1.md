@@ -1,0 +1,3 @@
+# Frisse beeldreview 7.3 (11 dec 2026)
+
+Blinde reviewer, alleen beeld. Gevonden en verwerkt: eenheden in hoofdletters en een px-regel in s07 (nu text() en een mm-liniaal); hoge en lage snavel in s10 niet te onderscheiden (nu zoom op de kop met hoogtestreepje en liniaal, het zaad kraakt of glijdt af); vinkensnavel te spits en staart te lang (filmeigen kopie van lib_dieren.js: kegelsnavel, kortere staart); eiland halfdoorzichtig over Midden-Amerika (nu cirkelwip na inzoomen op de Galápagos); puzzelkaart te laat en klein; zwevende labels (s16); gemiddeldelijnen (s13); Vragen uit liet de docentvraag van vraag 2 horen (nu knipt de film de hele alinea, via een filmeigen vervanging van vraagCuts voor s14). Kleine punten s04, s06, s14, s17, s19, s20.

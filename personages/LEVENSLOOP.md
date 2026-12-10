@@ -69,9 +69,9 @@
 Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `films/**/bron/**/*.js` en de naam in `bron/script.md`; films die een personage alleen via een variabele aanroepen ontbreken mogelijk).
 
 <!-- AUTO:start -->
-### Noor (`noor`) — 112 films
+### Noor (`noor`) — 115 films
 - `afweer`: 1-de-eerste-verdediging, 2-antistoffen-op-maat, 3-t-cellen-en-virussen, 4-vaccins-allergie-en-bloedgroepen
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 3-1-atomen-moleculen-en-water, 3-2-koolhydraten-vetten-eiwitten, 3-3-diffusie-en-osmose, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 3-1-atomen-moleculen-en-water, 3-2-koolhydraten-vetten-eiwitten, 3-3-diffusie-en-osmose, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 7-1-ecosysteem, 7-2-voedselketens-en-kringlopen, 7-3-evolutie, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: celorganellen, diffusie-osmose, microben, stamcellen, van-molecuul-tot-biosfeer
 - `dna`: 1-wat-is-dna, 2-dna-kopieren, 7-dna-lezen
 - `dna-technieken`: 2-op-lengte-gesorteerd
@@ -131,9 +131,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `onderbouw/32c`: 2-slaap-natuur-en-hygiene, 5-stress-en-rust
 - `vervolg`: farmacie-2-sleutel-slot-en-dosis, fysiotherapie-4-welke-oefening-helpt, gezondheidswetenschappen-1-hoe-een-epidemie-groeit, gezondheidswetenschappen-2-screenen-of-niet, gezondheidswetenschappen-3-roken-en-longkanker, labtechniek-1-preparaat-en-microscoop, labtechniek-2-van-buisje-tot-uitslag, labtechniek-3-wat-staat-er-op-je-bloeduitslag, labtechniek-4-antibioticaresistentie, landbouw-1-meer-oogst, landbouw-2-wat-zit-er-in-de-bodem, landbouw-3-fokken, leraar-2-een-practicum-dat-werkt, neurowetenschappen-1-je-brein-vult-het-in, neurowetenschappen-3-als-hersencellen-uitvallen, psychologie-2-kijken-in-een-denkend-brein, psychologie-3-aanleg-of-opvoeding, psychologie-6-kun-je-je-geheugen-vertrouwen, sport-7-na-de-race
 
-### Bilal (`bilal`) — 30 films
+### Bilal (`bilal`) — 31 films
 - `afweer`: 4-vaccins-allergie-en-bloedgroepen
-- `basis`: 2-3-hoe-klein, 5-2-bloed-hart-en-longen, 8-1-onderzoek-opzetten
+- `basis`: 2-3-hoe-klein, 5-2-bloed-hart-en-longen, 7-1-ecosysteem, 8-1-onderzoek-opzetten
 - `cellen`: onderzoek-doen
 - `ecologie`: 7-stikstof-gaat-rond
 - `evolutie`: 1-wat-is-evolutie
@@ -194,8 +194,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voeding`: 1-wat-zit-er-in-je-eten, 4-van-darm-naar-bloed, 5-de-lever-als-fabriek, 6-je-darmbewoners
 - `voortplanting`: 4-sekse-gender-diversiteit, zwanger
 
-### Mevrouw Visser (`visser`) — 36 films
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+### Mevrouw Visser (`visser`) — 39 films
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 7-1-ecosysteem, 7-2-voedselketens-en-kringlopen, 7-3-evolutie, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: microben
 - `dna`: 2-dna-kopieren, 7-dna-lezen
 - `erfelijkheid`: 1-chromosomen, 2-monohybride-kruisingen, 4-dihybride-kruising-en-gekoppelde-overerving, 5-overerving-via-x-chromosomen-en-mitochondrien, 6-stambomen-en-kansrekenen
@@ -303,8 +303,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `vervolg`: biomedisch-3-van-lab-tot-patient, forensisch-2-hoe-zeker-is-een-match, forensisch-4-stille-getuigen, sport-6-de-stem-in-je-hoofd, sport-7-na-de-race, voedingsleer-4-de-dietist-in-het-ziekenhuis
 - `voortplanting`: 3-anticonceptie-soa-voortplantingstechniek, cyclus
 
-### Joost (`joost`) — 11 films
-- `basis`: 4-1-fotosynthese
+### Joost (`joost`) — 12 films
+- `basis`: 4-1-fotosynthese, 7-3-evolutie
 - `dna`: 7-dna-lezen
 - `vervolg`: biomedisch-3-van-lab-tot-patient, forensisch-2-hoe-zeker-is-een-match, forensisch-4-stille-getuigen, mariene-biologie-1-hoeveel-vis-mag-eruit, mariene-biologie-3-een-zee-vol-voedsel, milieukunde-1-pfas-ddt-en-microplastic, sport-6-de-stem-in-je-hoofd, voedingsleer-1-bij-de-dietist, voedingsleer-2-waarom-afvallen-zo-moeilijk-is
 

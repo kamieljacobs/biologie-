@@ -266,11 +266,86 @@
     bijwerken();
   }
 
+  /* ---------- expertpagina: toepassen in een nieuwe context + mini-proefje ---------- */
+  function oefKaart(o, doos, sleutelId) {
+    var m = window.BKOefenen.kaart(o); m.kaart.open = true;
+    m.kaart.querySelector('summary').addEventListener('click', function (e) { e.preventDefault(); });
+    doos.appendChild(m.kaart); m.bouw();
+    m.kaart.addEventListener('oe-resultaat', function (e) {
+      if (e.detail && e.detail.klaar) zet(sleutelId, function (v) { v.klaar = v.klaar || {}; v.klaar[o.id] = true; });
+    });
+    if (o.soort === 'uitleg') {
+      var veld = m.kaart.querySelector('textarea');
+      if (veld && o.zinsstarters) {
+        var rij = el('div', 'bs-starters', '<span class="mono">Zinsstarters · tik om te gebruiken</span>');
+        o.zinsstarters.forEach(function (z) {
+          var b = el('button', 'bs-starter', esc(z)); b.type = 'button';
+          b.addEventListener('click', function () { veld.value = (veld.value.trim() ? veld.value.replace(/\s*$/, ' ') : '') + z.replace(/\s*…\s*$/, ' '); veld.dispatchEvent(new Event('input', { bubbles: true })); veld.focus(); });
+          rij.appendChild(b);
+        });
+        veld.parentNode.insertBefore(rij, veld);
+      }
+      m.kaart.addEventListener('click', function (e) {
+        if (!e.target.closest('[data-a="bekijk"]') || !veld) return;
+        if (veld.value.trim().split(/\s+/).filter(Boolean).length >= 12) zet(sleutelId, function (v) { v.klaar = v.klaar || {}; v.klaar[o.id] = true; });
+      });
+    }
+  }
+
+  function expert(d, hier) {
+    document.title = d.titel + ' · Basis biologie';
+    var kop = el('header', 'tool-kop');
+    kop.innerHTML = '<div class="mono">Basis biologie · Blok ' + d.blok + ' · Expert</div><h1>' + esc(d.titel) + '</h1><p>' + esc(d.intro) + '</p><div class="bs-stand" data-stand></div>';
+    hier.appendChild(kop);
+    var alle = [], doosjes = [];
+    (d.opdrachten || []).forEach(function (op, k) {
+      var s = el('section', 'bs-stap bs-expert', stapKop('★' + (k + 1), op.titel, op.sub || ''));
+      var dd = el('div', 'bs-inhoud');
+      (op.context || []).forEach(function (t) { dd.appendChild(el('p', 'bs-context', esc(t))); });
+      if (op.svg) { var fig = el('figure', 'bs-figuur'); fig.innerHTML = '<svg viewBox="0 0 ' + (op.breed || 640) + ' ' + (op.hoog || 400) + '" role="img" aria-label="' + esc(op.alt || op.titel) + '">' + op.svg + '</svg>'; dd.appendChild(fig); }
+      s.appendChild(dd); hier.appendChild(s); doosjes.push(dd);
+      (op.oefeningen || []).forEach(function (o) { alle.push(o); });
+      s._op = op;
+    });
+    if (d.proefje) {
+      var p = d.proefje;
+      var sp = el('section', 'bs-stap bs-proefje', stapKop('⚗', 'Mini-proefje: ' + p.titel, p.doel));
+      var dp = el('div', 'bs-inhoud');
+      var h = '<div class="bs-proef"><div><span class="mono">Dit heb je nodig</span><ul>' + p.spullen.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+      if (p.veilig && p.veilig.length) h += '<div class="bs-veilig"><span class="mono">Let op</span><ul>' + p.veilig.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+      h += '</div>';
+      if (p.voorspel) h += '<p class="bs-voorspel"><b>Voorspel eerst:</b> ' + esc(p.voorspel) + '</p>';
+      h += '<ol class="bs-stappen">' + p.stappen.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
+      dp.innerHTML = h; sp.appendChild(dp); hier.appendChild(sp); doosjes.push(dp);
+      (p.oefeningen || []).forEach(function (o) { alle.push(o); });
+    }
+    var blok = window.BKOefenen.blok(hier, { sleutel: 'basis:' + d.id + ':' }); blok.remove();
+    doosjes.forEach(function (x) { x.classList.add('oe-blok'); });
+    var i = 0;
+    (d.opdrachten || []).forEach(function (op, k) {
+      (op.oefeningen || []).forEach(function (o) { oefKaart(o, doosjes[k], d.id); });
+      if (op.brug) doosjes[k].appendChild(el('div', 'bs-meer bs-brug', '<span class="mono">Verder in havo 4 / vwo 4</span><p><a href="' + esc(ROOT + op.brug.href) + '">' + esc(op.brug.titel) + '</a> · ' + esc(op.brug.tekst) + '</p>'));
+    });
+    if (d.proefje) (d.proefje.oefeningen || []).forEach(function (o) { oefKaart(o, doosjes[doosjes.length - 1], d.id); });
+    function thema() { var licht = document.documentElement.getAttribute('data-theme') === 'light'; doosjes.forEach(function (x) { x.classList.toggle('oe-licht', licht); }); }
+    thema(); new MutationObserver(thema).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    hier.appendChild(el('nav', 'bs-verder-nav', '<a class="knop stil" href="index.html#b' + d.blok + '">Terug naar de leerlijn</a><span class="bs-print">Op papier: <a href="werkbladen/' + d.id + '-werkblad.pdf">werkblad (pdf)</a> · <a href="werkbladen/' + d.id + '-antwoorden.pdf">antwoordblad</a></span>'));
+    BIJWERK.push(function () {
+      var k = stand(d.id).klaar || {}, n = alle.filter(function (o) { return k[o.id]; }).length;
+      kop.querySelector('[data-stand]').innerHTML = '<span class="bs-niveau n' + (n === alle.length ? 4 : n ? 2 : 0) + '">' + (n === alle.length ? 'Alles af' : n + ' van ' + alle.length + ' opdrachten af') + '</span>';
+    });
+    bijwerken();
+  }
+
   /* ---------- leerlijnpagina ---------- */
   function toon() {
     document.querySelectorAll('[data-bouwsteen]').forEach(function (li) {
       var id = li.getAttribute('data-bouwsteen'), n = niveau(id, li.getAttribute('data-film'));
       var plek = li.querySelector('.bs-plek'); if (plek) plek.innerHTML = meter(n, true);
+    });
+    document.querySelectorAll('[data-expert]').forEach(function (a) {
+      var k = stand(a.getAttribute('data-expert')).klaar || {}, n = Object.keys(k).length;
+      var plek = a.querySelector('.bs-plek'); if (plek) plek.textContent = n ? n + ' af' : '';
     });
     document.querySelectorAll('[data-blokkaart]').forEach(function (a) {
       var l = stand(a.getAttribute('data-blokkaart')).lagen || {}, n = [1, 2, 3].filter(function (k) { return l[k]; }).length;
@@ -284,9 +359,9 @@
     var hier = document.getElementById('basis-hier'); if (!hier) return;
     var b = new URLSearchParams(location.search).get('b') || '';
     var soort = hier.getAttribute('data-soort');
-    var pad = soort === 'blok' ? 'data/blok-' + b.replace(/\D/g, '') + '.json' : 'data/' + b.replace(/[^0-9-]/g, '') + '.json';
+    var pad = soort === 'blok' ? 'data/blok-' + b.replace(/\D/g, '') + '.json' : soort === 'expert' ? 'data/expert-' + b.replace(/\D/g, '') + '.json' : 'data/' + b.replace(/[^0-9-]/g, '') + '.json';
     fetch(pad, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-      if (soort === 'blok') blokkaart(d, hier); else bouwsteen(d, hier);
+      if (soort === 'blok') blokkaart(d, hier); else if (soort === 'expert') expert(d, hier); else bouwsteen(d, hier);
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
     }).catch(function () {
       hier.appendChild(el('p', 'bs-fout', 'Deze bouwsteen bestaat (nog) niet. <a href="index.html">Terug naar de leerlijn</a>.'));

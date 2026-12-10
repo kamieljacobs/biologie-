@@ -1,0 +1,243 @@
+{
+ "id": "blok-7",
+ "blok": 7,
+ "titel": "Blokkaart Samenleven",
+ "intro": "De kernbegrippen van blok 7 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: de zon → geeft licht aan → de waterplanten.",
+ "bouwstenen": [
+  "7-1",
+  "7-2",
+  "7-3"
+ ],
+ "voorbeeld": "de zon → geeft licht aan → de waterplanten",
+ "lagen": [
+  {
+   "id": "b7-laag1",
+   "soort": "schema",
+   "titel": "Laag 1 · bijna alles gegeven",
+   "opdracht": "Op deze begrippenkaart staan de kernbegrippen van blok 7 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Twee passen er niet. Let op: dit zijn zinpijlen, geen voedselpijlen.",
+   "svg": "<defs><marker id=\"bk-pijl7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"250\" y1=\"60\" x2=\"407\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"291\" y=\"16\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"355\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat een</text><line x1=\"713\" y1=\"60\" x2=\"930\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"665\" y=\"16\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"795\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bestaat uit meerdere</text><line x1=\"150\" y1=\"198\" x2=\"150\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"38\" y=\"128\" width=\"224\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"150\" y=\"151\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">hoort ook bij het</text><line x1=\"560\" y1=\"368\" x2=\"560\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"430\" y=\"298\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"560\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is het begin van een</text><line x1=\"243\" y1=\"400\" x2=\"467\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"225\" y=\"356\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"355\" y=\"380\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">eet onder andere een</text><line x1=\"235\" y1=\"570\" x2=\"467\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"267\" y=\"526\" width=\"176\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"355\" y=\"550\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">breekt af tot</text><line x1=\"560\" y1=\"538\" x2=\"560\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"424\" y=\"468\" width=\"271\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"560\" y=\"491\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">worden opgenomen door</text><line x1=\"1030\" y1=\"262\" x2=\"1030\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><line x1=\"1030\" y1=\"432\" x2=\"1030\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl7)\"/><rect x=\"966\" y=\"468\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1030\" y=\"491\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">leidt tot</text><rect x=\"58\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ecosysteem</text><rect x=\"415\" y=\"36\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">levensgemeenschap</text><rect x=\"938\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">populaties</text><rect x=\"5\" y=\"206\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">abiotische factor</text><rect x=\"468\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">voedselweb</text><rect x=\"953\" y=\"206\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">variatie</text><rect x=\"65\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">consument</text><rect x=\"475\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">producent</text><rect x=\"862\" y=\"376\" width=\"335\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">natuurlijke selectie</text><rect x=\"73\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reducent</text><rect x=\"475\" y=\"546\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">mineralen</text><rect x=\"953\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">evolutie</text>",
+   "breed": 1200,
+   "hoog": 650,
+   "vakbreed": 200,
+   "vakjes": [
+    {
+     "naam": "is nodig voor",
+     "x": 1030,
+     "y": 315,
+     "punt": [
+      1030,
+      315
+     ],
+     "uitleg": "variatie is nodig voor natuurlijke selectie",
+     "van": "variatie",
+     "naar": "natuurlijke selectie",
+     "zin": "variatie → … → natuurlijke selectie"
+    }
+   ],
+   "afleiders": [
+    "past zich aan aan",
+    "wordt gegeten door"
+   ]
+  },
+  {
+   "id": "b7-laag2",
+   "soort": "schema",
+   "titel": "Laag 2 · de helft zelf",
+   "opdracht": "Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een consument eet onder andere een producent. Eén werkwoord past nergens.",
+   "svg": "<defs><marker id=\"bk-pijl8\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"250\" y1=\"60\" x2=\"407\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><line x1=\"713\" y1=\"60\" x2=\"930\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"665\" y=\"16\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"795\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bestaat uit meerdere</text><line x1=\"150\" y1=\"198\" x2=\"150\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"38\" y=\"128\" width=\"224\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"150\" y=\"151\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">hoort ook bij het</text><line x1=\"560\" y1=\"368\" x2=\"560\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"430\" y=\"298\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"560\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is het begin van een</text><line x1=\"243\" y1=\"400\" x2=\"467\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><line x1=\"235\" y1=\"570\" x2=\"467\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><line x1=\"560\" y1=\"538\" x2=\"560\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"424\" y=\"468\" width=\"271\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"560\" y=\"491\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">worden opgenomen door</text><line x1=\"1030\" y1=\"262\" x2=\"1030\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"942\" y=\"298\" width=\"176\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1030\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is nodig voor</text><line x1=\"1030\" y1=\"432\" x2=\"1030\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl8)\"/><rect x=\"58\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ecosysteem</text><rect x=\"415\" y=\"36\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">levensgemeenschap</text><rect x=\"938\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">populaties</text><rect x=\"5\" y=\"206\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">abiotische factor</text><rect x=\"468\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">voedselweb</text><rect x=\"953\" y=\"206\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">variatie</text><rect x=\"65\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">consument</text><rect x=\"475\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">producent</text><rect x=\"862\" y=\"376\" width=\"335\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">natuurlijke selectie</text><rect x=\"73\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reducent</text><rect x=\"475\" y=\"546\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">mineralen</text><rect x=\"953\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">evolutie</text>",
+   "breed": 1200,
+   "hoog": 650,
+   "vakbreed": 200,
+   "vakjes": [
+    {
+     "naam": "bevat een",
+     "x": 355,
+     "y": 34,
+     "punt": [
+      355,
+      34
+     ],
+     "uitleg": "ecosysteem bevat een levensgemeenschap",
+     "van": "ecosysteem",
+     "naar": "levensgemeenschap",
+     "zin": "ecosysteem → … → levensgemeenschap"
+    },
+    {
+     "naam": "eet onder andere een",
+     "x": 355,
+     "y": 374,
+     "punt": [
+      355,
+      374
+     ],
+     "uitleg": "consument eet onder andere een producent",
+     "van": "consument",
+     "naar": "producent",
+     "zin": "consument → … → producent"
+    },
+    {
+     "naam": "breekt af tot",
+     "x": 355,
+     "y": 544,
+     "punt": [
+      355,
+      544
+     ],
+     "uitleg": "reducent breekt af tot mineralen",
+     "van": "reducent",
+     "naar": "mineralen",
+     "zin": "reducent → … → mineralen"
+    },
+    {
+     "naam": "leidt tot",
+     "x": 1030,
+     "y": 485,
+     "punt": [
+      1030,
+      485
+     ],
+     "uitleg": "natuurlijke selectie leidt tot evolutie",
+     "van": "natuurlijke selectie",
+     "naar": "evolutie",
+     "zin": "natuurlijke selectie → … → evolutie"
+    }
+   ],
+   "afleiders": [
+    "past zich aan aan"
+   ]
+  },
+  {
+   "id": "b7-laag3",
+   "soort": "schema",
+   "titel": "Laag 3 · helemaal zelf",
+   "opdracht": "Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.",
+   "svg": "<defs><marker id=\"bk-pijl9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"250\" y1=\"60\" x2=\"407\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"713\" y1=\"60\" x2=\"930\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"150\" y1=\"198\" x2=\"150\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"560\" y1=\"368\" x2=\"560\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"243\" y1=\"400\" x2=\"467\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"235\" y1=\"570\" x2=\"467\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"560\" y1=\"538\" x2=\"560\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"1030\" y1=\"262\" x2=\"1030\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><line x1=\"1030\" y1=\"432\" x2=\"1030\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl9)\"/><rect x=\"58\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ecosysteem</text><rect x=\"415\" y=\"36\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">levensgemeenschap</text><rect x=\"938\" y=\"36\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">populaties</text><rect x=\"5\" y=\"206\" width=\"290\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">abiotische factor</text><rect x=\"468\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">voedselweb</text><rect x=\"953\" y=\"206\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">variatie</text><rect x=\"65\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">consument</text><rect x=\"475\" y=\"376\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">producent</text><rect x=\"862\" y=\"376\" width=\"335\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">natuurlijke selectie</text><rect x=\"73\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"150\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reducent</text><rect x=\"475\" y=\"546\" width=\"169\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"560\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">mineralen</text><rect x=\"953\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1030\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">evolutie</text>",
+   "breed": 1200,
+   "hoog": 650,
+   "vakbreed": 200,
+   "vakjes": [
+    {
+     "naam": "bevat een",
+     "x": 355,
+     "y": 34,
+     "punt": [
+      355,
+      34
+     ],
+     "uitleg": "ecosysteem bevat een levensgemeenschap",
+     "van": "ecosysteem",
+     "naar": "levensgemeenschap",
+     "zin": "ecosysteem → … → levensgemeenschap"
+    },
+    {
+     "naam": "bestaat uit meerdere",
+     "x": 795,
+     "y": 34,
+     "punt": [
+      795,
+      34
+     ],
+     "uitleg": "levensgemeenschap bestaat uit meerdere populaties",
+     "van": "levensgemeenschap",
+     "naar": "populaties",
+     "zin": "levensgemeenschap → … → populaties"
+    },
+    {
+     "naam": "hoort ook bij het",
+     "x": 150,
+     "y": 145,
+     "punt": [
+      150,
+      145
+     ],
+     "uitleg": "abiotische factor hoort ook bij het ecosysteem",
+     "van": "abiotische factor",
+     "naar": "ecosysteem",
+     "zin": "abiotische factor → … → ecosysteem"
+    },
+    {
+     "naam": "is het begin van een",
+     "x": 560,
+     "y": 315,
+     "punt": [
+      560,
+      315
+     ],
+     "uitleg": "producent is het begin van een voedselweb",
+     "van": "producent",
+     "naar": "voedselweb",
+     "zin": "producent → … → voedselweb"
+    },
+    {
+     "naam": "eet onder andere een",
+     "x": 355,
+     "y": 374,
+     "punt": [
+      355,
+      374
+     ],
+     "uitleg": "consument eet onder andere een producent",
+     "van": "consument",
+     "naar": "producent",
+     "zin": "consument → … → producent"
+    },
+    {
+     "naam": "breekt af tot",
+     "x": 355,
+     "y": 544,
+     "punt": [
+      355,
+      544
+     ],
+     "uitleg": "reducent breekt af tot mineralen",
+     "van": "reducent",
+     "naar": "mineralen",
+     "zin": "reducent → … → mineralen"
+    },
+    {
+     "naam": "worden opgenomen door",
+     "x": 560,
+     "y": 485,
+     "punt": [
+      560,
+      485
+     ],
+     "uitleg": "mineralen worden opgenomen door producent",
+     "van": "mineralen",
+     "naar": "producent",
+     "zin": "mineralen → … → producent"
+    },
+    {
+     "naam": "is nodig voor",
+     "x": 1030,
+     "y": 315,
+     "punt": [
+      1030,
+      315
+     ],
+     "uitleg": "variatie is nodig voor natuurlijke selectie",
+     "van": "variatie",
+     "naar": "natuurlijke selectie",
+     "zin": "variatie → … → natuurlijke selectie"
+    },
+    {
+     "naam": "leidt tot",
+     "x": 1030,
+     "y": 485,
+     "punt": [
+      1030,
+      485
+     ],
+     "uitleg": "natuurlijke selectie leidt tot evolutie",
+     "van": "natuurlijke selectie",
+     "naar": "evolutie",
+     "zin": "natuurlijke selectie → … → evolutie"
+    }
+   ],
+   "afleiders": [
+    "past zich aan aan",
+    "wordt gegeten door"
+   ]
+  }
+ ]
+}

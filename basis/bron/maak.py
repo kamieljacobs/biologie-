@@ -803,10 +803,25 @@ def blok8():
             'bouwstenen': ['8-1', '8-2', '8-3'], 'voorbeeld': 'een thermometer → meet de → temperatuur', 'lagen': lagen}
 
 
+def _experts():
+    """expertpagina per blok: basis/bron/expert<n>.py met data() (toepassen in een nieuwe context + eventueel een mini-proefje)"""
+    import importlib, os as _os
+    uit = []
+    for n in range(1, 9):
+        if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), f'expert{n}.py')):
+            uit.append(rouleer(importlib.import_module(f'expert{n}').data()))
+    return uit
+
+
 def rouleer(d):
     """Zet in keuzelijsten van puzzels het goede antwoord op een wisselende plek (0, 1, 2, …), deterministisch."""
     k = 0
-    for o in d.get('lagen', []):
+    oefs = list(d.get('lagen', []))
+    for op in d.get('opdrachten', []):
+        oefs += op.get('oefeningen', [])
+    if d.get('proefje'):
+        oefs += d['proefje'].get('oefeningen', [])
+    for o in oefs:
         for st in o.get('stappen', []):
             for v in st['velden']:
                 if 'opties' in v:
@@ -1347,8 +1362,8 @@ def blok3():
 
 
 if __name__ == '__main__':
-    import blok5, blok6  # blok 5 en 6 staan in een eigen bestand (blok5.py, blok6.py)
-    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b31(), b32(), rouleer(b33()), blok3(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8(), *blok5.alles(), *blok6.alles()):
+    import blok5, blok6, blok7  # blok 5, 6 en 7 staan in een eigen bestand (blok5.py …)
+    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b31(), b32(), rouleer(b33()), blok3(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8(), *blok5.alles(), *blok6.alles(), *blok7.alles(), *_experts()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

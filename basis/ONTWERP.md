@@ -121,6 +121,17 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 6. **Een onthulling in beeld niet al eerder tonen** (6.3: de kleine g stond al in de erwten vóór de trage zoom die hem moest onthullen).
 7. **Terugblik**: 5.1 (op blok 4) en 6.1 (op blok 5) hebben nu het veld `terugblik`.
 
+## Lessen uit blok 7 Samenleven (11 dec 2026)
+1. **Ronde 1 kan al duidelijk zijn**: bij 7.1 (56–51–50) en 7.2 (54–50–50) won de winnaar met de overnames meteen, zonder combinatieronde; bij 7.3 bleef ronde 1 nipt en won de uitgeschreven combinatie (53–49, door de beoordelaar 'nipt' genoemd). `hw/logboek.py` kent nu ook films zonder ronde 2.
+2. **Vragen uit: een vraag uit de mond van een personage lekt**: de speler knipt alleen zinnen die op '?' eindigen. Een citaat ('… Waar is de rest?'') of een zin als '…, vraagt de docent.' bleef hoorbaar. In het script de vraag van een personage als laatste zin vóór 'Wat denk je?' zetten, zonder aanhalingsteken erachter, en een ballon die bij Vragen uit de vraag weglaat (7.2); of in de film de hele alinea knippen (7.3, filmeigen vervanging van `vraagCuts`).
+3. **`q.at('woord')` zoekt op een stukje van een woord**: 'water' vond 'waterplant', 'kever' vond 'waterkever'. Bij samenstellingen altijd `q.at(woord, n)`.
+4. **Eenheden niet via `metaText`** (hoofdletters: '± 8 MM', '± 3 CM'): gebruik `text()`. Stond al in de lessen van blok 8, kwam toch terug: in de bouwbrief als harde regel.
+5. **Een tekening moet het onderscheid tonen waar de film om draait**: de vinkensnavel uit de bibliotheek was spits; de film gaat over snavelhoogte. Bij een kernkenmerk de tekening op dat kenmerk keuren (testvel) vóór het bouwen.
+6. **Raadselbeeld moet de verandering zelf laten zien** (7.1: het bos werd nooit gekapt in beeld, het paneel begon met stronken).
+7. **Opdrachten: de controleur vond weer dubbel goede werkwoorden op de blokkaart** ('bevat een' en 'begint bij een' allebei waar) en een zin in het enkelvoud die niet liep ('bestaat uit meerdere populatie'). Lees elke pijl als zin en probeer elk werkwoord op elke open pijl.
+8. **Begrippencheck: een variant mag niet de misvatting zelf zijn** ('resistent' vinkte 'de bacteriën zijn resistent geworden' aan; 'dood' vinkte 'de pit was dood' aan). En de begripnaam telt zelf ook als variant.
+9. **Samenhang**: terugblikken volgen de leerroute, niet het vorige bloknummer (7.1 kijkt terug naar 1.2 en blok 4; de blok-6-vragen staan nu bij 7.3).
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
 - 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
@@ -130,3 +141,4 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 - 10–11 dec 2026: blok 3 Stoffen van het leven af (3.1 Atomen, moleculen en water · 3.2 Koolhydraten, vetten, eiwitten · 3.3 Diffusie en osmose; opdrachten met terugblik op blok 2, blokkaart, werkbladen); autonoom gebouwd, nog niet door Kamiel bekeken. Reeksbrief in elke bronmap (`bron/reeksbrief.md`).
 - 10 dec 2026 (nacht): blok 5 Je lichaam als systeem af (5.1 De orgaanstelsels, 5.2 Bloed, hart en longen, 5.3 Regelen: zenuwen en hormonen; opdrachten, blokkaart, werkbladen); rode draad: één leerling, één dag (sprint, fiets, hete pan, kantine). Autonoom gebouwd; alle drie B15-rondes nipt (Kamiel kan nog kiezen). Nog niet door Kamiel bekeken.
 - 11 dec 2026 (nacht): blok 6 Doorgeven af (6.1 DNA, gen, chromosoom · 6.2 Celdeling en voortplanting · 6.3 Eigenschappen erven; opdrachten met terugblik op blok 5, blokkaart, werkbladen); rode draad: de familie van de leerling en de erwten van opa. Autonoom gebouwd; 6.1 en 6.2 B15 duidelijk, 6.3 nipt. Nog niet door Kamiel bekeken.
+- 11 dec 2026: blok 7 Samenleven af (7.1 Ecosysteem: biotisch en abiotisch, 7.2 Voedselketens, -webben en kringlopen, 7.3 Evolutie: variatie en selectie; opdrachten, blokkaart, werkbladen; terugblik 7.1 op 1.2 en blok 4, 7.3 op blok 6), autonoom gebouwd; nog niet door Kamiel bekeken. Daarmee staan alle acht blokken.

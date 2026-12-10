@@ -1,0 +1,392 @@
+{
+ "id": "7-3",
+ "code": "7.3",
+ "blok": 7,
+ "blokTitel": "Samenleven",
+ "titel": "Evolutie: variatie en selectie",
+ "intro": "Hoe verandert een populatie over generaties? Variatie, natuurlijke selectie en evolutie.",
+ "film": {
+  "href": "films/basis/7-3-evolutie.html",
+  "titel": "Evolutie: variatie en selectie",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Natuurlijke selectie",
+   "href": "films/evolutie/2-natuurlijke-selectie.html",
+   "tekst": "Een langere film (havo 4 / vwo 4) met de vinken op Daphne Major."
+  }
+ ],
+ "begrippen": [
+  "variatie",
+  "natuurlijke selectie",
+  "aanpassing",
+  "evolutie",
+  "mutatie"
+ ],
+ "terugblik": {
+  "titel": "Eerst even terug: blok 6 Doorgeven",
+  "tekst": "Drie vragen uit blok 6. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 6.2 en 6.3.",
+  "vragen": [
+   {
+    "vraag": "Waarom zijn twee kinderen van dezelfde ouders niet identiek?",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "Het ene kind kreeg meer chromosomen mee",
+      "uitleg": "Elk kind krijgt evenveel: 23 chromosomen van elke ouder."
+     },
+     {
+      "t": "Het ene kind kreeg maar één ouder mee",
+      "uitleg": "Elk kind krijgt van allebei de ouders de helft."
+     },
+     {
+      "t": "Elk kind kreeg een andere mix van allelen",
+      "uitleg": "Goed. Elke eicel en zaadcel is anders."
+     }
+    ]
+   },
+   {
+    "vraag": "Een gen bestaat in verschillende versies. Hoe heten die versies?",
+    "goed": 1,
+    "opties": [
+     {
+      "t": "chromosomen",
+      "uitleg": "Een chromosoom is een opgerold stuk DNA met veel genen."
+     },
+     {
+      "t": "allelen",
+      "uitleg": "Goed. Van elk gen heb je er twee."
+     },
+     {
+      "t": "fenotypen",
+      "uitleg": "Het fenotype is wat je aan iemand ziet."
+     }
+    ]
+   },
+   {
+    "vraag": "Hoeveel chromosomen heeft een zaadcel van een mens?",
+    "goed": 0,
+    "opties": [
+     {
+      "t": "23",
+      "uitleg": "Goed. Bij de bevruchting komt er 23 van de eicel bij: 46."
+     },
+     {
+      "t": "46",
+      "uitleg": "Dan zou een baby er 92 krijgen."
+     },
+     {
+      "t": "92",
+      "uitleg": "Een lichaamscel heeft er 46, een zaadcel de helft."
+     }
+    ]
+   }
+  ]
+ },
+ "ophalen": [
+  {
+   "vraag": "Wat is variatie?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Een dier dat zich aanpast",
+     "uitleg": "Een individu past zich niet zelf aan. Variatie gaat over verschillen."
+    },
+    {
+     "t": "Verschillen binnen één soort",
+     "uitleg": "Goed. Bijvoorbeeld vinken van één soort met een hogere of een lagere snavel."
+    },
+    {
+     "t": "Het ontstaan van een soort",
+     "uitleg": "Variatie gaat over verschillen tussen individuen van één soort."
+    }
+   ]
+  },
+  {
+   "vraag": "Wie krijgt bij natuurlijke selectie de meeste jongen?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Wie het best bij de omgeving past",
+     "uitleg": "Goed. Die overleeft vaker en krijgt meer jongen."
+    },
+    {
+     "t": "Wie het sterkst is van allemaal",
+     "uitleg": "Het gaat niet om kracht, maar om passen bij de omgeving."
+    },
+    {
+     "t": "Wie het allerhardst wil overleven",
+     "uitleg": "Willen speelt geen rol. Wie beter past, overleeft vaker."
+    }
+   ]
+  },
+  {
+   "vraag": "Kan een dier zich tijdens zijn leven aanpassen en dat doorgeven?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Ja, als het dier die verandering heel hard nodig heeft",
+     "uitleg": "Een verandering ontstaat niet omdat die nodig is. Wat een dier in zijn leven leert of traint, geeft het niet door."
+    },
+    {
+     "t": "Nee, want dieren veranderen in hun hele leven nooit",
+     "uitleg": "Dieren veranderen wel in hun leven (groter, sterker), maar dat geven ze niet door via hun DNA."
+    },
+    {
+     "t": "Nee, wat een dier leert of traint, geeft het niet door",
+     "uitleg": "Goed. Alleen wat in het DNA zit gaat door. Een populatie verandert doordat sommige varianten vaker overleven."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat is evolutie?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Een dier verandert in zijn leven",
+     "uitleg": "Evolutie gaat over een soort, over veel generaties."
+    },
+    {
+     "t": "Een soort verandert over veel generaties",
+     "uitleg": "Goed. Door variatie en natuurlijke selectie."
+    },
+    {
+     "t": "Een soort krijgt ineens iets nieuws",
+     "uitleg": "Evolutie gaat stap voor stap, generatie na generatie."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "73-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<rect x=\"20\" y=\"30\" width=\"540\" height=\"144\" rx=\"14\" style=\"fill:rgba(125,179,90,.18);stroke:none\"/><ellipse cx=\"40\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M40,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"92\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M92,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"144\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M144,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"196\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M196,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M182,46 L210,74 M210,46 L182,74\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"248\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M248,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"300\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M300,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"352\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M352,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"404\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M404,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"456\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M456,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"508\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M508,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"40\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M40,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M26,98 L54,126 M54,98 L26,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"92\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M92,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M78,98 L106,126 M106,98 L78,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"144\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M144,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"196\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M196,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M182,98 L210,126 M210,98 L182,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"248\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M248,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M234,98 L262,126 M262,98 L234,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"300\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M300,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"352\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M352,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M338,98 L366,126 M366,98 L338,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"404\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M404,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"456\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M456,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M442,98 L470,126 M470,98 L442,126\" style=\"stroke:#E07A5F;stroke-width:3\"/><ellipse cx=\"508\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M508,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><path d=\"M494,98 L522,126 M522,98 L494,126\" style=\"stroke:#E07A5F;stroke-width:3\"/>",
+   "breed": 600,
+   "hoog": 190,
+   "opdracht": "Op groene bladeren leven groene en bruine kevers. Vogels vangen de kevers die ze goed zien (kruisjes). Voorgedaan: van de 10 bruine kevers zijn er 7 gevangen.",
+   "stappen": [
+    {
+     "vraag": "Welke kevers overleven hier vaker?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de bruine kevers",
+        "de groene kevers",
+        "allebei evenveel"
+       ],
+       "antwoord": "de groene kevers"
+      }
+     ],
+     "uitleg": "Op een groen blad zien vogels de groene kevers slecht. Er overleven 9 van de 10 groene, en maar 3 van de 10 bruine."
+    }
+   ]
+  },
+  {
+   "id": "73-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<rect x=\"20\" y=\"30\" width=\"540\" height=\"144\" rx=\"14\" style=\"fill:rgba(125,179,90,.18);stroke:none\"/><ellipse cx=\"40\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M40,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"92\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M92,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"144\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M144,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"196\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M196,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"248\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M248,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"300\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M300,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"352\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M352,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"404\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M404,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"456\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M456,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"508\" cy=\"60\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M508,42 V78\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"40\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M40,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"92\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M92,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"144\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M144,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"196\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M196,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"248\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M248,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"300\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#7DB35A;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M300,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"352\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M352,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"404\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M404,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"456\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M456,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/><ellipse cx=\"508\" cy=\"112\" rx=\"14\" ry=\"18\" style=\"fill:#8A6A40;stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M508,94 V130\" style=\"stroke:var(--oe-lijn);stroke-width:1\"/>",
+   "breed": 600,
+   "hoog": 190,
+   "opdracht": "De kevers die overleven krijgen jongen. De kleur is erfelijk. Een paar generaties later ziet de populatie er zo uit.",
+   "stappen": [
+    {
+     "vraag": "Hoeveel van de 20 kevers zijn nu groen?",
+     "velden": [
+      {
+       "label": "kevers",
+       "antwoord": 16
+      }
+     ],
+     "uitleg": "16 groen, 4 bruin. Eerst was dat 10 en 10."
+    },
+    {
+     "vraag": "Hoe heet het als de verhouding in de populatie over generaties verandert?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "evolutie",
+        "mutatie",
+        "aanpassing"
+       ],
+       "antwoord": "evolutie"
+      }
+     ],
+     "uitleg": "Een populatie die over veel generaties verandert: evolutie. Een aanpassing is een eigenschap die helpt om te overleven. Hier gaat het om de hele populatie."
+    },
+    {
+     "vraag": "Hoe komt het dat er nu meer groene kevers zijn?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "Bruine kevers werden groen omdat dat nodig was",
+        "Bruine kevers werden groen door het groene voedsel",
+        "Groene kevers overleefden vaker en kregen meer jongen"
+       ],
+       "antwoord": "Groene kevers overleefden vaker en kregen meer jongen"
+      }
+     ],
+     "uitleg": "Een kever verandert niet van kleur. De groene overleefden vaker en kregen meer jongen."
+    }
+   ]
+  },
+  {
+   "id": "73-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "In het hoge noorden leven hazen. Sommige hebben in de winter een witte vacht, andere een bruine. De vachtkleur is erfelijk. In de winter ligt er lang sneeuw.",
+   "stappen": [
+    {
+     "vraag": "Wat is hier de variatie?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de sneeuw in de winter",
+        "witte en bruine vachten",
+        "de vossen die hazen jagen"
+       ],
+       "antwoord": "witte en bruine vachten"
+      }
+     ],
+     "uitleg": "Variatie = verschillen tussen individuen van één soort."
+    },
+    {
+     "vraag": "Welke hazen worden in de sneeuw vaker gevangen door vossen?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de bruine",
+        "de witte",
+        "allebei evenveel"
+       ],
+       "antwoord": "de bruine"
+      }
+     ],
+     "uitleg": "Een bruine haas valt op in de sneeuw."
+    },
+    {
+     "vraag": "Wat gebeurt er over veel generaties?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de bruine worden wit",
+        "er verandert niets",
+        "steeds meer witte hazen"
+       ],
+       "antwoord": "steeds meer witte hazen"
+      }
+     ],
+     "uitleg": "De witte overleven vaker en krijgen meer jongen: natuurlijke selectie."
+    },
+    {
+     "vraag": "Door het warmere klimaat ligt er minder lang sneeuw. Wat verwacht je dan?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "nog meer witte hazen",
+        "meer bruine hazen",
+        "alle hazen worden grijs"
+       ],
+       "antwoord": "meer bruine hazen"
+      }
+     ],
+     "uitleg": "Nu valt een witte haas op op de bruine grond. De omgeving bepaalt welke variant het beste past."
+    },
+    {
+     "vraag": "Een witte vacht in de sneeuw is een …",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "aanpassing",
+        "mutatie",
+        "populatie"
+       ],
+       "antwoord": "aanpassing"
+      }
+     ],
+     "uitleg": "Een eigenschap die helpt om te overleven in een omgeving: een aanpassing."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Iemand slikt een antibioticum tegen een infectie met bacteriën, maar stopt te vroeg met de kuur. De meeste bacteriën zijn dan dood, een paar niet. Later werkt hetzelfde antibioticum niet meer goed tegen die infectie. Hoe kan dat? Gebruik variatie en selectie.",
+  "zinsstarters": [
+   "De bacteriën …",
+   "Na de kuur …",
+   "Later …"
+  ],
+  "oefening": {
+   "id": "73-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "verschillen",
+     "varianten": [
+      "variatie",
+      "verschil",
+      "minder gevoelig",
+      "beter tegen",
+      "kunnen tegen",
+      "sommige bacteriën",
+      "een paar bacteriën",
+      "niet alle bacteriën"
+     ]
+    },
+    {
+     "naam": "wie overblijft",
+     "varianten": [
+      "selectie",
+      "overleef",
+      "overgebleven",
+      "blijven over",
+      "bleven over",
+      "niet dood"
+     ]
+    },
+    {
+     "naam": "de volgende generatie",
+     "varianten": [
+      "vermenigvuldig",
+      "delen zich",
+      "deelden zich",
+      "celdeling",
+      "doorgeven",
+      "doorgegeven",
+      "nakomeling",
+      "nieuwe bacteriën",
+      "dochtercel",
+      "volgende generatie",
+      "kinderen",
+      "kregen jongen",
+      "planten zich voort",
+      "voortplant"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik gebruik variatie.",
+    "Ik gebruik selectie.",
+    "Ik leg uit waarom het antibioticum later niet meer werkt."
+   ],
+   "model": [
+    "Niet alle bacteriën zijn gelijk: er is variatie. Een paar bacteriën kunnen beter tegen het antibioticum.",
+    "Het antibioticum doodt vooral de gevoelige bacteriën. De bacteriën die er beter tegen kunnen, blijven over: selectie.",
+    "Die overgebleven bacteriën delen zich en geven hun eigenschap door. Zo ontstaat een populatie bacteriën waartegen het antibioticum niet meer goed werkt (resistente bacteriën). Penicilline uit 2.2 is zo'n antibioticum."
+   ]
+  }
+ }
+}
