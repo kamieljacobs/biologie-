@@ -2,6 +2,9 @@
 
 Stem Roos (7qdUFMklKPaaAVMsBTBt), ElevenLabs eleven_v4, één take per alinea, flow iDUu8zKxPqYHfp5p5N4J. Audio: `../audio/<id>.mp3` (−16 LUFS); woordtijden: `stem/woordtijden/<id>.json` (silalign, lokaal). Stem-invoer staat erbij waar die afwijkt van de ondertitel (zie ook `stem/stem-invoer.json`). Vraagalinea's (s04, s12, s17, s23) vallen bij Vragen uit helemaal weg (`heleVraag`). Script met wijzigingen t.o.v. de oude film: `script_v2.md`. Oude versie: `oud/script-v2.0.md`.
 
+
+> **Niveaus (pilot 10 dec 2026):** de speler heeft drie standen: Basis (`?niveau=havo`), Vwo en Expert. Per alinea staat in `segments.json` een `level`: `basis` (iedereen), `vwo` (vwo + expert), `expert` (alleen expert: s28), `nietBasis` (vwo + expert zonder vwo-label: s01 casus, s11 volgende streng, s20 telomeer, s29 samenvatting met Noor) en `alleenBasis` (b29). Basis ± 5:00, vwo ± 7:50, expert ± 8:30.
+
 ## Cold open
 
 **s01** · audio `s01.mp3` · 15.9 s · generation `kNyBd1m6WNMR9tE9KTdc`
@@ -150,6 +153,14 @@ _Stem-invoer:_ DNA-polymerase moet je niet verwarren met RNA-polymerase. DNA-pol
 **s29** · audio `s29.mp3` · 36.6 s · generation `Ar9jcWhA9ko4X3NugUzy`
 
 Terug naar de schaafwond van Noor. Elke nieuwe huidcel kreeg een complete kopie, omdat de cel haar DNA kopieerde vóór de deling. Helicase trekt de strengen uit elkaar. Elke oude streng is een voorbeeld. DNA-polymerase koppelt alleen de nucleotiden die passen. Zo ontstaan twee moleculen die gelijk zijn aan het origineel, elk half oud en half nieuw. Op tienduizenden plekken tegelijk, dus in een paar uur. En die zeldzame fouten die blijven staan? Daar begint aflevering vijf. Maar eerst: hoe leest een cel haar DNA? Dat zie je in aflevering drie.
+
+## Samenvatting (basis)
+
+**b29** · alleen basis · audio `b29.mp3` · 32.8 s · generation `P93wyt3J7Q0ySTQIG7PN` (10 dec 2026, eleven_v4, node `npMC4Rf0Gr03AXI7nfmD`)
+
+Samengevat. Vóór de deling kopieert een cel al haar DNA, in de S-fase. Helicase trekt de twee strengen uit elkaar. Elke oude streng is het voorbeeld voor een nieuwe. DNA-polymerase koppelt alleen de nucleotiden die passen: tegenover A komt T, tegenover C komt G. Zo ontstaan twee gelijke DNA-moleculen, één voor elke dochtercel. Het kopiëren begint op heel veel plekken tegelijk. Daardoor is het in een paar uur klaar. In de volgende film zie je hoe een cel haar DNA leest.
+
+_Stem-invoer:_ … tegenover A komt tee, tegenover C komt G. …
 
 ## Eindkaart
 

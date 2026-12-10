@@ -351,5 +351,24 @@ Object.assign(SCENES, {
       else if (stap === 4) startSim(ctx, 200, 1720, 470, clamp((t - q.at('tienduizenden')) / 3, 0, 1), { seed: 5, h: 50 });
       else polyClose(ctx, 420, t, { poly: 1, vrij: 0.3, schuif: 2 });
       ctx.restore(); });
-    const vv = ramp(t, q.at('Maar'), 0.6); if (vv > 0.01) { ctx.save(); ctx.globalAlpha *= vv; roundRect(ctx, 560, 140, 800, 110, 16); shape(ctx, rgba(C.bgSchema, 0.95), C.goud, 2); text(ctx, 'Volgende: hoe leest een cel haar DNA?', 960, 210, fTekst(44, 700), C.goud, 'center'); ctx.restore(); } }
+    const vv = ramp(t, q.at('Maar'), 0.6); if (vv > 0.01) { ctx.save(); ctx.globalAlpha *= vv; roundRect(ctx, 560, 140, 800, 110, 16); shape(ctx, rgba(C.bgSchema, 0.95), C.goud, 2); text(ctx, 'Volgende: hoe leest een cel haar DNA?', 960, 210, fTekst(44, 700), C.goud, 'center'); ctx.restore(); } },
+  // ---------------- Basisstand (10 dec 2026): samenvatting zonder casus, één stap per zin
+  b29(ctx, t, q) { const T = [0, q.at('Helicase'), q.at('DNA-polymerase'), q.at('ontstaan'), q.at('plekken') - 1.2, q.at('volgende') - 0.6];
+    let stap = 0; for (let i = 1; i < T.length; i++) if (t >= T[i] - 0.2) stap = i; const inn = ramp(t, T[stap] - 0.2, 0.5);
+    const kop = ['vóór de deling: S-fase', 'helicase opent de strengen', 'alleen wat past: A–T, C–G', 'twee gelijke DNA-moleculen', 'heel veel startpunten tegelijk', 'volgende film'][stap];
+    if (stap === 0) { sch(ctx); klok(ctx, 560, 470, 270, { wijzer: 0.4 + 0.25 * ramp(t, q.at('S-fase') - 0.3, 1.5), hlS: ramp(t, q.at('S-fase') - 0.4, 0.5) });
+      chromatideX(ctx, 1300, 440, 320, 0, { a: ramp(t, q.at('kopieert'), 0.8) }); }
+    else { mic(ctx); ctx.save(); ctx.globalAlpha *= inn;
+      if (stap === 1) { const st = { f: 6 + (t - T[1]) * 4, i0: -4, i1: 50, X0: 960, cy: 450, g: 52, dx: 13, Dmax: 130, Lsplit: 9, Ltw: 10, Lf: 22, pl: 4, p1: 6, lead: 4, t, toon: { nieuw: ramp(t, q.at('voorbeeld') - 0.3, 0.8), poly: 0, primase: 0, ligase: 0 } }; vork(ctx, st);
+        nb(ctx, 'elke oude streng is een voorbeeld', null, 960, 800, ramp(t, q.at('Elke') - 0.2, 0.5), 'center', C.text); }
+      else if (stap === 2) { polyClose(ctx, 420, t, { poly: 1, past: 1, sluit: ramp(t, q.at('koppelt'), 0.6), vrij: 0.5 });
+        const p = ramp(t, q.at('tegenover', 1) - 0.2, 0.5); if (p > 0.01) { ctx.save(); ctx.globalAlpha *= p; roundRect(ctx, 700, 760, 520, 110, 16); shape(ctx, rgba(C.bgSchema, 0.92), C.goud, 2); text(ctx, 'A – T    C – G', 960, 832, fTitel(56), C.goud, 'center'); ctx.restore(); } }
+      else if (stap === 3) { const chr = ramp(t, q.at('dochtercel') - 0.6, 1.0);
+        if (chr < 0.999) { ctx.save(); ctx.globalAlpha *= 1 - chr; [-1, 1].forEach((s2, k) => { const y = 450 + s2 * 170; dubbelHelix(ctx, 260, 1660, y, 56, k ? D2.nieuw : D2.oud, k ? D2.oud : D2.nieuw, t); }); ctx.restore(); }
+        if (chr > 0.01) { chromatideX(ctx, 960, 450, 420, 0, { a: chr, uiteen: ramp(t, q.at('dochtercel') + 0.4, 1.2) }); nb(ctx, 'één kopie voor elke dochtercel', null, 960, 790, chr, 'center'); } }
+      else if (stap === 4) { startSim(ctx, 160, 1760, 460, clamp((t - T[4]) / 4.5, 0, 1), { seed: 5, h: 60 });
+        nb(ctx, 'klaar in een paar uur', null, 960, 760, ramp(t, q.at('klaar') - 0.3, 0.5), 'center', C.text); }
+      else { roundRect(ctx, 460, 380, 1000, 180, 18); shape(ctx, rgba(C.bgSchema, 0.95), C.goud, 2); text(ctx, 'Volgende: hoe leest een cel haar DNA?', 960, 485, fTekst(50, 700), C.goud, 'center'); }
+      ctx.restore(); }
+    nb(ctx, kop, null, 960, 120, stap === 5 ? 0 : inn, 'center', C.goud); },
 });

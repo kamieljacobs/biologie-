@@ -7,7 +7,7 @@ Versie 2.0 is een lichte remake (prompt v10 B16) in de FILMDATA-straat, zoals Ch
 | Bestand | films/dna/2-dna-kopieren.html (audio in `2-dna-kopieren/audio/`) |
 | Reeks / nummer | DNA · film 2 van 8 |
 | Doelgroep / niveau | havo + vwo; hoofdstuk 4 is een vwo-blok (Havo/Vwo-schakelaar, `?niveau=havo`) |
-| Versie / datum | 2.1 · 27 okt 2026 |
+| Versie / datum | 2.2 · 10 dec 2026 (niveaus) |
 | Prompt | v10 |
 | Voldoet aan | prompt v13 (27 okt 2026), alleen de basevorm opgewaardeerd (B14); overige v11–v13-punten niet nagelopen |
 | Herkomst | lichte remake (B16), keuring twijfelscènes 25 okt 2026 (`../../../verbeterbladen/remake-2026-10/besluiten.md`: alle voorstellen, T4 = alternatief, basen in de ringvorm van DNA 1); fase 1 in `remake-2026-10/` |
@@ -62,7 +62,16 @@ Werkmap buiten de repo: kopieer `bron/` erheen, zet `src/*` en `bouw/*` samen in
 - **Vraag aan Kamiel (KAN 9):** s14 zegt 'maar het spiegelbeeld: de partner'. Complementair is geen spiegelbeeld (de letters worden niet gespiegeld). Voorstel: 'maar de aanvulling: de partner' (één kleine take opnieuw). Nu ongewijzigd.
 - **Vraag aan Kamiel (KAN 10):** RNA (U, primer, mRNA) is teal, terwijl prompt C1 'DNA en RNA paars' vastlegt. Binnen deze film helpt het onderscheid (primer ≠ DNA). Kiezen en dan vastleggen in de bibliotheek (`RNA_BASE`, `D2.rna`). Nu ongewijzigd.
 
+
+## Niveaus: basis · vwo · expert (pilot, 10 dec 2026)
+Eerste film met drie standen in de speler (werkwijze: `films/NIVEAUS.md`).
+- **Basis** (`?niveau=havo`, knop Basis): geen casus-opening (s01 weg, de film begint met de titel en s03), geen volgende streng (s11), geen telomeer (s20), geen vwo-blok, eigen samenvatting **b29** zonder casus (nieuwe take, scène `b29` in `scenes_dna2.js`). ± 5:00, 8 begrippen.
+- **Vwo**: zoals de oude vwo-stand, zonder s28. ± 7:50.
+- **Expert**: alles, ook s28 (RNA-polymerase, reverse transcriptase, repair-enzymen; goud label 'expert'). ± 8:30.
+- Speler: `zichtbaar(seg)`, `NIVLABEL()`, `zetNiveauKlas()` in `src/player.js` (zoek `NIVEAUS3`); keuze onthouden in localStorage `bk-niveau`. Begrippen: `expert: True` en `nietBasis: True` in `film.py`.
+
 ## Wijzigingen
+- 10 dec 2026 — 2.2: drie niveaus (pilot): basisstand zonder casus en detail, nieuwe take b29, s28 alleen expert. Beeld en overige takes ongewijzigd.
 - 27 okt 2026 — 2.1: basen als staafje met puzzelrand in plaats van de ringvorm (besluit Kamiel: overal simpele nucleotiden, dezelfde vorm als DNA 3–8). Alleen de tekeningen in `src/lib_bio.js` en `src/teken_dna2.js` (baseRing, baseBruggen, d2Base, baseRingRNA; vaste lengte `DNA_BASE.len`) en één regel in `scenes_dna2.js` (s14) veranderd; scènes met basen: s07, s08, s10, s11, s12, s14, s16, s21, s26–s29. Gesproken tekst ongewijzigd. Pagina: 'basen in ringvorm' → 'als staafje met puzzelrand'. `bouw.sh` hersteld: teken_dna2.js niet meer los erbij (zit al in lib_bio.js; los gaf een dubbele const). In de gepubliceerde HTML alleen het SCENES-blok en die zin vervangen.
 - 26 okt 2026 — 2.0, herstel na frisse review: oud/nieuw-kleurcode vanaf het origineel (s07, s15, s22, s29 met labels oud/nieuw); s26 opnieuw (open matrijs, polymerase kan niet beginnen, primase legt de primer aan de 5'-kant); s10 vingers sluiten zichtbaar + flits bij 'koppelt vast'; s11 richtingspijlen op de oude strengen; s28 echte reparatie (koraal G eruit, A erin); s01/s29 kader 'vergroot' met ring op Noors eigen arm; schaalbalken s07/s08 herrekend; letters rechtop (d2Base); s25 legenda op bandhoogte; s19 genen groen, startpunten gedimd, niet-coderend gestippeld; labels van de rand; s27 ligaselabel boven de ligase, vertrekkende polymerase gedimd, naden zichtbaar. Bibliotheek (DNA 2-deel): d2Base letter rechtop, polymerase-vingers ruimer, ligase groter, `lagA`, zichtbare naden.
 - 26 okt 2026 — Versie 2.0: lichte remake. Nieuw script (vakfouten hersteld: 'het enzym zoekt niets uit', 'foutloos', 'duizenden' startpunten, ACGT-vraag; basisbeeld met beide strengen dezelfde kant op), nieuwe stem (eleven_v4), FILMDATA-straat, replicatievork als simulatie, basen in de ringvorm van de DNA-reeks, Noor met schaafwond, bronnenlogboek, nieuwe bibliotheekobjecten (vork, polymerase, helicase, primase, ligase, vrije nucleotide, baseRingRNA, schaafwond).

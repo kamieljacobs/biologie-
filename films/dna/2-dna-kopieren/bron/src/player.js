@@ -2,7 +2,7 @@
 const DATA = window.FILMDATA;
 const params = new URLSearchParams(location.search);
 const state = { reduce:false,
-  niveau: params.get('niveau')==='havo' ? 'havo' : 'vwo',
+  niveau: (()=>{ const p=params.get('niveau'); if(['havo','basis'].includes(p)) return 'havo'; if(p==='vwo'||p==='expert') return p; try{ const v=localStorage.getItem('bk-niveau'); if(['havo','vwo','expert'].includes(v)) return v; }catch(e){} return 'vwo'; })(), /*NIVEAUS3 10dec2026: basis (havo) · vwo · expert*/
   modus: params.get('modus')==='klas' ? 'klas' : 'leerling',
   auto: false, captions: true, snelheid: (()=>{ const p=parseFloat(params.get('snelheid')); if([0.75,1,1.25,1.5].includes(p)) return p; try{ const v=parseFloat(localStorage.getItem('bk-snelheid')); return [0.75,1,1.25,1.5].includes(v)?v:1; }catch(e){ return 1; } })(), vragen: params.get('vragen')==='uit' ? 'uit' : params.get('vragen')==='aan' ? 'aan' : (()=>{ try{ return localStorage.getItem('bk-vragen')==='uit'?'uit':'aan'; }catch(e){ return 'aan'; } })(),
   playing:false, t:0, items:[], idx:0, local:0,
@@ -11,6 +11,15 @@ const state = { reduce:false,
 };
 const CARD_DUR=1.3, TITLE_DUR=5, END_DUR=9, COUNTDOWN=8, REVEAL=6;
 
+// ---- niveaus (10 dec 2026): basis = 'havo', vwo, expert ----
+// level per alinea: basis (iedereen) · vwo (vwo + expert) · expert (alleen expert) · nietBasis (vwo + expert, zonder vwo-label: casus, details) · alleenBasis (eenvoudige vervanger, alleen in de basisstand)
+function zichtbaar(seg){ const l=seg.level||'basis', n=state.niveau;
+  if(l==='alleenBasis') return n==='havo';
+  if(n==='havo') return !['vwo','expert','nietBasis'].includes(l);
+  if(n==='vwo') return l!=='expert';
+  return true; }
+function NIVLABEL(){ return state.niveau==='havo'?'basis':state.niveau==='expert'?'expert':'vwo'; }
+function zetNiveauKlas(){ const b=document.body; b.classList.toggle('havo',state.niveau==='havo'); b.classList.toggle('niv-expert',state.niveau==='expert'); b.classList.toggle('niv-vwo',state.niveau==='vwo'); }
 // ---- build timeline ----
 // 'Voor vwo ...' niet uitspreken (de havo/vwo-keuze zit in de speler): losse aankondigingen helemaal, 'Voor vwo:' als voorzetsel weg
 function vwoCuts(seg){ const w=seg.words||[], cuts=[]; let i=0;
@@ -30,10 +39,10 @@ function vwoCuts(seg){ const w=seg.words||[], cuts=[]; let i=0;
     const k=s.findIndex(x=>/:$/.test(x.t));
     if(k<0){ if(s.length<=12&&s.every(x=>OK.test(x.t))){ const a=Math.max(0,s[0].s-0.05), b=z[i+1]?z[i+1][0].s-0.05:(seg.dur||s[s.length-1].e+0.3); cuts.push([a,b]); } return; }
     const pre=s.slice(0,k+1); if(k+1<s.length&&pre.length<=11&&pre.every(x=>OK.test(x.t))&&pre.some(x=>LET.test(x.t))&&pre.some(x=>/^antwoord/i.test(x.t))){ cuts.push([Math.max(0,s[0].s-0.05),s[k+1].s-0.03]); const r=s[k+1]; r._t0=r.t; r.t=r.t.charAt(0).toUpperCase()+r.t.slice(1); } });
-  return cuts; } function antwKopCuts(seg){ const w=seg.words||[], z=[]; let cur=[]; for(const x of w){ cur.push(x); if(/[.?!]$/.test(x.t)){ z.push(cur); cur=[]; } } if(cur.length) z.push(cur); let i=0; while(i<z.length&&/^(antwoord\b.*|(het )?antwoord is [abc]\.|[abc]\.)$/i.test(z[i].map(x=>x.t).join(' '))&&z[i].length<=4) i++; if(!i) return []; return [[Math.max(0,z[0][0].s-0.05),z[i]?z[i][0].s-0.05:(seg.dur||w[w.length-1].e+0.3)]]; } function vraagCuts(seg){ if(seg.heleVraag) return [[0,seg.dur||0]]; /*DNA2 26okt2026: hele vraagalinea weg, ook met een mededelende zin ertussen*/ const w=seg.words||[], z=[]; let cur=[]; for(const x of w){ cur.push(x); if(/[.?!]$/.test(x.t)){ z.push(cur); cur=[]; } } if(cur.length) z.push(cur); let i=z.length; while(i>0&&/\?$/.test(z[i-1][z[i-1].length-1].t)) i--; if(i>=z.length||!z.length) return []; return [[Math.max(0,z[i][0].s-0.05),seg.dur||(w[w.length-1].e+0.3)]]; } function aud2it(it,t){ let d=t; for(const c of (it.cuts||[])){ if(t>c[0]) d-=Math.min(t,c[1])-c[0]; } return d; } function it2aud(it,u){ let t=u; for(const c of (it.cuts||[])){ if(t>=c[0]) t+=c[1]-c[0]; } return t; } function buildTimeline(){
+  return cuts; } function antwKopCuts(seg){ const w=seg.words||[], z=[]; let cur=[]; for(const x of w){ cur.push(x); if(/[.?!]$/.test(x.t)){ z.push(cur); cur=[]; } } if(cur.length) z.push(cur); let i=0; while(i<z.length&&/^(antwoord\b.*|(het )?antwoord is [abc]\.|[abc]\.)$/i.test(z[i].map(x=>x.t).join(' '))&&z[i].length<=4) i++; if(!i) return []; return [[Math.max(0,z[0][0].s-0.05),z[i]?z[i][0].s-0.05:(seg.dur||w[w.length-1].e+0.3)]]; } function vraagCuts(seg){ if(seg.heleVraag) return [[0,seg.dur||0]]; /*DNA2 26okt2026: hele vraagalinea weg, ook met een mededelende zin ertussen*/ const w=seg.words||[], z=[]; let cur=[]; for(const x of w){ cur.push(x); if(/[.?!]$/.test(x.t)){ z.push(cur); cur=[]; } } if(cur.length) z.push(cur); let i=z.length; while(i>0&&/\?$/.test(z[i-1][z[i-1].length-1].t)) i--; if(i>=z.length||!z.length) return []; /*VRAAGKOP_MARK*/ const zt=k=>z[k].map(x=>x.t).join(' '), wdj=k=>/^wat denk je\?$/i.test(zt(k)), uit=[]; let kop=false; for(let k=0;k<i;k++) if(wdj(k)){ uit.push([Math.max(0,z[k][0].s-0.05), z[k+1][0].s-0.05]); if(k===0) kop=true; } if(kop&&i>1&&!wdj(i-1)&&z[i-1].length<=3) i--; uit.push([Math.max(0,z[i][0].s-0.05),seg.dur||(w[w.length-1].e+0.3)]); return uit; } function aud2it(it,t){ let d=t; for(const c of (it.cuts||[])){ if(t>c[0]) d-=Math.min(t,c[1])-c[0]; } return d; } function it2aud(it,u){ let t=u; for(const c of (it.cuts||[])){ if(t>=c[0]) t+=c[1]-c[0]; } return t; } function buildTimeline(){
   const items=[]; let prevChapter=null, naQ=false, naKop=false;
-  const SEGS=DATA.segments.filter(s=>!(state.niveau==='havo'&&s.level==='vwo')); for(let si=0;si<SEGS.length;si++){ const seg=SEGS[si];
-    if(state.niveau==='havo' && seg.level==='vwo') continue;
+  const SEGS=DATA.segments.filter(zichtbaar); for(let si=0;si<SEGS.length;si++){ const seg=SEGS[si];
+    if(!zichtbaar(seg)) continue;
     if(seg.kind==='title'){ items.push({type:'title',seg,dur:TITLE_DUR,level:'basis',chapter:seg.chapter}); prevChapter=seg.chapter; continue; }
     if(seg.kind==='card'){ items.push({type:'end',seg,dur:END_DUR,level:'basis',chapter:seg.chapter}); continue; }
     if(seg.chapter!==prevChapter && seg.chapter!=='Cold open'){ items.push({type:'card',chapter:seg.chapter,dur:CARD_DUR,level:'basis'}); prevChapter=seg.chapter; }
@@ -63,8 +72,9 @@ function render(){
   else { const q=makeQ(it.seg); q.localT=t; const fn=SCENES[it.seg.id]; if(fn) fn(ctx,t,q,state); else bg(ctx,'schema'); if(it.seg.verdieping){ metaText(ctx,'verdieping',W-60,46,C.goud,'right',28); } }
   // UI layer: vwo marker
   if(it.level==='vwo'){ ctx.fillStyle=C.paars; ctx.fillRect(0,0,6,H); metaText(ctx,'vwo',60,46,C.paars,'left',28); }
+  else if(it.level==='expert'){ ctx.fillStyle=C.goud; ctx.fillRect(0,0,6,H); metaText(ctx,'expert',60,46,C.goud,'left',28); }
   // series/level meta top-left (non-vwo items)
-  else if(it.type!=='title') metaText(ctx, (DATA.film.alleen||(state.niveau==='havo'?'havo':'havo · vwo'))+' · '+DATA.film.meta,60,46,C.text2,'left',28);
+  else if(it.type!=='title') metaText(ctx, (DATA.film.alleen||NIVLABEL())+' · '+DATA.film.meta,60,46,C.text2,'left',28);
   // captions
   const narrow=canvas.clientWidth<900; document.body.classList.toggle('narrow',narrow);
   if(state.captions && it.type==='speech'){ if(narrow){ const ch=chunks(it.seg).find(c=>t>=c[0].s-0.15 && t<=c[c.length-1].e+0.6); const txt=ch?ch.map(w=>w.t).join(' '):''; const cb=document.getElementById('capband'); if(cb.textContent!==txt) cb.textContent=txt; } else drawCaption(ctx,it.seg,t); }
@@ -75,7 +85,7 @@ function drawTitle(ctx,t){ const f=DATA.film; bg(ctx,f.titleLook||'schema'); con
   if(SCENES.title){ ctx.save(); ctx.globalAlpha=ramp(t,0.6,1); SCENES.title(ctx,t); ctx.restore(); }
   ctx.save(); ctx.globalAlpha=a; text(ctx,f.title,120,360,fTitel(f.title.length>22?96:120),C.text); text(ctx,f.sub,120,440,fTekst(44),C.text2);
   ctx.font=fTekst(36); ctx.fillStyle=C.text; ctx.textAlign='left'; wrap(ctx,f.puzzle,120,540,820,48);
-  metaText(ctx,(f.alleen?f.alleen.toUpperCase().replace(/\u039C(?:([MGS])(?![A-Z]))?/g,(a,u)=>'\u00B5'+(u?u.toLowerCase():'')):(state.niveau==='havo'?'HAVO':'HAVO · VWO'))+' · '+f.meta.toUpperCase().replace(/\u039C(?:([MGS])(?![A-Z]))?/g,(a,u)=>'\u00B5'+(u?u.toLowerCase():'')),W-80,60,C.text2,'right',28); ctx.restore(); }
+  metaText(ctx,(f.alleen?f.alleen.toUpperCase().replace(/\u039C(?:([MGS])(?![A-Z]))?/g,(a,u)=>'\u00B5'+(u?u.toLowerCase():'')):NIVLABEL().toUpperCase().replace(/\u039C(?:([MGS])(?![A-Z]))?/g,(a,u)=>'\u00B5'+(u?u.toLowerCase():'')))+' · '+f.meta.toUpperCase().replace(/\u039C(?:([MGS])(?![A-Z]))?/g,(a,u)=>'\u00B5'+(u?u.toLowerCase():'')),W-80,60,C.text2,'right',28); ctx.restore(); }
 function drawChapterCard(ctx,it,t){ bg(ctx,'schema'); const a=ramp(t,0.05,0.3)*(1-ramp(t,it.dur-0.3,0.3)); ctx.save(); ctx.globalAlpha=a;
   const m=it.chapter.match(/^(Hoofdstuk [^—]+)—\s*(.*)$/); const num=m?m[1].trim():''; const title=m?m[2]:it.chapter;
   if(num) metaText(ctx,num,W/2,430,C.grain,'center',30); text(ctx,title,W/2,540,fTitel(72),C.text,'center');
@@ -144,7 +154,7 @@ function updateTimeUI(){ const it=state.items[state.idx]; if(!it) return; const 
 function updateChapterUI(){ const it=state.items[state.idx]; document.querySelectorAll('#chapters li').forEach(li=>li.classList.toggle('on', li.dataset.ch===it.chapter)); }
 function buildChapterList(){ const ul=document.getElementById('chapters'); ul.innerHTML=''; const seen=new Set();
   for(const it of state.items){ if(seen.has(it.chapter)) continue; seen.add(it.chapter); const li=document.createElement('li'); li.dataset.ch=it.chapter; const hasV=DATA.segments.some(s=>s.chapter===it.chapter&&s.level==='vwo');
-    li.innerHTML=`<span>${it.chapter.replace(' — ',' · ')}</span>${hasV&&state.niveau==='vwo'?'<em>vwo-blok</em>':''}<small>${fmt(it.start)}</small>`; li.onclick=()=>{ gotoItem(state.items.indexOf(it),0); }; ul.appendChild(li); } }
+    li.innerHTML=`<span>${it.chapter.replace(' — ',' · ')}</span>${hasV&&state.niveau!=='havo'?'<em>vwo-blok</em>':''}${DATA.segments.some(s=>s.chapter===it.chapter&&s.level==='expert')&&state.niveau==='expert'?'<em>expert</em>':''}<small>${fmt(it.start)}</small>`; li.onclick=()=>{ gotoItem(state.items.indexOf(it),0); }; ul.appendChild(li); } }
 function init(){
   buildTimeline(); buildChapterList(); gotoItem(0,0);
   document.getElementById('play').onclick=()=>{ state.started=true; state.playing?pause():play(); };
@@ -153,8 +163,8 @@ function init(){
   document.getElementById('cc').onclick=e=>{ state.captions=!state.captions; e.target.classList.toggle('off',!state.captions); };
   document.getElementById('fs').onclick=()=>{ const el=document.getElementById('playerwrap'); if(document.fullscreenElement){ document.exitFullscreen(); } else if(el.requestFullscreen){ el.requestFullscreen(); } else { el.classList.toggle('pseudo-fs'); } };
   const setToggle=(id,key,vals)=>{ const el=document.getElementById(id); el.querySelectorAll('button').forEach(b=>{ b.classList.toggle('on',b.dataset.v===state[key]); b.onclick=()=>{ const was=state.items[state.idx]; const g=was.start+state.local; state[key]=b.dataset.v; el.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); if(key==='vragen'){ try{ localStorage.setItem('bk-vragen',state.vragen); }catch(e){} buildTimeline(); buildChapterList(); let i=state.items.findIndex(it=>it.seg&&it.seg===was.seg); if(i<0) i=Math.max(0,state.items.findIndex(it=>it.chapter===was.chapter)); gotoItem(i,0); } if(key==='niveau'){ buildTimeline(); buildChapterList(); // re-seek to same chapter
-        const ch=was.chapter; const i=Math.max(0,state.items.findIndex(it=>it.chapter===ch)); gotoItem(i,0); document.body.classList.toggle('havo',state.niveau==='havo'); } }; }); };
-  setToggle('niveau','niveau'); if(DATA.film.alleen){ const nv=document.getElementById('niveau'); if(nv) nv.style.display='none'; } setToggle('modus','modus'); setToggle('vragen','vragen'); document.querySelectorAll('#snelheid button').forEach(b=>b.onclick=()=>{ zetSnelheid(+b.dataset.v); try{ localStorage.setItem('bk-snelheid',String(state.snelheid)); }catch(e){} }); zetSnelheid(state.snelheid); document.body.classList.toggle('havo',state.niveau==='havo');
+        const ch=was.chapter; const i=Math.max(0,state.items.findIndex(it=>it.chapter===ch)); gotoItem(i,0); zetNiveauKlas(); try{ localStorage.setItem('bk-niveau',state.niveau); }catch(e){} } }; }); };
+  setToggle('niveau','niveau'); if(DATA.film.alleen){ const nv=document.getElementById('niveau'); if(nv) nv.style.display='none'; } setToggle('modus','modus'); setToggle('vragen','vragen'); document.querySelectorAll('#snelheid button').forEach(b=>b.onclick=()=>{ zetSnelheid(+b.dataset.v); try{ localStorage.setItem('bk-snelheid',String(state.snelheid)); }catch(e){} }); zetSnelheid(state.snelheid); zetNiveauKlas();
   document.getElementById('auto').onchange=e=>state.auto=e.target.checked;
   canvas.addEventListener('pointerdown',e=>{ const it=state.items[state.idx]; if(!it||it.type!=='question') return; const r=canvas.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width*W, y=(e.clientY-r.top)/r.height*H; const z=(state.optionZones||[]).find(z=>x>=z.x&&x<=z.x+z.w&&y>=z.y&&y<=z.y+z.h); if(z) answer(z.i); });
   document.addEventListener('keydown',e=>{
@@ -171,8 +181,8 @@ function init(){
     if(it&&it.type==='question'){ const m={a:0,b:1,c:2,d:3,'1':0,'2':1,'3':2,'4':3}[k.toLowerCase()]; if(m!==undefined&&m<it.seg.options.length){ answer(m); return; } if(k==='Enter'){ e.preventDefault(); verder(); return; } }
   });
   // glossary + transcript
-  const gl=document.getElementById('glossary'); GLOSSARY.forEach(g=>{ const d=document.createElement('div'); d.className='term'+(g.vwo?' vwo':''); d.innerHTML=`<b>${g.t}</b>${g.vwo?' <i>vwo</i>':''}<p>${g.d}</p>`; gl.appendChild(d); });
-  const tr=document.getElementById('transcript'); DATA.segments.filter(s=>s.kind==='speech').forEach(s=>{ const p=document.createElement('p'); p.className=s.level; p.innerHTML=(s.level==='vwo'?'<i>vwo</i> ':'')+s.words.map(w=>w.t).join(' ').replace(/ee-er/g,'ER').replace(/dee-en-aa/g,'DNA'); tr.appendChild(p); });
+  const gl=document.getElementById('glossary'); GLOSSARY.forEach(g=>{ const d=document.createElement('div'); d.className='term'+(g.vwo?' vwo':'')+(g.expert?' expert':'')+(g.nietBasis?' nb':''); d.innerHTML=`<b>${g.t}</b>${g.vwo?' <i>vwo</i>':''}${g.expert?' <i class="exp">expert</i>':''}<p>${g.d}</p>`; gl.appendChild(d); });
+  const tr=document.getElementById('transcript'); DATA.segments.filter(s=>s.kind==='speech').forEach(s=>{ const p=document.createElement('p'); p.className=s.level; p.innerHTML=(s.level==='vwo'?'<i>vwo</i> ':s.level==='expert'?'<i class="exp">expert</i> ':'')+s.words.map(w=>w.t).join(' ').replace(/ee-er/g,'ER').replace(/dee-en-aa/g,'DNA'); tr.appendChild(p); });
   tick();
 }
 window.addEventListener('load',init);

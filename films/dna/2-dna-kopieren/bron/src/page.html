@@ -49,6 +49,8 @@ h3{font-size:20px;margin:22px 0 8px;color:var(--grain)}
 .term{background:rgba(42,58,88,.5);border:1px solid rgba(143,160,181,.3);border-radius:10px;padding:12px 14px}
 .term p{margin:4px 0 0;color:var(--text2)}
 body.havo .term.vwo,body.havo #transcript p.vwo,body.havo .vwo-only{display:none}
+body.havo .term.expert,body.havo .term.nb,body.niv-vwo .term.expert,body.havo #transcript p.expert,body.havo #transcript p.nietBasis,body.niv-vwo #transcript p.expert,body:not(.havo) #transcript p.alleenBasis{display:none}
+.term i.exp,#transcript i.exp{color:var(--goud,#d9a441);font-style:normal}
 #transcript p.vwo{border-left:6px solid var(--paars);padding-left:12px}
 details{background:rgba(42,58,88,.4);border:1px solid rgba(143,160,181,.3);border-radius:10px;padding:10px 16px;margin:8px 0}
 summary{cursor:pointer;font-weight:600}
@@ -86,7 +88,7 @@ footer{color:var(--text2);font-size:14px;max-width:1200px;margin:0 auto;padding:
     <button id="fs" title="Volledig scherm">⛶</button>
   </div>
   <div class="controls">
-    <span class="tog" id="niveau"><button data-v="havo">Havo</button><button data-v="vwo">Vwo</button></span>
+    <span class="tog" id="niveau" title="Basis: de kern, rustig uitgelegd · Vwo: meer diepgang · Expert: alles, ook extra verdieping"><button data-v="havo">Basis</button><button data-v="vwo">Vwo</button><button data-v="expert">Expert</button></span>
     <span class="tog" id="modus"><button data-v="leerling">Leerling</button><button data-v="klas">Klas</button></span>
     <span class="tog" id="snelheid" title="Afspeelsnelheid (wordt onthouden)"><button data-v="0.75">0,75×</button><button data-v="1">1×</button><button data-v="1.25">1,25×</button><button data-v="1.5">1,5×</button></span> <span class="tog" id="vragen" title="Tussendoorvragen aan of uit (wordt onthouden)"><button data-v="aan">Vragen aan</button><button data-v="uit">Vragen uit</button></span> <label class="auto"><input id="auto" type="checkbox"> vragen automatisch verder</label>
   </div>

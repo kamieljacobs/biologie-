@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<script src="js/teller.js" data-root="./"></script>
+<link rel="icon" href="img/icoon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icoon/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/icoon/apple-touch-icon.png">
+<script>(function(){try{var t=localStorage.getItem('thema');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Routekaart · Biologie bij Kamiel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="tools/huisstijl.css">
+<script src="tools/huisstijl.js"></script>
+<style>
+/* Routekaart per thema (Kamiel 10 dec 2026): drie lagen basis · vwo · expert, een duidelijk startpunt,
+   kleine stappen met een leerdoel, overstappunten die adviseren (geen slagboom) en voortgang uit 'gezien'.
+   Data per thema in ROUTES onderaan; ?thema=<id>. Niet gelinkt zolang het een proef is. */
+body{background:var(--bg);color:var(--text);font-family:var(--tekst);margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.top{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.top a{color:var(--text2);text-decoration:none;font-size:15px}.top a:hover{color:var(--goud)}
+.top .merk{color:var(--text);font-family:var(--titel);font-size:18px;margin-right:auto}
+.kop{padding:38px 0 18px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.kop .mono{font-family:var(--meta);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--goud-text)}
+.kop h1{font-family:var(--titel);font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:8px 0 10px}
+.kop p{color:var(--text2);max-width:640px;font-size:17px;line-height:1.5;margin:0}
+.voortgang{min-width:230px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.voortgang b{font-family:var(--titel);font-size:26px}.voortgang small{display:block;color:var(--text2);font-size:13px;margin-top:2px}
+.balk{height:8px;border-radius:4px;background:var(--surface2);margin-top:10px;overflow:hidden;display:flex}
+.balk i{display:block;height:100%}
+.start{display:flex;gap:16px;align-items:center;background:linear-gradient(90deg,var(--groen-soft),transparent);border:1px solid var(--line2);border-radius:var(--radius);padding:16px 18px;margin:8px 0 26px}
+.start .pijl{font-family:var(--titel);font-size:30px;color:var(--groen)}
+.start b{font-size:18px}.start p{margin:2px 0 0;color:var(--text2)}
+.top button{background:none;border:1px solid var(--line2);color:var(--text2);border-radius:999px;width:38px;height:38px;display:grid;place-items:center;cursor:pointer}.top button:hover{color:var(--goud);border-color:var(--goud)}
+.start a.knop{margin-left:auto;white-space:nowrap}
+.knop{display:inline-block;background:var(--goud);color:var(--goud-ink);font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:15px}
+.lagen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start;padding-bottom:50px}
+.laag{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 16px 16px;position:relative}
+.laag::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;border-radius:18px 18px 0 0;background:var(--k)}
+.laag h2{font-family:var(--titel);font-size:24px;margin:2px 0 2px;display:flex;align-items:baseline;gap:10px}
+.laag h2 small{font-family:var(--meta);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--k)}
+.laag>p{color:var(--text2);font-size:15px;margin:0 0 14px;line-height:1.45}
+.basis{--k:var(--groen);--ks:var(--groen-soft)}.vwo{--k:var(--paars);--ks:var(--paars-soft)}.expert{--k:var(--goud);--ks:var(--goud-soft)}
+ol.stappen{list-style:none;margin:0;padding:0;position:relative}
+ol.stappen::before{content:"";position:absolute;left:27px;top:18px;bottom:18px;border-left:2px dashed var(--line2)}
+.stap{position:relative;display:grid;grid-template-columns:56px 1fr;gap:12px;padding:8px 0}
+.stap .med{width:56px;height:56px;border-radius:50%;background:var(--surface2);border:2px solid var(--line2);position:relative;overflow:hidden;z-index:1;display:grid;place-items:center;font-family:var(--meta);color:var(--text2)}
+.stap .med img{width:100%;height:100%;object-fit:cover}
+.stap.gezien .med{border-color:var(--k)}
+.stap.gezien .med::after{content:"✓";position:absolute;right:-2px;bottom:-2px;width:22px;height:22px;border-radius:50%;background:var(--k);color:var(--goud-ink);font:700 13px/22px var(--tekst);text-align:center}
+.stap .nr{font-family:var(--meta);font-size:11px;color:var(--k);letter-spacing:.08em}
+.stap a.titel{color:var(--text);font-weight:700;font-size:16px;text-decoration:none;line-height:1.25}
+.stap a.titel:hover{color:var(--goud-text)}
+.stap .doel{color:var(--text2);font-size:14px;line-height:1.4;margin:3px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12.5px;border:1px solid var(--line2);border-radius:999px;padding:2px 9px;color:var(--text2);text-decoration:none}
+.chip:hover{color:var(--goud-text);border-color:var(--goud)}
+.chip.nieuw{background:var(--ks);color:var(--k);border-color:transparent;font-weight:700}
+.chip.duur{border-style:dashed}
+.overstap{margin-top:14px;border:1px dashed var(--k);border-radius:14px;padding:12px 14px;background:var(--ks)}
+.overstap b{display:block;font-size:15px;margin-bottom:6px}
+.overstap label{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--text);line-height:1.35;margin:6px 0;cursor:pointer}
+.overstap input{margin-top:3px;accent-color:var(--goud)}
+.overstap .advies{font-size:14px;color:var(--text2);margin-top:8px}
+.overstap.klaar .advies{color:var(--k);font-weight:700}
+.legenda{color:var(--text3);font-size:13px;padding:0 0 40px}
+@media (max-width:980px){.lagen{grid-template-columns:1fr}.kop{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="merk" href="index.html#home">Biologie bij Kamiel</a><a id="terug" href="index.html#home">← Terug naar het thema</a><button type="button" data-thema-knop aria-label="Licht of donker"></button></div>
+  <header class="kop">
+    <div><span class="mono" id="sub">Routekaart</span><h1 id="titel">Routekaart</h1><p id="intro"></p></div>
+    <div class="voortgang" aria-live="polite"><b id="telling">0 / 0</b><small>films gezien op dit apparaat</small><div class="balk" id="balk"></div></div>
+  </header>
+  <div class="start" id="start"></div>
+  <main class="lagen" id="lagen"></main>
+  <p class="legenda">Je voortgang staat alleen in deze browser (geen account, niets wordt verstuurd). Een film telt als gezien als je hem tot het eind hebt gekeken. De niveaus zijn een advies: je mag altijd een laag hoger kijken.</p>
+</div>
+<script>
+const ROUTES = {
+  dna: {
+    titel: 'DNA', terug: 'index.html#dna',
+    intro: 'Van de bouw van DNA tot wat jij eraan hebt. Begin in de basis: kleine stappen, de kern van de stof. Wil je meer, stap dan over naar vwo of expert.',
+    start: { titel: 'Begin hier: Wat is DNA?', tekst: 'Een korte film over de bouw van DNA. Daarna weet je wat een nucleotide is en waarom A altijd bij T hoort.', href: 'films/dna/1-wat-is-dna.html?niveau=havo' },
+    lagen: [
+      { id: 'basis', naam: 'Basis', label: 'de kern', niveau: 'havo',
+        tekst: 'De stof die je voor het examen nodig hebt, rustig uitgelegd. Weinig nieuwe woorden per film.',
+        stappen: [
+          { href: 'films/dna/1-wat-is-dna.html', titel: 'Wat is DNA?', doel: 'Je kunt de bouw van DNA beschrijven: nucleotiden, A–T en C–G, de dubbele streng.' },
+          { href: 'films/dna/2-dna-kopieren.html', titel: 'DNA kopiëren', doel: 'Je kunt uitleggen wanneer en hoe een cel haar DNA kopieert.', nieuw: 'basisversie · 5 min' },
+          { href: 'films/dna/3-van-dna-naar-eiwit.html', titel: 'Van DNA naar eiwit', doel: 'Je kunt de weg van gen naar eiwit beschrijven: transcriptie en translatie.' },
+          { href: 'films/dna/4-de-genetische-code-lezen.html', titel: 'De genetische code lezen', doel: 'Je kunt met de codontabel van mRNA naar aminozuren gaan.' },
+          { href: 'films/dna/5-mutaties.html', titel: 'Mutaties', doel: 'Je kunt uitleggen wat een mutatie is en wanneer die erfelijk is.' },
+        ],
+        overstap: { titel: 'Klaar voor de vwo-laag?', naar: 'vwo', checks: [
+          'Ik kan zonder film uitleggen waarom de nieuwe streng de partner is en geen kopie.',
+          'Ik kan een stukje DNA omzetten in mRNA en dan in aminozuren.',
+          'Ik kan uitleggen waarom een mutatie in een huidcel niet naar je kinderen gaat.' ] } },
+      { id: 'vwo', naam: 'Vwo', label: 'meer diepgang', niveau: 'vwo',
+        tekst: 'Dezelfde films met de vwo-stukken erbij, en twee onderwerpen die verder gaan: genen regelen en DNA onderzoeken.',
+        stappen: [
+          { href: 'films/dna/2-dna-kopieren.html', titel: 'DNA kopiëren · vwo', doel: 'Je kunt semiconservatief kopiëren, de richting 5′ → 3′ en de replicatievork uitleggen.' },
+          { href: 'films/dna/3-van-dna-naar-eiwit.html', titel: 'Van DNA naar eiwit · vwo', doel: 'Je kunt uitleggen wat er met pre-mRNA gebeurt voordat het de kern uit gaat.' },
+          { href: 'films/dna/6-genen-aan-en-uit.html', titel: 'Genen aan en uit', doel: 'Je kunt uitleggen hoe cellen met hetzelfde DNA toch verschillen.' },
+          { href: 'films/dna-technieken/1-op-maat-gekopieerd/index.html', titel: 'Op maat gekopieerd · PCR', doel: 'Je kunt de drie stappen van PCR uitleggen.' },
+          { href: 'films/dna-technieken/2-op-lengte-gesorteerd/index.html', titel: 'Op lengte gesorteerd · gel', doel: 'Je kunt een DNA-profiel op een gel aflezen.' },
+          { href: 'films/dna/7-dna-lezen.html', titel: 'DNA lezen', doel: 'Je kunt uitleggen hoe je DNA leest en vergelijkt, van spoor tot sequentie.' },
+        ],
+        overstap: { titel: 'Klaar voor expert?', naar: 'expert', checks: [
+          'Ik kan uitleggen waarom de volgende streng in stukjes wordt gebouwd.',
+          'Ik kan het lac-operon uitleggen met repressor en lactose.',
+          'Ik kan op een gel aanwijzen welke verdachte past, en waarom dat nog geen bewijs is.' ] } },
+      { id: 'expert', naam: 'Expert', label: 'verder dan het examen', niveau: 'expert',
+        tekst: 'Verdieping en echte toepassingen. Hier staan ook de casussen: DNA in het leven van mensen.',
+        stappen: [
+          { href: 'films/dna/2-dna-kopieren.html', titel: 'DNA kopiëren · expert', doel: 'Je kunt DNA-polymerase, RNA-polymerase en reverse transcriptase uit elkaar houden.' },
+          { href: 'films/dna/8-wat-heb-jij-aan-dna.html', titel: 'Wat heb jij aan DNA?', doel: 'Je kunt de voor- en nadelen van een DNA-test afwegen.' },
+          { href: 'films/vervolg/biomedisch-2-crispr-wat-doet-dit-gen.html', titel: 'CRISPR: wat doet dit gen?', doel: 'Je kunt uitleggen hoe onderzoekers met CRISPR uitzoeken wat een gen doet.', extra: true },
+        ] },
+    ],
+  },
+};
+const MED = s => `img/kunst/films/${s}.webp?v=1`;
+const slug = h => h.replace(/\/index\.html$/, '').replace(/\.html$/, '').split('/').pop();
+function lees(k, d) { try { return JSON.parse(localStorage.getItem(k) || d); } catch (e) { return JSON.parse(d); } }
+function schrijf(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+const id = new URLSearchParams(location.search).get('thema') || 'dna';
+const R = ROUTES[id] || ROUTES.dna;
+const OEF = {}; fetch('oefenlijst.json').then(r => r.ok ? r.json() : null).then(d => { if (!d) return; (Array.isArray(d) ? d : Object.entries(d).map(([k, v]) => ({ film: k, ...v }))).forEach(x => { OEF[x.film || x.href] = 1; }); teken(); }).catch(() => {});
+function teken() {
+  const gezien = lees('gezien', '{}'), checks = lees('route-' + id, '{}');
+  document.title = 'Routekaart ' + R.titel + ' · Biologie bij Kamiel';
+  document.getElementById('titel').textContent = 'Routekaart ' + R.titel;
+  document.getElementById('sub').textContent = 'Routekaart · basis · vwo · expert';
+  document.getElementById('intro').textContent = R.intro;
+  document.getElementById('terug').href = R.terug; document.getElementById('terug').textContent = '← Terug naar ' + R.titel;
+  document.getElementById('start').innerHTML = `<span class="pijl">→</span><div><b>${R.start.titel}</b><p>${R.start.tekst}</p></div><a class="knop" href="${R.start.href}">Start</a>`;
+  const uniek = new Set(R.lagen.flatMap(L => L.stappen.map(s => s.href))); const tot = uniek.size, ok = [...uniek].filter(h => gezien[h]).length; const per = []; const geteld = new Set();
+  document.getElementById('lagen').innerHTML = R.lagen.map(L => {
+    let lok = 0;
+    const st = L.stappen.map((s, i) => { const g = !!gezien[s.href]; if (g && !geteld.has(s.href)) { geteld.add(s.href); lok++; }
+      const url = s.href + (s.extra ? '' : '?niveau=' + L.niveau);
+      const oef = OEF[s.href] ? `<a class="chip" href="oefenen.html?film=${encodeURIComponent(s.href)}">Oefenen</a>` : '';
+      return `<li class="stap${g ? ' gezien' : ''}"><a class="med" href="${url}" aria-hidden="true" tabindex="-1"><img src="${MED(slug(s.href))}" alt="" onerror="this.remove()"></a>
+        <div><span class="nr">${L.naam.toUpperCase()} · ${i + 1}</span><br><a class="titel" href="${url}">${s.titel}</a><p class="doel">${s.doel}</p>
+        <div class="chips">${s.nieuw ? `<span class="chip nieuw">${s.nieuw}</span>` : ''}${s.extra ? '<span class="chip duur">extra film</span>' : ''}${oef}</div></div></li>`; }).join('');
+    per.push([L.id, lok]);
+    let ov = '';
+    if (L.overstap) { const c = checks[L.id] || []; const alles = L.overstap.checks.every((_, k) => c[k]);
+      ov = `<div class="overstap${alles ? ' klaar' : ''}"><b>${L.overstap.titel}</b>${L.overstap.checks.map((t, k) => `<label><input type="checkbox" data-laag="${L.id}" data-k="${k}"${c[k] ? ' checked' : ''}> ${t}</label>`).join('')}
+        <div class="advies">${alles ? 'Mooi: stap over naar ' + L.overstap.naar + ' →' : 'Vink af wat je al kunt. Lukt alles? Dan ben je klaar voor de volgende laag.'}</div></div>`; }
+    return `<section class="laag ${L.id}"><h2>${L.naam} <small>${L.label}</small></h2><p>${L.tekst}</p><ol class="stappen">${st}</ol>${ov}</section>`;
+  }).join('');
+  document.getElementById('telling').textContent = ok + ' / ' + tot;
+  document.getElementById('balk').innerHTML = per.map(([l, n]) => `<i style="width:${tot ? 100 * n / tot : 0}%;background:var(--${{ basis: 'groen', vwo: 'paars', expert: 'goud' }[l]})"></i>`).join('');
+  document.querySelectorAll('.overstap input').forEach(cb => cb.onchange = () => { const c = lees('route-' + id, '{}'); const a = c[cb.dataset.laag] || []; a[+cb.dataset.k] = cb.checked; c[cb.dataset.laag] = a; schrijf('route-' + id, c); teken(); });
+}
+teken();
+</script>
+<p data-licentie style="max-width:1080px;margin:28px auto 22px;padding:0 24px;font:13px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;opacity:.6;text-align:center">© 2026 Kamiel Jacobs · Biologie bij Kamiel · <a href="gebruik.html" rel="license" style="color:inherit;text-decoration:underline;text-underline-offset:2px">CC BY-NC-SA 4.0</a></p>
+</body>
+</html>

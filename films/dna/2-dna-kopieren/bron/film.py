@@ -17,7 +17,8 @@ film = {
   "Hoofdstuk 2 — Eén streng is genoeg": "Hoe kan één streng genoeg zijn voor een nieuwe?",
   "Hoofdstuk 3 — Twee uit één": "Hoe is twee meter DNA in een paar uur gekopieerd?",
   "Hoofdstuk 4 — Richting en halfnieuw": "Wat zit er in de nieuwe moleculen, en in welke richting wordt gebouwd?",
-  "Samenvatting — Terug naar de schaafwond": "Hoe kreeg elke huidcel een complete kopie?"
+  "Samenvatting — Terug naar de schaafwond": "Hoe kreeg elke huidcel een complete kopie?",
+  "Samenvatting": "Wat moet je onthouden?"
  },
  "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage: Noor uit het castboek. Tekeningen: gedeelde bibliotheek (huid, celkern, chromatine, DNA rond eiwitten, basen als staafje met puzzelrand, replicatievork). Stijl: Part C van de filmprompt (v10). Versie 2.1 · oktober 2026.",
  "heleVraag": ["s04", "s12", "s17", "s23"],
@@ -39,7 +40,7 @@ film = {
   {"t": "vrije nucleotiden", "d": "Losse DNA-bouwstenen (A, T, C, G) in het kernplasma, waaruit de nieuwe strengen worden gebouwd."},
   {"t": "helicase", "d": "Enzym dat de twee strengen van het DNA uit elkaar trekt."},
   {"t": "DNA-polymerase", "d": "Enzym dat langs een oude streng schuift en elke passende nucleotide vastkoppelt aan de vorige."},
-  {"t": "telomeer", "d": "Niet-coderend, herhaald DNA aan de uiteinden van een chromosoom; beschermt de uiteinden."},
+  {"t": "telomeer", "d": "Niet-coderend, herhaald DNA aan de uiteinden van een chromosoom; beschermt de uiteinden.", "nietBasis": True},
   {"t": "mutatie", "d": "Verandering in de nucleotidevolgorde van het DNA, bijvoorbeeld een kopieerfout die blijft staan."},
   {"t": "semiconservatief", "d": "Elk nieuw DNA-molecuul bestaat uit één oude en één nieuwe streng.", "vwo": True},
   {"t": "5'-uiteinde en 3'-uiteinde", "d": "De twee uiteinden van een DNA-streng. DNA-polymerase plakt nieuwe nucleotiden altijd aan het 3'-uiteinde: de nieuwe streng groeit van 5' naar 3'.", "vwo": True},
@@ -48,9 +49,9 @@ film = {
   {"t": "leidende streng", "d": "Nieuwe streng die continu, met de vork mee, wordt gebouwd.", "vwo": True},
   {"t": "volgende streng", "d": "Nieuwe streng die in korte stukken van de vork af wordt gebouwd (Okazaki-fragmenten); ligase plakt de stukken aan elkaar.", "vwo": True},
   {"t": "Okazaki-fragmenten", "d": "Korte stukken nieuw DNA op de volgende streng, elk begonnen met een eigen primer.", "vwo": True},
-  {"t": "RNA-polymerase", "d": "Enzym dat één gen overschrijft naar RNA (transcriptie).", "vwo": True},
-  {"t": "reverse transcriptase", "d": "Enzym van sommige virussen dat met RNA als voorbeeld DNA maakt.", "vwo": True},
-  {"t": "DNA-repair-enzymen", "d": "Enzymen die verkeerd ingebouwde nucleotiden opsporen en vervangen.", "vwo": True}
+  {"t": "RNA-polymerase", "d": "Enzym dat één gen overschrijft naar RNA (transcriptie).", "expert": True},
+  {"t": "reverse transcriptase", "d": "Enzym van sommige virussen dat met RNA als voorbeeld DNA maakt.", "expert": True},
+  {"t": "DNA-repair-enzymen", "d": "Enzymen die verkeerd ingebouwde nucleotiden opsporen en vervangen.", "expert": True}
  ]
 }
 film['sections'] = open('sections.html', encoding='utf-8').read()

@@ -4,7 +4,7 @@
   "kind": "speech",
   "chapter": "Cold open",
   "look": "Macro",
-  "level": "basis",
+  "level": "nietBasis",
   "lines": [
    "Noor heeft een schaafwond op haar arm. Na een week is hij dicht. Daarvoor heeft haar huid heel veel nieuwe cellen gemaakt. Elke nieuwe cel kreeg zijn eigen twee meter DNA. Gekopieerd in een paar uur, en bijna zonder fouten. Hoe doet een cel dat?"
   ],
@@ -176,8 +176,8 @@
   "level": "basis",
   "options": [
    "Tijdens de deling, in de M-fase",
-   "Na de deling, in de nieuwe cel",
-   "Vóór de deling, in de S-fase"
+   "Vóór de deling, in de S-fase",
+   "Na de deling, in de nieuwe cel"
   ]
  },
  {
@@ -443,7 +443,7 @@
   "kind": "speech",
   "chapter": "Hoofdstuk 2 — Eén streng is genoeg",
   "look": "Micro",
-  "level": "basis",
+  "level": "nietBasis",
   "lines": [
    "Dat gebeurt langs allebei de oude strengen tegelijk. Maar ze lopen tegengesteld. Langs de ene streng groeit de nieuwe streng gewoon met de rits mee. Langs de andere bouwt het enzym steeds een stukje terug, in korte stukken die later aan elkaar worden geplakt."
   ],
@@ -541,8 +541,8 @@
   "chapter": "Hoofdstuk 2 — Eén streng is genoeg",
   "level": "basis",
   "options": [
-   "T A C G",
    "A T G C",
+   "T A C G",
    "U A C G"
   ]
  },
@@ -807,7 +807,7 @@
   "kind": "speech",
   "chapter": "Hoofdstuk 3 — Twee uit één",
   "look": "Micro",
-  "level": "basis",
+  "level": "nietBasis",
   "lines": [
    "Aan de uiteinden van elk chromosoom zit een stuk dat niet codeert: de telomeer. Het beschermt de uiteinden, een beetje zoals het plastic uiteinde van een veter."
   ],
@@ -1004,8 +1004,8 @@
   "options": [
    "Alleen zwaar DNA",
    "Alleen licht DNA",
-   "De helft zwaar, de helft licht",
-   "Alles even zwaar, precies tussen zwaar en licht in"
+   "Alles even zwaar, precies tussen zwaar en licht in",
+   "De helft zwaar, de helft licht"
   ]
  },
  {
@@ -1238,7 +1238,7 @@
   "kind": "speech",
   "chapter": "Hoofdstuk 4 — Richting en halfnieuw",
   "look": "Micro",
-  "level": "vwo",
+  "level": "expert",
   "lines": [
    "DNA-polymerase moet je niet verwarren met RNA-polymerase. DNA-polymerase kopieert al het DNA, één keer per celcyclus: dat is replicatie. RNA-polymerase schrijft één gen over naar RNA, zo vaak als de cel het nodig heeft: dat is transcriptie, in aflevering drie. Sommige virussen kunnen het omgekeerde: van RNA naar DNA. Dat enzym heet reverse transcriptase. En de fouten? DNA-repair-enzymen gaan langs het nieuwe DNA en vervangen verkeerd ingebouwde nucleotiden. Daardoor gaat er zo weinig mis."
   ],
@@ -1326,12 +1326,117 @@
   "kind": "speech",
   "chapter": "Samenvatting — Terug naar de schaafwond",
   "look": "Macro",
-  "level": "basis",
+  "level": "nietBasis",
   "lines": [
    "Terug naar de schaafwond van Noor. Elke nieuwe huidcel kreeg een complete kopie, omdat de cel haar DNA kopieerde vóór de deling. Helicase trekt de strengen uit elkaar. Elke oude streng is een voorbeeld. DNA-polymerase koppelt alleen de nucleotiden die passen. Zo ontstaan twee moleculen die gelijk zijn aan het origineel, elk half oud en half nieuw. Op tienduizenden plekken tegelijk, dus in een paar uur. En die zeldzame fouten die blijven staan? Daar begint aflevering vijf. Maar eerst: hoe leest een cel haar DNA? Dat zie je in aflevering drie."
   ],
   "display": "Terug naar de schaafwond van Noor. Elke nieuwe huidcel kreeg een complete kopie, omdat de cel haar DNA kopieerde vóór de deling. Helicase trekt de strengen uit elkaar. Elke oude streng is een voorbeeld. DNA-polymerase koppelt alleen de nucleotiden die passen. Zo ontstaan twee moleculen die gelijk zijn aan het origineel, elk half oud en half nieuw. Op tienduizenden plekken tegelijk, dus in een paar uur. En die zeldzame fouten die blijven staan? Daar begint aflevering vijf. Maar eerst: hoe leest een cel haar DNA? Dat zie je in aflevering drie.",
   "voice": "Terug naar de schaafwond van Noor. Elke nieuwe huidcel kreeg een complete kopie, omdat de cel haar DNA kopieerde vóór de deling. Helicase trekt de strengen uit elkaar. Elke oude streng is een voorbeeld. DNA-polymerase koppelt alleen de nucleotiden die passen. Zo ontstaan twee moleculen die gelijk zijn aan het origineel, elk half oud en half nieuw. Op tienduizenden plekken tegelijk, dus in een paar uur. En die zeldzame fouten die blijven staan? Daar begint aflevering vijf. Maar eerst: hoe leest een cel haar DNA? Dat zie je in aflevering drie.",
+  "vmap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90
+  ]
+ },
+ {
+  "id": "b29",
+  "kind": "speech",
+  "chapter": "Samenvatting",
+  "look": "Micro",
+  "level": "alleenBasis",
+  "lines": [
+   "Samengevat. Vóór de deling kopieert een cel al haar DNA, in de S-fase. Helicase trekt de twee strengen uit elkaar. Elke oude streng is het voorbeeld voor een nieuwe. DNA-polymerase koppelt alleen de nucleotiden die passen: tegenover A komt T, tegenover C komt G. Zo ontstaan twee gelijke DNA-moleculen, één voor elke dochtercel. Het kopiëren begint op heel veel plekken tegelijk. Daardoor is het in een paar uur klaar. In de volgende film zie je hoe een cel haar DNA leest."
+  ],
+  "display": "Samengevat. Vóór de deling kopieert een cel al haar DNA, in de S-fase. Helicase trekt de twee strengen uit elkaar. Elke oude streng is het voorbeeld voor een nieuwe. DNA-polymerase koppelt alleen de nucleotiden die passen: tegenover A komt T, tegenover C komt G. Zo ontstaan twee gelijke DNA-moleculen, één voor elke dochtercel. Het kopiëren begint op heel veel plekken tegelijk. Daardoor is het in een paar uur klaar. In de volgende film zie je hoe een cel haar DNA leest.",
+  "voice": "Samengevat. Vóór de deling kopieert een cel al haar DNA, in de S-fase. Helicase trekt de twee strengen uit elkaar. Elke oude streng is het voorbeeld voor een nieuwe. DNA-polymerase koppelt alleen de nucleotiden die passen: tegenover A komt tee, tegenover C komt G. Zo ontstaan twee gelijke DNA-moleculen, één voor elke dochtercel. Het kopiëren begint op heel veel plekken tegelijk. Daardoor is het in een paar uur klaar. In de volgende film zie je hoe een cel haar DNA leest.",
   "vmap": [
    0,
    1,
