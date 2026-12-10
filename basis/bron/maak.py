@@ -281,9 +281,13 @@ LINKS = [  # (van, naar, werkwoord); werkwoorden uniek, zodat er maar één goed
 ]
 
 
+_BK_NR = [0]  # elke kaart een eigen marker-id: met dezelfde id verdwenen de pijlpunten op laag 2 en 3 (blok 4, 10 dec 2026)
+
+
 def blokkaart_svg(open_k, KNOPEN=KNOPEN, LINKS=LINKS, kfont=19, rand=False, lfont=16):
     import math
-    s = '<defs><marker id="bk-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--oe-lijn);stroke:none"/></marker></defs>'
+    _BK_NR[0] += 1; mid = f'bk-pijl{_BK_NR[0]}'
+    s = f'<defs><marker id="{mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--oe-lijn);stroke:none"/></marker></defs>'
     vak = []
     for k, link in enumerate(LINKS):
         a, b, ww = link[:3]; tm = link[3] if len(link) > 3 else 0.5
@@ -299,12 +303,13 @@ def blokkaart_svg(open_k, KNOPEN=KNOPEN, LINKS=LINKS, kfont=19, rand=False, lfon
             ka, kb = _r(a, 1), _r(b, -1)
             ax, ay = x1 + ux * ka, y1 + uy * ka
             bx, by = x2 - ux * kb, y2 - uy * kb
-        s += f'<line x1="{ax:.0f}" y1="{ay:.0f}" x2="{bx:.0f}" y2="{by:.0f}" style="stroke-width:2" marker-end="url(#bk-pijl)"/>'
+        s += f'<line x1="{ax:.0f}" y1="{ay:.0f}" x2="{bx:.0f}" y2="{by:.0f}" style="stroke-width:2" marker-end="url(#{mid})"/>'
         mx, my = x1 + (x2 - x1) * tm, y1 + (y2 - y1) * tm
         if rand and abs(uy) < 0.2: my -= 26  # label boven een liggende pijl, pijlpunt blijft zichtbaar
         if k in open_k:
             vak.append({'naam': ww, 'x': round(mx), 'y': round(my), 'punt': [round(mx), round(my)], 'uitleg': link[4] if len(link) > 4 else f'{a} {ww} {b}'})
             if rand: vak[-1].update({'van': a, 'naar': b})
+            vak[-1]['zin'] = f'{a} → … → {b}'  # op smalle schermen boven het vakje (js/oefenen.js)
         else:
             w = 9.5 * lfont / 16 * len(ww) + 22
             s += (f'<rect x="{mx-w/2:.0f}" y="{my-lfont*14/16:.0f}" width="{w:.0f}" height="{lfont*28/16:.0f}" rx="6" style="fill:var(--oe-veld,#121A26);stroke:none"/>'
@@ -854,8 +859,248 @@ def blok1():
             'bouwstenen': ['1-1', '1-2', '1-3'], 'lagen': lagen}
 
 
+
+# ------------------------------------------------------------------ 4.1 Fotosynthese
+P41 = {'lichtenergie': (480, 40), 'koolstofdioxide': (530, 300), 'water': (470, 400), 'zuurstof': (95, 245), 'glucose': (535, 112)}
+UITLEG41 = {'lichtenergie': 'de energie uit (zon)licht; daarmee doet de plant fotosynthese',
+            'koolstofdioxide': 'gas uit de lucht; gaat het blad in',
+            'water': 'uit de grond; via de wortels en de stengel naar het blad',
+            'zuurstof': 'komt vrij bij fotosynthese en gaat het blad uit',
+            'glucose': 'wordt in het blad gemaakt; voedsel voor de hele plant'}
+
+
+def b41():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['glucose'], 'Kaart 1 · bijna alles gegeven', 'Deze plant doet aan fotosynthese. Vier namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('aarde',)),
+        (['koolstofdioxide', 'zuurstof'], 'Kaart 2 · de helft zelf', 'Twee namen ontbreken: wat gaat het blad in, en wat komt eruit? Eén naam hoort er niet bij.', ('aarde',)),
+        (list(P41), 'Kaart 3 · helemaal zelf', 'Zet bij elk symbool de naam van de stof of de energie. Twee namen horen er niet bij.', ('aarde', 'stengel')),
+    ]):
+        o = labelschema(T.plant_fotosynthese, P41, open_, f'41-laag{k+1}', titel, opdr, afl, vakbreed=170)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG41[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '4-1', 'code': '4.1', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Fotosynthese',
+        'intro': 'Een plant eet niet. Waar haalt hij dan zijn voedsel vandaan?',
+        'film': {'href': 'films/basis/4-1-fotosynthese.html', 'titel': 'Fotosynthese', 'duur': '± 3½ min'},
+        'meer': [],
+        'terugblik': {'titel': 'Eerst even terug: blok 2 De cel', 'tekst': 'Drie vragen uit blok 2. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.2 Plantencel, dierencel, bacterie.',
+                      'vragen': [
+            {'vraag': 'Welk deel heeft een plantencel wel en een dierencel niet?', 'goed': 1, 'opties': [
+                {'t': 'Een celkern', 'uitleg': 'Allebei hebben ze een celkern.'},
+                {'t': 'Bladgroenkorrels', 'uitleg': 'Goed. Ook een celwand en een grote vacuole heeft alleen de plantencel.'},
+                {'t': 'Mitochondriën', 'uitleg': 'Allebei hebben ze mitochondriën: ook een plant haalt energie uit voedingsstoffen.'}]},
+            {'vraag': 'Wat doet een mitochondrium?', 'goed': 0, 'opties': [
+                {'t': 'Energie halen uit voedingsstoffen', 'uitleg': 'Goed. Dat gaat met zuurstof.'},
+                {'t': 'De instructies van de cel bewaren', 'uitleg': 'Dat doet de celkern.'},
+                {'t': 'Licht vangen voor de plant', 'uitleg': 'Dat doen de bladgroenkorrels.'}]},
+            {'vraag': 'Wat vangt een bladgroenkorrel?', 'goed': 2, 'opties': [
+                {'t': 'Water uit de grond', 'uitleg': 'Water komt via de wortels binnen. Een bladgroenkorrel vangt licht.'},
+                {'t': 'Zuurstof uit de lucht', 'uitleg': 'Een bladgroenkorrel vangt licht. In deze bouwsteen zie je wat de plant daarmee doet.'},
+                {'t': 'Licht van de zon', 'uitleg': 'Goed. In deze bouwsteen zie je wat de plant met dat licht doet.'}]}]},
+        'begrippen': ['fotosynthese', 'lichtenergie', 'koolstofdioxide', 'glucose', 'zuurstof', 'bladgroenkorrel'],
+        'ophalen': [
+            {'vraag': 'Een boom wordt in vijf jaar veel zwaarder. Waar komt dat gewicht vooral vandaan?', 'goed': 1, 'opties': [
+                {'t': 'Uit de aarde waar hij in staat', 'uitleg': 'De aarde werd bijna niet lichter. De boom haalt er bijna geen gewicht uit.'},
+                {'t': 'Uit koolstofdioxide en water', 'uitleg': 'Goed. Daar maakt de boom glucose van, en daarmee groeit hij.'},
+                {'t': 'Uit het zonlicht dat hij vangt', 'uitleg': 'Licht levert de energie, maar licht weegt niets.'}]},
+            {'vraag': 'Welke stoffen gebruikt een plant bij fotosynthese?', 'goed': 0, 'opties': [
+                {'t': 'Koolstofdioxide en water', 'uitleg': 'Goed. Met lichtenergie maakt hij daar glucose van.'},
+                {'t': 'Glucose en zuurstof', 'uitleg': 'Andersom: die komen eruit.'},
+                {'t': 'Zuurstof en water', 'uitleg': 'Water klopt, maar zuurstof komt juist vrij. Het andere gas is koolstofdioxide.'}]},
+            {'vraag': 'Waar in een plant gebeurt de meeste fotosynthese?', 'goed': 2, 'opties': [
+                {'t': 'In de wortels in de grond', 'uitleg': 'Wortels zitten in het donker. Ze nemen water op, maar doen bijna geen fotosynthese.'},
+                {'t': 'In de hele plant evenveel', 'uitleg': 'Fotosynthese gebeurt vooral waar licht komt en bladgroenkorrels zitten.'},
+                {'t': 'In de bladeren van de plant', 'uitleg': 'Goed. In de bladgroenkorrels van de bladcellen.'}]},
+            {'vraag': 'Wat doet een plant met de glucose die hij maakt?', 'goed': 1, 'opties': [
+                {'t': 'Hij geeft het af aan de lucht', 'uitleg': 'Wat de plant afgeeft, is zuurstof. De glucose houdt hij zelf.'},
+                {'t': 'Hij groeit ervan en leeft ervan', 'uitleg': 'Goed. Glucose is bouwstof en brandstof.'},
+                {'t': 'Hij maakt er zuurstof voor ons van', 'uitleg': 'De zuurstof komt vrij bij het maken van glucose. Dat de plant het voor ons doet, klopt niet.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Een kamerplant staat een maand in een donkere kast. Hij krijgt genoeg water en de potgrond is goed. Toch wordt hij slap en geel. Blijft hij in de kast, dan gaat hij dood. Waarom?',
+            'zinsstarters': ['In de kast …', 'Daardoor …', 'Water en potgrond …'],
+            'oefening': {'id': '41-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'licht', 'varianten': ['licht', 'lichtenergie', 'donker']},
+                                       {'naam': 'fotosynthese', 'varianten': ['fotosynthese']},
+                                       {'naam': 'glucose', 'varianten': ['glucose', 'suiker', 'voedsel']}],
+                         'checklist': ['Ik zeg wat er in de kast ontbreekt.', 'Ik leg uit wat de plant daardoor niet meer kan maken.', 'Ik zeg waarom water en potgrond niet genoeg zijn.'],
+                         'model': ['In de donkere kast krijgt de plant geen licht. Zonder lichtenergie kan hij geen fotosynthese doen.',
+                                   'Dan maakt hij geen glucose meer. Glucose is zijn voedsel: zijn brandstof en zijn bouwstof.',
+                                   'Water en potgrond helpen niet: zonder licht maakt de plant daar geen glucose van. Zonder voedsel wordt hij slap en geel, en gaat hij dood.',
+                                   'Extra: in het begin leeft de plant nog op de glucose die hij eerder had gemaakt en opgeslagen. Als die op is, gaat het mis.']}},
+    }
+
+
+# ------------------------------------------------------------------ 4.3 Voeding en vertering
+P43 = {'mond': (175, 92), 'slokdarm': (175, 165), 'maag': (545, 225), 'dunne darm': (110, 330), 'dikke darm': (555, 420)}
+UITLEG43 = {'mond': 'hier kauw je het eten in stukjes; speeksel begint de vertering',
+            'slokdarm': 'brengt de hap naar de maag',
+            'maag': 'kneedt en mengt; het maagsap begint met de eiwitten',
+            'dunne darm': 'hier gaat de vertering verder en worden de voedingsstoffen opgenomen in je bloed',
+            'dikke darm': 'neemt vooral water op'}
+
+
+def b43():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['maag'], 'Kaart 1 · bijna alles gegeven', 'Dit is je spijsverteringskanaal: de weg van je eten. Vier organen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('speeksel',)),
+        (['slokdarm', 'dunne darm'], 'Kaart 2 · de helft zelf', 'Twee namen ontbreken. Volg de weg van het eten van boven naar beneden. Eén naam hoort er niet bij.', ('speeksel',)),
+        (list(P43), 'Kaart 3 · helemaal zelf', 'Zet de namen van de organen op de goede plek. Twee namen horen er niet bij.', ('speeksel', 'bloed')),
+    ]):
+        o = labelschema(T.spijsvertering, P43, open_, f'43-laag{k+1}', titel, opdr, afl, hoog=520, vakbreed=160)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG43[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '4-3', 'code': '4.3', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Voeding en vertering',
+        'intro': 'Hoe komt een boterham in je cellen terecht?',
+        'film': {'href': 'films/basis/4-3-voeding-en-vertering.html', 'titel': 'Voeding en vertering', 'duur': '± 3½ min'},
+        'meer': [],
+        'begrippen': ['vertering', 'spijsverteringskanaal', 'enzym', 'opname', 'dunne darm'],
+        'ophalen': [
+            {'vraag': 'Waarom moet je eten verteerd worden?', 'goed': 0, 'opties': [
+                {'t': 'Alleen kleine deeltjes kunnen je bloed in', 'uitleg': 'Goed. Grote stukken en grote moleculen passen niet door de darmwand.'},
+                {'t': 'Anders past het eten niet in je maag', 'uitleg': 'Je maag kan flink uitrekken. Vertering is nodig omdat alleen kleine deeltjes je bloed in kunnen.'},
+                {'t': 'Dan proef je het eten veel beter', 'uitleg': 'Vertering gaat niet om smaak. Alleen kleine deeltjes kunnen je bloed in.'}]},
+            {'vraag': 'Wat doen de enzymen in je verteringssappen?', 'goed': 2, 'opties': [
+                {'t': 'Ze kauwen het eten in stukjes', 'uitleg': 'Kauwen doe je met je tanden. Enzymen werken op moleculen.'},
+                {'t': 'Ze brengen het eten naar je maag', 'uitleg': 'Dat doet je slokdarm. Enzymen knippen moleculen.'},
+                {'t': 'Ze knippen grote moleculen in kleine', 'uitleg': 'Goed. Bijvoorbeeld zetmeel in kleinere suikers.'}]},
+            {'vraag': 'Welke volgorde klopt voor de weg van je eten?', 'goed': 1, 'opties': [
+                {'t': 'Mond, maag, slokdarm, dikke darm, dunne darm', 'uitleg': 'Na de mond komt eerst de slokdarm, en de dunne darm komt vóór de dikke darm.'},
+                {'t': 'Mond, slokdarm, maag, dunne darm, dikke darm', 'uitleg': 'Goed.'},
+                {'t': 'Mond, slokdarm, dunne darm, maag, dikke darm', 'uitleg': 'De maag komt direct na de slokdarm, vóór de dunne darm.'}]},
+            {'vraag': 'Wat neemt je dikke darm vooral op?', 'goed': 2, 'opties': [
+                {'t': 'Glucose uit de brij', 'uitleg': 'De voedingsstoffen zijn dan al bijna allemaal opgenomen, in de dunne darm.'},
+                {'t': 'Eiwit uit de brij', 'uitleg': 'Eiwit is dan al klein geknipt en opgenomen, in de dunne darm.'},
+                {'t': 'Water uit de brij', 'uitleg': 'Goed. De voedingsstoffen zijn dan al bijna allemaal opgenomen.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Sommige mensen hebben door een ziekte geen maag meer. Ze eten gewoon, wel vaker kleine porties. Mist iemand het grootste deel van de dunne darm, dan lukt dat vaak niet: dan is voeding via een infuus nodig. (1) Waarom gaat het wel zonder maag? (2) Waarom bijna niet zonder dunne darm?',
+            'zinsstarters': ['(1) In de maag …', '(2) In de dunne darm …', 'Zonder dunne darm …'],
+            'oefening': {'id': '43-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'opname', 'varianten': ['opgenomen', 'opname', 'opneem', 'in je bloed', 'bloed']},
+                                       {'naam': 'vertering', 'varianten': ['verter', 'enzym', 'klein']},
+                                       {'naam': 'voedingsstoffen', 'varianten': ['voedingsstof', 'glucose', 'moleculen']}],
+                         'checklist': ['Ik zeg wat de maag doet, en dat het daarna nog verder gaat.', 'Ik zeg wat er in de dunne darm gebeurt.', 'Ik leg uit waarom je zonder dunne darm te weinig voedingsstoffen binnenkrijgt.'],
+                         'model': ['(1) De maag kneedt en mengt het eten en begint met de vertering van eiwitten. Maar de vertering gaat daarna in de dunne darm verder. Zonder maag kan de dunne darm dat werk dus grotendeels nog doen.',
+                                   'In de dunne darm worden de voedingsstoffen klein gemaakt en opgenomen in je bloed. Daar gebeurt bijna alle opname.',
+                                   '(2) Zonder (het grootste deel van) de dunne darm komen de voedingsstoffen dus niet in je bloed, en niet bij je cellen. Daarom is dan voeding via een infuus nodig: die gaat direct in het bloed.']}},
+    }
+
+
+# ------------------------------------------------------------------ 4.2 Verbranding in je cellen
+P42 = {'glucose': (85, 82), 'zuurstof': (440, 30), 'koolstofdioxide': (392, 422), 'water': (88, 382),
+       'energie': (552, 104), 'mitochondrium': (168, 228)}
+UITLEG42 = {'glucose': 'de brandstof: een suiker uit je eten; gaat de cel in',
+            'zuurstof': 'nodig voor de verbranding; komt via je longen en je bloed',
+            'koolstofdioxide': 'komt uit de verbranding; gaat met je bloed naar je longen en je ademt het uit',
+            'water': 'komt ook uit de verbranding',
+            'energie': 'komt vrij bij de verbranding; de cel gebruikt die om te werken (een deel is warmte)',
+            'mitochondrium': 'hier gebeurt de verbranding'}
+
+
+def b42():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['koolstofdioxide'], 'Kaart 1 · bijna alles gegeven', 'Een spiercel verbrandt glucose. Vijf namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('longen',)),
+        (['zuurstof', 'water', 'mitochondrium'], 'Kaart 2 · de helft zelf', 'Drie namen ontbreken. Wat gaat de cel in, wat komt eruit, en waar gebeurt het? Eén naam hoort er niet bij.', ('longen',)),
+        (list(P42), 'Kaart 3 · helemaal zelf', 'Zet alle zes de namen op de goede plek. Twee namen horen er niet bij.', ('longen', 'vlammen')),
+    ]):
+        o = labelschema(T.spiercel_verbranding, P42, open_, f'42-laag{k+1}', titel, opdr, afl, vakbreed=170)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG42[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '4-2', 'code': '4.2', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Verbranding in je cellen',
+        'intro': 'Waar haalt je lichaam energie uit je eten, en waarom hijg je na een sprint?',
+        'film': {'href': 'films/basis/4-2-verbranding-in-je-cellen.html', 'titel': 'Verbranding in je cellen', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Waar blijft je vet?', 'href': 'films/vervolg/leraar-1-waar-blijft-je-vet.html', 'tekst': 'Pas kijken als je het raadsel hebt opgelost: deze film gaat over precies die vraag.'}],
+        'begrippen': ['verbranding', 'dissimilatie', 'mitochondrium', 'glucose', 'zuurstof', 'koolstofdioxide', 'energie'],
+        'ophalen': [
+            {'vraag': 'In welk deel van een cel gebeurt de verbranding?', 'goed': 1, 'opties': [
+                {'t': 'In de celkern', 'uitleg': 'In de celkern liggen de instructies. De verbranding gebeurt in de mitochondriën.'},
+                {'t': 'In de mitochondriën', 'uitleg': 'Goed. Een spiercel heeft er heel veel, want spieren gebruiken veel energie.'},
+                {'t': 'In het celmembraan', 'uitleg': 'Het celmembraan laat glucose en zuurstof door. De verbranding zelf gebeurt in de mitochondriën.'}]},
+            {'vraag': 'Wanneer verbrandt een plant glucose?', 'goed': 2, 'opties': [
+                {'t': "Alleen 's nachts, in het donker", 'uitleg': 'Ook overdag. Alleen de fotosynthese stopt in het donker; de verbranding gaat altijd door.'},
+                {'t': 'Nooit: hij doet alleen fotosynthese', 'uitleg': 'Een plant heeft ook energie nodig om te groeien. Ook zijn cellen hebben mitochondriën.'},
+                {'t': 'Dag en nacht, net als jij', 'uitleg': "Goed. Overdag doet hij daarnaast fotosynthese; 's nachts gaat alleen de verbranding door."}]},
+            {'vraag': 'Je rent de trap op. Waarom ga je sneller ademen?', 'goed': 0, 'opties': [
+                {'t': 'Je spieren verbranden meer en hebben meer zuurstof nodig', 'uitleg': 'Goed. Ze maken ook meer koolstofdioxide, en dat adem je uit.'},
+                {'t': 'Je longen hebben meer zuurstof nodig om te verbranden', 'uitleg': 'De verbranding gebeurt niet in je longen, maar in je cellen. In je longen komt de zuurstof alleen binnen.'},
+                {'t': 'Je spieren maken bij het rennen zelf zuurstof aan', 'uitleg': 'Je spieren maken geen zuurstof: ze gebruiken het. Daarom hebben ze bij het rennen meer nodig.'}]},
+            {'vraag': 'Waar komt de energie vandaan die je cellen gebruiken?', 'goed': 2, 'opties': [
+                {'t': 'Je cellen maken de energie zelf', 'uitleg': 'Je cellen maken geen energie. Die zat al in de glucose; bij de verbranding komt ze vrij.'},
+                {'t': 'Uit de zuurstof die je bij elke ademhaling inademt', 'uitleg': 'Zuurstof is nodig voor de verbranding, maar de energie zat in de glucose.'},
+                {'t': 'Uit de glucose: daar zat de energie al in', 'uitleg': 'Goed. Bij de verbranding komt die energie vrij. Een deel is warmte.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Wie afvalt, raakt vet kwijt. Maar waar blijft dat vet? Onderzoekers rekenden het uit: het meeste vet verlaat je lichaam als je uitademt. Hoe kan dat?',
+            'zinsstarters': ['In je cellen …', 'Daarbij …', 'Via je bloed …'],
+            'oefening': {'id': '42-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'verbranding', 'varianten': ['verbrand', 'verbranding', 'dissimilatie']},
+                                       {'naam': 'koolstofdioxide', 'varianten': ['koolstofdioxide', 'CO2', 'co₂', 'koolzuur']},
+                                       {'naam': 'uitademen', 'varianten': ['uitadem', 'adem', 'longen']}],
+                         'checklist': ['Ik zeg wat er in je cellen met vet gebeurt.', 'Ik noem wat er bij de verbranding ontstaat.', 'Ik leg uit hoe dat je lichaam via je mond verlaat.'],
+                         'model': ['Je cellen verbranden niet alleen glucose, maar ook vet. Dat gebeurt met zuurstof, in de mitochondriën.',
+                                   'Bij de verbranding wordt het vet afgebroken tot koolstofdioxide en water. Daarbij komt energie vrij.',
+                                   'Het koolstofdioxide gaat met je bloed naar je longen. Daar adem je het uit. Zo verlaat het meeste van het vet je lichaam via je mond.',
+                                   'Extra: onderzoekers berekenden dat ongeveer 84 procent als koolstofdioxide wordt uitgeademd. De rest wordt water, dat je kwijtraakt via plas, zweet en adem.']}},
+    }
+
+
+# ------------------------------------------------------------------ blokkaart 4
+KNOPEN4 = {  # vlak 1200 × 620
+    'zonlicht': (150, 60), 'fotosynthese': (600, 60), 'zuurstof': (1050, 60),
+    'koolstofdioxide': (150, 225), 'glucose': (600, 225),
+    'voedsel': (150, 395), 'vertering': (600, 395), 'verbranding': (1050, 395),
+    'dunne darm': (150, 560), 'bloed': (600, 560), 'energie': (1050, 560),
+}
+LINKS4 = [  # werkwoorden die maar op één plek passen (controle als zwakke leerling, 10 dec 2026)
+    ('zonlicht', 'fotosynthese', 'levert licht voor'),
+    ('zuurstof', 'fotosynthese', 'is het restje van'),
+    ('koolstofdioxide', 'fotosynthese', 'is samen met water nodig voor', 0.45),
+    ('fotosynthese', 'glucose', 'maakt'),
+    ('glucose', 'voedsel', 'zit in', 0.45),
+    ('voedsel', 'vertering', 'wordt klein gemaakt door'),
+    ('vertering', 'dunne darm', 'gebeurt vooral in', 0.4),
+    ('bloed', 'dunne darm', 'neemt voedingsstoffen op uit'),
+    ('glucose', 'verbranding', 'is brandstof voor', 0.42),
+    ('zuurstof', 'verbranding', 'wordt ingeademd voor', 0.3),
+    ('bloed', 'verbranding', 'vervoert stoffen naar', 0.58),
+    ('verbranding', 'energie', 'levert'),
+]
+
+
+def blok4():
+    lagen = []
+    alle = list(range(len(LINKS4)))
+    for k, (open_k, titel, opdr, afl) in enumerate([
+        ([11], 'Laag 1 · bijna alles gegeven', 'Op deze begrippenkaart staan de begrippen van blok 4 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.', ('ademt uit',)),
+        ([0, 1, 5, 7, 9, 11], 'Laag 2 · de helft zelf', 'Bij zes pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: fotosynthese maakt glucose. Eén werkwoord past nergens.', ('ademt uit',)),
+        (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('ademt uit', 'groeit van')),
+    ]):
+        svg, vak = blokkaart_svg(open_k, KNOPEN4, LINKS4, rand=True)
+        o = {'id': f'b4-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
+             'breed': 1200, 'hoog': 620, 'vakbreed': 150, 'vakjes': vak}
+        if afl:
+            o['afleiders'] = list(afl)
+        lagen.append(o)
+    return {'id': 'blok-4', 'blok': 4, 'titel': 'Blokkaart Energie',
+            'intro': 'Alle begrippen van blok 4 op één kaart. Een pijl met een werkwoord maakt er een zin van: fotosynthese → maakt → glucose. Volg de kaart van het zonlicht tot de energie in je cellen.',
+            'voorbeeld': 'fotosynthese → maakt → glucose', 'bouwstenen': ['4-1', '4-2', '4-3'], 'lagen': lagen}
+
 if __name__ == '__main__':
-    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
+    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

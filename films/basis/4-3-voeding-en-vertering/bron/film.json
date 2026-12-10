@@ -1,0 +1,58 @@
+{
+ "slug": "4-3-voeding-en-vertering",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=4-3",
+ "title": "Voeding en vertering",
+ "sub": "kauwen, enzymen, de dunne darm en opname in je bloed",
+ "puzzle": "Kauw heel lang op een hap brood, zonder te slikken. Na een tijdje smaakt het zoet. Waar komt die zoete smaak vandaan?",
+ "meta": "blok 4 energie · 4.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 4 Energie",
+ "lead": "Je volgt een hap van een broodje kaas. Kauwen maakt er kruimels van, maar die zijn nog veel te groot voor je bloed. Enzymen knippen grote moleculen, zoals zetmeel, in kleine. Dan reist de hap door het spijsverteringskanaal: mond, slokdarm, maag, dunne darm en dikke darm. In de dunne darm gaan de kleine voedingsstoffen door de wand je bloed in.",
+ "endHaak": "waarom kun je wel zonder maag leven, maar bijna niet zonder dunne darm?",
+ "minis": {
+  "Hoofdstuk 1 — Hoe klein is klein genoeg?": "Wat doet een enzym met zetmeel?",
+  "Hoofdstuk 2 — Snel, en dan langzaam": "Waar gaan de voedingsstoffen je bloed in?",
+  "Samenvatting": "Welke vijf delen heeft het spijsverteringskanaal?",
+  "Raadsel": "Waarom gaat het wel zonder maag?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling (16), de docent en twee figuranten. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q05": {
+   "q": "Wat moet er nog met zo'n kruimel gebeuren?",
+   "correct": 0,
+   "explain": "Een kruimel is nog veel te groot voor je bloed, ook als je hem fijner kauwt of als je maag hem kneedt. Enzymen moeten de grote moleculen (zoals zetmeel) in kleine moleculen knippen. Pas die kunnen je bloed in."
+  },
+  "q14": {
+   "q": "Wat neemt je dikke darm nog op?",
+   "correct": 2,
+   "explain": "De voedingsstoffen zijn in de dunne darm al bijna allemaal opgenomen. De dikke darm neemt vooral water op. De rest verlaat je lichaam als ontlasting."
+  }
+ },
+ "glossary": [
+  {
+   "t": "vertering",
+   "d": "Voedsel klein maken, zodat je lichaam het kan opnemen."
+  },
+  {
+   "t": "spijsverteringskanaal",
+   "d": "De buis van mond tot anus waar je voedsel doorheen gaat: mond, slokdarm, maag, dunne darm en dikke darm."
+  },
+  {
+   "t": "enzym",
+   "d": "Stof in je verteringssappen die grote moleculen in kleine knipt (bijvoorbeeld in speeksel: zetmeel in kleinere suikers)."
+  },
+  {
+   "t": "opname",
+   "d": "Kleine voedingsstoffen gaan door de wand van de dunne darm je bloed in."
+  },
+  {
+   "t": "dunne darm",
+   "d": "Lange, opgevouwen buis waar de meeste vertering en bijna alle opname van voedingsstoffen gebeurt."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Wat is het verschil tussen kauwen en vertering door enzymen? <span class=\"pts\">(1p)</span><br>A Kauwen maakt kleine moleculen, enzymen maken stukjes.<br>B Kauwen maakt stukjes, enzymen knippen grote moleculen in kleine.<br>C Kauwen en enzymen doen hetzelfde, alleen op een andere plek.</p>\n<details><summary>Antwoord</summary><p>B. Kauwen maakt het eten alleen in stukjes (kruimels). Enzymen knippen grote moleculen, zoals zetmeel, in kleine moleculen (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> In welke volgorde gaat je eten door het spijsverteringskanaal? <span class=\"pts\">(1p)</span><br>A mond, maag, slokdarm, dikke darm, dunne darm<br>B mond, slokdarm, dunne darm, maag, dikke darm<br>C mond, slokdarm, maag, dunne darm, dikke darm</p>\n<details><summary>Antwoord</summary><p>C. Na de maag komt eerst de dunne darm (daar worden de voedingsstoffen opgenomen) en dan de dikke darm (die neemt vooral water op) (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een leerling zegt: 'Als ik heel goed kauw, kan mijn brood zo mijn bloed in.' Leg uit waarom dat niet klopt. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Ook een heel kleine kruimel bestaat nog uit grote moleculen, zoals zetmeel (1p). Alleen heel kleine moleculen (zoals glucose) kunnen door de wand van de dunne darm je bloed in; daarvoor moeten enzymen de grote moleculen eerst klein knippen (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 4 Energie, bouwsteen 4.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie (ook bruikbaar in de onderbouw of als herhaling). Taal B1. Nieuwe begrippen: vertering, spijsverteringskanaal, enzym, opname, dunne darm. Lever, gal, alvleesklier, darmvlokken, vitamines en mineralen komen niet bij naam voor; zetmeel, vet en eiwit alleen als voorbeelden (de indeling van voedingsstoffen hoort bij blok 3).</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel: je kunt leven zonder maag (vaker kleine porties), maar zonder het grootste deel van de dunne darm is vaak voeding via een infuus nodig. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (de maag kneedt, mengt en begint met het eiwit; in de dunne darm knippen enzymen verder en gaan de voedingsstoffen door de wand je bloed in), niet het antwoord.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Van een herkenbaar moment (lang kauwen op een broodje kaas, het smaakt zoet) naar moleculen en dan naar de route door het lichaam. Looks: Schema voor de kantine, het lichaam en de samenvatting; Micro (donker) binnen zoomcirkels. Kleuren: zetmeel/glucose oker (zeshoekjes), vet geel druppeltje, eiwit kralenketting, water lichtblauw, energie koraal, enzym = opgevouwen kralenketting met een inkeping.</p>\n<ul><li><b>Cold open</b> De leerling kauwt lang op een hap; een klokje loopt tot één minuut; 'zoet?'.</li>\n<li><b>H1 Hoe klein is klein genoeg?</b> Zoomcirkels: brood = zetmeel (ketting van zeshoekjes), kaas = vet en eiwit. Tanden breken de hap in kruimels. Voorspelvraag: wat moet er nog met een kruimel gebeuren (M2, M4)? De kruimel past niet door de wand van een bloedvat, ook half zo groot niet. Een enzym knipt de zetmeelketting; twee panelen 'kauwen: stukjes' en 'enzym: kleine moleculen'. Slot: alleen het kleine molecuul gaat door de wand.</li>\n<li><b>H2 Snel, en dan langzaam</b> De leerling in vooraanzicht met het spijsverteringskanaal op de echte plek; de hap reist mee met een klokje (seconden, uren). De dunne darm vouwt zich uit naast de leerling (meters lang, M5) en de camera zakt in de plooiige wand: glucose en losse eiwitbouwstenen gaan het bloedvat in, een kruimel niet (opname). Voorspelvraag: wat neemt de dikke darm op (M3)? Water gaat door de wand; klokje 'ongeveer een dag'. Slot: de docent; het bloed brengt de voedingsstoffen naar een spiercel.</li>\n<li><b>Samenvatting</b> Strook met vijf vakjes van mond tot dikke darm, bloedvat naar een cel.</li>\n<li><b>Raadsel</b> Twee figuranten: één zonder maag (vaker kleine porties), één met het grootste deel van de dunne darm gestippeld (infuus). Blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Brood smaakt zoet na lang kauwen</td><td>enzym in speeksel knipt zetmeel in kleinere suikers</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Slikken door de slokdarm</td><td>een paar seconden</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Tijd in de maag</td><td>een paar uur</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Lengte dunne darm</td><td>meters lang (beeld: ruim twee keer de leerling)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Tijd in de dikke darm</td><td>in beeld: ongeveer een dag</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Leven zonder maag / zonder dunne darm</td><td>vaker kleine porties / vaak voeding via een infuus</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Het enzym in speeksel knipt zetmeel in kleinere suikers (vooral moutsuiker), nog niet tot glucose; dat gebeurt pas in de dunne darm.</li>\n<li>Vet gaat na de vertering niet direct het bloed in maar eerst via de lymfe; daarom gaan in beeld alleen glucose en losse eiwitbouwstenen het bloedvat in.</li>\n<li>De dunne darm neemt ook veel water op; de film zegt alleen dat de dikke darm vooral water opneemt.</li>\n<li>De lengte van de dunne darm verschilt per bron (± 3 m in het levende lichaam, ± 6 m gemeten bij operaties); de film zegt 'meters lang'.</li>\n<li>De wand van de dunne darm wordt getoond als een plooiige wand; darmvlokken en microvilli komen niet bij naam voor.</li>\n<li>Moleculen zijn symbolen, niet op schaal.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 4.3: leerlingen zetten de vijf delen van het spijsverteringskanaal op volgorde en schrijven bij elk deel wat er gebeurt.</li>\n<li>Laat leerlingen zelf een stukje brood of cracker een minuut kauwen zonder te slikken: wie proeft het zoet worden?</li></ul>\n</section>\n"
+}

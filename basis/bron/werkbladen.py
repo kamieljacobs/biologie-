@@ -39,6 +39,9 @@ section.mag-breken{break-inside:auto}
 ol.mc{margin:0;padding-left:5mm}
 ol.mc>li{margin:0 0 2.5mm;break-inside:avoid}
 ol.mc .opt{display:flex;gap:2mm;margin:.6mm 0 0 1mm}
+ol.mc.kort .opt{display:inline-flex;margin-right:6mm}
+ol.mc.kort li{margin-bottom:1.2mm}
+ol.mc.kort li>b{display:block}
 ol.mc .bol{flex:none;width:4mm;height:4mm;border:1.3px solid #3A4658;border-radius:50%;margin-top:.8mm}
 ol.mc .bol.vol{background:#2C7A43;border-color:#2C7A43}
 .ant{color:#2C7A43;font-size:10pt;margin:.5mm 0 0 6mm}
@@ -95,7 +98,8 @@ def schema_svg(o, antwoorden=False):
         s += f'<text x="{v["x"]-w/2+10:.0f}" y="{v["y"]+5}" style="font:700 13px \'IBM Plex Mono\';fill:#8A650C">{k+1}</text>'
         if antwoorden:
             s += f'<text x="{v["x"]+8:.0f}" y="{v["y"]+6}" text-anchor="middle" style="font:700 16px \'Source Sans 3\';fill:#2C7A43">{E(v["naam"])}</text>'
-    return f'<div class="teken{" hoog" if H > W else ""}"><svg viewBox="0 0 {W} {H}">{s}</svg></div>'
+    groot = ' groot' if o['id'].endswith('laag3') and o['id'][:1] in '4567' else ''  # blok 4+: kaart 3 groter, zodat lange namen in de vakjes passen
+    return f'<div class="teken{" hoog" if H > W else groot}"><svg viewBox="0 0 {W} {H}">{s}</svg></div>'
 
 
 def laag_html(o, antwoorden):
@@ -156,6 +160,18 @@ def pagina(d, antwoorden):
         h += f'<section class="mag-breken"><h2><span class="nr">✦</span>Begrippenkaart in drie lagen</h2><p class="hulp">Lees elke pijl als een zin, bijvoorbeeld: ' + E(d.get('voorbeeld', 'een cel → wordt geregeld door → celkern')) + '. Begin bij laag 1; laag 3 doe je helemaal zelf.</p>'
         h += ''.join(laag_html(o, antwoorden) for o in d['lagen']) + '</section>'
         return h
+    tb = d.get('terugblik')
+    if tb:  # 3 ophaalvragen uit het vorige blok (telt niet mee), compact
+        h += f'<section><h2><span class="nr">↺</span>Eerst even terug</h2><p class="hulp">{E(tb.get("tekst") or tb["titel"])}</p><ol class="mc kort">'
+        for q in tb['vragen']:
+            h += f'<li><b>{E(q["vraag"])}</b>'
+            for j, o in enumerate(q['opties']):
+                vol = ' vol' if antwoorden and j == q['goed'] else ''
+                h += f'<div class="opt"><span class="bol{vol}"></span><span>{"ABC"[j]}. {E(o["t"])}</span></div>'
+            if antwoorden:
+                h += f'<div class="ant"><b>Goed: {"ABC"[q["goed"]]}.</b> {E(q["opties"][q["goed"]]["uitleg"].replace("Goed. ", "").replace("Goed.", ""))}</div>'
+            h += '</li>'
+        h += '</ol></section>'
     if not antwoorden:
         h += f'<section><h2><span class="nr">1</span>Kijken</h2><p>Bekijk eerst de film <b>{E(d["film"]["titel"])}</b> ({E(d["film"]["duur"])}): scan de QR-code of ga naar Basis biologie op de site. Aan het eind krijg je een raadsel. Dat los je op in stap 4.</p></section>'
     h += '<section><h2><span class="nr">2</span>Ophalen</h2>' + ('' if antwoorden else '<p class="hulp">Kleur het rondje van het goede antwoord.</p>') + '<ol class="mc">'
@@ -193,8 +209,11 @@ def main():
     png = sys.argv[sys.argv.index('--png') + 1] if '--png' in sys.argv else None
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page()
+        alleen = [a for a in sys.argv[1:] if not a.startswith('--') and a != png]  # bv. 4-1 4-2 4-3 blok-4: alleen die bladen opnieuw
         for f in sorted(glob.glob(os.path.join(R, 'data', '*.json'))):
             d = json.load(open(f))
+            if alleen and d['id'] not in alleen:
+                continue
             for ant in (False, True):
                 naam = d['id'] + ('-antwoorden' if ant else '-werkblad')
                 pg.set_content(doc(d, ant)); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200)

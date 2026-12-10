@@ -151,6 +151,7 @@
     /* smal: vakjes als genummerde lijst onder de tekening */
     '.oe-schema.smal .oe-teken svg .nrbol{display:inline}' +
     '.oe-schema.smal .oe-vakken{display:grid;gap:8px}' +
+    '.oe-zin{display:none}.oe-schema.smal .oe-zin{display:block;flex-basis:100%;order:-1;font-size:13.5px;color:var(--oe-zacht);margin:0 0 2px}.oe-schema.smal .oe-vak:has(.oe-zin){flex-wrap:wrap}' +
     '.oe-schema.smal .oe-vak{position:static;transform:none;width:auto!important;min-height:46px;padding:6px 10px}' +
     '.oe-schema.smal .oe-vak .oe-nr{font-size:14px;min-width:22px;height:22px;border:1.5px solid var(--oe-goud);border-radius:50%;display:grid;place-items:center}' +
     /* leg het uit */
@@ -374,7 +375,7 @@
   /* ---------- schema ---------- */
   function bouwSchema(o, doos) {
     var W = o.breed || 640, H = o.hoog || 400, VB = o.vakbreed || 150;
-    var vakjes = o.vakjes.map(function (v, k) { return { k: k, naam: v.naam, x: v.x, y: v.y, punt: v.punt, uitleg: v.uitleg || '' }; });
+    var vakjes = o.vakjes.map(function (v, k) { return { k: k, naam: v.naam, x: v.x, y: v.y, punt: v.punt, uitleg: v.uitleg || '', zin: v.zin || '' }; });
     var namen = vakjes.map(function (v) { return v.naam; }).concat(o.afleiders || []);
     var wrap = el('div', 'oe-schema');
     doos.appendChild(el('p', 'oe-hulp', 'Sleep een naam naar het goede vakje. Of tik eerst op een naam en dan op een vakje. Tik op een naam in een vakje om hem terug te zetten.'));
@@ -393,7 +394,7 @@
       li.dataset.k = v.k; li.tabIndex = 0; li.setAttribute('role', 'button');
       li.setAttribute('aria-label', 'Vakje ' + (v.k + 1));
       li.style.left = (100 * v.x / W) + '%'; li.style.top = (100 * v.y / H) + '%'; li.style.minWidth = (100 * VB / W) + '%';
-      li.innerHTML = '<span class="oe-nr">' + (v.k + 1) + '</span><span class="oe-plek"><span class="oe-leeg">sleep hier</span></span>';
+      li.innerHTML = '<span class="oe-nr">' + (v.k + 1) + '</span>' + (v.zin ? '<span class="oe-zin">' + esc(v.zin) + '</span>' : '') + '<span class="oe-plek"><span class="oe-leeg">sleep hier</span></span>';
       vakkenLijst.appendChild(li);
     });
     teken.appendChild(vakkenLijst);

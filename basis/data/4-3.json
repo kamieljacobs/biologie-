@@ -1,0 +1,275 @@
+{
+ "id": "4-3",
+ "code": "4.3",
+ "blok": 4,
+ "blokTitel": "Energie",
+ "titel": "Voeding en vertering",
+ "intro": "Hoe komt een boterham in je cellen terecht?",
+ "film": {
+  "href": "films/basis/4-3-voeding-en-vertering.html",
+  "titel": "Voeding en vertering",
+  "duur": "± 3½ min"
+ },
+ "meer": [],
+ "begrippen": [
+  "vertering",
+  "spijsverteringskanaal",
+  "enzym",
+  "opname",
+  "dunne darm"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Waarom moet je eten verteerd worden?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Alleen kleine deeltjes kunnen je bloed in",
+     "uitleg": "Goed. Grote stukken en grote moleculen passen niet door de darmwand."
+    },
+    {
+     "t": "Anders past het eten niet in je maag",
+     "uitleg": "Je maag kan flink uitrekken. Vertering is nodig omdat alleen kleine deeltjes je bloed in kunnen."
+    },
+    {
+     "t": "Dan proef je het eten veel beter",
+     "uitleg": "Vertering gaat niet om smaak. Alleen kleine deeltjes kunnen je bloed in."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat doen de enzymen in je verteringssappen?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Ze kauwen het eten in stukjes",
+     "uitleg": "Kauwen doe je met je tanden. Enzymen werken op moleculen."
+    },
+    {
+     "t": "Ze brengen het eten naar je maag",
+     "uitleg": "Dat doet je slokdarm. Enzymen knippen moleculen."
+    },
+    {
+     "t": "Ze knippen grote moleculen in kleine",
+     "uitleg": "Goed. Bijvoorbeeld zetmeel in kleinere suikers."
+    }
+   ]
+  },
+  {
+   "vraag": "Welke volgorde klopt voor de weg van je eten?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Mond, maag, slokdarm, dikke darm, dunne darm",
+     "uitleg": "Na de mond komt eerst de slokdarm, en de dunne darm komt vóór de dikke darm."
+    },
+    {
+     "t": "Mond, slokdarm, maag, dunne darm, dikke darm",
+     "uitleg": "Goed."
+    },
+    {
+     "t": "Mond, slokdarm, dunne darm, maag, dikke darm",
+     "uitleg": "De maag komt direct na de slokdarm, vóór de dunne darm."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat neemt je dikke darm vooral op?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Glucose uit de brij",
+     "uitleg": "De voedingsstoffen zijn dan al bijna allemaal opgenomen, in de dunne darm."
+    },
+    {
+     "t": "Eiwit uit de brij",
+     "uitleg": "Eiwit is dan al klein geknipt en opgenomen, in de dunne darm."
+    },
+    {
+     "t": "Water uit de brij",
+     "uitleg": "Goed. De voedingsstoffen zijn dan al bijna allemaal opgenomen."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "43-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Dit is je spijsverteringskanaal: de weg van je eten. Vier organen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<ellipse cx=\"320\" cy=\"62\" rx=\"48\" ry=\"56\" style=\"fill:rgba(143,160,181,.08);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M290,112 L290,140 C200,150 175,185 172,240 L168,470 C168,500 190,515 220,515 L420,515 C450,515 472,500 472,470 L468,240 C465,185 440,150 350,140 L350,112\" style=\"fill:rgba(143,160,181,.06);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M302,88 Q320,100 338,88\" style=\"fill:none;stroke:#E07A5F;stroke-width:3;stroke-linecap:round\"/><path d=\"M320,98 L320,150 C320,190 330,212 345,226\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;opacity:.85\"/><path d=\"M364,300 C366,318 360,332 350,342 L290,352 L392,352 C410,352 410,374 392,374 L292,374 C274,374 274,396 292,396 L392,396 C410,396 410,418 392,418 L292,418 C274,418 274,440 292,440 L392,440 C412,440 400,462 380,462 L262,462\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.9\"/><path d=\"M250,470 L250,338 C250,326 258,320 272,320 L412,320 C428,320 438,328 438,343 L438,462 C438,482 422,490 398,490 L335,490 L322,508\" style=\"fill:none;stroke:#8C7BBF;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;opacity:.78\"/><path d=\"M340,222 C360,198 412,200 422,230 C432,262 412,292 378,300 C356,305 340,296 344,284 C356,288 378,284 390,268 C400,252 390,236 374,236 C362,236 354,244 346,238 Z\" style=\"fill:rgba(224,122,95,.32);stroke:#E07A5F;stroke-width:2.4\"/><line x1=\"175\" y1=\"92\" x2=\"320.0\" y2=\"92.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"92.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"140.0\" y=\"75\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"175.0\" y=\"98\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">mond</text><line x1=\"175\" y1=\"165\" x2=\"321.0\" y2=\"165.0\" class=\"wijs\"/><circle cx=\"321.0\" cy=\"165.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"118.0\" y=\"148\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"175.0\" y=\"171\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">slokdarm</text><line x1=\"110\" y1=\"330\" x2=\"340.0\" y2=\"396.0\" class=\"wijs\"/><circle cx=\"340.0\" cy=\"396.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"42.0\" y=\"313\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"110.0\" y=\"336\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">dunne darm</text><line x1=\"555\" y1=\"420\" x2=\"438.0\" y2=\"400.0\" class=\"wijs\"/><circle cx=\"438.0\" cy=\"400.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"487.0\" y=\"403\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"555.0\" y=\"426\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">dikke darm</text>",
+   "breed": 640,
+   "hoog": 520,
+   "vakbreed": 160,
+   "vakjes": [
+    {
+     "naam": "maag",
+     "x": 545,
+     "y": 225,
+     "punt": [
+      402,
+      246
+     ],
+     "uitleg": "kneedt en mengt; het maagsap begint met de eiwitten"
+    }
+   ],
+   "afleiders": [
+    "speeksel"
+   ]
+  },
+  {
+   "id": "43-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Twee namen ontbreken. Volg de weg van het eten van boven naar beneden. Eén naam hoort er niet bij.",
+   "svg": "<ellipse cx=\"320\" cy=\"62\" rx=\"48\" ry=\"56\" style=\"fill:rgba(143,160,181,.08);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M290,112 L290,140 C200,150 175,185 172,240 L168,470 C168,500 190,515 220,515 L420,515 C450,515 472,500 472,470 L468,240 C465,185 440,150 350,140 L350,112\" style=\"fill:rgba(143,160,181,.06);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M302,88 Q320,100 338,88\" style=\"fill:none;stroke:#E07A5F;stroke-width:3;stroke-linecap:round\"/><path d=\"M320,98 L320,150 C320,190 330,212 345,226\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;opacity:.85\"/><path d=\"M364,300 C366,318 360,332 350,342 L290,352 L392,352 C410,352 410,374 392,374 L292,374 C274,374 274,396 292,396 L392,396 C410,396 410,418 392,418 L292,418 C274,418 274,440 292,440 L392,440 C412,440 400,462 380,462 L262,462\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.9\"/><path d=\"M250,470 L250,338 C250,326 258,320 272,320 L412,320 C428,320 438,328 438,343 L438,462 C438,482 422,490 398,490 L335,490 L322,508\" style=\"fill:none;stroke:#8C7BBF;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;opacity:.78\"/><path d=\"M340,222 C360,198 412,200 422,230 C432,262 412,292 378,300 C356,305 340,296 344,284 C356,288 378,284 390,268 C400,252 390,236 374,236 C362,236 354,244 346,238 Z\" style=\"fill:rgba(224,122,95,.32);stroke:#E07A5F;stroke-width:2.4\"/><line x1=\"175\" y1=\"92\" x2=\"320.0\" y2=\"92.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"92.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"140.0\" y=\"75\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"175.0\" y=\"98\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">mond</text><line x1=\"545\" y1=\"225\" x2=\"402.0\" y2=\"246.0\" class=\"wijs\"/><circle cx=\"402.0\" cy=\"246.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"510.0\" y=\"208\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"231\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">maag</text><line x1=\"555\" y1=\"420\" x2=\"438.0\" y2=\"400.0\" class=\"wijs\"/><circle cx=\"438.0\" cy=\"400.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"487.0\" y=\"403\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"555.0\" y=\"426\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">dikke darm</text>",
+   "breed": 640,
+   "hoog": 520,
+   "vakbreed": 160,
+   "vakjes": [
+    {
+     "naam": "slokdarm",
+     "x": 175,
+     "y": 165,
+     "punt": [
+      321,
+      165
+     ],
+     "uitleg": "brengt de hap naar de maag"
+    },
+    {
+     "naam": "dunne darm",
+     "x": 110,
+     "y": 330,
+     "punt": [
+      340,
+      396
+     ],
+     "uitleg": "hier gaat de vertering verder en worden de voedingsstoffen opgenomen in je bloed"
+    }
+   ],
+   "afleiders": [
+    "speeksel"
+   ]
+  },
+  {
+   "id": "43-laag3",
+   "soort": "schema",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Zet de namen van de organen op de goede plek. Twee namen horen er niet bij.",
+   "svg": "<ellipse cx=\"320\" cy=\"62\" rx=\"48\" ry=\"56\" style=\"fill:rgba(143,160,181,.08);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M290,112 L290,140 C200,150 175,185 172,240 L168,470 C168,500 190,515 220,515 L420,515 C450,515 472,500 472,470 L468,240 C465,185 440,150 350,140 L350,112\" style=\"fill:rgba(143,160,181,.06);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8\"/><path d=\"M302,88 Q320,100 338,88\" style=\"fill:none;stroke:#E07A5F;stroke-width:3;stroke-linecap:round\"/><path d=\"M320,98 L320,150 C320,190 330,212 345,226\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;opacity:.85\"/><path d=\"M364,300 C366,318 360,332 350,342 L290,352 L392,352 C410,352 410,374 392,374 L292,374 C274,374 274,396 292,396 L392,396 C410,396 410,418 392,418 L292,418 C274,418 274,440 292,440 L392,440 C412,440 400,462 380,462 L262,462\" style=\"fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.9\"/><path d=\"M250,470 L250,338 C250,326 258,320 272,320 L412,320 C428,320 438,328 438,343 L438,462 C438,482 422,490 398,490 L335,490 L322,508\" style=\"fill:none;stroke:#8C7BBF;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;opacity:.78\"/><path d=\"M340,222 C360,198 412,200 422,230 C432,262 412,292 378,300 C356,305 340,296 344,284 C356,288 378,284 390,268 C400,252 390,236 374,236 C362,236 354,244 346,238 Z\" style=\"fill:rgba(224,122,95,.32);stroke:#E07A5F;stroke-width:2.4\"/>",
+   "breed": 640,
+   "hoog": 520,
+   "vakbreed": 160,
+   "vakjes": [
+    {
+     "naam": "mond",
+     "x": 175,
+     "y": 92,
+     "punt": [
+      320,
+      92
+     ],
+     "uitleg": "hier kauw je het eten in stukjes; speeksel begint de vertering"
+    },
+    {
+     "naam": "slokdarm",
+     "x": 175,
+     "y": 165,
+     "punt": [
+      321,
+      165
+     ],
+     "uitleg": "brengt de hap naar de maag"
+    },
+    {
+     "naam": "maag",
+     "x": 545,
+     "y": 225,
+     "punt": [
+      402,
+      246
+     ],
+     "uitleg": "kneedt en mengt; het maagsap begint met de eiwitten"
+    },
+    {
+     "naam": "dunne darm",
+     "x": 110,
+     "y": 330,
+     "punt": [
+      340,
+      396
+     ],
+     "uitleg": "hier gaat de vertering verder en worden de voedingsstoffen opgenomen in je bloed"
+    },
+    {
+     "naam": "dikke darm",
+     "x": 555,
+     "y": 420,
+     "punt": [
+      438,
+      400
+     ],
+     "uitleg": "neemt vooral water op"
+    }
+   ],
+   "afleiders": [
+    "speeksel",
+    "bloed"
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Sommige mensen hebben door een ziekte geen maag meer. Ze eten gewoon, wel vaker kleine porties. Mist iemand het grootste deel van de dunne darm, dan lukt dat vaak niet: dan is voeding via een infuus nodig. (1) Waarom gaat het wel zonder maag? (2) Waarom bijna niet zonder dunne darm?",
+  "zinsstarters": [
+   "(1) In de maag …",
+   "(2) In de dunne darm …",
+   "Zonder dunne darm …"
+  ],
+  "oefening": {
+   "id": "43-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.",
+   "begrippen": [
+    {
+     "naam": "opname",
+     "varianten": [
+      "opgenomen",
+      "opname",
+      "opneem",
+      "in je bloed",
+      "bloed"
+     ]
+    },
+    {
+     "naam": "vertering",
+     "varianten": [
+      "verter",
+      "enzym",
+      "klein"
+     ]
+    },
+    {
+     "naam": "voedingsstoffen",
+     "varianten": [
+      "voedingsstof",
+      "glucose",
+      "moleculen"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg wat de maag doet, en dat het daarna nog verder gaat.",
+    "Ik zeg wat er in de dunne darm gebeurt.",
+    "Ik leg uit waarom je zonder dunne darm te weinig voedingsstoffen binnenkrijgt."
+   ],
+   "model": [
+    "(1) De maag kneedt en mengt het eten en begint met de vertering van eiwitten. Maar de vertering gaat daarna in de dunne darm verder. Zonder maag kan de dunne darm dat werk dus grotendeels nog doen.",
+    "In de dunne darm worden de voedingsstoffen klein gemaakt en opgenomen in je bloed. Daar gebeurt bijna alle opname.",
+    "(2) Zonder (het grootste deel van) de dunne darm komen de voedingsstoffen dus niet in je bloed, en niet bij je cellen. Daarom is dan voeding via een infuus nodig: die gaat direct in het bloed."
+   ]
+  }
+ }
+}

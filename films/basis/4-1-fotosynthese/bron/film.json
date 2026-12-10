@@ -1,0 +1,62 @@
+{
+ "slug": "4-1-fotosynthese",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=4-1",
+ "title": "Fotosynthese",
+ "sub": "hoe een plant zelf zijn voedsel maakt",
+ "puzzle": "Een boom heeft geen mond en geen maag. Toch groeit hij uit tot hoger dan een huis. Wat eet een boom eigenlijk?",
+ "meta": "blok 4 energie · 4.1",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 4 Energie",
+ "lead": "Een wilg groeit uit tot hoger dan een huis, maar hij eet geen aarde. Een oude proef met een wilgje in een pot laat zien waar al dat gewicht vandaan komt: uit de lucht en uit water. In de bladgroenkorrels van het blad maakt de plant met lichtenergie glucose uit koolstofdioxide en water. Daarbij komt zuurstof vrij.",
+ "endHaak": "waarom gaat een kamerplant in een donkere kast dood, ook al krijgt hij genoeg water?",
+ "minis": {
+  "Hoofdstuk 1 — Een boom op de weegschaal": "Waar komt het gewicht van een boom vandaan?",
+  "Hoofdstuk 2 — Een keukentje in het blad": "Wat maakt een plant, en waarvan?",
+  "Samenvatting": "Wat heb je nodig voor fotosynthese?",
+  "Raadsel": "Waarom wordt de kamerplant geel?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling (16), de docent en een onderzoeker als figurant. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q05": {
+   "q": "Waar komt al dat gewicht van de boom vandaan?",
+   "correct": 1,
+   "explain": "De boom is gemaakt van stoffen uit de lucht (koolstofdioxide) en uit water. De aarde was na vijf jaar nog geen zestig gram lichter, en licht weegt niets."
+  },
+  "q10": {
+   "q": "Waar in de plant gebeurt de meeste fotosynthese?",
+   "correct": 0,
+   "explain": "Een plant maakt zijn voedsel vooral in de bladeren, in de bladgroenkorrels. In de wortels gebeurt het bijna niet: wortels halen water op."
+  }
+ },
+ "glossary": [
+  {
+   "t": "fotosynthese",
+   "d": "Planten maken met lichtenergie glucose uit koolstofdioxide en water; er komt zuurstof vrij."
+  },
+  {
+   "t": "lichtenergie",
+   "d": "De energie in (zon)licht."
+  },
+  {
+   "t": "koolstofdioxide",
+   "d": "Gas in de lucht dat planten opnemen (en dat jij uitademt)."
+  },
+  {
+   "t": "glucose",
+   "d": "Een suiker; voedsel voor de plant, bouwstof en brandstof."
+  },
+  {
+   "t": "bladgroenkorrel",
+   "d": "Het deel van een plantencel waar fotosynthese gebeurt; groen."
+  },
+  {
+   "t": "zuurstof",
+   "d": "Gas dat bij fotosynthese vrijkomt."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Welke twee stoffen gebruikt een plant als grondstof voor fotosynthese? <span class=\"pts\">(1p)</span><br>A aarde en water<br>B koolstofdioxide en water<br>C glucose en zuurstof</p>\n<details><summary>Antwoord</summary><p>B. Koolstofdioxide komt uit de lucht, water uit de grond. Glucose en zuurstof zijn wat er bij fotosynthese ontstaat (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een leerling zegt: 'Planten maken zuurstof, zodat wij kunnen ademen.' Welke uitspraak klopt? <span class=\"pts\">(1p)</span><br>A Dat klopt: de plant maakt zuurstof voor mensen en dieren.<br>B Dat klopt niet: de plant maakt glucose voor zichzelf, en zuurstof komt daarbij vrij als restje.<br>C Dat klopt niet: planten nemen alleen zuurstof op en geven niets af.</p>\n<details><summary>Antwoord</summary><p>B. De plant maakt glucose als voedsel voor zichzelf. Zuurstof is het restje dat vrijkomt; dat wij het inademen is mooi meegenomen (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een boom groeit in tien jaar van een klein stekje uit tot een boom van honderden kilo's. De aarde rond de boom wordt bijna niet lichter. Leg uit waar het gewicht van de boom vandaan komt. Gebruik in je antwoord de woorden koolstofdioxide en glucose. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>De boom maakt in zijn bladeren met lichtenergie glucose uit koolstofdioxide uit de lucht en water (1p). Van die glucose maakt hij nieuwe takken en bladeren (bouwstof), dus het gewicht komt vooral uit de lucht en het water, niet uit de aarde (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 4 Energie, bouwsteen 4.1. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie (ook bruikbaar in de onderbouw of als herhaling). Taal B1. De film noemt alleen koolstofdioxide, water, lichtenergie, glucose, zuurstof en de bladgroenkorrel; bladgroen (chlorofyl), huidmondjes, beperkende factoren en ATP komen niet voor. Verbranding (dissimilatie) volgt in 4.2.</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel (kamerplant een maand in een donkere kast, genoeg water, goede potgrond, toch slap en geel). Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (voor fotosynthese is lichtenergie nodig; glucose is voedsel, bouwstof en brandstof; water en potgrond zijn niet het voedsel), niet het antwoord.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Van een herkenbaar moment (de leerling eet een boterham onder een grote wilg: wat eet een boom?) naar de proef van Van Helmont en dan naar het blad. Looks: Macro voor de wilg in het gras, Schema voor de proef, de vergelijking en de samenvatting; Micro alleen binnen zoomcirkels (blad → plantencellen → bladgroenkorrel). Vaste kleuren in blok 4: glucose oker zeshoekje, zuurstof teal (twee bolletjes), koolstofdioxide grijs (drie bolletjes), water lichtblauwe druppel, licht goud, energie koraal.</p>\n<ul><li><b>Cold open</b> De leerling eet onder een wilg van ± 12 m, naast een huis. Vraag: wat eet een boom eigenlijk?</li>\n<li><b>H1 Een boom op de weegschaal</b> Een onderzoeker (figurant, zonder naam: Van Helmont, verslag 1648) zet een wilgje van ruim 2 kg in een pot met ruim 90 kg aarde; vijf jaar alleen water; de boom weegt 77 kg. Voorspelvraag: uit aarde, lucht of licht (elk met water)? (M1, licht als afleider). Antwoord: lucht en water; de aarde is nog geen 60 g lichter. De onderzoeker dacht zelf 'alles uit water' (M2); de andere grondstof is koolstofdioxide. De docent laat zien dat de lucht in een lokaal ± 200 kg weegt (M3).</li>\n<li><b>H2 Een keukentje in het blad</b> Voorspelvraag: in welk deel van de plant gebeurt het meest (M5)? Antwoord: in de bladeren; wortels halen water op. Zoom: blad → plantencellen (± 50 µm) → bladgroenkorrel (± 5 µm) als keukentje. Ingrediënten koolstofdioxide en water, energie uit licht (lichtenergie), gerecht glucose, restje zuurstof (M4). Fotosynthese = 'maken met licht'. De keukenstrook wordt de woordvergelijking. Glucose is bouwstof (nieuwe takken) en brandstof (energie).</li>\n<li><b>Samenvatting</b> Keukenstrook en woordvergelijking, met bouwstof en brandstof bij de glucose.</li>\n<li><b>Raadsel</b> Kamerplant in een kast, kalender 30 dagen, gieter en zak potgrond vol; blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Proef van Van Helmont: wilgje, aarde, eindgewicht</td><td>ruim 2 kg, ruim 90 kg aarde, na 5 jaar 77 kg (+ 74 kg); omgerekend uit ponden (Engels pond)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Aarde na vijf jaar</td><td>nog geen 60 g lichter (± 2 ons = 57 g)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Tijd</td><td>bijna 400 jaar geleden (verslag gepubliceerd 1648; jaar van de proef onbekend)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Lucht in een klaslokaal</td><td>± 200 kg (8 × 7 × 3 m, 1,2 kg/m³; eigen rekenwerk)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Fotosynthese vooral in de bladeren, in wortels bijna niet</td><td>bladeren; wortels bijna niet</td><td>✓ / ≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Woordvergelijking</td><td>koolstofdioxide + water —(lichtenergie)→ glucose + zuurstof</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Maten in beeld</td><td>plantencel ± 50 µm, bladgroenkorrel ± 5 µm, wilg ± 12 m, leerling 1,65 m</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>'De boom is gemaakt van stoffen uit de lucht en water': een klein deel (mineralen) komt wel uit de grond, en een levende boom bestaat voor een flink deel uit water.</li>\n<li>Het directe product van fotosynthese is niet glucose maar een kleinere suiker, waaruit glucose en andere suikers ontstaan. De woordvergelijking met glucose is de gangbare schoolvergelijking.</li>\n<li>Bladgroen (chlorofyl), huidmondjes en de twee stappen van fotosynthese worden niet genoemd. Ook stengels en onrijpe vruchten kunnen fotosynthese doen; de film zegt 'vooral in de bladeren'.</li>\n<li>Planten gebruiken zelf ook zuurstof (verbranding, 4.2); daarom 'het meeste gaat het blad uit'.</li>\n<li>De kilo's van Van Helmont zijn omgerekend met het Engelse pond; welk pond hij gebruikte is onbekend.</li>\n<li>Stofsymbolen zijn symbolen, niet op schaal.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 4.1: leerlingen vullen de woordvergelijking aan en zetten de stofsymbolen bij de goede pijl in de tekening van de plant.</li>\n<li>Laat leerlingen vooraf schatten hoeveel de lucht in hun eigen lokaal weegt (meet lengte, breedte en hoogte; 1 m³ lucht ≈ 1,2 kg).</li></ul>\n</section>\n"
+}

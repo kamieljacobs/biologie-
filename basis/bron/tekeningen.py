@@ -497,3 +497,125 @@ def rijken(met_naam=False):
               '<text x="350" y="410" text-anchor="middle">DE MENS</text>')
         ank['geslachtsnaam'] = (292, 466); ank['soortnaam'] = (404, 466)
     return s, ank
+
+
+# ------------------------------------------------------------------ blok 4 Energie
+# Stofsymbolen in dezelfde kleuren als de films (teken_basis.js): glucose oker zeshoek, zuurstof teal 2 bolletjes,
+# koolstofdioxide grijs 3 bolletjes (midden donker), water lichtblauwe druppel, licht goud, energie koraal flits.
+def s_glucose(x, y, r=16):
+    p = ' '.join(f'{x + math.cos(math.radians(60 * i + 30)) * r:.1f},{y + math.sin(math.radians(60 * i + 30)) * r:.1f}' for i in range(6))
+    return f'<polygon points="{p}" style="fill:#C9A35C;stroke:rgba(13,20,32,.55);stroke-width:1.6"/>'
+
+
+def s_zuurstof(x, y, r=10):
+    return ''.join(f'<circle cx="{x + d:.1f}" cy="{y}" r="{r}" style="fill:#5BA4C9;stroke:rgba(13,20,32,.55);stroke-width:1.4"/>' for d in (-r * 0.8, r * 0.8))
+
+
+def s_co2(x, y, r=9):
+    return (f'<circle cx="{x - r*1.55:.1f}" cy="{y}" r="{r*0.85:.1f}" style="fill:#B9C1CE;stroke:rgba(13,20,32,.55);stroke-width:1.3"/>'
+            f'<circle cx="{x + r*1.55:.1f}" cy="{y}" r="{r*0.85:.1f}" style="fill:#B9C1CE;stroke:rgba(13,20,32,.55);stroke-width:1.3"/>'
+            f'<circle cx="{x}" cy="{y}" r="{r}" style="fill:#4A5568;stroke:rgba(13,20,32,.55);stroke-width:1.3"/>')
+
+
+def s_water(x, y, r=11):
+    return (f'<path d="M{x},{y-r*1.5:.1f} C{x+r*0.35:.1f},{y-r*0.9:.1f} {x+r},{y-r*0.2:.1f} {x+r},{y+r*0.25:.1f} A{r},{r} 0 0 1 {x-r},{y+r*0.25:.1f} '
+            f'C{x-r},{y-r*0.2:.1f} {x-r*0.35:.1f},{y-r*0.9:.1f} {x},{y-r*1.5:.1f} Z" style="fill:#7FB6E6;stroke:rgba(13,20,32,.5);stroke-width:1.3"/>')
+
+
+def s_energie(x, y, r=14):
+    pts = [(0.15, -1), (-0.55, 0.12), (-0.02, 0.12), (-0.2, 1), (0.6, -0.18), (0.05, -0.18)]
+    return '<polygon points="' + ' '.join(f'{x + a * r:.1f},{y + b * r:.1f}' for a, b in pts) + '" style="fill:#E07A5F;stroke:rgba(13,20,32,.5);stroke-width:1.2"/>'
+
+
+def s_licht(x, y, l=70, hoek=35):
+    s = f'<g transform="translate({x},{y}) rotate({hoek})">'
+    for k in (-16, 0, 16):
+        d = 'M' + ' L'.join(f'{-l + u * l:.1f},{k + math.sin(u * 12) * 5:.1f}' for u in [i / 24 for i in range(25)])
+        s += f'<path d="{d}" style="fill:none;stroke:#E0B64A;stroke-width:3.2;stroke-linecap:round"/><path d="M-12,{k-7} L0,{k} L-12,{k+7}" style="fill:none;stroke:#E0B64A;stroke-width:3.2;stroke-linecap:round"/>'
+    return s + '</g>'
+
+
+STOF = {'glucose': s_glucose, 'zuurstof': s_zuurstof, 'koolstofdioxide': s_co2, 'water': s_water, 'energie': s_energie}
+
+
+def pijl(x1, y1, x2, y2, kleur='var(--oe-lijn)', w=3, kop=12):
+    a = math.atan2(y2 - y1, x2 - x1)
+    p1 = (x2 - math.cos(a - 0.45) * kop, y2 - math.sin(a - 0.45) * kop)
+    p2 = (x2 - math.cos(a + 0.45) * kop, y2 - math.sin(a + 0.45) * kop)
+    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" style="stroke:{kleur};stroke-width:{w};stroke-linecap:round"/>'
+            f'<path d="M{p1[0]:.1f},{p1[1]:.1f} L{x2:.1f},{y2:.1f} L{p2[0]:.1f},{p2[1]:.1f}" style="fill:none;stroke:{kleur};stroke-width:{w};stroke-linecap:round;stroke-linejoin:round"/>')
+
+
+def plant_fotosynthese():
+    """4.1: plantje in een pot (640 × 440) met de stofstromen: licht op het blad, koolstofdioxide het blad in, water uit de grond omhoog,
+    zuurstof het blad uit, glucose gemaakt in het blad en via de stengel naar de rest van de plant. Ankers = het symbool."""
+    s = ''
+    s += '<path d="M250,350 L390,350 L375,430 L265,430 Z" style="fill:rgba(176,138,92,.30);stroke:var(--oe-lijn);stroke-width:2.2"/>'
+    s += '<rect x="242" y="340" width="156" height="14" rx="5" style="fill:rgba(176,138,92,.45);stroke:var(--oe-lijn);stroke-width:2"/>'
+    for d in ('M320,352 C318,375 300,390 292,410', 'M320,352 C324,380 340,392 350,412', 'M320,352 L320,418'):
+        s += f'<path d="{d}" style="fill:none;stroke:var(--oe-lijn);stroke-width:1.6;opacity:.7"/>'
+    s += '<path d="M320,352 C318,300 326,250 320,150" style="fill:none;stroke:#5FA86E;stroke-width:6;stroke-linecap:round"/>'
+
+    def blad(x, y, l, rot):
+        return (f'<g transform="translate({x},{y}) rotate({rot})"><path d="M0,0 C{l*0.3},{-l*0.32} {l*0.75},{-l*0.3} {l},0 C{l*0.75},{l*0.3} {l*0.3},{l*0.32} 0,0 Z" '
+                f'style="fill:rgba(95,168,110,.40);stroke:#5FA86E;stroke-width:2.2"/><path d="M0,0 L{l*0.92},0" style="stroke:#5FA86E;stroke-width:1.4"/></g>')
+    s += blad(320, 300, 120, -20) + blad(320, 250, 130, 200) + blad(322, 200, 150, -30) + blad(320, 160, 100, 215)
+    s += s_licht(400, 100, 70, 40)                                       # licht valt op het grote blad rechtsboven
+    s += pijl(585, 200, 470, 160) + s_co2(600, 210)                      # koolstofdioxide het blad in
+    s += pijl(320, 408, 320, 330, '#7FB6E6', 3) + s_water(352, 395)      # water uit de grond omhoog
+    s += pijl(225, 225, 120, 190) + s_zuurstof(95, 180)                  # zuurstof het blad uit
+    s += s_glucose(392, 172, 15) + pijl(375, 185, 332, 238, '#C9A35C')   # glucose in het blad gemaakt, via de stengel verder
+    ank = {'lichtenergie': (355, 70), 'koolstofdioxide': (600, 210), 'water': (352, 395), 'zuurstof': (95, 180), 'glucose': (392, 172)}
+    return s, ank
+
+
+def spiercel_verbranding():
+    """4.2: spiercel met een groot mitochondrium (640 × 440); stoffen gaan erin en eruit. Ankers bij elk symbool en het mitochondrium."""
+    s = ''
+    # spiercel: lange rechthoekige vezel, afgerond, met strepen
+    s += '<rect x="40" y="110" width="560" height="230" rx="40" style="fill:rgba(224,122,95,.08);stroke:var(--oe-lijn);stroke-width:2.5"/>'
+    s += '<rect x="48" y="118" width="544" height="214" rx="34" style="fill:none;stroke:var(--oe-lijn);stroke-width:1.1;opacity:.6"/>'
+    for x in range(70, 580, 26):
+        s += f'<line x1="{x}" y1="128" x2="{x}" y2="322" style="stroke:var(--oe-zacht,#A9B5C6);stroke-width:1;opacity:.18"/>'
+    s += '<ellipse cx="130" cy="290" rx="34" ry="18" style="fill:rgba(110,90,158,.30);stroke:#A392D6;stroke-width:2"/>'  # kern (plat, aan de rand)
+    for m in ((520, 160, 46, 10), (480, 300, 44, -12), (180, 160, 40, 15)):
+        s += mito(*m)
+    # groot mitochondrium in het midden
+    # het grote mitochondrium is een uitvergroting: gestippelde zoomcirkel eromheen
+    s += '<circle cx="320" cy="225" r="98" style="fill:var(--oe-veld,#121A26);fill-opacity:.7;stroke:var(--oe-lijn);stroke-width:1.6;stroke-dasharray:6 5"/>'
+    s += '<g transform="translate(320,225) scale(2.3)">' + mito(0, 0, 64, 0) + '</g>'
+    # stoffen
+    s += pijl(150, 40, 240, 180) + s_glucose(128, 34)                  # glucose erin
+    s += pijl(320, 40, 315, 165) + s_zuurstof(320, 30)                 # zuurstof erin
+    s += pijl(420, 265, 540, 392) + s_co2(572, 410)                    # koolstofdioxide eruit
+    s += pijl(260, 275, 190, 400, '#7FB6E6') + s_water(170, 408)       # water eruit
+    s += pijl(400, 190, 560, 60, '#E07A5F') + s_energie(585, 45, 18)   # energie
+    ank = {'glucose': (128, 34), 'zuurstof': (320, 30), 'koolstofdioxide': (572, 410), 'water': (170, 408), 'energie': (585, 45), 'mitochondrium': (290, 222)}
+    return s, ank
+
+
+def spijsvertering():
+    """4.3: spijsverteringskanaal in vooraanzicht (640 × 520), organen op hun echte plek
+    (maag links in het lichaam = rechts in beeld, hoog onder het middenrif; dikke darm als omlijsting om de dunne darm)."""
+    s = ''
+    s += '<ellipse cx="320" cy="62" rx="48" ry="56" style="fill:rgba(143,160,181,.08);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8"/>'
+    s += '<path d="M290,112 L290,140 C200,150 175,185 172,240 L168,470 C168,500 190,515 220,515 L420,515 C450,515 472,500 472,470 L468,240 C465,185 440,150 350,140 L350,112" style="fill:rgba(143,160,181,.06);stroke:var(--oe-lijn);stroke-width:1.6;opacity:.8"/>'
+    s += '<path d="M302,88 Q320,100 338,88" style="fill:none;stroke:#E07A5F;stroke-width:3;stroke-linecap:round"/>'
+    s += '<path d="M320,98 L320,150 C320,190 330,212 345,226" style="fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;opacity:.85"/>'
+    # dunne darm (eerst, dus onder de dikke darm): korte bocht uit de maag, dan een slinger in het midden
+    d = 'M364,300 C366,318 360,332 350,342 L290,352'
+    rijen = [352, 374, 396, 418, 440]
+    for k in range(1, len(rijen)):
+        y0, y1 = rijen[k - 1], rijen[k]
+        if k % 2 == 1:
+            d += f' L392,{y0} C410,{y0} 410,{y1} 392,{y1}'
+        else:
+            d += f' L292,{y0} C274,{y0} 274,{y1} 292,{y1}'
+    d += f' L392,{rijen[-1]} C412,{rijen[-1]} 400,462 380,462 L262,462'
+    s += f'<path d="{d}" style="fill:none;stroke:#C9A35C;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.9"/>'
+    # dikke darm: omhoog langs links in beeld, dwars onder de maag, omlaag rechts, dan naar het midden-onder
+    s += '<path d="M250,470 L250,338 C250,326 258,320 272,320 L412,320 C428,320 438,328 438,343 L438,462 C438,482 422,490 398,490 L335,490 L322,508" style="fill:none;stroke:#8C7BBF;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;opacity:.78"/>'
+    # maag bovenop
+    s += '<path d="M340,222 C360,198 412,200 422,230 C432,262 412,292 378,300 C356,305 340,296 344,284 C356,288 378,284 390,268 C400,252 390,236 374,236 C362,236 354,244 346,238 Z" style="fill:rgba(224,122,95,.32);stroke:#E07A5F;stroke-width:2.4"/>'
+    ank = {'mond': (320, 92), 'slokdarm': (321, 165), 'maag': (402, 246), 'dunne darm': (340, 396), 'dikke darm': (438, 400)}
+    return s, ank

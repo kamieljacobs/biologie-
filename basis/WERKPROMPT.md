@@ -35,3 +35,9 @@ Volgorde en namen: 1 Wat is leven? · 8 Werken als bioloog · 3 Stoffen van het 
 Als laatste, na alle acht blokken:
 
 > Ga verder met Basis biologie op mijn site (repo kamieljacobs/biologie-). Haal de repo binnen volgens "Snelste start" in CLAUDE.md en lees basis/ONTWERP.md en basis/WERKPROMPT.md. Alle acht blokken zijn af. Maak nu de expertopdrachten (toepassen in een nieuwe context, brug naar de havo 4/vwo 4-thema's) en de mini-proefjes bij een paar blokken, online en als werkblad met antwoordblad. Loop daarna de hele leerlijn na op samenhang (overlap, gaten, verwijzingen tussen blokken). Werk zelfstandig met meerdere feedbackrondes en sluit af met commit + push en een korte lijst wat ik moet bekijken.
+
+## Aanvulling na blok 4 (10 dec 2026)
+- Na de frisse beeldreview: speel elke film in de echte speler helemaal af (pageerror-listener, ook `?vragen=uit`); zie `bron/BRIEF-BOUW-blok4.md` en ONTWERP 'Lessen uit blok 4'.
+- Doe na de combinatie standaard een tweede blinde ronde (combinatie naast de drie originelen).
+- Films uit `hw/` in de repo zetten: `films/basis/4-1-fotosynthese/bron/bouw/pak_basis.py <d>` (kopieer naar `hw/`).
+- Stofsymbolen (glucose, zuurstof, koolstofdioxide, water, licht, energie) staan al in `teken_basis.js` en `tekeningen.py`: hergebruik ze.
