@@ -1,0 +1,24 @@
+# Werkprompt: een blok van Basis biologie bouwen
+
+Leidend voor elk volgend blok (Kamiel 10 dec 2026: na de pilot blok 2 'ga de basis maar verder afmaken'). Ontwerp en leerlijn: `basis/ONTWERP.md` (lees ook 'Hoe het gebouwd is' en 'Lessen uit de pilot'). Voorbeeld van alles: blok 2 De cel.
+
+## Wat een blok oplevert
+Per bouwsteen (3 per blok):
+1. **Film** 3–4 min, B1, één niveau, slot = raadsel zonder antwoord. FILMDATA-straat, prompt `films/PROMPT_v13.md` met B15 (3 behandelingen, blinde beoordelaar `films/BLIND-BEOORDELAAR.md`, na ronde 1 meteen een combinatie uitschrijven), stem Roos (`7qdUFMklKPaaAVMsBTBt`, eleven_v4, één take per alinea, nooit opnieuw genereren), uitspraak uit `films/uitspraak.json`, bronmap + `bron/bronnen.md`. Plek: `films/basis/<blok>-<nr>-<slug>.html`.
+2. **Opdrachten** in `basis/bron/maak.py` (zelfde vorm als 2-1/2-2/2-3): 4 ophaalvragen (even lange opties, letters gemengd, uitleg per optie), 3 aanvulkaarten in lagen (≥ 1 afleider, alleen woorden uit deze film), raadsel met neutrale zinsstarters en modeluitleg.
+3. **Werkblad + antwoordblad** (A4-pdf) via `basis/bron/werkbladen.py`.
+
+Per blok: **blokkaart** in 3 lagen (unieke werkwoorden op de pijlen) + werkblad. Op `basis/index.html` de bouwstenen van 'komt nog' naar beschikbaar (zoals blok 2).
+
+## Werkwijze
+1. **Haal binnen** volgens CLAUDE.md 'Snelste start', plus `git sparse-checkout add '/basis/**' '/js/**' '/scripts/**' '/films/basis/**' '/films/vervolg/sport-9-topsport-en-school/bron/**'`.
+2. **Engine**: werkmap `hw/` buiten de repo. Kopieer `films/basis/2-1-de-dierlijke-cel/bron/bouw/*` en `bron/src/*` naar `hw/engine/` (build.py leest al `terugHref` uit film.py). Straat: `films/vervolg/BOUWEN.md`; volledig voorbeeld per film: `films/basis/2-1-de-dierlijke-cel/bron/` (film.py, sections.html, src/scenes_b21.js, teken_b21.js, reeksbrief.md, brief.md). Gedeelde reekstekeningen in `teken_basis.js`: breid dat bestand uit met de tekeningen van het nieuwe blok en kopieer het daarna naar elke bronmap.
+3. **Reeksbrief** per blok (naar `films/basis/2-1-de-dierlijke-cel/bron/reeksbrief.md`): grenzen per film (wat níet, want dat komt in een ander blok), kleuren, cast (Noor als leerling, mevrouw Visser als docent, nooit een naam in beeld of stem), per object de echte maat en de schaal per scène (les 6).
+4. **Feiten eerst** (les 3): bronnenlogboek af vóór het inspreken.
+5. **Helpers**: één per film, met een bouwbrief zoals `basis/bron/BRIEF-BOUW.md` (pas blok en paden aan). Daarna een frisse beeldreviewer per film (C10-checklist, groottes, labels), herstel, herbouw.
+6. **Opdrachten** in maak.py, dan een aparte controleur die alles doet als zwakke leerling (Playwright 1100 en 390 px, werkbladen als pdf bekijken); punten oplossen; tweede ronde.
+7. **Controles en scripts** (CLAUDE.md): spelerfix, antwoordtekst, kortantwoord, antwoordletter, antwoordschudden, microteken, flipkaarten, licentie_noot, teller, `scripts/controle.py`. Draai repo-scripts in een slanke clone alleen op `films/basis/` en zet wijzigingen buiten `basis/` en `films/basis/` terug vóór de commit. Logregels in `films/logboek/mutaties.jsonl`, zwaktes in `fouten.jsonl`, een regel in `personages/LEVENSLOOP.md`.
+8. **Afronden**: lessen onder 'Lessen uit de pilot' in ONTWERP.md, Stand bijwerken, commit + push. Kamiel krijgt een korte kijklijst. Géén luisterpagina's (Kamiel 10 dec 2026).
+
+## Volgorde van de blokken
+Aanbevolen: blok 1 (Wat is leven?) en blok 8 (Werken als bioloog), daarna 3 t/m 7. Na blok 8 de expertopdrachten. Eén blok per chat: dat houdt de chat goedkoop (CLAUDE.md 'Zuinig met tokens').

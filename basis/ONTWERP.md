@@ -66,4 +66,4 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
-- 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); wacht op Kamiels keuring. Daarna Basis in het hoofdmenu en de volgende blokken (aanbevolen: blok 1 en 8.2).
+- 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
