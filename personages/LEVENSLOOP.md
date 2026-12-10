@@ -69,9 +69,9 @@
 Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `films/**/bron/**/*.js` en de naam in `bron/script.md`; films die een personage alleen via een variabele aanroepen ontbreken mogelijk).
 
 <!-- AUTO:start -->
-### Noor (`noor`) — 109 films
+### Noor (`noor`) — 112 films
 - `afweer`: 1-de-eerste-verdediging, 2-antistoffen-op-maat, 3-t-cellen-en-virussen, 4-vaccins-allergie-en-bloedgroepen
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 3-1-atomen-moleculen-en-water, 3-2-koolhydraten-vetten-eiwitten, 3-3-diffusie-en-osmose, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 3-1-atomen-moleculen-en-water, 3-2-koolhydraten-vetten-eiwitten, 3-3-diffusie-en-osmose, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: celorganellen, diffusie-osmose, microben, stamcellen, van-molecuul-tot-biosfeer
 - `dna`: 1-wat-is-dna, 2-dna-kopieren, 7-dna-lezen
 - `dna-technieken`: 2-op-lengte-gesorteerd
@@ -157,8 +157,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `vervolg`: bioinformatica-1-zoeken-in-dna, bioinformatica-2-miljoenen-varianten, bioinformatica-3-een-uitbraak-volgen, bioinformatica-4-eiwitstructuur-voorspellen, biomedisch-1-signalen-in-de-cel, biomedisch-2-crispr-wat-doet-dit-gen, biomedisch-3-van-lab-tot-patient, biomedisch-4-toeval-of-echt, diergeneeskunde-3-van-dier-naar-mens, farmacie-3-achter-de-balie, forensisch-1-sporen, forensisch-2-hoe-zeker-is-een-match, forensisch-3-hoe-lang-al-dood, forensisch-4-stille-getuigen, fysiotherapie-1-wat-is-er-met-die-knie, geneeskunde-1-van-klacht-naar-diagnose, geneeskunde-2-als-regelkringen-ontsporen, geneeskunde-3-welk-antibioticum, geneeskunde-4-wat-de-patholoog-ziet, labtechniek-2-van-buisje-tot-uitslag, labtechniek-3-wat-staat-er-op-je-bloeduitslag, labtechniek-4-antibioticaresistentie, mbrt-1-in-het-lichaam-kijken, mbrt-2-bestraling, neurowetenschappen-2-brein-en-computer, neurowetenschappen-3-als-hersencellen-uitvallen, pedagogiek-2-opgroeien-onder-druk, psychologie-1-welke-therapie-werkt, psychologie-2-kijken-in-een-denkend-brein, psychologie-3-aanleg-of-opvoeding, psychologie-4-meten-wat-je-niet-kunt-zien, psychologie-6-kun-je-je-geheugen-vertrouwen, psychologie-7-waarom-raakt-de-een-opgebrand, sport-4-een-doel-of-alles-tegelijk, tandheelkunde-3-bloedend-tandvlees, verloskunde-2-wat-meet-de-verloskundige, verpleegkunde-1-bel-je-de-arts
 - `voortplanting`: 3-anticonceptie-soa-voortplantingstechniek, 4-sekse-gender-diversiteit
 
-### Lotte (`lotte`) — 34 films
+### Lotte (`lotte`) — 35 films
 - `afweer`: 3-t-cellen-en-virussen, 4-vaccins-allergie-en-bloedgroepen
+- `basis`: 6-1-dna-gen-chromosoom
 - `ecologie`: 5-binnen-de-grenzen
 - `examens`: vwo-2018-2
 - `extra`: bestaat-dit-echt
@@ -170,8 +171,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `vervolg`: diergeneeskunde-2-bronst-dekken-kalven, diergeneeskunde-3-van-dier-naar-mens, diergeneeskunde-4-welzijn-meten, fysiotherapie-1-wat-is-er-met-die-knie, leraar-2-een-practicum-dat-werkt, mbrt-1-in-het-lichaam-kijken, neurowetenschappen-1-je-brein-vult-het-in, psychologie-1-welke-therapie-werkt, psychologie-4-meten-wat-je-niet-kunt-zien, sport-7-na-de-race, tandheelkunde-2-van-glazuur-tot-zenuw, tuin-1-welke-plant-waar, tuin-2-natuur-in-de-stad, verpleegkunde-2-hoe-weefsel-herstelt
 - `voortplanting`: 3-anticonceptie-soa-voortplantingstechniek
 
-### Teun (`kind`) — 19 films
+### Teun (`kind`) — 20 films
 - `afweer`: 2-antistoffen-op-maat
+- `basis`: 6-2-celdeling-en-voortplanting
 - `cellen`: microben
 - `ecologie`: 5-waarom-zo-weinig-roofdieren
 - `examens`: vwo-2018-2
@@ -192,8 +194,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voeding`: 1-wat-zit-er-in-je-eten, 4-van-darm-naar-bloed, 5-de-lever-als-fabriek, 6-je-darmbewoners
 - `voortplanting`: 4-sekse-gender-diversiteit, zwanger
 
-### Mevrouw Visser (`visser`) — 33 films
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+### Mevrouw Visser (`visser`) — 36 films
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 6-1-dna-gen-chromosoom, 6-2-celdeling-en-voortplanting, 6-3-eigenschappen-erven, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: microben
 - `dna`: 2-dna-kopieren, 7-dna-lezen
 - `erfelijkheid`: 1-chromosomen, 2-monohybride-kruisingen, 4-dihybride-kruising-en-gekoppelde-overerving, 5-overerving-via-x-chromosomen-en-mitochondrien, 6-stambomen-en-kansrekenen
@@ -203,8 +205,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `vervolg`: geneeskunde-4-wat-de-patholoog-ziet, leraar-1-waar-blijft-je-vet, leraar-2-een-practicum-dat-werkt, sport-7-na-de-race, sport-9-topsport-en-school
 - `zenuwstelsel`: 5-het-hoofdkantoor, 9-spieren-en-beweging
 
-### Opa Henk (`henk`) — 46 films
+### Opa Henk (`henk`) — 47 films
 - `afweer`: 3-t-cellen-en-virussen
+- `basis`: 6-3-eigenschappen-erven
 - `dna`: 7-dna-lezen, 8-wat-heb-jij-aan-dna
 - `ecologie`: 4-ingrijpen-of-laten-gaan, 5-binnen-de-grenzen
 - `erfelijkheid`: 4-dihybride-kruising-en-gekoppelde-overerving
@@ -254,7 +257,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 ### Mondhygiënist Ilse (`ilse`) — 3 films
 - `vervolg`: tandheelkunde-1-zuur-in-je-mond, tandheelkunde-3-bloedend-tandvlees, tandheelkunde-4-een-tand-door-bot
 
-### Linda (`linda`) — 9 films
+### Linda (`linda`) — 10 films
+- `basis`: 6-2-celdeling-en-voortplanting
 - `cellen`: onderzoek-doen
 - `dna`: 7-dna-lezen
 - `evolutie`: x2-het-ontstaan-van-het-leven
@@ -262,7 +266,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voortplanting`: bevruchting, celdeling, zwanger
 - `zenuwstelsel`: 4-knoeien-met-de-spleet, 8-zintuigen
 
-### Rachid (`rachid`) — 5 films
+### Rachid (`rachid`) — 6 films
+- `basis`: 6-2-celdeling-en-voortplanting
 - `dna`: 7-dna-lezen
 - `ecologie`: 5-waarom-zo-weinig-roofdieren
 - `evolutie`: x2-het-ontstaan-van-het-leven

@@ -1,0 +1,58 @@
+{
+ "slug": "6-1-dna-gen-chromosoom",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=6-1",
+ "title": "DNA, gen, chromosoom",
+ "sub": "waar je erfelijke instructies zitten",
+ "puzzle": "Ze heeft de krullen van haar moeder. Waar zitten de instructies daarvoor?",
+ "meta": "blok 6 doorgeven · 6.1",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 6 Doorgeven",
+ "lead": "In bijna elke cel van je lichaam zit een celkern met DNA: een heel lange, dunne draad met instructies, uitgerold ongeveer twee meter. Het DNA is opgerold in 46 chromosomen, in 23 paren: van elk paar één van je moeder en één van je vader. Op een chromosoom liggen veel genen. Een gen is de instructie voor één eiwit. De film vergelijkt het DNA met een kookboek.",
+ "endHaak": "een eeneiige tweeling heeft hetzelfde DNA, en toch zijn ze niet gelijk. Hoe kan dat?",
+ "minis": {
+  "Hoofdstuk 1 — Het kookboek in de kern": "Zit in elke cel ander DNA?",
+  "Hoofdstuk 2 — Delen en recepten": "Is een gen hetzelfde als een chromosoom?",
+  "Samenvatting": "Van groot naar klein: cel, kern, chromosoom, gen.",
+  "Raadsel": "Hetzelfde DNA, toch verschillend?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, haar moeder, vader en broertje, de docent, en een tweeling als figuranten in het raadsel. Kleurtaal: chromosoom van vader donkerblauw, van moeder zandgeel, gen goud, celkern paars. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q07": {
+   "q": "Waar zit het DNA voor haar krullen?",
+   "correct": 2,
+   "explain": "c. In bijna al haar cellen. Bijna elke cel heeft een kern met al het DNA, ook een huidcel of een spiercel. Het DNA zit dus niet alleen in de haarwortels of alleen in bloed en geslachtscellen. Rode bloedcellen hebben bijvoorbeeld geen kern."
+  },
+  "q15": {
+   "q": "Het meisje heeft de krullen van haar moeder. Hoe zit dat in haar DNA?",
+   "correct": 0,
+   "explain": "a. Krullen hangen af van meer genen, die op verschillende chromosomen liggen. Een gen is geen heel chromosoom: op één chromosoom liggen heel veel genen. En de genen komen van moeder én van vader, ook als je meer op één van hen lijkt."
+  }
+ },
+ "glossary": [
+  {
+   "t": "DNA",
+   "d": "Lange draad in de celkern met alle instructies voor je lichaam."
+  },
+  {
+   "t": "chromosoom",
+   "d": "Een opgerold stuk DNA. Een mens heeft er 46."
+  },
+  {
+   "t": "chromosomenpaar",
+   "d": "Twee chromosomen die bij elkaar horen: één van je moeder, één van je vader. Een mens heeft 23 paren."
+  },
+  {
+   "t": "gen",
+   "d": "Stukje DNA met de instructie voor één eiwit."
+  },
+  {
+   "t": "erfelijke eigenschap",
+   "d": "Eigenschap die je via je DNA van je ouders krijgt."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Hoeveel chromosomen heeft een spiercel van een mens?<br>a. 23<br>b. 46<br>c. 92 <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. 46 chromosomen, in 23 paren. Bijna elke cel van je lichaam heeft hetzelfde DNA, dus ook een spiercel heeft er 46.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Wat is een gen?<br>a. een opgerold stuk DNA<br>b. een stukje DNA met de instructie voor één eiwit<br>c. twee chromosomen die bij elkaar horen <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Een gen is een stukje DNA met de instructie voor één eiwit. Een opgerold stuk DNA is een chromosoom (a); twee chromosomen die bij elkaar horen zijn een chromosomenpaar (c). Op één chromosoom liggen heel veel genen.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een jongen lijkt veel meer op zijn vader dan op zijn moeder. Hij zegt: 'Ik heb vast meer chromosomen van mijn vader.' Klopt dat? Leg uit. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Nee (1p). Van elk chromosomenpaar komt er één van je moeder en één van je vader: 23 van elk (1p). Dat je meer op één ouder lijkt, komt niet door meer DNA van die ouder.</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 6 Doorgeven, bouwsteen 6.1. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis uit blok 2 (celkern met instructies) en blok 3.2 (eiwitten als bouwstoffen). Geen DNA kopiëren, geen eiwitsynthese in stappen, geen geslachtschromosomen, geen mutaties en nog geen allelen (dat is 6.3). Celdeling en geslachtscellen komen in 6.2.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Eén zoom van buiten naar binnen en weer terug, met een vergelijking: het DNA is een kookboek, een chromosoom een deel van het boek, een gen één recept. Look Schema; Macro kort in de keuken (familiefoto), Micro alleen in zoomcirkels. Kleurtaal: chromosoom van vader donkerblauw, van moeder zandgeel, gen goud, celkern paars.</p>\n<ul><li><b>Cold open</b> De leerling pakt de familiefoto van de koelkast: zij heeft de krullen van haar moeder, haar broertje de neus van zijn vader. Waar zitten de instructies?</li>\n<li><b>H1 Het kookboek in de kern</b> Zoom door de wang naar een huidcel en de celkern: daarin een lange, dunne draad, het DNA, met een code van vier letters. Uitgerold ongeveer twee meter, langer dan de leerling. Vraag: waar zit het DNA voor haar krullen? Antwoord c: in bijna al haar cellen. Huidcel, spiercel en zenuwcel hebben hetzelfde boek, maar slaan andere bladzijden open; een rode bloedcel heeft geen kern.</li>\n<li><b>H2 Delen en recepten</b> De draad rolt op tot een chromosoom (een deel van het boek). Op het bord legt de docent 46 chromosomen in 23 paren en wijst: van elk paar één van moeder (zandgeel), één van vader (donkerblauw), ook als je meer op je moeder lijkt. Op een chromosoom een gouden bandje: een gen, één recept, de instructie voor één eiwit. Vraag: hoe zit het met haar krullen in haar DNA? Antwoord a: meer genen, op meer chromosomen. Erfelijke eigenschap.</li>\n<li><b>Samenvatting</b> Terug naar buiten, één beeld per zin: kern met DNA, chromosoom, 23 paren, één paar (moeder/vader), gen, en de keuken met de familiefoto.</li>\n<li><b>Raadsel</b> Een eeneiige tweeling heeft hetzelfde DNA, maar de één heeft een litteken op haar knie en de ander is langer. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film zegt bewust niets over de invloed van de omgeving.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>DNA in de celkern</td><td>lange draad met instructies; code van vier letters</td><td>✓</td><td>MedlinePlus Genetics (What is DNA?); OpenStax Biology 2e 10.1 en 14.2</td></tr>\n<tr><td>Lengte</td><td>uitgerold ongeveer 2 m per celkern</td><td>✓</td><td>OpenStax Biology 2e 10.1; Nature Scitable; BioNumbers</td></tr>\n<tr><td>Zelfde DNA</td><td>bijna elke cel heeft hetzelfde DNA; cellen gebruiken andere genen</td><td>✓ / ≈</td><td>MedlinePlus; OpenStax Biology 2e 16; Gilbert, Developmental Biology</td></tr>\n<tr><td>Rode bloedcel</td><td>geen kern</td><td>✓</td><td>Whitehead Institute (MIT); Britannica</td></tr>\n<tr><td>Chromosomen</td><td>46, in 23 paren; van elk paar één van moeder, één van vader</td><td>✓</td><td>OpenStax 10.1; NHGRI Chromosomes Fact Sheet; MedlinePlus</td></tr>\n<tr><td>Gen</td><td>stukje DNA met de instructie voor één eiwit</td><td>≈</td><td>MedlinePlus; NHGRI Talking Glossary ('most genes code for specific proteins')</td></tr>\n<tr><td>Krullen</td><td>hangen af van meer genen op verschillende chromosomen</td><td>✓</td><td>Liu e.a. 2018 (Hum Mol Genet); Medland e.a. 2009 (Am J Hum Genet); NHGRI 'Polygenic trait'</td></tr>\n<tr><td>Eeneiige tweeling</td><td>hetzelfde DNA</td><td>≈</td><td>Jonsson e.a. 2021 (Nat Genet): gemiddeld ± 5 vroege mutaties verschil</td></tr>\n<tr><td>Maten in beeld</td><td>huidcel ± 15 µm, celkern ± 6 µm, chromosoom ± 5 µm, rode bloedcel ± 8 µm</td><td>≈</td><td>OpenStax 4.1, 4.2; BioNumbers; Kimball's Biology Pages</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>'Bijna elke cel heeft hetzelfde DNA': rode bloedcellen hebben geen kern, geslachtscellen hebben de helft (6.2), en enkele afweercellen verschillen een beetje.</li>\n<li>Een klein deel van het DNA zit niet in de kern maar in de mitochondriën (alleen van de moeder); de film noemt dat niet.</li>\n<li>'Een opgerold stuk DNA': chromosomen zijn het sterkst opgerold tijdens de celdeling; daarbuiten ligt het DNA losser, maar ook dan in 46 aparte stukken.</li>\n<li>'Een gen is de instructie voor één eiwit': de meeste genen wel; sommige genen maken een RNA zonder eiwit.</li>\n<li>Een eeneiige tweeling heeft vrijwel hetzelfde DNA: gemiddeld verschillen ze ± 5 mutaties (Jonsson e.a. 2021). Voor het raadsel telt dat niet.</li>\n<li>De kookboekvergelijking is een model: 'andere bladzijden openslaan' staat voor genen die in de ene cel wel en in de andere niet gebruikt worden.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 6.1 (stap 1–4) en het werkblad van blok 6: in stap 4 lossen leerlingen het raadsel van de tweeling op.</li>\n<li>Familiekenmerk-turflijst: leerlingen turven bij zichzelf (of bij een bekende familie uit een foto) een paar zichtbare kenmerken (haar, oorlellen, sproeten) en op welke ouder ze lijken. Bespreek: lijk je op één ouder, dan heb je toch 23 chromosomen van elk.</li>\n<li>Laat leerlingen narekenen: 2 m DNA in een kern van ± 6 µm is meer dan 300.000 keer zo lang als de kern breed is.</li></ul>\n</section>\n"
+}

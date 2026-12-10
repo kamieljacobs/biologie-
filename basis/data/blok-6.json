@@ -1,0 +1,256 @@
+{
+ "id": "blok-6",
+ "blok": 6,
+ "titel": "Blokkaart Doorgeven",
+ "intro": "De kernbegrippen van blok 6 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: een zaadcel → zwemt naar → een eicel.",
+ "bouwstenen": [
+  "6-1",
+  "6-2",
+  "6-3"
+ ],
+ "voorbeeld": "een zaadcel → zwemt naar → een eicel",
+ "lagen": [
+  {
+   "id": "b6-laag1",
+   "soort": "schema",
+   "titel": "Laag 1 · bijna alles gegeven",
+   "opdracht": "Op deze begrippenkaart staan de kernbegrippen van blok 6 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Twee passen er niet.",
+   "svg": "<defs><marker id=\"bk-pijl4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"268\" y1=\"60\" x2=\"552\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"331\" y=\"16\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat het</text><line x1=\"648\" y1=\"60\" x2=\"962\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"675\" y=\"16\" width=\"260\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"805\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">heeft als stukje een</text><line x1=\"600\" y1=\"92\" x2=\"600\" y2=\"198\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"476\" y=\"128\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"151\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is opgerold tot een</text><line x1=\"1010\" y1=\"198\" x2=\"1010\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"874\" y=\"128\" width=\"271\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1010\" y=\"151\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een versie van een</text><line x1=\"267\" y1=\"368\" x2=\"523\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"292\" y=\"306\" width=\"164\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"374\" y=\"330\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">kopieert elk</text><line x1=\"267\" y1=\"538\" x2=\"523\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"310\" y=\"476\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"374\" y=\"500\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">maakt een</text><line x1=\"600\" y1=\"432\" x2=\"600\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><line x1=\"600\" y1=\"602\" x2=\"600\" y2=\"708\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"536\" y=\"638\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"661\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">geeft een</text><line x1=\"1010\" y1=\"368\" x2=\"1010\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"916\" y=\"298\" width=\"188\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1010\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">beschrijft een</text><line x1=\"1010\" y1=\"708\" x2=\"1010\" y2=\"602\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl4)\"/><rect x=\"892\" y=\"638\" width=\"236\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1010\" y=\"661\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bepaalt (mede) het</text><rect x=\"120\" y=\"36\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celkern</text><rect x=\"560\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">DNA</text><rect x=\"970\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gen</text><rect x=\"508\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">chromosoom</text><rect x=\"955\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">allel</text><rect x=\"53\" y=\"376\" width=\"275\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gewone celdeling</text><rect x=\"493\" y=\"376\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">geslachtscel</text><rect x=\"933\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">dominant</text><rect x=\"68\" y=\"546\" width=\"245\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reductiedeling</text><rect x=\"500\" y=\"546\" width=\"200\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchting</text><rect x=\"933\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">fenotype</text><rect x=\"470\" y=\"716\" width=\"260\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchte eicel</text><rect x=\"933\" y=\"716\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">genotype</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 190,
+   "vakjes": [
+    {
+     "naam": "smelt samen bij de",
+     "x": 600,
+     "y": 485,
+     "punt": [
+      600,
+      485
+     ],
+     "uitleg": "geslachtscel smelt samen bij de bevruchting",
+     "van": "geslachtscel",
+     "naar": "bevruchting",
+     "zin": "geslachtscel → … → bevruchting"
+    }
+   ],
+   "afleiders": [
+    "mengt",
+    "halveert"
+   ]
+  },
+  {
+   "id": "b6-laag2",
+   "soort": "schema",
+   "titel": "Laag 2 · de helft zelf",
+   "opdracht": "Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: de celkern bevat het DNA. Eén werkwoord past nergens.",
+   "svg": "<defs><marker id=\"bk-pijl5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"268\" y1=\"60\" x2=\"552\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"331\" y=\"16\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat het</text><line x1=\"648\" y1=\"60\" x2=\"962\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><line x1=\"600\" y1=\"92\" x2=\"600\" y2=\"198\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"476\" y=\"128\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"151\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is opgerold tot een</text><line x1=\"1010\" y1=\"198\" x2=\"1010\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><line x1=\"267\" y1=\"368\" x2=\"523\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"292\" y=\"306\" width=\"164\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"374\" y=\"330\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">kopieert elk</text><line x1=\"267\" y1=\"538\" x2=\"523\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><line x1=\"600\" y1=\"432\" x2=\"600\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"482\" y=\"468\" width=\"236\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"491\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">smelt samen bij de</text><line x1=\"600\" y1=\"602\" x2=\"600\" y2=\"708\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"536\" y=\"638\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"661\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">geeft een</text><line x1=\"1010\" y1=\"368\" x2=\"1010\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"916\" y=\"298\" width=\"188\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1010\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">beschrijft een</text><line x1=\"1010\" y1=\"708\" x2=\"1010\" y2=\"602\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl5)\"/><rect x=\"120\" y=\"36\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celkern</text><rect x=\"560\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">DNA</text><rect x=\"970\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gen</text><rect x=\"508\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">chromosoom</text><rect x=\"955\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">allel</text><rect x=\"53\" y=\"376\" width=\"275\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gewone celdeling</text><rect x=\"493\" y=\"376\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">geslachtscel</text><rect x=\"933\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">dominant</text><rect x=\"68\" y=\"546\" width=\"245\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reductiedeling</text><rect x=\"500\" y=\"546\" width=\"200\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchting</text><rect x=\"933\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">fenotype</text><rect x=\"470\" y=\"716\" width=\"260\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchte eicel</text><rect x=\"933\" y=\"716\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">genotype</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 190,
+   "vakjes": [
+    {
+     "naam": "heeft als stukje een",
+     "x": 805,
+     "y": 34,
+     "punt": [
+      805,
+      34
+     ],
+     "uitleg": "DNA heeft als stukje een gen",
+     "van": "DNA",
+     "naar": "gen",
+     "zin": "DNA → … → gen"
+    },
+    {
+     "naam": "is een versie van een",
+     "x": 1010,
+     "y": 145,
+     "punt": [
+      1010,
+      145
+     ],
+     "uitleg": "allel is een versie van een gen",
+     "van": "allel",
+     "naar": "gen",
+     "zin": "allel → … → gen"
+    },
+    {
+     "naam": "maakt een",
+     "x": 374,
+     "y": 494,
+     "punt": [
+      374,
+      494
+     ],
+     "uitleg": "reductiedeling maakt een geslachtscel",
+     "van": "reductiedeling",
+     "naar": "geslachtscel",
+     "zin": "reductiedeling → … → geslachtscel"
+    },
+    {
+     "naam": "bepaalt (mede) het",
+     "x": 1010,
+     "y": 655,
+     "punt": [
+      1010,
+      655
+     ],
+     "uitleg": "genotype bepaalt (mede) het fenotype",
+     "van": "genotype",
+     "naar": "fenotype",
+     "zin": "genotype → … → fenotype"
+    }
+   ],
+   "afleiders": [
+    "mengt"
+   ]
+  },
+  {
+   "id": "b6-laag3",
+   "soort": "schema",
+   "titel": "Laag 3 · helemaal zelf",
+   "opdracht": "Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.",
+   "svg": "<defs><marker id=\"bk-pijl6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"268\" y1=\"60\" x2=\"552\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"648\" y1=\"60\" x2=\"962\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"600\" y1=\"92\" x2=\"600\" y2=\"198\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"1010\" y1=\"198\" x2=\"1010\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"267\" y1=\"368\" x2=\"523\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"267\" y1=\"538\" x2=\"523\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"600\" y1=\"432\" x2=\"600\" y2=\"538\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"600\" y1=\"602\" x2=\"600\" y2=\"708\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"1010\" y1=\"368\" x2=\"1010\" y2=\"262\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><line x1=\"1010\" y1=\"708\" x2=\"1010\" y2=\"602\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl6)\"/><rect x=\"120\" y=\"36\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celkern</text><rect x=\"560\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">DNA</text><rect x=\"970\" y=\"36\" width=\"79\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gen</text><rect x=\"508\" y=\"206\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">chromosoom</text><rect x=\"955\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">allel</text><rect x=\"53\" y=\"376\" width=\"275\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">gewone celdeling</text><rect x=\"493\" y=\"376\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">geslachtscel</text><rect x=\"933\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">dominant</text><rect x=\"68\" y=\"546\" width=\"245\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reductiedeling</text><rect x=\"500\" y=\"546\" width=\"200\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchting</text><rect x=\"933\" y=\"546\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">fenotype</text><rect x=\"470\" y=\"716\" width=\"260\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bevruchte eicel</text><rect x=\"933\" y=\"716\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">genotype</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 190,
+   "vakjes": [
+    {
+     "naam": "bevat het",
+     "x": 395,
+     "y": 34,
+     "punt": [
+      395,
+      34
+     ],
+     "uitleg": "celkern bevat het DNA",
+     "van": "celkern",
+     "naar": "DNA",
+     "zin": "celkern → … → DNA"
+    },
+    {
+     "naam": "heeft als stukje een",
+     "x": 805,
+     "y": 34,
+     "punt": [
+      805,
+      34
+     ],
+     "uitleg": "DNA heeft als stukje een gen",
+     "van": "DNA",
+     "naar": "gen",
+     "zin": "DNA → … → gen"
+    },
+    {
+     "naam": "is opgerold tot een",
+     "x": 600,
+     "y": 145,
+     "punt": [
+      600,
+      145
+     ],
+     "uitleg": "DNA is opgerold tot een chromosoom",
+     "van": "DNA",
+     "naar": "chromosoom",
+     "zin": "DNA → … → chromosoom"
+    },
+    {
+     "naam": "is een versie van een",
+     "x": 1010,
+     "y": 145,
+     "punt": [
+      1010,
+      145
+     ],
+     "uitleg": "allel is een versie van een gen",
+     "van": "allel",
+     "naar": "gen",
+     "zin": "allel → … → gen"
+    },
+    {
+     "naam": "kopieert elk",
+     "x": 374,
+     "y": 324,
+     "punt": [
+      374,
+      324
+     ],
+     "uitleg": "gewone celdeling kopieert elk chromosoom",
+     "van": "gewone celdeling",
+     "naar": "chromosoom",
+     "zin": "gewone celdeling → … → chromosoom"
+    },
+    {
+     "naam": "maakt een",
+     "x": 374,
+     "y": 494,
+     "punt": [
+      374,
+      494
+     ],
+     "uitleg": "reductiedeling maakt een geslachtscel",
+     "van": "reductiedeling",
+     "naar": "geslachtscel",
+     "zin": "reductiedeling → … → geslachtscel"
+    },
+    {
+     "naam": "smelt samen bij de",
+     "x": 600,
+     "y": 485,
+     "punt": [
+      600,
+      485
+     ],
+     "uitleg": "geslachtscel smelt samen bij de bevruchting",
+     "van": "geslachtscel",
+     "naar": "bevruchting",
+     "zin": "geslachtscel → … → bevruchting"
+    },
+    {
+     "naam": "geeft een",
+     "x": 600,
+     "y": 655,
+     "punt": [
+      600,
+      655
+     ],
+     "uitleg": "bevruchting geeft een bevruchte eicel",
+     "van": "bevruchting",
+     "naar": "bevruchte eicel",
+     "zin": "bevruchting → … → bevruchte eicel"
+    },
+    {
+     "naam": "beschrijft een",
+     "x": 1010,
+     "y": 315,
+     "punt": [
+      1010,
+      315
+     ],
+     "uitleg": "dominant beschrijft een allel",
+     "van": "dominant",
+     "naar": "allel",
+     "zin": "dominant → … → allel"
+    },
+    {
+     "naam": "bepaalt (mede) het",
+     "x": 1010,
+     "y": 655,
+     "punt": [
+      1010,
+      655
+     ],
+     "uitleg": "genotype bepaalt (mede) het fenotype",
+     "van": "genotype",
+     "naar": "fenotype",
+     "zin": "genotype → … → fenotype"
+    }
+   ],
+   "afleiders": [
+    "mengt",
+    "halveert"
+   ]
+  }
+ ]
+}

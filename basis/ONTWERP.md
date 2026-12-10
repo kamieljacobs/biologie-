@@ -112,6 +112,15 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 6. **Kaart 3 alleen met organen en situaties uit de film zelf** (de alvleesklier kwam pas in 5.3, een 'bal vangen' stond in geen enkele film).
 7. **Gedeelde bestanden** (`maak.py`, `index.html`) worden door andere chats tegelijk aangepast: blok 5 staat daarom in een eigen `basis/bron/blok5.py` (+ `tekeningen5.py`), `maak.py` roept alleen `blok5.alles()` aan, en `basis/bron/index_blok.py <n>` zet een af blok idempotent open op `index.html` (na een conflict: versie van main nemen en het script opnieuw draaien). Repo-scripts (spelerfix, licentie_noot, teller …) raken ook andere films: alles buiten `basis/` en `films/basis/<blok>-*` terugzetten vóór de commit, maar **niet** de logboeken in `films/logboek/` (daar staan de eigen regels).
 
+## Lessen uit blok 6 Doorgeven (10–11 dec 2026)
+1. **Kleuren eerst naast BEELDAFSPRAKEN leggen**: de reeksbrief noemde vader teal / moeder oker (zoals de erfelijkheidslessen), maar BEELDAFSPRAKEN (bindend, palet B) zegt vader donkerblauw `#34609A`, moeder zandgeel `#F2CF7A`. Pas gemerkt door de tekenaar. Zandgeel op wit papier en goud op zandgeel hebben weinig contrast: donkerder rand en letters in de tekstkleur met een gekleurd streepje eronder.
+2. **Ronde 2 werkte nu wel**: twee van de drie combinaties wonnen duidelijk (54–50, 63–58). Het verschil met blok 5: de combinatie nam de reparaties van ronde 1 al op én hield zich aan de bindende kleuren, terwijl de runner-up dat niet deed.
+3. **Zinsstarters op het werkblad** zijn net zo gevaarlijk als begripnamen: 'Een eicel van het paard …' + 'Van de ezel …' + 'Samen …' is de oplossing. Starters geven alleen het onderwerp ('Het paard …', 'De ezel …').
+4. **Hoofdletters in de begrippencheck**: de check is hoofdletterongevoelig, dus 'gg' vinkt ook 'GG' aan. Genotypen niet als variant gebruiken; zoek op woorden ('kleine g', 'twee keer g').
+5. **Tekening en vraag op één kaart moeten bij elkaar passen**: een tekening van de reductiedeling bij een stap over gewone celdeling leert het omgekeerde. Zet de stappen in de volgorde van de tekening.
+6. **Een onthulling in beeld niet al eerder tonen** (6.3: de kleine g stond al in de erwten vóór de trage zoom die hem moest onthullen).
+7. **Terugblik**: 5.1 (op blok 4) en 6.1 (op blok 5) hebben nu het veld `terugblik`.
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
 - 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
@@ -120,3 +129,4 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 - 10 dec 2026 (avond): blok 4 Energie af (4.1 Fotosynthese, 4.2 Verbranding in je cellen, 4.3 Voeding en vertering; opdrachten, blokkaart, werkbladen; terugblik naar blok 2), autonoom gebouwd volgens `WERKPROMPT.md`; nog niet door Kamiel bekeken.
 - 10–11 dec 2026: blok 3 Stoffen van het leven af (3.1 Atomen, moleculen en water · 3.2 Koolhydraten, vetten, eiwitten · 3.3 Diffusie en osmose; opdrachten met terugblik op blok 2, blokkaart, werkbladen); autonoom gebouwd, nog niet door Kamiel bekeken. Reeksbrief in elke bronmap (`bron/reeksbrief.md`).
 - 10 dec 2026 (nacht): blok 5 Je lichaam als systeem af (5.1 De orgaanstelsels, 5.2 Bloed, hart en longen, 5.3 Regelen: zenuwen en hormonen; opdrachten, blokkaart, werkbladen); rode draad: één leerling, één dag (sprint, fiets, hete pan, kantine). Autonoom gebouwd; alle drie B15-rondes nipt (Kamiel kan nog kiezen). Nog niet door Kamiel bekeken.
+- 11 dec 2026 (nacht): blok 6 Doorgeven af (6.1 DNA, gen, chromosoom · 6.2 Celdeling en voortplanting · 6.3 Eigenschappen erven; opdrachten met terugblik op blok 5, blokkaart, werkbladen); rode draad: de familie van de leerling en de erwten van opa. Autonoom gebouwd; 6.1 en 6.2 B15 duidelijk, 6.3 nipt. Nog niet door Kamiel bekeken.

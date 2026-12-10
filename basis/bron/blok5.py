@@ -55,6 +55,19 @@ def b51():
         'film': {'href': 'films/basis/5-1-de-orgaanstelsels.html', 'titel': 'De orgaanstelsels', 'duur': '± 3 min'},
         'meer': [{'titel': 'Een rondleiding door je lichaam', 'href': 'films/onderbouw/32a/2b-rondleiding-door-je-lichaam/index.html', 'tekst': 'Een langere film: een dag uit je leven, met veel meer organen en bij welk stelsel ze horen.'}],
         'begrippen': ['orgaan', 'orgaanstelsel', 'spijsverteringsstelsel', 'ademhalingsstelsel', 'uitscheidingsstelsel'],
+        'terugblik': {'titel': 'Eerst even terug: blok 4 Energie', 'tekst': 'Drie vragen uit blok 4. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 4.2 en 4.3.', 'vragen': [
+            {'vraag': 'Waarvoor hebben je cellen zuurstof nodig?', 'goed': 2, 'opties': [
+                {'t': 'Om voedsel kleiner te maken', 'uitleg': 'Dat doet je spijsvertering, met enzymen.'},
+                {'t': 'Om koolstofdioxide te maken', 'uitleg': 'Koolstofdioxide komt vrij, maar dat is niet het doel.'},
+                {'t': 'Om energie uit voedsel te halen', 'uitleg': 'Goed. Bij die verbranding in je cellen komt koolstofdioxide vrij.'}]},
+            {'vraag': 'Waar gaan voedingsstoffen na de vertering heen?', 'goed': 0, 'opties': [
+                {'t': 'Vanuit je darm je bloed in', 'uitleg': 'Goed. Het bloed brengt ze naar al je cellen.'},
+                {'t': 'Rechtstreeks naar je spieren', 'uitleg': 'Ze moeten eerst je bloed in. Het bloed brengt ze rond.'},
+                {'t': 'Vanuit je maag naar je longen', 'uitleg': 'Voedingsstoffen gaan in de darm je bloed in, niet naar je longen.'}]},
+            {'vraag': 'Wat maakt een plant bij fotosynthese?', 'goed': 1, 'opties': [
+                {'t': 'Koolstofdioxide en water', 'uitleg': 'Die neemt de plant juist op.'},
+                {'t': 'Glucose en zuurstof', 'uitleg': 'Goed. Met de energie van licht.'},
+                {'t': 'Alleen zuurstof, geen voedsel', 'uitleg': 'De plant maakt ook glucose: zijn eigen voedsel.'}]}]},
         'ophalen': [
             {'vraag': 'Wat is een orgaanstelsel?', 'goed': 1, 'opties': [
                 {'t': 'Eén orgaan met een heel grote taak', 'uitleg': 'Eén orgaan is nog geen stelsel. Een stelsel is een groep organen.'},

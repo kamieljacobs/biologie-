@@ -1347,8 +1347,8 @@ def blok3():
 
 
 if __name__ == '__main__':
-    import blok5  # blok 5 staat in een eigen bestand (blok5.py)
-    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b31(), b32(), rouleer(b33()), blok3(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8(), *blok5.alles()):
+    import blok5, blok6  # blok 5 en 6 staan in een eigen bestand (blok5.py, blok6.py)
+    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b31(), b32(), rouleer(b33()), blok3(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8(), *blok5.alles(), *blok6.alles()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

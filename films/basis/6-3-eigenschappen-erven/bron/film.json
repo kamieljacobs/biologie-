@@ -1,0 +1,58 @@
+{
+ "slug": "6-3-eigenschappen-erven",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=6-3",
+ "title": "Eigenschappen erven",
+ "sub": "dominant en recessief",
+ "puzzle": "Opa kruiste een plant uit een gele erwt met een plant uit een groene erwt. Alle erwten in de peul zijn geel. Waar is groen gebleven?",
+ "meta": "blok 6 doorgeven · 6.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 6 Doorgeven",
+ "lead": "Van elk gen heb je er twee: één van je moeder en één van je vader. Een versie van een gen heet een allel. Bij erwten is het allel voor geel (G) dominant en het allel voor groen (g) recessief. De film begint bij de gele erwten in een peul en speurt terug naar de ouderplanten: zo zie je waarom groen verstopt kan zitten, en wat het verschil is tussen genotype en fenotype.",
+ "endHaak": "twee gele ouderplanten, en toch een paar groene erwten: hoe kan dat?",
+ "minis": {
+  "Hoofdstuk 1 — Wat zie je, wat zit erin?": "Zie je aan een gele erwt welke allelen hij heeft?",
+  "Hoofdstuk 2 — Terug naar juni": "Wat krijgt een erwt van elke ouderplant?",
+  "Samenvatting": "Wat is dominant, wat is recessief?",
+  "Raadsel": "Hoe komt groen terug?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, opa en de docent. Kleurtaal: van vader donkerblauw, van moeder zandgeel; allel in focus goud. Bij erwten is de 'vader' de plant die het stuifmeel levert, de 'moeder' de plant die de peul draagt. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q10": {
+   "q": "Je ziet een gele erwt. Welk genotype heeft die erwt?",
+   "correct": 0,
+   "explain": "a. Een gele erwt kan twee allelen voor geel hebben (GG) of één voor geel en één voor groen (Gg): allebei geel. Aan het fenotype zie je het genotype dus niet. Dominant betekent niet sterker of vaker: één allel is genoeg om het te zien."
+  },
+  "q15": {
+   "q": "Elke erwt krijgt van elke ouderplant één van zijn allelen. Wat zit er in elke gele erwt?",
+   "correct": 1,
+   "explain": "b. De plant uit de groene erwt heeft alleen kleine g's en geeft dus een g. De andere plant geeft een G. Elke erwt is dus Gg: geel, met een verstopte g. Groen is niet opgeruimd en niet gemengd."
+  }
+ },
+ "glossary": [
+  {
+   "t": "allel",
+   "d": "Een versie van een gen, bijvoorbeeld het allel voor geel (G) of voor groen (g)."
+  },
+  {
+   "t": "dominant",
+   "d": "Dit allel zie je al als je er één van hebt."
+  },
+  {
+   "t": "recessief",
+   "d": "Dit allel zie je alleen als je er twee van hebt."
+  },
+  {
+   "t": "genotype",
+   "d": "Welke allelen je hebt, bijvoorbeeld Gg."
+  },
+  {
+   "t": "fenotype",
+   "d": "Wat je ziet, bijvoorbeeld een gele erwt."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Een erwtenplant heeft het genotype gg. Welke kleur hebben de erwten van zo'n plant als hij zichzelf bestuift?<br>a. geel<br>b. groen<br>c. geelgroen <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Groen is recessief: je ziet het alleen bij twee allelen voor groen, en gg heeft er twee. Geelgroen bestaat hier niet: allelen mengen niet.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Wat is het verschil tussen genotype en fenotype?<br>a. Het genotype is wat je ziet, het fenotype welke allelen je hebt.<br>b. Het genotype is welke allelen je hebt, het fenotype wat je ziet.<br>c. Het genotype komt van je moeder, het fenotype van je vader. <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Genotype = welke allelen (bijvoorbeeld Gg); fenotype = wat je ziet (bijvoorbeeld een gele erwt). Van elk gen krijg je één allel van elke ouder.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een klasgenoot zegt: 'Geel is dominant, dus geel is sterker en komt het meest voor.' Klopt dat? Leg uit. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Nee (1p). Dominant betekent alleen dat je het allel al ziet als je er één van hebt; het zegt niets over sterker, beter of vaker (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 6 Doorgeven, bouwsteen 6.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis: chromosomen in paren, één van elk paar van moeder en één van vader (6.1, 6.2). Geen kruisingsschema Gg × Gg en geen verhouding 3 : 1 (dat is het raadsel en havo 4), geen homozygoot/heterozygoot als begrip, geen stambomen, geen intermediair, geen menselijke eigenschap als 'simpel dominant' voorbeeld.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Achteruit verteld: de film begint bij wat je ziet (gele erwten in een peul) en speurt terug naar de allelen en de ouderplanten; de samenvatting spoelt één keer vooruit. Look Schema; Macro kort in de moestuin (cold open en raadsel), Micro alleen in de zoomcirkel van de celkern. Kleurtaal: van vader donkerblauw, van moeder zandgeel, allel in focus goud. Een tijdlijn JUNI → JULI bovenin laat zien waar je bent.</p>\n<ul><li><b>Cold open</b> In juni kruist opa een plant uit een gele erwt met een plant uit een groene erwt (penseel, stuifmeel). In juli zijn de peulen rijp: in de peul aan de plant uit de groene erwt zitten alleen gele erwten. Puzzelkaart: waar is groen?</li>\n<li><b>H1 Wat zie je, wat zit erin?</b> Fenotype: de gele erwt. Zoom in de celkern: een chromosomenpaar (één van moeder, één van vader) met het gen voor de kleur. Allel G (geel) en g (groen) als losse chips; dominant (één G is genoeg) en recessief (een groene erwt met twee g). De docent zet genotype en fenotype op het bord. Vraag 1: welk genotype heeft een gele erwt? Antwoord a: GG of Gg; aan het fenotype zie je het niet, dus terug naar de ouders.</li>\n<li><b>H2 Terug naar juni</b> De plant uit de groene erwt moet gg zijn (groen zie je alleen bij twee); de andere plant gaf altijd alleen gele erwten: GG. Opa kruist met een penseel. Elke erwt krijgt van elke ouderplant één van zijn allelen. Vraag 2: wat zit er in elke gele erwt? Antwoord b: G en g, de kleine g zit er nog in. Trage zoom op één erwt tot de grijze g zichtbaar wordt.</li>\n<li><b>Samenvatting</b> GG × gg → alle erwten Gg, fenotype geel; vijf begrippen.</li>\n<li><b>Raadsel</b> Een jaar later: twee planten uit die gele erwten (Gg) gekruist; in de peul veel gele en een paar groene erwten. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. In beeld staan geen letters bij de erwten in het raadsel.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Twee allelen</td><td>van elk gen twee, één van elke ouder</td><td>≈</td><td>OpenStax Concepts of Biology 8.2; NHGRI Talking Glossary (geldt niet voor X/Y bij jongens)</td></tr>\n<tr><td>Dominant / recessief</td><td>dominant zie je al bij één, recessief alleen bij twee</td><td>✓</td><td>OpenStax 8.2; NHGRI; Mendel 1866</td></tr>\n<tr><td>Erwtkleur</td><td>geel (G) dominant over groen (g)</td><td>✓</td><td>Mendel 1866; Armstead e.a. 2007 (Science); Reid &amp; Ross 2011 (Genetics)</td></tr>\n<tr><td>Kruising</td><td>GG × gg → alle erwten Gg, geel; geen mengkleur</td><td>✓</td><td>OpenStax Biology 12.1 (F1 100 % geel); Mendel 1866</td></tr>\n<tr><td>Kleur in de peul</td><td>de erwten zijn de kinderen; hun kleur zie je al in dezelfde zomer, bij rijpe, droge erwten</td><td>≈</td><td>Mendel 1866; Armstead e.a. 2007</td></tr>\n<tr><td>Dominant ≠ vaker of sterker</td><td>'niet sterker of vaker'</td><td>≈</td><td>Abraham e.a. 2014 (CBE-LSE); The Tech, Ask a Geneticist</td></tr>\n<tr><td>Maten</td><td>erwt ± 7 mm, peul ± 8 cm, plant ± 1 m</td><td>≈</td><td>Yalçın e.a. 2007; RHS</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>De letters G en g zijn een keuze van deze reeks; in boeken staat vaak Y/y of I/i.</li>\n<li>'Van elk gen heb je er twee' geldt voor genen op de gewone chromosomen; de film noemt geen geslachtschromosomen.</li>\n<li>Bij het kruisen haal je eerst de meeldraden uit de bloem die de peul gaat dragen; de film laat alleen het penseel met stuifmeel zien.</li>\n<li>Dat de plant uit de gele erwt GG is, volgt uit 'gaf altijd alleen gele erwten' (een zuivere lijn); de film noemt het begrip niet.</li>\n<li>Verse doperwten zijn altijd groen; geel of groen zie je bij rijpe, droge erwten. Daarom zijn de peulen in de film geelbruin.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 6.3 (stap 1–4) en het werkblad van blok 6: in stap 4 lossen leerlingen het raadsel van de twee gele ouderplanten op.</li>\n<li>Erwten tellen: geef groepjes een handvol gedroogde gele en groene erwten (supermarkt: gele en groene spliterwten of hele erwten) en laat ze per erwt een genotype bedenken dat past bij de kleur. Welke kleur kan maar één genotype hebben?</li>\n<li>Laat leerlingen de vraag van de film zelf stellen: wat zie je (fenotype), en wat weet je dan zeker over de allelen (genotype)?</li></ul>\n</section>\n"
+}

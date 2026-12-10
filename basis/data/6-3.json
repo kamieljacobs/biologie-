@@ -1,0 +1,342 @@
+{
+ "id": "6-3",
+ "code": "6.3",
+ "blok": 6,
+ "blokTitel": "Doorgeven",
+ "titel": "Eigenschappen erven",
+ "intro": "Twee versies van elk gen: welke zie je, en welke zit er verstopt? Met de erwten uit de moestuin.",
+ "film": {
+  "href": "films/basis/6-3-eigenschappen-erven.html",
+  "titel": "Eigenschappen erven",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Monohybride kruisingen",
+   "href": "films/erfelijkheid/2-monohybride-kruisingen.html",
+   "tekst": "De volgende stap (havo 4 / vwo 4): kruisingsschema's en verhoudingen."
+  }
+ ],
+ "begrippen": [
+  "allel",
+  "dominant",
+  "recessief",
+  "genotype",
+  "fenotype"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat is een allel?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Een opgerold stuk DNA",
+     "uitleg": "Dat is een chromosoom."
+    },
+    {
+     "t": "Een versie van een gen",
+     "uitleg": "Goed. Van elk gen heb je twee allelen: één van elke ouder."
+    },
+    {
+     "t": "Een eigenschap die je ziet",
+     "uitleg": "Wat je ziet heet het fenotype. Een allel is een versie van een gen."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat betekent dominant?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Dat allel komt het vaakst voor",
+     "uitleg": "Dominant zegt niets over hoe vaak een allel voorkomt."
+    },
+    {
+     "t": "Dat allel is sterker en beter",
+     "uitleg": "Dominant is niet beter. Het betekent alleen: je ziet het al bij één allel."
+    },
+    {
+     "t": "Dat allel zie je al bij één",
+     "uitleg": "Goed. Een recessief allel zie je alleen als je er twee van hebt."
+    }
+   ]
+  },
+  {
+   "vraag": "Een erwt is geel. Geel (G) is dominant. Wat weet je zeker?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Genotype GG of Gg, want dat zie je niet",
+     "uitleg": "Goed. Aan de kleur zie je niet of er een g verstopt zit."
+    },
+    {
+     "t": "Genotype zeker GG, want hij is geel",
+     "uitleg": "Gg is ook geel. Je weet het genotype dus niet zeker."
+    },
+    {
+     "t": "Genotype zeker Gg, want geel wint",
+     "uitleg": "GG is ook geel. Je weet alleen dat er minstens één G is."
+    }
+   ]
+  },
+  {
+   "vraag": "Een gele plant GG wordt gekruist met een groene plant gg. Hoe zien de erwten van de kinderen eruit?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Geelgroen: een mengsel van allebei",
+     "uitleg": "Het wordt geen mengsel. G is dominant: de erwten zijn geel."
+    },
+    {
+     "t": "Allemaal geel: genotype Gg",
+     "uitleg": "Goed. Ze krijgen G van de ene en g van de andere ouder."
+    },
+    {
+     "t": "Half geel en half groen",
+     "uitleg": "Elk kind krijgt G van de gele ouder en g van de groene. Allemaal Gg, allemaal geel."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "63-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<path d=\"M80,90 Q150,40 220,90 Q150,116 80,90 Z\" style=\"fill:rgba(125,179,90,.22);stroke:#7DB35A;stroke-width:2\"/><circle cx=\"105\" cy=\"84\" r=\"11\" style=\"fill:#E8D15A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"135\" cy=\"84\" r=\"11\" style=\"fill:#E8D15A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"165\" cy=\"84\" r=\"11\" style=\"fill:#E8D15A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"195\" cy=\"84\" r=\"11\" style=\"fill:#E8D15A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><text x=\"136\" y=\"150\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">G</text><path d=\"M127,157 h18\" style=\"stroke:#34609A;stroke-width:4\"/><text x=\"164\" y=\"150\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">G</text><path d=\"M155,157 h18\" style=\"stroke:#34609A;stroke-width:4\"/><path d=\"M420,90 Q490,40 560,90 Q490,116 420,90 Z\" style=\"fill:rgba(125,179,90,.22);stroke:#7DB35A;stroke-width:2\"/><circle cx=\"445\" cy=\"84\" r=\"11\" style=\"fill:#7DB35A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"475\" cy=\"84\" r=\"11\" style=\"fill:#7DB35A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"505\" cy=\"84\" r=\"11\" style=\"fill:#7DB35A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"535\" cy=\"84\" r=\"11\" style=\"fill:#7DB35A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><text x=\"476\" y=\"150\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">g</text><path d=\"M467,157 h18\" style=\"stroke:#B08A2E;stroke-width:4\"/><text x=\"504\" y=\"150\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">g</text><path d=\"M495,157 h18\" style=\"stroke:#B08A2E;stroke-width:4\"/><text x=\"320\" y=\"100\" text-anchor=\"middle\" style=\"font:700 34px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">×</text><path d=\"M320,170 V230\" style=\"stroke:var(--oe-lijn);stroke-width:2.5\"/><path d=\"M312,220 L320,232 L328,220\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.5\"/><path d=\"M250,300 Q320,250 390,300 Q320,326 250,300 Z\" style=\"fill:rgba(125,179,90,.22);stroke:#7DB35A;stroke-width:2\"/><circle cx=\"275\" cy=\"294\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"305\" cy=\"294\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"335\" cy=\"294\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"365\" cy=\"294\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:rgba(0,0,0,.25);stroke-width:1\"/><text x=\"306\" y=\"360\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">G</text><path d=\"M297,367 h18\" style=\"stroke:#34609A;stroke-width:4\"/><text x=\"334\" y=\"360\" text-anchor=\"middle\" style=\"font:700 30px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">g</text><path d=\"M325,367 h18\" style=\"stroke:#B08A2E;stroke-width:4\"/><text x=\"320\" y=\"300\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3';fill:var(--oe-tekst);stroke:none\">?</text>",
+   "breed": 640,
+   "hoog": 390,
+   "opdracht": "Bij erwten is geel (G) dominant en groen (g) recessief. Een gele plant GG wordt gekruist met een groene plant gg. Elke ouderplant geeft één allel door.",
+   "stappen": [
+    {
+     "vraag": "Voorgedaan: het kind krijgt G van de ene en g van de andere ouder. Genotype Gg. Welke kleur heeft de erwt?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "groen",
+        "geel",
+        "dat weet je niet"
+       ],
+       "antwoord": "geel"
+      }
+     ],
+     "uitleg": "G is dominant: je ziet geel al als je één G hebt. De g zit er wel in, maar je ziet hem niet."
+    }
+   ]
+  },
+  {
+   "id": "63-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Bij erwten is geel (G) dominant en groen (g) recessief. Welke kleur hoort bij elk genotype?",
+   "stappen": [
+    {
+     "vraag": "Genotype GG: welke kleur?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "geel",
+        "groen",
+        "kan allebei"
+       ],
+       "antwoord": "geel"
+      }
+     ],
+     "uitleg": "Twee keer G: geel."
+    },
+    {
+     "vraag": "Genotype gg: welke kleur?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "kan allebei",
+        "geel",
+        "groen"
+       ],
+       "antwoord": "groen"
+      }
+     ],
+     "uitleg": "Twee keer g: dan zie je het recessieve allel. Groen."
+    },
+    {
+     "vraag": "Genotype Gg: welke kleur?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "groen",
+        "geel",
+        "kan allebei"
+       ],
+       "antwoord": "geel"
+      }
+     ],
+     "uitleg": "Eén G is genoeg: geel."
+    },
+    {
+     "vraag": "Een erwt is geel. Wat kan zijn genotype zijn?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "GG of Gg",
+        "alleen GG",
+        "alleen Gg"
+       ],
+       "antwoord": "GG of Gg"
+      }
+     ],
+     "uitleg": "Aan het fenotype (geel) zie je niet of er een g verstopt zit. Het kan GG of Gg zijn."
+    }
+   ]
+  },
+  {
+   "id": "63-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Bij erwten is ook de vorm erfelijk. Rond (R) is dominant, gerimpeld (r) is recessief. Een ronde plant RR wordt gekruist met een gerimpelde plant rr.",
+   "stappen": [
+    {
+     "vraag": "Welk allel geeft de ronde plant door?",
+     "velden": [
+      {
+       "label": "allel",
+       "antwoord": [
+        "R"
+       ],
+       "hoofdletters": true
+      }
+     ],
+     "uitleg": "RR heeft alleen R. Elke erwt krijgt dus R van deze ouder."
+    },
+    {
+     "vraag": "Welk allel geeft de gerimpelde plant door?",
+     "velden": [
+      {
+       "label": "allel",
+       "antwoord": [
+        "r"
+       ],
+       "hoofdletters": true
+      }
+     ],
+     "uitleg": "rr heeft alleen r."
+    },
+    {
+     "vraag": "Wat is het genotype van de erwten van de kinderen?",
+     "velden": [
+      {
+       "label": "genotype",
+       "antwoord": [
+        "Rr",
+        "rR"
+       ],
+       "hoofdletters": true
+      }
+     ],
+     "uitleg": "Eén R van de ene ouder, één r van de andere: Rr."
+    },
+    {
+     "vraag": "Wat is hun fenotype?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "gerimpeld",
+        "half rond",
+        "rond"
+       ],
+       "antwoord": "rond"
+      }
+     ],
+     "uitleg": "R is dominant. Met één R is de erwt al rond."
+    },
+    {
+     "vraag": "Is het allel voor gerimpeld nu verdwenen?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ja, het is weg",
+        "nee, het zit er nog in",
+        "het is half verdwenen"
+       ],
+       "antwoord": "nee, het zit er nog in"
+      }
+     ],
+     "uitleg": "Het recessieve allel r zit er nog in. Je ziet het alleen niet, en de plant kan het doorgeven."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Opa zaait een paar van die gele erwten. De planten hebben allemaal grote G en kleine g (Gg). Hij kruist er twee met elkaar. In de rijpe peulen zitten veel gele erwten, maar ook een paar groene. Beide ouderplanten groeiden uit een gele erwt. Hoe kan dat?",
+  "zinsstarters": [
+   "De ouderplanten …",
+   "Een groene erwt …",
+   "Daarom …"
+  ],
+  "oefening": {
+   "id": "63-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "wat de ouderplanten dragen",
+     "varianten": [
+      "verstopt",
+      "allebei een g",
+      "beide een g",
+      "allebei g",
+      "beide g",
+      "kleine g",
+      "recessieve allel",
+      "recessief allel",
+      "allel voor groen"
+     ]
+    },
+    {
+     "naam": "wat een groene erwt kreeg",
+     "varianten": [
+      "doorgeven",
+      "doorgeeft",
+      "doorgegeven",
+      "geven allebei",
+      "twee keer g",
+      "twee g",
+      "twee kleine",
+      "van elke ouder een g",
+      "van allebei een g",
+      "van beide ouders een g",
+      "van beide een g"
+     ]
+    },
+    {
+     "naam": "wanneer je groen ziet",
+     "varianten": [
+      "recessief",
+      "alleen als",
+      "alleen bij",
+      "pas als",
+      "pas bij",
+      "twee van"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg welke allelen de ouderplanten hebben.",
+    "Ik leg uit welke allelen een groene erwt heeft, en van wie.",
+    "Ik leg uit waarom die erwt groen is."
+   ],
+   "model": [
+    "Beide ouderplanten zijn Gg. Ze zijn geel, want G is dominant. Maar ze dragen allebei ook het allel g voor groen.",
+    "Elke ouderplant geeft één allel door: G of g. Soms krijgt een erwt van allebei de ouders een g. Dan is het genotype gg.",
+    "g is recessief: je ziet groen alleen als je twee g hebt. Een erwt met gg is dus groen, ook al waren beide ouders geel."
+   ]
+  }
+ }
+}

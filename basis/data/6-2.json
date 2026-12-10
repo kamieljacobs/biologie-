@@ -1,0 +1,291 @@
+{
+ "id": "6-2",
+ "code": "6.2",
+ "blok": 6,
+ "blokTitel": "Doorgeven",
+ "titel": "Celdeling en voortplanting",
+ "intro": "Hoe groei je, en hoe begon je? Twee soorten celdeling en de bevruchting: 23 + 23 = 46.",
+ "film": {
+  "href": "films/basis/6-2-celdeling-en-voortplanting.html",
+  "titel": "Celdeling en voortplanting",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Celdeling",
+   "href": "films/voortplanting/celdeling/index.html",
+   "tekst": "Een langere film (havo 4 / vwo 4) over gewone celdeling en reductiedeling, met de fases."
+  }
+ ],
+ "begrippen": [
+  "gewone celdeling",
+  "geslachtscel",
+  "reductiedeling",
+  "bevruchting",
+  "bevruchte eicel"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Na een gewone celdeling: hoeveel chromosomen heeft elke nieuwe cel van een mens?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "46, net als de cel ervoor",
+     "uitleg": "Goed. Eerst kopieert de cel alle chromosomen, dan verdeelt hij ze."
+    },
+    {
+     "t": "23, de helft van ervoor",
+     "uitleg": "Bij gewone celdeling wordt eerst alles gekopieerd. Dus elke cel krijgt alle 46."
+    },
+    {
+     "t": "92, het dubbele van ervoor",
+     "uitleg": "De kopieën worden verdeeld over twee cellen. Elke cel krijgt er 46."
+    }
+   ]
+  },
+  {
+   "vraag": "Waarvoor gebruikt je lichaam gewone celdeling?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Om zaadcellen of eicellen te maken",
+     "uitleg": "Daarvoor is reductiedeling: die geeft cellen met de helft."
+    },
+    {
+     "t": "Om je eten kleiner te maken",
+     "uitleg": "Dat doet je spijsvertering, niet celdeling."
+    },
+    {
+     "t": "Om te groeien en te herstellen",
+     "uitleg": "Goed. Er komen cellen bij, bijvoorbeeld als een wond dichtgroeit."
+    }
+   ]
+  },
+  {
+   "vraag": "Hoeveel chromosomen heeft een eicel van een mens?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "46, net als een huidcel",
+     "uitleg": "Dan zou een baby er 92 krijgen. Een eicel heeft de helft."
+    },
+    {
+     "t": "23, van elk paar één",
+     "uitleg": "Goed. Bij de bevruchting komt er 23 van de zaadcel bij: 46."
+    },
+    {
+     "t": "0, want hij moet nog bevrucht worden",
+     "uitleg": "Een eicel heeft wel chromosomen: 23."
+    }
+   ]
+  },
+  {
+   "vraag": "Waarom lijken een broer en een zus niet precies op elkaar?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Elke eicel en zaadcel is anders",
+     "uitleg": "Goed. Daardoor krijgt elk kind een andere combinatie van de chromosomen van de ouders."
+    },
+    {
+     "t": "De oudste kreeg meer DNA mee",
+     "uitleg": "Elk kind krijgt evenveel: 23 van elke ouder."
+    },
+    {
+     "t": "Ze kregen elk maar één ouder mee",
+     "uitleg": "Elk kind krijgt van allebei de ouders de helft."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "62-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<circle cx=\"110\" cy=\"200\" r=\"85\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(110,200)\"><g transform=\"translate(-30.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(-10.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g><g transform=\"translate(16.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(34.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g></g><path d=\"M200,200 H260\" style=\"stroke:var(--oe-lijn);stroke-width:2.5\"/><path d=\"M250,192 L262,200 L250,208\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.5\"/><circle cx=\"380\" cy=\"110\" r=\"80\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(380,110)\"><g transform=\"translate(-30.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(-10.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g><g transform=\"translate(16.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(34.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g></g><circle cx=\"380\" cy=\"300\" r=\"80\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(380,300)\"><g transform=\"translate(-30.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(-10.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g><g transform=\"translate(16.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(34.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g></g>",
+   "breed": 500,
+   "hoog": 400,
+   "opdracht": "Gewone celdeling bij de mens. In de tekening staan maar 2 paren, maar het gaat met alle 23 paren zo. Eerst kopieert de cel alle chromosomen, dan deelt hij zich.",
+   "stappen": [
+    {
+     "vraag": "Voorgedaan: de cel heeft 46 chromosomen. Na de gewone celdeling heeft elke nieuwe cel … chromosomen.",
+     "velden": [
+      {
+       "label": "chromosomen",
+       "antwoord": 46
+      }
+     ],
+     "uitleg": "Elke nieuwe cel heeft weer 46, want de cel kopieerde eerst alles.",
+     "tip": "Eerst kopiëren, dan verdelen: dus evenveel als eerst."
+    }
+   ]
+  },
+  {
+   "id": "62-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<circle cx=\"110\" cy=\"200\" r=\"85\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(110,200)\"><g transform=\"translate(-30.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(-10.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g><g transform=\"translate(16.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(34.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g></g><path d=\"M200,200 H260\" style=\"stroke:var(--oe-lijn);stroke-width:2.5\"/><path d=\"M250,192 L262,200 L250,208\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.5\"/><circle cx=\"380\" cy=\"110\" r=\"62\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(380,110)\"><g transform=\"translate(-12.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g><g transform=\"translate(14.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g></g><circle cx=\"380\" cy=\"300\" r=\"62\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><g transform=\"translate(380,300)\"><g transform=\"translate(-12.0,0.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-35.0\" width=\"14.0\" height=\"70.0\" rx=\"7.0\" style=\"fill:#F2CF7A55;stroke:#B08A2E;stroke-width:2\"/></g></g><g transform=\"translate(14.0,6.0) rotate(0)\"><g transform=\"translate(0.0,0) rotate(0)\"><rect x=\"-7.0\" y=\"-22.0\" width=\"14.0\" height=\"44.0\" rx=\"7.0\" style=\"fill:#34609A55;stroke:#34609A;stroke-width:2\"/></g></g></g>",
+   "breed": 500,
+   "hoog": 400,
+   "opdracht": "Een fruitvlieg heeft 8 chromosomen in elke lichaamscel: 4 paren.",
+   "stappen": [
+    {
+     "vraag": "De tekening laat de reductiedeling zien (2 paren als voorbeeld): van elk paar gaat er één mee. Hoeveel chromosomen heeft een eicel van de fruitvlieg?",
+     "velden": [
+      {
+       "label": "chromosomen",
+       "antwoord": 4
+      }
+     ],
+     "uitleg": "Een geslachtscel heeft de helft: van elk paar één, dus 4."
+    },
+    {
+     "vraag": "Een zaadcel bevrucht die eicel. Hoeveel chromosomen heeft de bevruchte eicel?",
+     "velden": [
+      {
+       "label": "chromosomen",
+       "antwoord": 8
+      }
+     ],
+     "uitleg": "4 + 4 = 8: weer evenveel als een lichaamscel."
+    },
+    {
+     "vraag": "Later deelt een lichaamscel van de vlieg zich gewoon. Hoeveel chromosomen heeft elke nieuwe cel?",
+     "velden": [
+      {
+       "label": "chromosomen",
+       "antwoord": 8
+      }
+     ],
+     "uitleg": "Gewone celdeling: eerst kopiëren, dan verdelen. Weer 8."
+    }
+   ]
+  },
+  {
+   "id": "62-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Een kat heeft 38 chromosomen in elke lichaamscel.",
+   "stappen": [
+    {
+     "vraag": "Hoeveel paren chromosomen heeft een kat?",
+     "velden": [
+      {
+       "label": "paren",
+       "antwoord": 19
+      }
+     ],
+     "uitleg": "38 ÷ 2 = 19 paren."
+    },
+    {
+     "vraag": "Hoeveel chromosomen heeft een zaadcel van een kater?",
+     "velden": [
+      {
+       "label": "chromosomen",
+       "antwoord": 19
+      }
+     ],
+     "uitleg": "De helft: van elk paar één, dus 19."
+    },
+    {
+     "vraag": "Hoe ontstaat die zaadcel?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "door gewone celdeling",
+        "door reductiedeling",
+        "door het kopiëren van de kern"
+       ],
+       "antwoord": "door reductiedeling"
+      }
+     ],
+     "uitleg": "Geslachtscellen ontstaan door reductiedeling: de helft van de chromosomen."
+    },
+    {
+     "vraag": "Een kitten groeit en zijn pootje geneest. Welke deling zorgt daarvoor?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "gewone celdeling",
+        "reductiedeling",
+        "geen deling, de cellen groeien"
+       ],
+       "antwoord": "gewone celdeling"
+      }
+     ],
+     "uitleg": "Groeien en herstellen: gewone celdeling, steeds weer 38 chromosomen."
+    },
+    {
+     "vraag": "Een aardbeiplant maakt een nieuwe plant aan een uitloper. Hoe lijkt die op de moederplant?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "een mix van twee ouders",
+        "maar voor de helft",
+        "precies hetzelfde: een kopie"
+       ],
+       "antwoord": "precies hetzelfde: een kopie"
+      }
+     ],
+     "uitleg": "Een uitloper groeit door gewone celdeling uit de moederplant. Er is geen bevruchting, dus het is een kopie."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Een paard heeft 64 chromosomen. Een ezel heeft er 62. Een muilezel is het jong van een paard en een ezel. Hij heeft 63 chromosomen. Hoe komt hij aan precies 63?",
+  "zinsstarters": [
+   "Het paard …",
+   "De ezel …",
+   "De muilezel …"
+  ],
+  "oefening": {
+   "id": "62-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf je uitleg met je berekening erin. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "getal van het paard",
+     "varianten": [
+      "32",
+      "tweeendertig",
+      "tweeëndertig"
+     ]
+    },
+    {
+     "naam": "getal van de ezel",
+     "varianten": [
+      "31",
+      "eenendertig"
+     ]
+    },
+    {
+     "naam": "de muilezel",
+     "varianten": [
+      "32 + 31",
+      "31 + 32",
+      "32 en 31",
+      "31 en 32",
+      "32 plus 31",
+      "31 plus 32"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik gebruik de getallen uit de vraag.",
+    "Ik leg uit wat elke ouder doorgeeft.",
+    "Ik leg uit hoe je op 63 komt."
+   ],
+   "model": [
+    "Een geslachtscel (eicel of zaadcel) heeft de helft van de chromosomen. Bij het paard is dat 64 ÷ 2 = 32.",
+    "Een geslachtscel van de ezel heeft 62 ÷ 2 = 31 chromosomen.",
+    "Bij de bevruchting smelten ze samen: 32 + 31 = 63. Daarom heeft een muilezel 63 chromosomen."
+   ]
+  }
+ }
+}
