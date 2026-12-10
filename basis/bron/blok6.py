@@ -38,19 +38,19 @@ def b61():
         'film': {'href': 'films/basis/6-1-dna-gen-chromosoom.html', 'titel': 'DNA, gen, chromosoom', 'duur': '± 3 min'},
         'meer': [{'titel': 'Wat is DNA?', 'href': 'films/dna/1-wat-is-dna.html', 'tekst': 'Een langere film over DNA (havo 4 / vwo 4).'}],
         'begrippen': ['DNA', 'chromosoom', 'chromosomenpaar', 'gen', 'erfelijke eigenschap'],
-        'terugblik': {'titel': 'Eerst even terug: blok 5 Je lichaam als systeem', 'tekst': 'Drie vragen uit blok 5. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 5.1 en 5.2.', 'vragen': [
-            {'vraag': 'Wat is een orgaanstelsel?', 'goed': 0, 'opties': [
-                {'t': 'Organen die samen één taak doen', 'uitleg': 'Goed. Bijvoorbeeld hart en bloedvaten: de bloedsomloop.'},
-                {'t': 'Eén orgaan met een grote taak', 'uitleg': 'Een stelsel is een groep organen.'},
-                {'t': 'Cellen van één soort bij elkaar', 'uitleg': 'Dat is een weefsel.'}]},
-            {'vraag': 'Wat vervoeren rode bloedcellen?', 'goed': 2, 'opties': [
-                {'t': 'Voedingsstoffen uit je darm', 'uitleg': 'Die gaan mee in het bloedplasma.'},
-                {'t': 'Afval naar je nieren', 'uitleg': 'Afval gaat mee in het bloedplasma.'},
-                {'t': 'Zuurstof naar je cellen', 'uitleg': 'Goed.'}]},
-            {'vraag': 'Hoe reist een hormoon door je lichaam?', 'goed': 1, 'opties': [
-                {'t': 'Via een zenuw, als impuls', 'uitleg': 'Een impuls is het signaal in een zenuw. Een hormoon gaat via het bloed.'},
-                {'t': 'Via het bloed', 'uitleg': 'Goed. Een hormoonklier geeft het af aan het bloed.'},
-                {'t': 'Via je ruggenmerg', 'uitleg': 'Het ruggenmerg hoort bij je zenuwstelsel. Hormonen gaan via het bloed.'}]}]},
+        'terugblik': {'titel': 'Eerst even terug: blok 2 en 3', 'tekst': 'Drie vragen uit blok 2 en 3. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.1 en 3.2.', 'vragen': [
+            {'vraag': 'Wat ligt er in de celkern? (2.1)', 'goed': 1, 'opties': [
+                {'t': 'De energie waarmee de cel werkt', 'uitleg': 'Energie halen gebeurt in de mitochondriën.'},
+                {'t': 'De instructies die de cel sturen', 'uitleg': 'Goed. Hoe die instructies eruitzien, zie je in deze bouwsteen.'},
+                {'t': 'Het vocht dat de hele cel vult', 'uitleg': 'Dat is het cytoplasma, en dat ligt om de kern heen.'}]},
+            {'vraag': 'Wat gebeurt er bij celdeling? (2.1)', 'goed': 2, 'opties': [
+                {'t': 'Twee cellen worden samen één', 'uitleg': 'Dat gebeurt bij de bevruchting. Bij celdeling gaat het andersom.'},
+                {'t': 'Een cel wordt twee keer zo groot', 'uitleg': 'Een cel groeit eerst wel, maar daarna deelt hij.'},
+                {'t': 'Uit één cel worden er twee', 'uitleg': 'Goed. Zo komen er bijvoorbeeld nieuwe huidcellen bij.'}]},
+            {'vraag': 'Wat doen eiwitten? (3.2)', 'goed': 0, 'opties': [
+                {'t': 'Ze zijn bouwstof en doen werk in je cellen', 'uitleg': 'Goed. Spieren, haar en enzymen zijn van eiwit.'},
+                {'t': 'Ze zijn de snelste brandstof voor je cellen', 'uitleg': 'Dat is glucose, een koolhydraat.'},
+                {'t': 'Ze vormen een voorraad energie onder je huid', 'uitleg': 'Dat doet vet.'}]}]},
         'ophalen': [
             {'vraag': 'Waar ligt jouw DNA?', 'goed': 2, 'opties': [
                 {'t': 'Alleen in je zaadcellen of eicellen', 'uitleg': 'Ook daar, maar niet alleen daar. Bijna elke cel van je lichaam heeft DNA.'},
@@ -140,7 +140,8 @@ def b62():
                          'checklist': ['Ik gebruik de getallen uit de vraag.', 'Ik leg uit wat elke ouder doorgeeft.', 'Ik leg uit hoe je op 63 komt.'],
                          'model': ['Een geslachtscel (eicel of zaadcel) heeft de helft van de chromosomen. Bij het paard is dat 64 ÷ 2 = 32.',
                                    'Een geslachtscel van de ezel heeft 62 ÷ 2 = 31 chromosomen.',
-                                   'Bij de bevruchting smelten ze samen: 32 + 31 = 63. Daarom heeft een muilezel 63 chromosomen.']}},
+                                   'Bij de bevruchting smelten ze samen: 32 + 31 = 63. Daarom heeft een muilezel 63 chromosomen.',
+                                   'Extra: daarom kan een muilezel zelf geen jongen krijgen (1.3). Bij de reductiedeling gaat van elk paar één chromosoom mee, maar 63 chromosomen kun je niet in paren verdelen.']}},
     }
 
 
@@ -155,7 +156,7 @@ def b63():
          'opdracht': 'Bij erwten is geel (G) dominant en groen (g) recessief. Welke kleur hoort bij elk genotype?',
          'stappen': [{'vraag': 'Genotype GG: welke kleur?', 'velden': [{'label': 'kies', 'opties': ['geel', 'groen', 'kan allebei'], 'antwoord': 'geel'}], 'uitleg': 'Twee keer G: geel.'},
                      {'vraag': 'Genotype gg: welke kleur?', 'velden': [{'label': 'kies', 'opties': ['kan allebei', 'geel', 'groen'], 'antwoord': 'groen'}], 'uitleg': 'Twee keer g: dan zie je het recessieve allel. Groen.'},
-                     {'vraag': 'Genotype Gg: welke kleur?', 'velden': [{'label': 'kies', 'opties': ['groen', 'geel', 'kan allebei'], 'antwoord': 'geel'}], 'uitleg': 'Eén G is genoeg: geel.'},
+                     {'vraag': 'Genotype Gg: welke kleur?', 'velden': [{'label': 'kies', 'opties': ['groen', 'geel', 'kan allebei'], 'antwoord': 'geel'}], 'uitleg': 'Eén G is genoeg: geel. GG en gg heten homozygoot, Gg heterozygoot.'},
                      {'vraag': 'Een erwt is geel. Wat kan zijn genotype zijn?', 'velden': [{'label': 'kies', 'opties': ['alleen GG', 'GG of Gg', 'alleen Gg'], 'antwoord': 'GG of Gg'}], 'uitleg': 'Aan het fenotype (geel) zie je niet of er een g verstopt zit. Het kan GG of Gg zijn.'}]},
         {'id': '63-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf',
          'opdracht': 'Bij erwten is ook de vorm erfelijk. Rond (R) is dominant, gerimpeld (r) is recessief. Een ronde plant RR wordt gekruist met een gerimpelde plant rr.',

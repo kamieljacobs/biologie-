@@ -5,11 +5,11 @@
  "blokTitel": "De cel",
  "titel": "De dierlijke cel",
  "terugblik": {
-  "titel": "Even terug naar blok 1",
-  "tekst": "Drie vragen over blok 1 Wat is leven?, als opwarmer. Ze tellen niet mee voor je niveau.",
+  "titel": "Eerst even terug: blok 1 Wat is leven?",
+  "tekst": "Drie vragen uit blok 1, als opwarmer. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 1.1, 1.2 en 1.3.",
   "vragen": [
    {
-    "vraag": "Iets leeft pas als het …",
+    "vraag": "Iets leeft pas als het … (1.1)",
     "goed": 1,
     "opties": [
      {
@@ -27,7 +27,7 @@
     ]
    },
    {
-    "vraag": "Wat is een weefsel?",
+    "vraag": "Wat is een weefsel? (1.2)",
     "goed": 0,
     "opties": [
      {
@@ -45,7 +45,7 @@
     ]
    },
    {
-    "vraag": "Bij welk rijk hoort een paddenstoel?",
+    "vraag": "Bij welk rijk hoort een paddenstoel? (1.3)",
     "goed": 2,
     "opties": [
      {
@@ -238,7 +238,7 @@
       185,
       195
      ],
-     "uitleg": "de gelei waarin alle onderdelen liggen"
+     "uitleg": "de gelei waarin alle organellen (onderdelen van de cel) liggen"
     },
     {
      "naam": "celkern",

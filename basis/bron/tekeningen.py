@@ -489,7 +489,7 @@ def rijken(met_naam=False):
     ank = {}
     for naam, x, y, teken, a in org:
         s += teken; ank[naam] = a
-    s += '<text x="200" y="262" text-anchor="middle" style="font-size:12px">± 2 µm</text><text x="500" y="262" text-anchor="middle" style="font-size:12px">± 0,2 mm</text>'
+    s += '<text x="200" y="262" text-anchor="middle" style="font-size:12px">± 0,002 mm</text><text x="500" y="262" text-anchor="middle" style="font-size:12px">± 0,2 mm</text>'
     if met_naam:
         s += ('<rect x="200" y="420" width="300" height="56" rx="10" style="fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:1.6"/>'
               '<text x="292" y="456" text-anchor="middle" style="font:italic 700 26px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">Homo</text>'

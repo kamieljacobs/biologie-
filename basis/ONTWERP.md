@@ -17,7 +17,7 @@ Verhouding tot de kerndoelfilms (`films/onderbouw/32a…33c`): die zijn breder e
 | 7 Samenleven | Ecosysteem: biotisch en abiotisch | Voedselketens, -webben en kringlopen | Evolutie: variatie en selectie |
 | 8 Werken als bioloog | Onderzoeksvraag, hypothese, variabelen | Grafieken en tabellen lezen | Binas en rekenen (procent, eenheden) |
 
-Volgorde: blok 1 en 8.2 eerst aanbevolen; verder kiest de leerling zelf binnen de pijlen (bouwstenenkaart): 2 → 3 → 4; 2 → 6; 5 na 4.3; 7.3 na 6.
+Volgorde: blok 1 en 8 eerst (blok 8 in zijn eigen volgorde, vanaf 8.1: 8.2 en 8.3 bouwen voort op de gistproef uit 8.1); 2 → 3 → 4 → 5; 2 + 3.2 → 6; 4 → 7; 6 → 7.3. Zo staat het ook op `basis/index.html` (regel onder 'De leerlijn', knop 'Of met blok 8' → 8.1), en de terugblikken volgen deze route.
 
 ## Vaste ronde per bouwsteen (± 15–20 min)
 Steeds precies dezelfde vier stappen, zodat de aandacht naar biologie gaat en niet naar de vorm.
@@ -132,6 +132,12 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 8. **Begrippencheck: een variant mag niet de misvatting zelf zijn** ('resistent' vinkte 'de bacteriën zijn resistent geworden' aan; 'dood' vinkte 'de pit was dood' aan). En de begripnaam telt zelf ook als variant.
 9. **Samenhang**: terugblikken volgen de leerroute, niet het vorige bloknummer (7.1 kijkt terug naar 1.2 en blok 4; de blok-6-vragen staan nu bij 7.3).
 
+## Expertpagina's en mini-proefjes (11 dec 2026)
+- **Eén expertpagina per blok**: `basis/expert.html?b=<n>`, data `basis/data/expert-<n>.json` uit `basis/bron/expert<n>.py` (functie `data()`, door `maak.py` vanzelf meegenomen via `_experts()`), renderer `expert()` in `basis.js`, werkblad + antwoordblad via `werkbladen.py expert-<n>`. Op de leerlijnpagina een ★-regel onder elke blokkaart.
+- **Vorm**: twee opdrachten in een nieuwe context (verhaal ≤ 90 woorden, eventueel een tekening), elk 1–2 puzzels/schema's en een 'Leg het uit' met zinsstarters, en een brug naar een bestaande havo 4/vwo 4-film. Mini-proefje (blok 3 aardappelstaafjes en zout, 4 gist + suiker + ballon, 5 hartslag en ademhaling na een minuut springen, 7 brood in dichte zakjes: koelkast tegen kastje) met spullen, veiligheid, voorspel eerst, stappen, dan een puzzel met de waarneming en een uitleg met ruimte voor 'als het bij jou anders ging'.
+- **Werkbrief**: `hw/BRIEF-EXPERT.md` (buiten de repo); de inhoud staat in de .py-bestanden met `# bron:` bij elk feit.
+- **Lessen**: een controleur vond weer begrippenchecks die de misvatting zelf aanvinkten ('dood' bij 'de pit was dood') en een begripnaam die zichzelf aanvinkt (de naam telt als variant); tekst in een eigen SVG-grafiek zonder `fill` is zwart op navy in de donkere stand; een tabel als SVG is op de telefoon onleesbaar klein (groot lettertype, smalle viewBox).
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
 - 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
@@ -142,3 +148,4 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 - 10 dec 2026 (nacht): blok 5 Je lichaam als systeem af (5.1 De orgaanstelsels, 5.2 Bloed, hart en longen, 5.3 Regelen: zenuwen en hormonen; opdrachten, blokkaart, werkbladen); rode draad: één leerling, één dag (sprint, fiets, hete pan, kantine). Autonoom gebouwd; alle drie B15-rondes nipt (Kamiel kan nog kiezen). Nog niet door Kamiel bekeken.
 - 11 dec 2026 (nacht): blok 6 Doorgeven af (6.1 DNA, gen, chromosoom · 6.2 Celdeling en voortplanting · 6.3 Eigenschappen erven; opdrachten met terugblik op blok 5, blokkaart, werkbladen); rode draad: de familie van de leerling en de erwten van opa. Autonoom gebouwd; 6.1 en 6.2 B15 duidelijk, 6.3 nipt. Nog niet door Kamiel bekeken.
 - 11 dec 2026: blok 7 Samenleven af (7.1 Ecosysteem: biotisch en abiotisch, 7.2 Voedselketens, -webben en kringlopen, 7.3 Evolutie: variatie en selectie; opdrachten, blokkaart, werkbladen; terugblik 7.1 op 1.2 en blok 4, 7.3 op blok 6), autonoom gebouwd; nog niet door Kamiel bekeken. Daarmee staan alle acht blokken.
+- 11 dec 2026: expertpagina's voor alle acht blokken (2 opdrachten per blok, brug naar havo 4/vwo 4) en mini-proefjes bij blok 3, 4, 5 en 7, online en als werkblad met antwoordblad; samenhang van de leerlijn nagelopen (volgorde op de leerlijnpagina, terugblikken volgens de route, begrippen als assimilatie, enzym = eiwit, homozygoot/heterozygoot, mineralen); nog niet door Kamiel bekeken.

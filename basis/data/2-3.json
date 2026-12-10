@@ -201,7 +201,8 @@
        "label": "kies",
        "opties": [
         "ja: hij is groter dan ± 100 µm",
-        "nee: hij is kleiner dan ± 100 µm"
+        "nee: hij is kleiner dan ± 100 µm",
+        "dat hangt af van de vergroting"
        ],
        "antwoord": "ja: hij is groter dan ± 100 µm"
       }

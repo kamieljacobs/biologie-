@@ -115,11 +115,11 @@ def b72():
         'ophalen': [
             {'vraag': 'Wat is een producent?', 'goed': 0, 'opties': [
                 {'t': 'Maakt zijn eigen voedsel met licht', 'uitleg': 'Goed. Planten en algen.'},
-                {'t': 'Eet planten en algen op', 'uitleg': 'Dat is een consument.'},
-                {'t': 'Breekt dode resten af', 'uitleg': 'Dat is een reducent.'}]},
+                {'t': 'Eet planten en algen in de poel op', 'uitleg': 'Dat is een consument.'},
+                {'t': 'Breekt dode resten in de bodem af', 'uitleg': 'Dat is een reducent.'}]},
             {'vraag': 'Waar wijst de pijl in een voedselketen naartoe?', 'goed': 2, 'opties': [
                 {'t': 'Naar wie er gegeten wordt', 'uitleg': 'Andersom: de pijl gaat van het voedsel naar de eter.'},
-                {'t': 'Naar het grootste dier', 'uitleg': 'Grootte maakt niet uit. De pijl wijst naar wie er eet.'},
+                {'t': 'Naar het grootste dier in de keten', 'uitleg': 'Grootte maakt niet uit. De pijl wijst naar wie er eet.'},
                 {'t': 'Naar wie er eet', 'uitleg': 'Goed. Kroos → slak: de slak eet het kroos.'}]},
             {'vraag': 'Wat doen reducenten?', 'goed': 1, 'opties': [
                 {'t': 'Ze maken voedsel met behulp van licht', 'uitleg': 'Dat doen producenten.'},
@@ -171,15 +171,15 @@ def b73():
         'meer': [{'titel': 'Natuurlijke selectie', 'href': 'films/evolutie/2-natuurlijke-selectie.html', 'tekst': 'Een langere film (havo 4 / vwo 4) met de vinken op Daphne Major.'}],
         'begrippen': ['variatie', 'natuurlijke selectie', 'aanpassing', 'evolutie', 'mutatie'],
         'terugblik': {'titel': 'Eerst even terug: blok 6 Doorgeven', 'tekst': 'Drie vragen uit blok 6. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 6.2 en 6.3.', 'vragen': [
-            {'vraag': 'Waarom zijn twee kinderen van dezelfde ouders niet identiek?', 'goed': 2, 'opties': [
+            {'vraag': 'Waarom zijn twee kinderen van dezelfde ouders niet identiek? (6.2)', 'goed': 2, 'opties': [
                 {'t': 'Het ene kind kreeg meer chromosomen mee', 'uitleg': 'Elk kind krijgt evenveel: 23 chromosomen van elke ouder.'},
                 {'t': 'Het ene kind kreeg maar één ouder mee', 'uitleg': 'Elk kind krijgt van allebei de ouders de helft.'},
                 {'t': 'Elk kind kreeg een andere mix van allelen', 'uitleg': 'Goed. Elke eicel en zaadcel is anders.'}]},
-            {'vraag': 'Een gen bestaat in verschillende versies. Hoe heten die versies?', 'goed': 1, 'opties': [
+            {'vraag': 'Een gen bestaat in verschillende versies. Hoe heten die versies? (6.3)', 'goed': 1, 'opties': [
                 {'t': 'chromosomen', 'uitleg': 'Een chromosoom is een opgerold stuk DNA met veel genen.'},
                 {'t': 'allelen', 'uitleg': 'Goed. Van elk gen heb je er twee.'},
                 {'t': 'fenotypen', 'uitleg': 'Het fenotype is wat je aan iemand ziet.'}]},
-            {'vraag': 'Hoeveel chromosomen heeft een zaadcel van een mens?', 'goed': 0, 'opties': [
+            {'vraag': 'Hoeveel chromosomen heeft een zaadcel van een mens? (6.2)', 'goed': 0, 'opties': [
                 {'t': '23', 'uitleg': 'Goed. Bij de bevruchting komt er 23 van de eicel bij: 46.'},
                 {'t': '46', 'uitleg': 'Dan zou een baby er 92 krijgen.'},
                 {'t': '92', 'uitleg': 'Een lichaamscel heeft er 46, een zaadcel de helft.'}]}]},

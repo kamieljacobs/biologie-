@@ -146,13 +146,14 @@
       {
        "label": "kies",
        "opties": [
-        "ja",
-        "nee"
+        "ja: het is precies 21 mL",
+        "nee: het is meer dan 21 mL",
+        "nee: het is minder dan 21 mL"
        ],
-       "antwoord": "nee"
+       "antwoord": "nee: het is meer dan 21 mL"
       }
      ],
-     "uitleg": "Nee. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL."
+     "uitleg": "Nee, het is meer. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL."
     }
    ]
   },

@@ -1,0 +1,380 @@
+{
+ "id": "expert-1",
+ "blok": 1,
+ "titel": "Expert · Wat is leven?",
+ "intro": "Je gebruikt de kenmerken van leven, de rijken en de niveaus in twee nieuwe gevallen: een pit van 2000 jaar oud en een koraalrif.",
+ "opdrachten": [
+  {
+   "id": "e1-1",
+   "titel": "Een pit van 2000 jaar",
+   "sub": "Leeft iets dat niet groeit en niets lijkt te doen?",
+   "context": [
+    "Archeologen vonden in Israël, in een oude burcht, pitten van dadels. Met een test lieten ze zien: de pitten zijn ongeveer 2000 jaar oud.",
+    "Al die tijd lagen ze droog. Ze groeiden niet en leken niets te doen. In 2005 legde een onderzoeker een paar pitten in potgrond en gaf ze water. Na een paar weken kwam uit één pit een groen blaadje: een dadelpalm."
+   ],
+   "svg": "<ellipse cx=\"130\" cy=\"150\" rx=\"78\" ry=\"34\" style=\"fill:rgba(160,120,80,.22);stroke:#A07850;stroke-width:2.4\"/><path d=\"M58,150 Q130,140 202,150\" style=\"fill:none;stroke:#A07850;stroke-width:2;opacity:.8\"/><text x=\"130\" y=\"220\" text-anchor=\"middle\" style=\"font:600 20px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">droge dadelpit</text><text x=\"130\" y=\"242\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">± 2000 jaar oud</text><path d=\"M240,150 H372\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:3\"/><path d=\"M372,140 L390,150 L372,160 Z\" style=\"fill:var(--oe-lijn);stroke:none\"/><text x=\"315\" y=\"132\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">in potgrond,</text><text x=\"315\" y=\"178\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">met water</text><path d=\"M440,190 L460,280 H560 L580,190 Z\" style=\"fill:rgba(200,120,90,.20);stroke:#C8785A;stroke-width:2.4\"/><path d=\"M436,190 H584\" style=\"fill:none;stroke:#C8785A;stroke-width:4\"/><path d=\"M446,200 H574\" style=\"fill:none;stroke:#8C6A50;stroke-width:6;opacity:.6\"/><path d=\"M512,198 C510,160 506,120 494,70 C504,110 516,150 518,198 Z\" style=\"fill:rgba(127,196,143,.45);stroke:#7FC48F;stroke-width:2.2\"/><path d=\"M514,198 C520,170 532,140 548,112\" style=\"fill:none;stroke:#7FC48F;stroke-width:2.2\"/><text x=\"510\" y=\"312\" text-anchor=\"middle\" style=\"font:600 20px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">na een paar weken</text>",
+   "breed": 640,
+   "hoog": 330,
+   "alt": "Links een droge dadelpit van 2000 jaar oud, een pijl met in potgrond, met water, rechts een pot met een kiemplantje.",
+   "oefeningen": [
+    {
+     "id": "e1-1a",
+     "soort": "puzzel",
+     "titel": "Welke kenmerken zie je?",
+     "opdracht": "Vergelijk de droge pit met de pit in de pot. Kies steeds het beste antwoord.",
+     "stappen": [
+      {
+       "vraag": "De droge pit, 2000 jaar oud. Groeit hij?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "ja, elk jaar een heel klein beetje",
+          "nee, hij blijft even groot",
+          "ja, maar alleen als het warm is"
+         ],
+         "antwoord": "nee, hij blijft even groot"
+        }
+       ],
+       "uitleg": "De droge pit groeit niet. Hij blijft 2000 jaar even groot."
+      },
+      {
+       "vraag": "Heeft de droge pit stofwisseling?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "heel weinig: bijna niets gaat erin of eruit",
+          "veel: hij ademt net zo snel als een plant",
+          "nee, nooit: anders zou hij opraken"
+         ],
+         "antwoord": "heel weinig: bijna niets gaat erin of eruit"
+        }
+       ],
+       "uitleg": "Een droog zaad neemt bijna geen stoffen op en geeft bijna niets af. Zijn stofwisseling staat bijna stil."
+      },
+      {
+       "vraag": "In de pot komt er een blaadje uit de pit. Welke kenmerken van leven zie je nu duidelijk?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "alleen voortplanting",
+          "nog steeds geen enkel kenmerk",
+          "groei en stofwisseling"
+         ],
+         "antwoord": "groei en stofwisseling"
+        }
+       ],
+       "uitleg": "Het plantje groeit en neemt water en stoffen op: groei en stofwisseling. Voortplanting komt pas als de palm volwassen is."
+      }
+     ]
+    },
+    {
+     "id": "e1-1b",
+     "soort": "puzzel",
+     "titel": "Leeft, leefde of nooit geleefd?",
+     "opdracht": "In dezelfde burcht lagen nog meer dingen. Kies bij elk ding: leeft het, leefde het, of heeft het nooit geleefd?",
+     "stappen": [
+      {
+       "vraag": "Een houten balk uit het dak.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "leeft",
+          "leefde",
+          "heeft nooit geleefd"
+         ],
+         "antwoord": "leefde"
+        }
+       ],
+       "uitleg": "Het hout kwam van een boom. Die leefde. De cellen in de balk leven niet meer: geen stofwisseling, geen groei."
+      },
+      {
+       "vraag": "Een kruik van gebakken klei.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "heeft nooit geleefd",
+          "leeft",
+          "leefde"
+         ],
+         "antwoord": "heeft nooit geleefd"
+        }
+       ],
+       "uitleg": "Klei bestaat niet uit cellen. Het heeft nooit een kenmerk van leven gehad."
+      },
+      {
+       "vraag": "De dadelpit die in 2005 nog ging groeien.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "leefde",
+          "heeft nooit geleefd",
+          "leeft"
+         ],
+         "antwoord": "leeft"
+        }
+       ],
+       "uitleg": "De pit kon nog groeien. Dan moet hij al die tijd geleefd hebben: iets wat dood is, gaat nooit meer groeien."
+      }
+     ]
+    },
+    {
+     "id": "e1-1c",
+     "soort": "uitleg",
+     "titel": "Leg het uit: dood of in rust?",
+     "opdracht": "Een klasgenoot zegt: 'De pit liet 2000 jaar lang geen kenmerken van leven zien. Dus hij was dood. In de pot werd hij weer levend.' Leg uit wat er niet klopt.",
+     "zinsstarters": [
+      "De klasgenoot …",
+      "In de droge pit …",
+      "In de pot …"
+     ],
+     "begrippen": [
+      {
+       "naam": "stofwisseling",
+       "varianten": [
+        "stofwisseling",
+        "stoffen op",
+        "stoffen opnemen",
+        "neemt stoffen",
+        "heel langzaam",
+        "bijna niets",
+        "bijna niks"
+       ]
+      },
+      {
+       "naam": "cellen",
+       "varianten": [
+        "cel",
+        "cellen"
+       ]
+      },
+      {
+       "naam": "rust",
+       "varianten": [
+        "in rust",
+        "rust",
+        "niet dood",
+        "leefde nog",
+        "leefden nog",
+        "nog levend",
+        "sliep",
+        "slaap"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik zeg wat er niet klopt aan wat de klasgenoot zegt.",
+      "Ik zeg wat er in de droge pit gebeurde.",
+      "Ik geef een reden waarom de pit in de pot kon groeien."
+     ],
+     "model": [
+      "Het klopt niet dat de pit dood was. Iets wat dood is, kan nooit meer gaan groeien.",
+      "In de droge pit zaten levende cellen. Hun stofwisseling ging heel langzaam: bijna niets ging erin of eruit. De pit was in rust.",
+      "In de pot kreeg de pit water. Toen ging de stofwisseling sneller en kon hij groeien. Een kenmerk dat je even niet ziet, betekent dus niet dat iets dood is."
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "Hoe een plant groeit",
+    "href": "films/transport/7-hoe-een-plant-groeit.html",
+    "tekst": "Hoe een kiemplant groeit: cellen delen, strekken en worden elk iets anders."
+   }
+  },
+  {
+   "id": "e1-2",
+   "titel": "Koraal: plant, dier of steen?",
+   "sub": "Bij welk rijk hoort koraal, en op welk niveau kijk je?",
+   "context": [
+    "Koraal ziet eruit als een steen of een plant. Het staat stil en voelt hard. Toch bestaat het uit duizenden kleine poliepen. Een poliep is zacht, met een mond en een krans van tentakels. Daarmee vangt hij vooral 's nachts plankton: heel kleine diertjes in het water. Onder zich maakt hij een skelet van kalk.",
+    "In de cellen van de poliep wonen ook algen. Zo'n alg is één cel, veel groter dan een bacterie, en maakt voedsel met zonlicht. Een groot deel geeft hij aan de poliep."
+   ],
+   "svg": "<path d=\"M150,380 L190,250 H450 L490,380 Z\" style=\"fill:rgba(205,187,151,.30);stroke:#CDBB97;stroke-width:2.4\"/><path d=\"M230,256 L208,376\" style=\"fill:none;stroke:#CDBB97;stroke-width:1.6;opacity:.8\"/><path d=\"M280,256 L270,376\" style=\"fill:none;stroke:#CDBB97;stroke-width:1.6;opacity:.8\"/><path d=\"M320,256 L320,376\" style=\"fill:none;stroke:#CDBB97;stroke-width:1.6;opacity:.8\"/><path d=\"M360,256 L370,376\" style=\"fill:none;stroke:#CDBB97;stroke-width:1.6;opacity:.8\"/><path d=\"M410,256 L432,376\" style=\"fill:none;stroke:#CDBB97;stroke-width:1.6;opacity:.8\"/><path d=\"M200,252 C196,200 206,160 228,140 H412 C434,160 444,200 440,252 Z\" style=\"fill:rgba(232,140,120,.18);stroke:#E88C78;stroke-width:2.4\"/><ellipse cx=\"320\" cy=\"140\" rx=\"24\" ry=\"8\" style=\"fill:rgba(0,0,0,.15);stroke:#E88C78;stroke-width:2\"/><path d=\"M233,140 Q204,133 155,126\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M244,140 Q214,117 164,94\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M263,140 Q248,109 212,79\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M290,140 Q284,97 258,54\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M320,140 Q330,100 320,60\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M350,140 Q376,97 382,54\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M377,140 Q412,109 428,79\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M396,140 Q446,117 476,94\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><path d=\"M407,140 Q456,133 485,126\" style=\"fill:none;stroke:#E88C78;stroke-width:7;stroke-linecap:round;opacity:.75\"/><circle cx=\"264\" cy=\"169\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"298\" cy=\"173\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"228\" cy=\"194\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"409\" cy=\"227\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"376\" cy=\"179\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"328\" cy=\"183\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"251\" cy=\"169\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"259\" cy=\"238\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"390\" cy=\"228\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"384\" cy=\"176\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"280\" cy=\"213\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"369\" cy=\"232\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"401\" cy=\"167\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"342\" cy=\"216\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"321\" cy=\"175\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"412\" cy=\"233\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"330\" cy=\"185\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"407\" cy=\"208\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"401\" cy=\"231\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"322\" cy=\"195\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"341\" cy=\"196\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"248\" cy=\"186\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"386\" cy=\"164\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"224\" cy=\"213\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"273\" cy=\"205\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"314\" cy=\"189\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"425\" cy=\"176\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"302\" cy=\"177\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"348\" cy=\"183\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"289\" cy=\"223\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"282\" cy=\"207\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"406\" cy=\"168\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"227\" cy=\"179\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"376\" cy=\"212\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"264\" cy=\"188\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"252\" cy=\"199\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"223\" cy=\"219\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"404\" cy=\"240\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"370\" cy=\"241\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"218\" cy=\"184\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"419\" cy=\"225\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"301\" cy=\"239\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"346\" cy=\"229\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"276\" cy=\"176\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><circle cx=\"308\" cy=\"171\" r=\"3.2\" style=\"fill:#D1A04A;stroke:none;opacity:.85\"/><ellipse cx=\"92\" cy=\"70\" rx=\"9\" ry=\"5\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:1.6\"/><path d=\"M86,70 l-12,-10 M86,70 l-12,10 M101,70 l8,4\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/><ellipse cx=\"560\" cy=\"54\" rx=\"9\" ry=\"5\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:1.6\"/><path d=\"M554,54 l-12,-10 M554,54 l-12,10 M569,54 l8,4\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/><ellipse cx=\"540\" cy=\"160\" rx=\"9\" ry=\"5\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:1.6\"/><path d=\"M534,160 l-12,-10 M534,160 l-12,10 M549,160 l8,4\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/><text x=\"92\" y=\"100\" text-anchor=\"middle\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">plankton</text><path d=\"M554,245 L404,72\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"560\" y=\"250\" text-anchor=\"start\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">tentakels</text><path d=\"M554,275 L344,140\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"560\" y=\"280\" text-anchor=\"start\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">mond</text><path d=\"M186,195 L236,210\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"180\" y=\"200\" text-anchor=\"end\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">algen (in de cellen)</text><path d=\"M494,355 L470,345\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"500\" y=\"360\" text-anchor=\"start\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">skelet van kalk</text><path d=\"M186,245 L204,236\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"180\" y=\"250\" text-anchor=\"end\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">zacht lichaam</text>",
+   "breed": 640,
+   "hoog": 400,
+   "alt": "Doorsnede van één koraalpoliep: tentakels rond de mond, een zacht lichaam met algen in de cellen, eronder een skelet van kalk; plankton in het water.",
+   "oefeningen": [
+    {
+     "id": "e1-2a",
+     "soort": "puzzel",
+     "titel": "Welk rijk?",
+     "opdracht": "Gebruik de kenmerken uit de tekst. Kies steeds het rijk of het beste antwoord.",
+     "stappen": [
+      {
+       "vraag": "De poliep heeft geen bladgroen en vangt plankton om te eten. Bij welk rijk hoort hij?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "planten",
+          "dieren",
+          "schimmels"
+         ],
+         "antwoord": "dieren"
+        }
+       ],
+       "uitleg": "Hij eet andere organismen: dat doen dieren. Stilstaan maakt hem geen plant. Een schimmel vangt geen prooi, maar haalt voedsel uit wat hij afbreekt."
+      },
+      {
+       "vraag": "De alg in de poliep is één cel, veel groter dan een bacterie. Bij welk rijk hoort de alg?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "protisten",
+          "planten",
+          "bacteriën"
+         ],
+         "antwoord": "protisten"
+        }
+       ],
+       "uitleg": "Eén cel, veel groter dan een bacterie: een protist. Hij maakt wel voedsel met licht, net als planten. Maar een plant bestaat uit heel veel cellen."
+      },
+      {
+       "vraag": "Het skelet van kalk onder de poliep wordt elk jaar groter. Leeft het skelet?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "ja, want het groeit elk jaar een stukje",
+          "ja, want het hoort bij een levend dier",
+          "nee, de poliep maakt het, het heeft geen cellen"
+         ],
+         "antwoord": "nee, de poliep maakt het, het heeft geen cellen"
+        }
+       ],
+       "uitleg": "Het skelet bestaat uit kalk, niet uit cellen. Het wordt groter omdat de poliep er kalk bij maakt, net zoals een kristal groter wordt zonder te leven."
+      }
+     ]
+    },
+    {
+     "id": "e1-2b",
+     "soort": "puzzel",
+     "titel": "Op welk niveau kijk je?",
+     "opdracht": "Een bioloog onderzoekt het rif op verschillende niveaus. Kies bij elke beschrijving het niveau.",
+     "stappen": [
+      {
+       "vraag": "Eén poliep, met zijn mond, tentakels en zacht lichaam.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "cel",
+          "organisme",
+          "populatie"
+         ],
+         "antwoord": "organisme"
+        }
+       ],
+       "uitleg": "Eén poliep is één dier: een organisme. Hij bestaat uit heel veel cellen. (Bij koraal hangen de poliepen aan elkaar vast; biologen noemen soms de hele kolonie het organisme.)"
+      },
+      {
+       "vraag": "Alle poliepen van één soort koraal op dit rif.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "populatie",
+          "levensgemeenschap",
+          "ecosysteem"
+         ],
+         "antwoord": "populatie"
+        }
+       ],
+       "uitleg": "Alle organismen van één soort in één gebied: een populatie."
+      },
+      {
+       "vraag": "Alle soorten op het rif samen: koralen, algen, vissen en zeesterren.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "populatie",
+          "biosfeer",
+          "levensgemeenschap"
+         ],
+         "antwoord": "levensgemeenschap"
+        }
+       ],
+       "uitleg": "Alle populaties van verschillende soorten in één gebied samen: een levensgemeenschap."
+      },
+      {
+       "vraag": "Het rif met al die soorten, én het zeewater, het zand en het zonlicht.",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "levensgemeenschap",
+          "ecosysteem",
+          "orgaanstelsel"
+         ],
+         "antwoord": "ecosysteem"
+        }
+       ],
+       "uitleg": "De levensgemeenschap samen met de levenloze omgeving (water, zand, licht): een ecosysteem."
+      }
+     ]
+    },
+    {
+     "id": "e1-2c",
+     "soort": "uitleg",
+     "titel": "Leg het uit: is koraal een plant?",
+     "opdracht": "Een duiker zegt: 'Koraal is een plant. Het staat stil, en het groeit alleen goed als er genoeg zonlicht is.' Leg uit of de duiker gelijk heeft.",
+     "zinsstarters": [
+      "De duiker …",
+      "Een poliep …",
+      "Het zonlicht …"
+     ],
+     "begrippen": [
+      {
+       "naam": "rijk",
+       "varianten": [
+        "dier",
+        "dieren",
+        "dierenrijk"
+       ]
+      },
+      {
+       "naam": "voedsel",
+       "varianten": [
+        "eet",
+        "eten",
+        "vangt",
+        "vangen",
+        "plankton",
+        "prooi"
+       ]
+      },
+      {
+       "naam": "wie gebruikt het licht",
+       "varianten": [
+        "alg",
+        "algen"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik zeg of de duiker gelijk heeft.",
+      "Ik geef een kenmerk dat laat zien bij welk rijk de poliep hoort.",
+      "Ik leg uit waarom koraal toch zonlicht nodig heeft."
+     ],
+     "model": [
+      "De duiker heeft geen gelijk. Stilstaan zegt niet of iets een plant is.",
+      "Een poliep heeft geen bladgroen en vangt plankton met zijn tentakels: hij eet andere organismen. Daarom is koraal een dier.",
+      "Het zonlicht is voor de algen die in de cellen van de poliep wonen. Zij maken voedsel met licht en geven veel daarvan aan de poliep. Daardoor groeit het koraal beter als er genoeg licht is."
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "Van molecuul tot biosfeer",
+    "href": "films/cellen/van-molecuul-tot-biosfeer.html",
+    "tekst": "Alle niveaus van molecuul tot biosfeer op een rij, en grensgevallen zoals een virus."
+   }
+  }
+ ],
+ "proefje": null
+}

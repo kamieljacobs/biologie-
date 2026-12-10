@@ -33,7 +33,7 @@ def b51():
         for v in o['vakjes']:
             v['uitleg'] = UITLEG51[v['naam']]
         lagen.append(o)
-    paren = [('maag', 'spijsverteringsstelsel', 'De maag maakt je eten kleiner. Hij hoort bij het spijsverteringsstelsel, met mond, darmen en lever.'),
+    paren = [('maag', 'spijsverteringsstelsel', 'De maag maakt je eten kleiner. Hij hoort bij het spijsverteringsstelsel, met mond, darmen en lever. Het spijsverteringskanaal (4.3) is alleen de weg die je eten aflegt; het spijsverteringsstelsel is dat kanaal plus organen zoals de lever.'),
              ('longen', 'ademhalingsstelsel', 'In je longen gaat zuurstof je bloed in en koolstofdioxide eruit.'),
              ('nieren', 'uitscheidingsstelsel', 'De nieren halen afval uit je bloed en maken er urine van.'),
              ('hart', 'bloedsomloop', 'Het hart pompt het bloed door de bloedvaten: samen de bloedsomloop.'),
@@ -55,16 +55,16 @@ def b51():
         'film': {'href': 'films/basis/5-1-de-orgaanstelsels.html', 'titel': 'De orgaanstelsels', 'duur': '± 3 min'},
         'meer': [{'titel': 'Een rondleiding door je lichaam', 'href': 'films/onderbouw/32a/2b-rondleiding-door-je-lichaam/index.html', 'tekst': 'Een langere film: een dag uit je leven, met veel meer organen en bij welk stelsel ze horen.'}],
         'begrippen': ['orgaan', 'orgaanstelsel', 'spijsverteringsstelsel', 'ademhalingsstelsel', 'uitscheidingsstelsel'],
-        'terugblik': {'titel': 'Eerst even terug: blok 4 Energie', 'tekst': 'Drie vragen uit blok 4. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 4.2 en 4.3.', 'vragen': [
-            {'vraag': 'Waarvoor hebben je cellen zuurstof nodig?', 'goed': 2, 'opties': [
+        'terugblik': {'titel': 'Eerst even terug: blok 4 Energie', 'tekst': 'Drie vragen uit blok 4. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 4.1, 4.2 en 4.3.', 'vragen': [
+            {'vraag': 'Waarvoor hebben je cellen zuurstof nodig? (4.2)', 'goed': 2, 'opties': [
                 {'t': 'Om voedsel kleiner te maken', 'uitleg': 'Dat doet je spijsvertering, met enzymen.'},
                 {'t': 'Om koolstofdioxide te maken', 'uitleg': 'Koolstofdioxide komt vrij, maar dat is niet het doel.'},
                 {'t': 'Om energie uit voedsel te halen', 'uitleg': 'Goed. Bij die verbranding in je cellen komt koolstofdioxide vrij.'}]},
-            {'vraag': 'Waar gaan voedingsstoffen na de vertering heen?', 'goed': 0, 'opties': [
+            {'vraag': 'Waar gaan voedingsstoffen na de vertering heen? (4.3)', 'goed': 0, 'opties': [
                 {'t': 'Vanuit je darm je bloed in', 'uitleg': 'Goed. Het bloed brengt ze naar al je cellen.'},
                 {'t': 'Rechtstreeks naar je spieren', 'uitleg': 'Ze moeten eerst je bloed in. Het bloed brengt ze rond.'},
                 {'t': 'Vanuit je maag naar je longen', 'uitleg': 'Voedingsstoffen gaan in de darm je bloed in, niet naar je longen.'}]},
-            {'vraag': 'Wat maakt een plant bij fotosynthese?', 'goed': 1, 'opties': [
+            {'vraag': 'Wat maakt een plant bij fotosynthese? (4.1)', 'goed': 1, 'opties': [
                 {'t': 'Koolstofdioxide en water', 'uitleg': 'Die neemt de plant juist op.'},
                 {'t': 'Glucose en zuurstof', 'uitleg': 'Goed. Met de energie van licht.'},
                 {'t': 'Alleen zuurstof, geen voedsel', 'uitleg': 'De plant maakt ook glucose: zijn eigen voedsel.'}]}]},
@@ -88,7 +88,7 @@ def b51():
         ],
         'lagen': lagen,
         'raadsel': {
-            'tekst': 'Na de gymles eet een leerling een banaan. Een uur later gebruikt een spier in haar been de suiker uit die banaan. (1) Langs welke stelsels reist die suiker, van haar mond naar die beenspier? (2) Welk stelsel brengt de zuurstof die de spier ook nodig heeft?',
+            'tekst': 'Na de gymles eet een leerling een banaan. Een uur later gebruikt een spier in haar been de suiker (glucose) uit die banaan. (1) Langs welke stelsels reist die suiker, van haar mond naar die beenspier? (2) Welk stelsel brengt de zuurstof die de spier ook nodig heeft?',
             'zinsstarters': ['Eerst komt de banaan in …', 'Daarna …', 'De zuurstof …'],
             'oefening': {'id': '51-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op', 'opdracht': RAADSEL_OPDR,
                          'begrippen': [{'naam': 'verteren', 'varianten': ['spijsvertering', 'maag', 'darm', 'verteer', 'verter']},
@@ -142,7 +142,7 @@ def b52():
                   'uitleg': 'Van het hart af = slagader. Deze slagader heeft juist bloed met weinig zuurstof.'},
                  {'vraag': 'Wat gebeurt er bij een longblaasje?', 'velden': [{'label': 'kies', 'opties': ['koolstofdioxide erin, zuurstof eruit', 'zuurstof erin, koolstofdioxide eruit', 'alleen lucht erin, niets eruit'], 'antwoord': 'zuurstof erin, koolstofdioxide eruit'}],
                   'uitleg': 'Zuurstof gaat het bloed in, koolstofdioxide gaat het blaasje in en je ademt het uit.'},
-                 {'vraag': 'Daarna komt hij terug in het hart. Waar pompt die helft hem heen?', 'velden': [{'label': 'kies', 'opties': ['naar de rest van je lichaam', 'terug naar je longen toe', 'alleen naar je nieren'], 'antwoord': 'naar de rest van het lichaam'}],
+                 {'vraag': 'Daarna komt hij terug in het hart. Waar pompt die helft hem heen?', 'velden': [{'label': 'kies', 'opties': ['naar de rest van je lichaam', 'terug naar je longen toe', 'alleen naar je nieren'], 'antwoord': 'naar de rest van je lichaam'}],
                   'uitleg': 'De linkerhelft pompt het bloed met veel zuurstof naar de rest van je lichaam, ook naar je beenspier.'}]}
     lagen.append(laag3)
     return {
@@ -186,11 +186,11 @@ def b52():
 
 # ------------------------------------------------------------------ 5.3 Zenuwen en hormonen
 Z, H = 'zenuwen', 'hormonen'
-SIT53 = [('Er vliegt iets naar je oog en je knippert meteen.', Z, 'Een snelle reactie zonder nadenken: een reflex, via zenuwen.', (H, Z)),
-         ('Je trapt op een punaise en trekt je voet terug.', Z, 'Weer een reflex: via een zenuw naar je ruggenmerg en terug naar je beenspier.', (Z, H)),
-         ('Na je boterham nemen de spieren in je been suiker op.', H, 'De alvleesklier geeft insuline af aan het bloed; het bloed brengt dit hormoon naar je spieren.', (H, Z)),
-         ('Je raakt een brandnetel en je hand schiet weg, nog voor je pijn voelt.', Z, 'Via een zenuw naar je ruggenmerg en meteen terug naar je armspier: een reflex.', (H, Z)),
-         ('Een uur na het eten is de suiker in je bloed weer gedaald.', H, 'Insuline in je bloed zorgt dat cellen suiker opnemen. Zo daalt de suiker weer.', (Z, H))]
+SIT53 = [('Er vliegt iets naar je oog en je knippert meteen.', Z, 'Een snelle reactie zonder nadenken: een reflex, via zenuwen.', (H, Z, 'allebei')),
+         ('Je trapt op een punaise en trekt je voet terug.', Z, 'Weer een reflex: via een zenuw naar je ruggenmerg en terug naar je beenspier.', (Z, 'allebei', H)),
+         ('Na je boterham nemen de spieren in je been suiker op.', H, 'De alvleesklier geeft insuline af aan het bloed; het bloed brengt dit hormoon naar je spieren.', (Z, 'allebei', H)),
+         ('Je raakt een brandnetel en je hand schiet weg, nog voor je pijn voelt.', Z, 'Via een zenuw naar je ruggenmerg en meteen terug naar je armspier: een reflex.', (H, 'allebei', Z)),
+         ('Een uur na het eten is de suiker in je bloed weer gedaald.', H, 'Insuline in je bloed zorgt dat cellen suiker opnemen. Zo daalt de suiker weer.', (H, Z, 'allebei'))]
 P53 = {'zintuig': (90, 270), 'zenuw': (250, 400), 'spier': (350, 200), 'ruggenmerg': (420, 440), 'hersenen': (390, 60)}
 UITLEG53 = {'zintuig': 'de huid van je hand voelt de hitte',
             'zenuw': 'geeft het signaal door als elektrische impuls',
@@ -224,13 +224,13 @@ def b53():
     lagen.append(laag3)
     return {
         'id': '5-3', 'code': '5.3', 'blok': 5, 'blokTitel': 'Je lichaam als systeem', 'titel': 'Regelen: zenuwen en hormonen',
-        'intro': 'Je hand schiet terug van een hete pan, en na het eten regelt een hormoon de suiker in je bloed. Twee manieren van regelen.',
+        'intro': 'Je hand schiet terug van een hete pan, en na het eten regelt een hormoon de suiker (glucose) in je bloed. Twee manieren van regelen.',
         'film': {'href': 'films/basis/5-3-zenuwen-en-hormonen.html', 'titel': 'Regelen: zenuwen en hormonen', 'duur': '± 3 min'},
         'meer': [{'titel': 'Zenuw- en hormoonstelsel', 'href': 'films/onderbouw/32a/7-zenuw-en-hormoonstelsel/index.html', 'tekst': 'Een langere film: het brandalarm gaat. Hoe weten je benen en je hart dat?'}],
         'begrippen': ['zenuw', 'impuls', 'reflex', 'hormoon', 'hormoonklier'],
         'ophalen': [
             {'vraag': 'Wat is een impuls?', 'goed': 1, 'opties': [
-                {'t': 'Een stof die je bloed meeneemt', 'uitleg': 'Dat is een hormoon. Een impuls is een elektrisch signaal in een zenuw.'},
+                {'t': 'Een stof die je bloed overal meeneemt', 'uitleg': 'Dat is een hormoon. Een impuls is een elektrisch signaal in een zenuw.'},
                 {'t': 'Een elektrisch signaal in een zenuw', 'uitleg': 'Goed. Een impuls gaat heel snel.'},
                 {'t': 'Een snelle gedachte in je hoofd', 'uitleg': 'Een impuls hoeft niet naar je hersenen. Het is het signaal in een zenuw.'}]},
             {'vraag': 'Je hand schiet terug van iets heets. Waar gaat het signaal dan meteen terug naar je spier?', 'goed': 2, 'opties': [
@@ -239,7 +239,7 @@ def b53():
                 {'t': 'In je ruggenmerg, zonder nadenken', 'uitleg': 'Goed. Dat heet een reflex. Je hersenen krijgen het signaal pas daarna.'}]},
             {'vraag': 'Wat is een hormoon?', 'goed': 0, 'opties': [
                 {'t': 'Een stof die een klier aan het bloed afgeeft', 'uitleg': 'Goed. Het bloed brengt het naar organen die erop reageren.'},
-                {'t': 'Een signaal dat door een zenuw gaat', 'uitleg': 'Dat is een impuls. Een hormoon reist via het bloed.'},
+                {'t': 'Een signaal dat via een zenuw naar je spier gaat', 'uitleg': 'Dat is een impuls. Een hormoon reist via het bloed.'},
                 {'t': 'Een stof die je alleen in de puberteit hebt', 'uitleg': 'Je maakt je hele leven hormonen, bijvoorbeeld insuline na elke maaltijd.'}]},
             {'vraag': 'Welke hormoonklier geeft na het eten insuline af?', 'goed': 1, 'opties': [
                 {'t': 'Je maag', 'uitleg': 'De maag verteert je eten. Insuline komt uit de alvleesklier, achter je maag.'},
@@ -296,8 +296,8 @@ def blok5():
         lagen.append({'id': f'b5-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
                       'breed': 1200, 'hoog': 790, 'vakbreed': 170, 'vakjes': vak, 'afleiders': list(afl)})
     return {'id': 'blok-5', 'blok': 5, 'titel': 'Blokkaart Je lichaam als systeem',
-            'intro': 'De kernbegrippen van blok 5 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: je maag → verteert → je eten.',
-            'bouwstenen': ['5-1', '5-2', '5-3'], 'voorbeeld': 'je maag → verteert → je eten', 'lagen': lagen}
+            'intro': 'De kernbegrippen van blok 5 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: je dunne darm → neemt op → voedingsstoffen.',
+            'bouwstenen': ['5-1', '5-2', '5-3'], 'voorbeeld': 'je dunne darm → neemt op → voedingsstoffen', 'lagen': lagen}
 
 
 def alles():

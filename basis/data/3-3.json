@@ -97,7 +97,7 @@
     },
     {
      "t": "Water ging de cellen uit",
-     "uitleg": "Goed. Buiten zit nu de meeste opgeloste stof. Water gaat die kant op: osmose."
+     "uitleg": "Goed. Buiten is de concentratie opgeloste stof nu het hoogst. Water gaat die kant op: osmose."
     }
    ]
   }
@@ -125,7 +125,7 @@
        "antwoord": "naar links"
       }
      ],
-     "uitleg": "Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose."
+     "uitleg": "Water gaat naar de kant met de hoogste concentratie opgeloste stof. Dat heet osmose."
     }
    ]
   },
@@ -166,7 +166,7 @@
        "antwoord": "naar rechts"
       }
      ],
-     "uitleg": "Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose."
+     "uitleg": "Water gaat naar de kant met de hoogste concentratie opgeloste stof. Dat heet osmose."
     }
    ]
   },
@@ -270,6 +270,7 @@
      "naam": "membraan",
      "varianten": [
       "membraan",
+      "membranen",
       "halfdoorlatend",
       "vel",
       "schil"
@@ -289,7 +290,7 @@
    ],
    "model": [
     "In de rozijn zit veel suiker: daar is de concentratie opgeloste stof hoog. In het glas gewoon water is die concentratie heel laag.",
-    "De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de meeste opgeloste stof: de rozijn in. Dat is osmose.",
+    "De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de hoogste concentratie opgeloste stof: de rozijn in. Dat is osmose.",
     "Zo neemt de rozijn water op. Hij wordt dik en rond."
    ]
   }

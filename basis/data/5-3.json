@@ -4,7 +4,7 @@
  "blok": 5,
  "blokTitel": "Je lichaam als systeem",
  "titel": "Regelen: zenuwen en hormonen",
- "intro": "Je hand schiet terug van een hete pan, en na het eten regelt een hormoon de suiker in je bloed. Twee manieren van regelen.",
+ "intro": "Je hand schiet terug van een hete pan, en na het eten regelt een hormoon de suiker (glucose) in je bloed. Twee manieren van regelen.",
  "film": {
   "href": "films/basis/5-3-zenuwen-en-hormonen.html",
   "titel": "Regelen: zenuwen en hormonen",
@@ -30,7 +30,7 @@
    "goed": 1,
    "opties": [
     {
-     "t": "Een stof die je bloed meeneemt",
+     "t": "Een stof die je bloed overal meeneemt",
      "uitleg": "Dat is een hormoon. Een impuls is een elektrisch signaal in een zenuw."
     },
     {
@@ -70,7 +70,7 @@
      "uitleg": "Goed. Het bloed brengt het naar organen die erop reageren."
     },
     {
-     "t": "Een signaal dat door een zenuw gaat",
+     "t": "Een signaal dat via een zenuw naar je spier gaat",
      "uitleg": "Dat is een impuls. Een hormoon reist via het bloed."
     },
     {
@@ -182,7 +182,8 @@
        "label": "kies",
        "opties": [
         "hormonen",
-        "zenuwen"
+        "zenuwen",
+        "allebei"
        ],
        "antwoord": "zenuwen"
       }
@@ -196,6 +197,7 @@
        "label": "kies",
        "opties": [
         "zenuwen",
+        "allebei",
         "hormonen"
        ],
        "antwoord": "zenuwen"
@@ -209,8 +211,9 @@
       {
        "label": "kies",
        "opties": [
-        "hormonen",
-        "zenuwen"
+        "zenuwen",
+        "allebei",
+        "hormonen"
        ],
        "antwoord": "hormonen"
       }
@@ -224,6 +227,7 @@
        "label": "kies",
        "opties": [
         "hormonen",
+        "allebei",
         "zenuwen"
        ],
        "antwoord": "zenuwen"
@@ -237,8 +241,9 @@
       {
        "label": "kies",
        "opties": [
+        "hormonen",
         "zenuwen",
-        "hormonen"
+        "allebei"
        ],
        "antwoord": "hormonen"
       }

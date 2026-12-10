@@ -53,7 +53,7 @@ def labelschema(teken, plekken, open_namen, id_, titel, opdracht, afleiders=(), 
 # ------------------------------------------------------------------ 2.1 De dierlijke cel
 P21 = {'celmembraan': (560, 395), 'cytoplasma': (95, 60), 'celkern': (470, 45), 'mitochondrium': (90, 390)}
 UITLEG21 = {'celmembraan': 'het dunne vlies om de cel; bepaalt wat erin en eruit gaat',
-            'cytoplasma': 'de gelei waarin alle onderdelen liggen',
+            'cytoplasma': 'de gelei waarin alle organellen (onderdelen van de cel) liggen',
             'celkern': 'hierin liggen de instructies; de kern regelt wat de cel doet en wanneer hij zich deelt',
             'mitochondrium': 'haalt met zuurstof energie uit voedingsstoffen'}
 
@@ -71,16 +71,16 @@ def b21():
         lagen.append(o)
     return {
         'id': '2-1', 'code': '2.1', 'blok': 2, 'blokTitel': 'De cel', 'titel': 'De dierlijke cel',
-        'terugblik': {'titel': 'Even terug naar blok 1', 'tekst': 'Drie vragen over blok 1 Wat is leven?, als opwarmer. Ze tellen niet mee voor je niveau.', 'vragen': [
-            {'vraag': 'Iets leeft pas als het …', 'goed': 1, 'opties': [
+        'terugblik': {'titel': 'Eerst even terug: blok 1 Wat is leven?', 'tekst': 'Drie vragen uit blok 1, als opwarmer. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 1.1, 1.2 en 1.3.', 'vragen': [
+            {'vraag': 'Iets leeft pas als het … (1.1)', 'goed': 1, 'opties': [
                 {'t': 'één kenmerk van leven heeft', 'uitleg': 'Eén kenmerk is niet genoeg: ook een kristal groeit.'},
                 {'t': 'alle kenmerken van leven heeft', 'uitleg': 'Goed. Cellen, stofwisseling, groei, voortplanting, reageren en beweging.'},
                 {'t': 'zelf van plek kan veranderen', 'uitleg': 'Een robotstofzuiger beweegt ook, en leeft niet. En een plant leeft wel.'}]},
-            {'vraag': 'Wat is een weefsel?', 'goed': 0, 'opties': [
+            {'vraag': 'Wat is een weefsel? (1.2)', 'goed': 0, 'opties': [
                 {'t': 'Cellen die samen één taak doen', 'uitleg': 'Goed. Bijvoorbeeld hartspierweefsel.'},
                 {'t': 'Eén grote cel met een taak', 'uitleg': 'Een weefsel bestaat uit heel veel cellen.'},
                 {'t': 'Alle organen van een lichaam', 'uitleg': 'Dat is het organisme. Een weefsel is veel kleiner.'}]},
-            {'vraag': 'Bij welk rijk hoort een paddenstoel?', 'goed': 2, 'opties': [
+            {'vraag': 'Bij welk rijk hoort een paddenstoel? (1.3)', 'goed': 2, 'opties': [
                 {'t': 'Bij de planten', 'uitleg': 'Een paddenstoel heeft geen bladgroen en maakt geen voedsel met licht.'},
                 {'t': 'Bij de dieren', 'uitleg': 'Hij eet geen andere organismen op, en loopt niet rond.'},
                 {'t': 'Bij de schimmels', 'uitleg': 'Goed. Hij haalt voedsel uit wat hij afbreekt.'}]}]},
@@ -218,7 +218,7 @@ def b23():
              {'vraag': 'Vergroting?', 'tip': 'Oculair keer objectief.', 'velden': [{'label': 'keer', 'antwoord': 100}], 'uitleg': '10 × 10 = 100 keer.'},
              {'vraag': 'Lengte in het vergrote beeld, in micrometer?', 'tip': 'Keer 1000.', 'velden': [{'label': 'µm', 'antwoord': 30000}], 'uitleg': '30 mm × 1000 = 30 000 µm.'},
              {'vraag': 'Echte lengte in micrometer?', 'tip': 'Deel door de vergroting.', 'velden': [{'label': 'µm', 'antwoord': 300}], 'uitleg': '30 000 ÷ 100 = 300 µm (0,3 mm).'},
-             {'vraag': 'Kun je deze cel zonder microscoop los zien?', 'velden': [{'label': 'kies', 'opties': ['ja: hij is groter dan ± 100 µm', 'nee: hij is kleiner dan ± 100 µm'], 'antwoord': 'ja: hij is groter dan ± 100 µm'}],
+             {'vraag': 'Kun je deze cel zonder microscoop los zien?', 'velden': [{'label': 'kies', 'opties': ['ja: hij is groter dan ± 100 µm', 'nee: hij is kleiner dan ± 100 µm', 'dat hangt af van de vergroting'], 'antwoord': 'ja: hij is groter dan ± 100 µm'}],
               'uitleg': '300 µm is groter dan de grens van ongeveer 100 µm. Een uienvliescel kun je met een goed oog nog net zien.'}]},
     ]
     return {
@@ -268,7 +268,7 @@ UITLEG31 = {'watermolecuul': 'een groepje van drie atomen dat vastzit: twee wate
             'waterstofatoom': 'een van de twee kleine atomen van een watermolecuul (H)',
             'opgeloste suiker': 'een los suikermolecuul tussen de watermoleculen: de suiker is niet weg'}
 
-TERUG3 = {'titel': 'Eerst even terug: blok 2', 'tekst': 'Drie vragen over De cel. Ze tellen niet mee voor je niveau. Weet je het niet meer? Kijk dan de film van die bouwsteen nog even terug.',
+TERUG3 = {'titel': 'Eerst even terug: blok 2 De cel', 'tekst': 'Drie vragen uit blok 2. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.1, 2.2 en 2.3.',
           'vragen': [
               {'vraag': 'Wat ligt er in de celkern? (2.1)', 'goed': 2, 'opties': [
                   {'t': 'De energie voor de cel', 'uitleg': 'Energie halen gebeurt in de mitochondriën.'},
@@ -407,7 +407,7 @@ def b33():
                 'uitleg': 'Het membraan is halfdoorlatend: water gaat er makkelijk door, zout bijna niet. Het zout blijft waar het is.'}
     def stap_kant(antw):
         return {'vraag': 'Welke kant gaat het water vooral op?', 'velden': [{'label': 'kies', 'opties': ['naar links', 'naar rechts', 'geen kant op'], 'antwoord': antw}],
-                'uitleg': 'Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose.'}
+                'uitleg': 'Water gaat naar de kant met de hoogste concentratie opgeloste stof. Dat heet osmose.'}
     lagen = [
         {'id': '33-laag1', 'soort': 'puzzel', 'titel': 'Kaart 1 · bijna alles voorgedaan', 'svg': T.beker_membraan(8, 2, 'zout', seed=5), 'breed': 640, 'hoog': 410,
          'opdracht': 'Een bak met in het midden een halfdoorlatend membraan (gele stippellijn). Grijs blokje = zout, V-vormpje = watermolecuul. Je weet al: links is de concentratie zout het hoogst, en alleen het water kan door het membraan. Maak de laatste stap.',
@@ -450,7 +450,7 @@ def b33():
             {'vraag': 'Je strooit zout op plakjes komkommer. Ze worden slap. Wat is er door de celmembranen gegaan?', 'goed': 2, 'opties': [
                 {'t': 'Er is zout de cellen in gegaan', 'uitleg': 'Het zout komt bijna niet door het membraan. Het blijft buiten.'},
                 {'t': 'Er is water de cellen in gegaan', 'uitleg': 'Dan zou de komkommer juist stevig worden. Kijk welke kant de meeste opgeloste stof heeft.'},
-                {'t': 'Water ging de cellen uit', 'uitleg': 'Goed. Buiten zit nu de meeste opgeloste stof. Water gaat die kant op: osmose.'}]},
+                {'t': 'Water ging de cellen uit', 'uitleg': 'Goed. Buiten is de concentratie opgeloste stof nu het hoogst. Water gaat die kant op: osmose.'}]},
         ],
         'lagen': lagen,
         'raadsel': {
@@ -459,11 +459,11 @@ def b33():
             'oefening': {'id': '33-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
                          'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
                          'begrippen': [{'naam': 'concentratie', 'varianten': ['concentratie', 'veel suiker', 'meeste suiker', 'meer suiker', 'opgeloste stof']},
-                                       {'naam': 'membraan', 'varianten': ['membraan', 'halfdoorlatend', 'vel', 'schil']},
+                                       {'naam': 'membraan', 'varianten': ['membraan', 'membranen', 'halfdoorlatend', 'vel', 'schil']},
                                        {'naam': 'osmose', 'varianten': ['osmose']}],
                          'checklist': ['Ik zeg aan welke kant de meeste opgeloste stof zit.', 'Ik zeg wat er door het membraan gaat en wat niet.', 'Ik leg uit waarom de rozijn dik wordt.'],
                          'model': ['In de rozijn zit veel suiker: daar is de concentratie opgeloste stof hoog. In het glas gewoon water is die concentratie heel laag.',
-                                   'De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de meeste opgeloste stof: de rozijn in. Dat is osmose.',
+                                   'De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de hoogste concentratie opgeloste stof: de rozijn in. Dat is osmose.',
                                    'Zo neemt de rozijn water op. Hij wordt dik en rond.']}},
     }
 
@@ -544,7 +544,8 @@ def blok2():
             o['afleiders'] = list(afl)
         lagen.append(o)
     return {'id': 'blok-2', 'blok': 2, 'titel': 'Blokkaart De cel',
-            'intro': 'Alle begrippen van blok 2 op één kaart. Een pijl met een werkwoord maakt er een zin van: cel → wordt geregeld door → celkern.',
+            'intro': 'De kernbegrippen van blok 2 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: cel → wordt geregeld door → celkern.',
+            'voorbeeld': 'cel → wordt geregeld door → celkern',
             'bouwstenen': ['2-1', '2-2', '2-3'], 'lagen': lagen}
 
 
@@ -656,13 +657,13 @@ def b82():
         {'id': '82-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': tab, 'breed': 640, 'hoog': 384,
          'opdracht': 'Een leerling meet een week lang hoe lang tuinkers is. Je gaat haar tabel lezen en er een grafiek bij kiezen. Op het werkblad teken je de grafiek ook zelf.',
          'tekenen': 'Op papier: teken de grafiek van de tabel in het assenkruis. Zet bij elke as wat erop staat en de eenheid.',
-         'stappen': [{'vraag': 'Wat zet je op de x-as van de grafiek?', 'velden': [{'label': 'kies', 'opties': ['de dag', 'de lengte van de kers'], 'antwoord': 'de dag'}],
-                      'uitleg': 'De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as.'},
-                     {'vraag': 'Welk soort grafiek past?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram'], 'antwoord': 'een lijngrafiek'}],
+         'stappen': [{'vraag': 'Wat zet je op de x-as van de grafiek?', 'velden': [{'label': 'kies', 'opties': ['de dag', 'de lengte van de kers', 'de dag én de lengte'], 'antwoord': 'de dag'}],
+                      'uitleg': 'De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as. Op elke as staat maar één ding.'},
+                     {'vraag': 'Welk soort grafiek past?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram', 'allebei passen even goed'], 'antwoord': 'een lijngrafiek'}],
                       'uitleg': 'De tijd loopt door van dag 0 tot dag 6. Dan past een lijngrafiek.'},
                      {'vraag': 'Hoeveel millimeter groeit de kers tussen dag 2 en dag 4?', 'velden': [{'label': 'mm', 'antwoord': 14}],
                       'uitleg': 'Dag 4: 20 mm. Dag 2: 6 mm. 20 − 6 = 14 mm.'},
-                     {'vraag': 'Je vergelijkt de lengte van kers bij drie kleuren licht: rood, blauw en wit. Welke grafiek past dan?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram'], 'antwoord': 'een staafdiagram'}],
+                     {'vraag': 'Je vergelijkt de lengte van kers bij drie kleuren licht: rood, blauw en wit. Welke grafiek past dan?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram', 'allebei passen even goed'], 'antwoord': 'een staafdiagram'}],
                       'uitleg': 'Rood, blauw en wit zijn losse groepen. Er zit niets tussen. Dan teken je staven.'}]},
     ]
     return {
@@ -715,8 +716,8 @@ def b83():
          'opdracht': 'Lucht bestaat voor 21 % uit zuurstof. Procent betekent: per honderd. Een kind ademt rustig 300 mL lucht in.',
          'stappen': [{'vraag': 'Stap 1 is voorgedaan: 300 ÷ 100 = 3. Hoeveel mL zuurstof zit er in 300 mL lucht? 3 × 21 = … mL', 'velden': [{'label': 'mL', 'antwoord': 63}],
                       'uitleg': '3 × 21 = 63 mL zuurstof.'},
-                     {'vraag': 'Is 21 % van 300 mL hetzelfde als 21 mL?', 'velden': [{'label': 'kies', 'opties': ['ja', 'nee'], 'antwoord': 'nee'}],
-                      'uitleg': 'Nee. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL.'}]},
+                     {'vraag': 'Is 21 % van 300 mL hetzelfde als 21 mL?', 'velden': [{'label': 'kies', 'opties': ['ja: het is precies 21 mL', 'nee: het is meer dan 21 mL', 'nee: het is minder dan 21 mL'], 'antwoord': 'nee: het is meer dan 21 mL'}],
+                      'uitleg': 'Nee, het is meer. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL.'}]},
         {'id': '83-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': T.ademteug(), 'breed': 640, 'hoog': 380,
          'opdracht': 'Bij één ademteug adem je 500 mL lucht in en 500 mL uit. Ingeademde lucht bevat 21 % zuurstof, uitgeademde lucht 16 %.',
          'stappen': [{'vraag': 'Hoeveel mL zuurstof adem je in?', 'tip': 'Deel door 100, keer het procent.', 'velden': [{'label': 'mL', 'antwoord': 105}], 'uitleg': '500 ÷ 100 = 5; 5 × 21 = 105 mL.'},
@@ -799,7 +800,7 @@ def blok8():
              'breed': 1200, 'hoog': 790, 'vakbreed': 170, 'vakjes': vak, 'afleiders': list(afl)}
         lagen.append(o)
     return {'id': 'blok-8', 'blok': 8, 'titel': 'Blokkaart Werken als bioloog',
-            'intro': 'Alle begrippen van blok 8 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: thermometer → meet de → temperatuur.',
+            'intro': 'De kernbegrippen van blok 8 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: een thermometer → meet de → temperatuur.',
             'bouwstenen': ['8-1', '8-2', '8-3'], 'voorbeeld': 'een thermometer → meet de → temperatuur', 'lagen': lagen}
 
 
@@ -825,6 +826,8 @@ def rouleer(d):
         for st in o.get('stappen', []):
             for v in st['velden']:
                 if 'opties' in v:
+                    if v['antwoord'] not in v['opties']:
+                        raise ValueError(f"{d.get('id')} {o.get('id')}: antwoord {v['antwoord']!r} staat niet in de opties {v['opties']}")
                     op = [x for x in v['opties'] if x != v['antwoord']]
                     pos = (k * 2 + 1) % len(v['opties'])
                     v['opties'] = op[:pos] + [v['antwoord']] + op[pos:]
@@ -879,7 +882,7 @@ def b11():
         'id': '1-1', 'code': '1.1', 'blok': 1, 'blokTitel': 'Wat is leven?', 'titel': 'Kenmerken van leven',
         'intro': 'Hoe weet je of iets leeft? Zes kenmerken, en waarom één kenmerk niet genoeg is.',
         'film': {'href': 'films/basis/1-1-kenmerken-van-leven.html', 'titel': 'Kenmerken van leven', 'duur': '± 3½ min'},
-        'meer': [{'titel': 'Leeft een griepvirus eigenlijk?', 'href': 'films/cellen/van-molecuul-tot-biosfeer.html', 'tekst': 'Een langere film uit het thema Cellen (havo en vwo), over leven en de grensgevallen.'}],
+        'meer': [{'titel': 'Van molecuul tot biosfeer (havo 4 / vwo 4)', 'href': 'films/cellen/van-molecuul-tot-biosfeer.html', 'tekst': 'Over leven en grensgevallen, zoals een griepvirus.'}],
         'begrippen': ['organisme', 'kenmerken van leven', 'stofwisseling', 'prikkel', 'voortplanting'],
         'ophalen': [
             {'vraag': 'Een kristal in zout water wordt elke dag groter. Leeft het kristal?', 'goed': 1, 'opties': [
@@ -1077,7 +1080,8 @@ def blok1():
             o['afleiders'] = list(afl)
         lagen.append(o)
     return {'id': 'blok-1', 'blok': 1, 'titel': 'Blokkaart Wat is leven?',
-            'intro': 'Alle begrippen van blok 1 op één kaart. Een pijl met een werkwoord maakt er een zin van: orgaan → is een deel van → organisme.',
+            'intro': 'De kernbegrippen van blok 1 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: orgaan → is een deel van → organisme.',
+            'voorbeeld': 'orgaan → is een deel van → organisme',
             'bouwstenen': ['1-1', '1-2', '1-3'], 'lagen': lagen}
 
 
@@ -1106,21 +1110,21 @@ def b41():
         'id': '4-1', 'code': '4.1', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Fotosynthese',
         'intro': 'Een plant eet niet. Waar haalt hij dan zijn voedsel vandaan?',
         'film': {'href': 'films/basis/4-1-fotosynthese.html', 'titel': 'Fotosynthese', 'duur': '± 3½ min'},
-        'meer': [],
-        'terugblik': {'titel': 'Eerst even terug: blok 2 De cel', 'tekst': 'Drie vragen uit blok 2. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.2 Plantencel, dierencel, bacterie.',
+        'meer': [{'titel': 'Hoe een plant in leven blijft', 'href': 'films/onderbouw/32a/8-hoe-een-plant-in-leven-blijft/index.html', 'tekst': 'Een langere film: hoe wordt een zonnebloempit in één zomer een plant van twee meter? Kijk hem na het raadsel.'}],
+        'terugblik': {'titel': 'Eerst even terug: blok 2 en 3', 'tekst': 'Drie vragen uit blok 2 en 3. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.2, 3.1 en 3.2.',
                       'vragen': [
-            {'vraag': 'Welk deel heeft een plantencel wel en een dierencel niet?', 'goed': 1, 'opties': [
-                {'t': 'Een celkern', 'uitleg': 'Allebei hebben ze een celkern.'},
-                {'t': 'Bladgroenkorrels', 'uitleg': 'Goed. Ook een celwand en een grote vacuole heeft alleen de plantencel.'},
-                {'t': 'Mitochondriën', 'uitleg': 'Allebei hebben ze mitochondriën: ook een plant haalt energie uit voedingsstoffen.'}]},
-            {'vraag': 'Wat doet een mitochondrium?', 'goed': 0, 'opties': [
-                {'t': 'Energie halen uit voedingsstoffen', 'uitleg': 'Goed. Dat gaat met zuurstof.'},
-                {'t': 'De instructies van de cel bewaren', 'uitleg': 'Dat doet de celkern.'},
-                {'t': 'Licht vangen voor de plant', 'uitleg': 'Dat doen de bladgroenkorrels.'}]},
-            {'vraag': 'Wat vangt een bladgroenkorrel?', 'goed': 2, 'opties': [
+            {'vraag': 'Wat is een molecuul? (3.1)', 'goed': 1, 'opties': [
+                {'t': 'Een los atoom, maar dan wat groter', 'uitleg': 'Een atoom is het kleinste bouwsteentje. Een molecuul bestaat uit meerdere atomen.'},
+                {'t': 'Een groepje atomen dat aan elkaar vastzit', 'uitleg': 'Goed. Een watermolecuul is bijvoorbeeld één zuurstofatoom met twee waterstofatomen.'},
+                {'t': 'Een heel klein levend deeltje in je cel', 'uitleg': 'Een molecuul leeft niet: het is een stof. Pas een cel leeft.'}]},
+            {'vraag': 'Wat is glucose? (3.2)', 'goed': 2, 'opties': [
+                {'t': 'Een groot molecuul: bouwstof voor spieren', 'uitleg': 'Glucose is juist een klein molecuul. Bouwstof voor je spieren zijn vooral eiwitten.'},
+                {'t': 'Geen stof, maar de energie in je eten', 'uitleg': 'Glucose is wel een stof: een molecuul. Je cellen halen er energie uit.'},
+                {'t': 'Een kleine suiker: brandstof voor je cellen', 'uitleg': 'Goed. Zetmeel is een lange keten van glucose.'}]},
+            {'vraag': 'Wat vangt een bladgroenkorrel? (2.2)', 'goed': 0, 'opties': [
+                {'t': 'Licht van de zon', 'uitleg': 'Goed. In deze bouwsteen zie je wat de plant met dat licht doet.'},
                 {'t': 'Water uit de grond', 'uitleg': 'Water komt via de wortels binnen. Een bladgroenkorrel vangt licht.'},
-                {'t': 'Zuurstof uit de lucht', 'uitleg': 'Een bladgroenkorrel vangt licht. In deze bouwsteen zie je wat de plant daarmee doet.'},
-                {'t': 'Licht van de zon', 'uitleg': 'Goed. In deze bouwsteen zie je wat de plant met dat licht doet.'}]}]},
+                {'t': 'Zuurstof uit de lucht', 'uitleg': 'Een bladgroenkorrel vangt licht. In deze bouwsteen zie je wat de plant daarmee doet.'}]}]},
         'begrippen': ['fotosynthese', 'lichtenergie', 'koolstofdioxide', 'glucose', 'zuurstof', 'bladgroenkorrel'],
         'ophalen': [
             {'vraag': 'Een boom wordt in vijf jaar veel zwaarder. Waar komt dat gewicht vooral vandaan?', 'goed': 1, 'opties': [
@@ -1137,7 +1141,7 @@ def b41():
                 {'t': 'In de bladeren van de plant', 'uitleg': 'Goed. In de bladgroenkorrels van de bladcellen.'}]},
             {'vraag': 'Wat doet een plant met de glucose die hij maakt?', 'goed': 1, 'opties': [
                 {'t': 'Hij geeft het af aan de lucht', 'uitleg': 'Wat de plant afgeeft, is zuurstof. De glucose houdt hij zelf.'},
-                {'t': 'Hij groeit ervan en leeft ervan', 'uitleg': 'Goed. Glucose is bouwstof en brandstof.'},
+                {'t': 'Hij groeit ervan en leeft ervan', 'uitleg': 'Goed. Glucose is bouwstof en brandstof. Van glucose maakt de plant grotere stoffen om te groeien. In je boek heet dat maken van grote stoffen uit kleine assimilatie; verbranding (4.2) heet dissimilatie. Samen horen ze bij de stofwisseling (1.1).'},
                 {'t': 'Hij maakt er zuurstof voor ons van', 'uitleg': 'De zuurstof komt vrij bij het maken van glucose. Dat de plant het voor ons doet, klopt niet.'}]},
         ],
         'lagen': lagen,
@@ -1181,17 +1185,18 @@ def b43():
         'id': '4-3', 'code': '4.3', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Voeding en vertering',
         'intro': 'Hoe komt een boterham in je cellen terecht?',
         'film': {'href': 'films/basis/4-3-voeding-en-vertering.html', 'titel': 'Voeding en vertering', 'duur': '± 3½ min'},
-        'meer': [],
+        'meer': [{'titel': 'Vertering', 'href': 'films/onderbouw/32a/3-vertering/index.html', 'tekst': 'Een langere film: je slikt een appelpit door. Waarom komt de pit heel terug en de appel niet?'},
+                 {'titel': 'De reis door je buik (havo 4 / vwo 4)', 'href': 'films/voeding/2-de-reis-door-je-buik.html', 'tekst': 'Van mond tot anus, met maagzuur en gal. Kijk hem pas na het raadsel: hij gaat verder op de vraag zonder maag.'}],
         'begrippen': ['vertering', 'spijsverteringskanaal', 'enzym', 'opname', 'dunne darm'],
         'ophalen': [
             {'vraag': 'Waarom moet je eten verteerd worden?', 'goed': 0, 'opties': [
-                {'t': 'Alleen kleine deeltjes kunnen je bloed in', 'uitleg': 'Goed. Grote stukken en grote moleculen passen niet door de darmwand.'},
-                {'t': 'Anders past het eten niet in je maag', 'uitleg': 'Je maag kan flink uitrekken. Vertering is nodig omdat alleen kleine deeltjes je bloed in kunnen.'},
-                {'t': 'Dan proef je het eten veel beter', 'uitleg': 'Vertering gaat niet om smaak. Alleen kleine deeltjes kunnen je bloed in.'}]},
+                {'t': 'Alleen kleine deeltjes gaan je bloed in', 'uitleg': 'Goed. Grote stukken en grote moleculen passen niet door de darmwand.'},
+                {'t': 'Anders past al het eten niet in je maag', 'uitleg': 'Je maag kan flink uitrekken. Vertering is nodig omdat alleen kleine deeltjes je bloed in kunnen.'},
+                {'t': 'Dan proef je de smaak van je eten beter', 'uitleg': 'Vertering gaat niet om smaak. Alleen kleine deeltjes kunnen je bloed in.'}]},
             {'vraag': 'Wat doen de enzymen in je verteringssappen?', 'goed': 2, 'opties': [
-                {'t': 'Ze kauwen het eten in stukjes', 'uitleg': 'Kauwen doe je met je tanden. Enzymen werken op moleculen.'},
-                {'t': 'Ze brengen het eten naar je maag', 'uitleg': 'Dat doet je slokdarm. Enzymen knippen moleculen.'},
-                {'t': 'Ze knippen grote moleculen in kleine', 'uitleg': 'Goed. Bijvoorbeeld zetmeel in kleinere suikers.'}]},
+                {'t': 'Ze kauwen het eten in kleine stukjes', 'uitleg': 'Kauwen doe je met je tanden. Enzymen werken op moleculen.'},
+                {'t': 'Ze brengen het eten naar je maag toe', 'uitleg': 'Dat doet je slokdarm. Enzymen knippen moleculen.'},
+                {'t': 'Ze knippen grote moleculen in kleine', 'uitleg': 'Goed. Een enzym is een eiwit dat een reactie versnelt. Bij de vertering knippen enzymen grote moleculen in kleine, bijvoorbeeld zetmeel in kleinere suikers.'}]},
             {'vraag': 'Welke volgorde klopt voor de weg van je eten?', 'goed': 1, 'opties': [
                 {'t': 'Mond, maag, slokdarm, dikke darm, dunne darm', 'uitleg': 'Na de mond komt eerst de slokdarm, en de dunne darm komt vóór de dikke darm.'},
                 {'t': 'Mond, slokdarm, maag, dunne darm, dikke darm', 'uitleg': 'Goed.'},
@@ -1243,7 +1248,7 @@ def b42():
         'id': '4-2', 'code': '4.2', 'blok': 4, 'blokTitel': 'Energie', 'titel': 'Verbranding in je cellen',
         'intro': 'Waar haalt je lichaam energie uit je eten, en waarom hijg je na een sprint?',
         'film': {'href': 'films/basis/4-2-verbranding-in-je-cellen.html', 'titel': 'Verbranding in je cellen', 'duur': '± 3½ min'},
-        'meer': [{'titel': 'Waar blijft je vet?', 'href': 'films/vervolg/leraar-1-waar-blijft-je-vet.html', 'tekst': 'Pas kijken als je het raadsel hebt opgelost: deze film gaat over precies die vraag.'}],
+        'meer': [{'titel': 'Alles op adem', 'href': 'films/stofwisseling/2-alles-op-adem.html', 'tekst': 'Een langere film voor havo en vwo: waarom houd je een sprint zo kort vol, en een duurloop zo lang? Kijk hem na het raadsel.'}],
         'begrippen': ['verbranding', 'dissimilatie', 'mitochondrium', 'glucose', 'zuurstof', 'koolstofdioxide', 'energie'],
         'ophalen': [
             {'vraag': 'In welk deel van een cel gebeurt de verbranding?', 'goed': 1, 'opties': [
@@ -1289,7 +1294,7 @@ KNOPEN4 = {  # vlak 1200 × 620
 }
 LINKS4 = [  # werkwoorden die maar op één plek passen (controle als zwakke leerling, 10 dec 2026)
     ('zonlicht', 'fotosynthese', 'levert licht voor'),
-    ('zuurstof', 'fotosynthese', 'is het restje van'),
+    ('zuurstof', 'fotosynthese', 'komt vrij bij'),
     ('koolstofdioxide', 'fotosynthese', 'is samen met water nodig voor', 0.45),
     ('fotosynthese', 'glucose', 'maakt'),
     ('glucose', 'voedsel', 'zit in', 0.45),
@@ -1298,7 +1303,7 @@ LINKS4 = [  # werkwoorden die maar op één plek passen (controle als zwakke lee
     ('bloed', 'dunne darm', 'neemt voedingsstoffen op uit'),
     ('glucose', 'verbranding', 'is brandstof voor', 0.42),
     ('zuurstof', 'verbranding', 'wordt ingeademd voor', 0.3),
-    ('bloed', 'verbranding', 'vervoert stoffen naar', 0.58),
+    ('bloed', 'verbranding', 'brengt glucose en zuurstof voor de', 0.58),
     ('verbranding', 'energie', 'levert'),
 ]
 
@@ -1318,7 +1323,7 @@ def blok4():
             o['afleiders'] = list(afl)
         lagen.append(o)
     return {'id': 'blok-4', 'blok': 4, 'titel': 'Blokkaart Energie',
-            'intro': 'Alle begrippen van blok 4 op één kaart. Een pijl met een werkwoord maakt er een zin van: fotosynthese → maakt → glucose. Volg de kaart van het zonlicht tot de energie in je cellen.',
+            'intro': 'De kernbegrippen van blok 4 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: fotosynthese → maakt → glucose. Volg de kaart van het zonlicht tot de energie in je cellen.',
             'voorbeeld': 'fotosynthese → maakt → glucose', 'bouwstenen': ['4-1', '4-2', '4-3'], 'lagen': lagen}
 
 # ------------------------------------------------------------------ blokkaart 3
@@ -1357,7 +1362,7 @@ def blok3():
             o['afleiders'] = list(afl)
         lagen.append(o)
     return {'id': 'blok-3', 'blok': 3, 'titel': 'Blokkaart Stoffen van het leven', 'voorbeeld': 'molecuul → bestaat uit → atoom',
-            'intro': 'Alle begrippen van blok 3 op één kaart. Een pijl met een werkwoord maakt er een zin van: molecuul → bestaat uit → atoom.',
+            'intro': 'De kernbegrippen van blok 3 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: molecuul → bestaat uit → atoom.',
             'bouwstenen': ['3-1', '3-2', '3-3'], 'lagen': lagen}
 
 

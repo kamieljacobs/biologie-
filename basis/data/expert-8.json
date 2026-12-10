@@ -1,0 +1,435 @@
+{
+ "id": "expert-8",
+ "blok": 8,
+ "titel": "Expert · Werken als bioloog",
+ "intro": "Je zet zelf een onderzoek op met echte diertjes, en je beoordeelt de cijfers van een beroemd onderzoek uit 1847: is het bewijs?",
+ "opdrachten": [
+  {
+   "id": "e8-1",
+   "titel": "Pissebedden in een keuzebak",
+   "sub": "Zoeken pissebedden een vochtige plek op? Zet de proef eerlijk op.",
+   "context": [
+    "Pissebedden leven onder stenen en tussen dode bladeren. Een leerling vraagt zich af of ze vochtige plekken opzoeken.",
+    "Ze maakt een keuzebak: in de ene helft ligt vochtig keukenpapier, in de andere helft droog. Ze zet de pissebedden in het midden. Na 10 minuten telt ze hoeveel er aan elke kant zitten."
+   ],
+   "svg": "<rect x=\"12\" y=\"52\" width=\"616\" height=\"236\" rx=\"14\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-lijn);stroke-width:2.4\"/><rect x=\"26\" y=\"66\" width=\"288.0\" height=\"208\" rx=\"6\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:1.6\"/><path d=\"M56,95 Q62,103 56,107 Q50,103 56,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M100,95 Q106,103 100,107 Q94,103 100,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M144,95 Q150,103 144,107 Q138,103 144,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M188,95 Q194,103 188,107 Q182,103 188,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M232,95 Q238,103 232,107 Q226,103 232,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M276,95 Q282,103 276,107 Q270,103 276,95 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M66,157 Q72,165 66,169 Q60,165 66,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M110,157 Q116,165 110,169 Q104,165 110,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M154,157 Q160,165 154,169 Q148,165 154,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M198,157 Q204,165 198,169 Q192,165 198,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M242,157 Q248,165 242,169 Q236,165 242,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M286,157 Q292,165 286,169 Q280,165 286,157 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M76,219 Q82,227 76,231 Q70,227 76,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M120,219 Q126,227 120,231 Q114,227 120,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M164,219 Q170,227 164,231 Q158,227 164,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M208,219 Q214,227 208,231 Q202,227 208,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M252,219 Q258,227 252,231 Q246,227 252,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><path d=\"M296,219 Q302,227 296,231 Q290,227 296,219 Z\" style=\"fill:rgba(91,164,201,.5);stroke:#5BA4C9;stroke-width:1\"/><rect x=\"326.0\" y=\"66\" width=\"288.0\" height=\"208\" rx=\"6\" style=\"fill:rgba(220,210,190,.18);stroke:#B8A98A;stroke-width:1.6\"/><path d=\"M320.0,58 V282\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.6;stroke-dasharray:6 6\"/><g transform=\"translate(302.0,130.0) rotate(20) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><g transform=\"translate(334.0,152.0) rotate(-60) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><g transform=\"translate(312.0,176.0) rotate(110) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><g transform=\"translate(340.0,200.0) rotate(160) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><g transform=\"translate(298.0,214.0) rotate(-20) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><g transform=\"translate(324.0,110.0) rotate(80) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"6.5\" style=\"fill:rgba(150,150,160,.45);stroke:var(--oe-lijn);stroke-width:1.4\"/><path d=\"M-6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M-2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M2,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M6,-6 V6\" style=\"stroke:var(--oe-lijn);stroke-width:.9;opacity:.7\"/><path d=\"M11,-2 l6,-5 M11,2 l6,5\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2\"/></g><text x=\"166.0\" y=\"38\" text-anchor=\"middle\" style=\"font:600 29px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">vochtig papier</text><text x=\"474.0\" y=\"38\" text-anchor=\"middle\" style=\"font:600 29px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">droog papier</text><text x=\"320.0\" y=\"324\" text-anchor=\"middle\" style=\"font:600 23px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">van boven · bak ± 30 cm · pissebed ± 1,2 cm</text>",
+   "breed": 640,
+   "hoog": 340,
+   "alt": "Bovenaanzicht van een bak: links vochtig keukenpapier met druppels, rechts droog keukenpapier, in het midden zes pissebedden.",
+   "oefeningen": [
+    {
+     "id": "e8-1a",
+     "soort": "puzzel",
+     "titel": "Zet de proef op",
+     "opdracht": "Kies steeds het beste antwoord.",
+     "stappen": [
+      {
+       "vraag": "Welke zin is een goede onderzoeksvraag?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "Pissebedden leven vaak onder stenen in de tuin.",
+          "Zoeken pissebedden liever vochtig papier op dan droog?",
+          "Ik leg vochtig en droog keukenpapier naast elkaar in een bak."
+         ],
+         "antwoord": "Zoeken pissebedden liever vochtig papier op dan droog?"
+        }
+       ],
+       "uitleg": "Een onderzoeksvraag is een vraag die je met de proef beantwoordt. De andere twee zijn een feit en een plan."
+      },
+      {
+       "vraag": "Welke zin is een goede hypothese?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "De meeste gaan naar vochtig, want ze drogen snel uit.",
+          "Gaan de meeste pissebedden naar de vochtige kant?",
+          "Pissebedden leven onder stenen, want daar is het donker."
+         ],
+         "antwoord": "De meeste gaan naar vochtig, want ze drogen snel uit."
+        }
+       ],
+       "uitleg": "Een verwachting over déze proef, met een reden. De tweede is een vraag; de derde gaat niet over vocht."
+      },
+      {
+       "vraag": "Wat is de onafhankelijke variabele?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "het aantal pissebedden aan elke kant",
+          "de grootte van de bak",
+          "vochtig of droog papier"
+         ],
+         "antwoord": "vochtig of droog papier"
+        }
+       ],
+       "uitleg": "Dat bepaalt de leerling zelf."
+      },
+      {
+       "vraag": "Wat is de afhankelijke variabele?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "vochtig of droog papier",
+          "het aantal pissebedden aan elke kant",
+          "hoe lang ze wacht voordat ze gaat tellen"
+         ],
+         "antwoord": "het aantal pissebedden aan elke kant"
+        }
+       ],
+       "uitleg": "Dat meet (telt) ze na 10 minuten."
+      }
+     ]
+    },
+    {
+     "id": "e8-1b",
+     "soort": "puzzel",
+     "titel": "Eerlijk en betrouwbaar",
+     "opdracht": "De leerling wil dat haar uitkomst echt iets zegt.",
+     "stappen": [
+      {
+       "vraag": "De bak staat bij het raam. De zon schijnt alleen op de droge kant. Wat is het probleem?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "er zijn nu twee dingen anders, want ook het licht verschilt",
+          "niets, want pissebedden houden toch niet van licht",
+          "er is niets aan de hand, want licht doet er voor pissebedden niet toe"
+         ],
+         "antwoord": "er zijn nu twee dingen anders, want ook het licht verschilt"
+        }
+       ],
+       "uitleg": "Gaan ze naar vochtig, dan weet je niet of het door het vocht komt of door de schaduw. Alleen het vocht mag verschillen."
+      },
+      {
+       "vraag": "Hoe maakt ze de uitkomst betrouwbaarder?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "met één pissebed, maar heel lang kijken",
+          "met dezelfde pissebedden langer laten zitten, want dan zie je meer",
+          "met meer pissebedden, en de proef een paar keer doen"
+         ],
+         "antwoord": "met meer pissebedden, en de proef een paar keer doen"
+        }
+       ],
+       "uitleg": "Eén dier kan toevallig de ene kant op lopen. Met veel dieren en herhalen zie je of het steeds terugkomt."
+      },
+      {
+       "vraag": "Bij de tweede keer legt ze het vochtige papier aan de andere kant van de bak. Waarom is dat slim?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "dan ziet ze of de pissebedden het vochtige papier ruiken",
+          "dan weet je dat ze niet gewoon naar één kant van de bak lopen",
+          "dan hebben de pissebedden een nieuwe kant om te ontdekken"
+         ],
+         "antwoord": "dan weet je dat ze niet gewoon naar één kant van de bak lopen"
+        }
+       ],
+       "uitleg": "Misschien trekt iets anders aan één kant, zoals een tochtje of een lamp. Wisselen sluit dat uit."
+      },
+      {
+       "vraag": "Ze doet de proef drie keer met 20 pissebedden. Gemiddeld zitten er 16 aan de vochtige kant. Hoeveel procent is dat?",
+       "velden": [
+        {
+         "label": "%",
+         "antwoord": 80
+        }
+       ],
+       "uitleg": "20 pissebedden is 100 %. Eén pissebed is dan 100 ÷ 20 = 5 %. 16 × 5 = 80 %.",
+       "tip": "Hoeveel procent is één pissebed van de 20?"
+      }
+     ]
+    },
+    {
+     "id": "e8-1c",
+     "soort": "uitleg",
+     "titel": "Ontwerp zelf een proef",
+     "opdracht": "Je wilt weten of pissebedden ook liever in het donker zitten dan in het licht. Beschrijf je proef met de keuzebak: wat verander je, wat meet je, wat houd je hetzelfde, en hoe zorg je dat het geen toeval is?",
+     "regels": 8,
+     "zinsstarters": [
+      "Ik verander …",
+      "Ik meet …",
+      "Om zeker te zijn …"
+     ],
+     "begrippen": [
+      {
+       "naam": "wat je verandert",
+       "varianten": [
+        "donker",
+        "licht",
+        "afdekken",
+        "afgedekt",
+        "doek",
+        "karton",
+        "folie",
+        "schaduw"
+       ]
+      },
+      {
+       "naam": "wat je meet",
+       "varianten": [
+        "tellen",
+        "tel",
+        "telt",
+        "aantal",
+        "hoeveel"
+       ]
+      },
+      {
+       "naam": "wat gelijk blijft",
+       "varianten": [
+        "even vochtig",
+        "allebei vochtig",
+        "beide kanten vochtig",
+        "hetzelfde vocht",
+        "zelfde vocht",
+        "allebei nat",
+        "even nat",
+        "evenveel vocht"
+       ]
+      },
+      {
+       "naam": "geen toeval",
+       "varianten": [
+        "herhalen",
+        "herhaal",
+        "herhaling",
+        "vaker",
+        "paar keer",
+        "drie keer",
+        "meer pissebedden",
+        "veel pissebedden",
+        "twintig",
+        "wissel",
+        "wisselen",
+        "andere kant",
+        "omdraaien",
+        "omgedraaid"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik zeg wat ik verander en wat ik meet.",
+      "Ik zeg wat ik aan beide kanten hetzelfde houd, ook het vocht.",
+      "Ik zeg hoe ik zorg dat de uitkomst geen toeval is."
+     ],
+     "model": [
+      "Ik verander het licht: de ene helft van de bak dek ik af met karton, de andere helft niet. Ik meet het aantal pissebedden aan elke kant na 10 minuten.",
+      "Al het andere houd ik hetzelfde: aan beide kanten even vochtig papier, dezelfde temperatuur, dezelfde bak. Anders weet ik niet of het door het licht komt.",
+      "Ik gebruik veel pissebedden, bijvoorbeeld 20, en doe de proef drie keer. Elke keer leg ik het donkere deel aan de andere kant. Daarna zet ik de pissebedden terug waar ik ze vond."
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "Onderzoek doen in de biologie",
+    "href": "films/cellen/onderzoek-doen/index.html",
+    "tekst": "Een kiemproef van begin tot eind: ook controlegroep, meetfouten en wat een onderzoek betrouwbaar maakt."
+   }
+  },
+  {
+   "id": "e8-2",
+   "titel": "Handen wassen in 1847",
+   "sub": "Echte cijfers uit een ziekenhuis in Wenen: wat bewijzen ze?",
+   "context": [
+    "Wenen, 1846. In een groot ziekenhuis bevallen vrouwen op twee afdelingen. Op afdeling 1 helpen artsen en studenten. Zij onderzoeken ook lijken. Op afdeling 2 helpen vroedvrouwen.",
+    "Veel vrouwen sterven na de bevalling aan kraamvrouwenkoorts, een infectie. In mei 1847 laat een arts op afdeling 1 iedereen de handen wassen met chloorwater. De tabel geeft de echte cijfers."
+   ],
+   "svg": "<rect x=\"0\" y=\"4\" width=\"460\" height=\"158\" rx=\"8\" style=\"fill:var(--oe-kaart2,#22314D);stroke:none\"/><text x=\"75.0\" y=\"33\" text-anchor=\"middle\" style=\"font:700 24px 'Source Sans 3',system-ui,sans-serif;fill:#5BA4C9;stroke:none\">jaar</text><text x=\"75.0\" y=\"58\" text-anchor=\"middle\" style=\"font:500 19px 'Source Sans 3',system-ui,sans-serif;fill:#5BA4C9;stroke:none\">(vóór of na)</text><text x=\"227.5\" y=\"33\" text-anchor=\"middle\" style=\"font:700 24px 'Source Sans 3',system-ui,sans-serif;fill:#E07A5F;stroke:none\">afdeling 1</text><text x=\"227.5\" y=\"58\" text-anchor=\"middle\" style=\"font:500 19px 'Source Sans 3',system-ui,sans-serif;fill:#E07A5F;stroke:none\">(% overleden)</text><path d=\"M150,12 V154\" style=\"fill:none;stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.35\"/><text x=\"382.5\" y=\"33\" text-anchor=\"middle\" style=\"font:700 24px 'Source Sans 3',system-ui,sans-serif;fill:#E07A5F;stroke:none\">afdeling 2</text><text x=\"382.5\" y=\"58\" text-anchor=\"middle\" style=\"font:500 19px 'Source Sans 3',system-ui,sans-serif;fill:#E07A5F;stroke:none\">(% overleden)</text><path d=\"M305,12 V154\" style=\"fill:none;stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.35\"/><path d=\"M8,70 H452\" style=\"fill:none;stroke:var(--oe-lijn,#3A4658);stroke-width:1.2;opacity:.6\"/><text x=\"75.0\" y=\"101\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">1846 · vóór</text><text x=\"227.5\" y=\"101\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">11,4</text><text x=\"382.5\" y=\"101\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">2,8</text><text x=\"75.0\" y=\"147\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">1848 · na</text><text x=\"227.5\" y=\"147\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">1,3</text><text x=\"382.5\" y=\"147\" text-anchor=\"middle\" style=\"font:600 24px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">1,3</text><text x=\"230.0\" y=\"196\" text-anchor=\"middle\" style=\"font:600 20px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">afdeling 1: artsen en studenten</text><text x=\"230.0\" y=\"222\" text-anchor=\"middle\" style=\"font:600 20px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">afdeling 2: vroedvrouwen</text>",
+   "breed": 460,
+   "hoog": 230,
+   "alt": "Tabel. 1846, vóór het handen wassen: afdeling 1 (artsen) 11,4 procent overleden, afdeling 2 (vroedvrouwen) 2,8 procent. 1848, na: afdeling 1 1,3 procent, afdeling 2 1,3 procent.",
+   "oefeningen": [
+    {
+     "id": "e8-2a",
+     "soort": "puzzel",
+     "titel": "Lees de tabel",
+     "opdracht": "Lees af en reken.",
+     "stappen": [
+      {
+       "vraag": "Welk deel van de vrouwen op afdeling 1 overleed in 1846?",
+       "velden": [
+        {
+         "label": "%",
+         "antwoord": 11.4,
+         "marge": 0.1
+        }
+       ],
+       "uitleg": "11,4 %: meer dan 1 op de 10 vrouwen.",
+       "tip": "Kijk in de rij 1846, kolom afdeling 1."
+      },
+      {
+       "vraag": "Hoeveel keer zo groot was de sterfte op afdeling 1 als op afdeling 2, in 1846?",
+       "velden": [
+        {
+         "label": "keer",
+         "antwoord": 4,
+         "marge": 0.3
+        }
+       ],
+       "uitleg": "11,4 ÷ 2,8 ≈ 4. Op afdeling 1 overleden ongeveer vier keer zoveel vrouwen.",
+       "tip": "Deel het grote getal door het kleine."
+      },
+      {
+       "vraag": "Op afdeling 1 bevielen in 1846 ongeveer 4000 vrouwen. Hoeveel overleden er ongeveer?",
+       "velden": [
+        {
+         "label": "vrouwen",
+         "antwoord": 456,
+         "marge": 10
+        }
+       ],
+       "uitleg": "4000 ÷ 100 = 40; 40 × 11,4 = 456. (Echt waren het er 459.)",
+       "tip": "Deel door 100, keer het procent."
+      }
+     ]
+    },
+    {
+     "id": "e8-2b",
+     "soort": "puzzel",
+     "titel": "Is het bewijs?",
+     "opdracht": "Bekijk de tabel als onderzoeker.",
+     "stappen": [
+      {
+       "vraag": "Wat is hier de onafhankelijke variabele?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "wel of niet handen wassen",
+          "het aantal vrouwen per afdeling",
+          "het deel van de vrouwen dat overleed"
+         ],
+         "antwoord": "wel of niet handen wassen"
+        }
+       ],
+       "uitleg": "Dat werd veranderd: vanaf mei 1847 wasten ze op afdeling 1 hun handen."
+      },
+      {
+       "vraag": "Waarom telt het dat het om duizenden vrouwen per jaar ging?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "dan is het een eerlijke proef, want alles is hetzelfde",
+          "dan hoef je niets te herhalen",
+          "dan is zo'n groot verschil geen toeval"
+         ],
+         "antwoord": "dan is zo'n groot verschil geen toeval"
+        }
+       ],
+       "uitleg": "Bij een paar vrouwen kan het verschil toeval zijn. Bij duizenden vrouwen bijna niet."
+      },
+      {
+       "vraag": "Ook op afdeling 2 daalde de sterfte, van 2,8 naar 1,3 %. Wat zegt dat?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "dat handen wassen dus helemaal niet werkt",
+          "dat er tussen 1846 en 1848 misschien meer veranderde",
+          "dat de cijfers van afdeling 2 niet kloppen, want daar veranderde niets"
+         ],
+         "antwoord": "dat er tussen 1846 en 1848 misschien meer veranderde"
+        }
+       ],
+       "uitleg": "Er is dus niet maar één ding anders tussen de twee jaren. Toch daalde afdeling 1 veel sterker: van 11,4 naar 1,3 %."
+      }
+     ]
+    },
+    {
+     "id": "e8-2c",
+     "soort": "uitleg",
+     "titel": "Leg het uit",
+     "opdracht": "Overtuigt deze tabel je dat handen wassen de sterfte verlaagde? Noem een sterk punt en een zwak punt van dit bewijs.",
+     "zinsstarters": [
+      "Sterk is …",
+      "Zwak is …",
+      "Eerlijker zou zijn …"
+     ],
+     "begrippen": [
+      {
+       "naam": "het verschil",
+       "varianten": [
+        "daalde",
+        "dalen",
+        "daling",
+        "gedaald",
+        "minder doden",
+        "veel minder",
+        "groot verschil",
+        "minder dood",
+        "minder vrouwen",
+        "negen keer",
+        "9 keer",
+        "acht keer",
+        "11,4",
+        "11.4"
+       ]
+      },
+      {
+       "naam": "de groep",
+       "varianten": [
+        "duizend",
+        "duizenden",
+        "4000",
+        "veel vrouwen",
+        "grote groep",
+        "toeval"
+       ]
+      },
+      {
+       "naam": "de vergelijking",
+       "varianten": [
+        "afdeling 2",
+        "tweede afdeling",
+        "andere afdeling",
+        "vroedvrouw",
+        "vroedvrouwen"
+       ]
+      },
+      {
+       "naam": "wat er nog meer kan verschillen",
+       "varianten": [
+        "niet eerlijk",
+        "geen eerlijke",
+        "oneerlijk",
+        "iets anders",
+        "meer veranderd",
+        "nog meer",
+        "ander jaar",
+        "andere jaren",
+        "twee dingen",
+        "controlegroep"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik noem een sterk punt, met een getal uit de tabel.",
+      "Ik noem een zwak punt.",
+      "Ik zeg hoe het eerlijker had gekund."
+     ],
+     "model": [
+      "Sterk: op afdeling 1 daalde de sterfte van 11,4 % naar 1,3 %, bijna negen keer zo laag. Het ging om duizenden vrouwen per jaar, dus toeval is heel onwaarschijnlijk. En afdeling 1 kwam op hetzelfde niveau als afdeling 2, waar niemand lijken onderzocht.",
+      "Zwak: het is geen eerlijke proef. Tussen 1846 en 1848 kan nog iets anders veranderd zijn. Ook op afdeling 2 daalde de sterfte.",
+      "Eerlijker zou zijn: in dezelfde tijd twee vergelijkbare groepen, de ene wel handen wassen en de andere niet. (Nu mag dat niet meer: we weten al dat handen wassen levens redt.)"
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "Geschiedenis van de biologie",
+    "href": "films/extra/geschiedenis-van-de-biologie.html",
+    "tekst": "Het verhaal achter deze tabel, en waarom veel artsen het toen niet geloofden. Met andere grote ontdekkingen in de biologie."
+   }
+  }
+ ],
+ "proefje": null
+}

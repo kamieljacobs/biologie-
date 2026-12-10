@@ -25,60 +25,60 @@
   "erfelijke eigenschap"
  ],
  "terugblik": {
-  "titel": "Eerst even terug: blok 5 Je lichaam als systeem",
-  "tekst": "Drie vragen uit blok 5. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 5.1 en 5.2.",
+  "titel": "Eerst even terug: blok 2 en 3",
+  "tekst": "Drie vragen uit blok 2 en 3. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.1 en 3.2.",
   "vragen": [
    {
-    "vraag": "Wat is een orgaanstelsel?",
-    "goed": 0,
-    "opties": [
-     {
-      "t": "Organen die samen één taak doen",
-      "uitleg": "Goed. Bijvoorbeeld hart en bloedvaten: de bloedsomloop."
-     },
-     {
-      "t": "Eén orgaan met een grote taak",
-      "uitleg": "Een stelsel is een groep organen."
-     },
-     {
-      "t": "Cellen van één soort bij elkaar",
-      "uitleg": "Dat is een weefsel."
-     }
-    ]
-   },
-   {
-    "vraag": "Wat vervoeren rode bloedcellen?",
-    "goed": 2,
-    "opties": [
-     {
-      "t": "Voedingsstoffen uit je darm",
-      "uitleg": "Die gaan mee in het bloedplasma."
-     },
-     {
-      "t": "Afval naar je nieren",
-      "uitleg": "Afval gaat mee in het bloedplasma."
-     },
-     {
-      "t": "Zuurstof naar je cellen",
-      "uitleg": "Goed."
-     }
-    ]
-   },
-   {
-    "vraag": "Hoe reist een hormoon door je lichaam?",
+    "vraag": "Wat ligt er in de celkern? (2.1)",
     "goed": 1,
     "opties": [
      {
-      "t": "Via een zenuw, als impuls",
-      "uitleg": "Een impuls is het signaal in een zenuw. Een hormoon gaat via het bloed."
+      "t": "De energie waarmee de cel werkt",
+      "uitleg": "Energie halen gebeurt in de mitochondriën."
      },
      {
-      "t": "Via het bloed",
-      "uitleg": "Goed. Een hormoonklier geeft het af aan het bloed."
+      "t": "De instructies die de cel sturen",
+      "uitleg": "Goed. Hoe die instructies eruitzien, zie je in deze bouwsteen."
      },
      {
-      "t": "Via je ruggenmerg",
-      "uitleg": "Het ruggenmerg hoort bij je zenuwstelsel. Hormonen gaan via het bloed."
+      "t": "Het vocht dat de hele cel vult",
+      "uitleg": "Dat is het cytoplasma, en dat ligt om de kern heen."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat gebeurt er bij celdeling? (2.1)",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "Twee cellen worden samen één",
+      "uitleg": "Dat gebeurt bij de bevruchting. Bij celdeling gaat het andersom."
+     },
+     {
+      "t": "Een cel wordt twee keer zo groot",
+      "uitleg": "Een cel groeit eerst wel, maar daarna deelt hij."
+     },
+     {
+      "t": "Uit één cel worden er twee",
+      "uitleg": "Goed. Zo komen er bijvoorbeeld nieuwe huidcellen bij."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat doen eiwitten? (3.2)",
+    "goed": 0,
+    "opties": [
+     {
+      "t": "Ze zijn bouwstof en doen werk in je cellen",
+      "uitleg": "Goed. Spieren, haar en enzymen zijn van eiwit."
+     },
+     {
+      "t": "Ze zijn de snelste brandstof voor je cellen",
+      "uitleg": "Dat is glucose, een koolhydraat."
+     },
+     {
+      "t": "Ze vormen een voorraad energie onder je huid",
+      "uitleg": "Dat doet vet."
      }
     ]
    }

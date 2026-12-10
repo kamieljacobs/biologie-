@@ -192,12 +192,13 @@
        "label": "kies",
        "opties": [
         "de lengte van de kers",
+        "de dag én de lengte",
         "de dag"
        ],
        "antwoord": "de dag"
       }
      ],
-     "uitleg": "De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as."
+     "uitleg": "De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as. Op elke as staat maar één ding."
     },
     {
      "vraag": "Welk soort grafiek past?",
@@ -206,7 +207,8 @@
        "label": "kies",
        "opties": [
         "een staafdiagram",
-        "een lijngrafiek"
+        "een lijngrafiek",
+        "allebei passen even goed"
        ],
        "antwoord": "een lijngrafiek"
       }
@@ -229,8 +231,9 @@
       {
        "label": "kies",
        "opties": [
+        "een staafdiagram",
         "een lijngrafiek",
-        "een staafdiagram"
+        "allebei passen even goed"
        ],
        "antwoord": "een staafdiagram"
       }

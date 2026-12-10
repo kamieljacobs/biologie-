@@ -10,7 +10,18 @@
   "titel": "Voeding en vertering",
   "duur": "± 3½ min"
  },
- "meer": [],
+ "meer": [
+  {
+   "titel": "Vertering",
+   "href": "films/onderbouw/32a/3-vertering/index.html",
+   "tekst": "Een langere film: je slikt een appelpit door. Waarom komt de pit heel terug en de appel niet?"
+  },
+  {
+   "titel": "De reis door je buik (havo 4 / vwo 4)",
+   "href": "films/voeding/2-de-reis-door-je-buik.html",
+   "tekst": "Van mond tot anus, met maagzuur en gal. Kijk hem pas na het raadsel: hij gaat verder op de vraag zonder maag."
+  }
+ ],
  "begrippen": [
   "vertering",
   "spijsverteringskanaal",
@@ -24,15 +35,15 @@
    "goed": 0,
    "opties": [
     {
-     "t": "Alleen kleine deeltjes kunnen je bloed in",
+     "t": "Alleen kleine deeltjes gaan je bloed in",
      "uitleg": "Goed. Grote stukken en grote moleculen passen niet door de darmwand."
     },
     {
-     "t": "Anders past het eten niet in je maag",
+     "t": "Anders past al het eten niet in je maag",
      "uitleg": "Je maag kan flink uitrekken. Vertering is nodig omdat alleen kleine deeltjes je bloed in kunnen."
     },
     {
-     "t": "Dan proef je het eten veel beter",
+     "t": "Dan proef je de smaak van je eten beter",
      "uitleg": "Vertering gaat niet om smaak. Alleen kleine deeltjes kunnen je bloed in."
     }
    ]
@@ -42,16 +53,16 @@
    "goed": 2,
    "opties": [
     {
-     "t": "Ze kauwen het eten in stukjes",
+     "t": "Ze kauwen het eten in kleine stukjes",
      "uitleg": "Kauwen doe je met je tanden. Enzymen werken op moleculen."
     },
     {
-     "t": "Ze brengen het eten naar je maag",
+     "t": "Ze brengen het eten naar je maag toe",
      "uitleg": "Dat doet je slokdarm. Enzymen knippen moleculen."
     },
     {
      "t": "Ze knippen grote moleculen in kleine",
-     "uitleg": "Goed. Bijvoorbeeld zetmeel in kleinere suikers."
+     "uitleg": "Goed. Een enzym is een eiwit dat een reactie versnelt. Bij de vertering knippen enzymen grote moleculen in kleine, bijvoorbeeld zetmeel in kleinere suikers."
     }
    ]
   },

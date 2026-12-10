@@ -10,51 +10,61 @@
   "titel": "Fotosynthese",
   "duur": "± 3½ min"
  },
- "meer": [],
+ "meer": [
+  {
+   "titel": "Hoe een plant in leven blijft",
+   "href": "films/onderbouw/32a/8-hoe-een-plant-in-leven-blijft/index.html",
+   "tekst": "Een langere film: hoe wordt een zonnebloempit in één zomer een plant van twee meter? Kijk hem na het raadsel."
+  }
+ ],
  "terugblik": {
-  "titel": "Eerst even terug: blok 2 De cel",
-  "tekst": "Drie vragen uit blok 2. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.2 Plantencel, dierencel, bacterie.",
+  "titel": "Eerst even terug: blok 2 en 3",
+  "tekst": "Drie vragen uit blok 2 en 3. Telt niet mee voor je niveau. Weet je het niet meer? Kijk nog eens bij 2.2, 3.1 en 3.2.",
   "vragen": [
    {
-    "vraag": "Welk deel heeft een plantencel wel en een dierencel niet?",
+    "vraag": "Wat is een molecuul? (3.1)",
     "goed": 1,
     "opties": [
      {
-      "t": "Een celkern",
-      "uitleg": "Allebei hebben ze een celkern."
+      "t": "Een los atoom, maar dan wat groter",
+      "uitleg": "Een atoom is het kleinste bouwsteentje. Een molecuul bestaat uit meerdere atomen."
      },
      {
-      "t": "Bladgroenkorrels",
-      "uitleg": "Goed. Ook een celwand en een grote vacuole heeft alleen de plantencel."
+      "t": "Een groepje atomen dat aan elkaar vastzit",
+      "uitleg": "Goed. Een watermolecuul is bijvoorbeeld één zuurstofatoom met twee waterstofatomen."
      },
      {
-      "t": "Mitochondriën",
-      "uitleg": "Allebei hebben ze mitochondriën: ook een plant haalt energie uit voedingsstoffen."
+      "t": "Een heel klein levend deeltje in je cel",
+      "uitleg": "Een molecuul leeft niet: het is een stof. Pas een cel leeft."
      }
     ]
    },
    {
-    "vraag": "Wat doet een mitochondrium?",
+    "vraag": "Wat is glucose? (3.2)",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "Een groot molecuul: bouwstof voor spieren",
+      "uitleg": "Glucose is juist een klein molecuul. Bouwstof voor je spieren zijn vooral eiwitten."
+     },
+     {
+      "t": "Geen stof, maar de energie in je eten",
+      "uitleg": "Glucose is wel een stof: een molecuul. Je cellen halen er energie uit."
+     },
+     {
+      "t": "Een kleine suiker: brandstof voor je cellen",
+      "uitleg": "Goed. Zetmeel is een lange keten van glucose."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat vangt een bladgroenkorrel? (2.2)",
     "goed": 0,
     "opties": [
      {
-      "t": "Energie halen uit voedingsstoffen",
-      "uitleg": "Goed. Dat gaat met zuurstof."
+      "t": "Licht van de zon",
+      "uitleg": "Goed. In deze bouwsteen zie je wat de plant met dat licht doet."
      },
-     {
-      "t": "De instructies van de cel bewaren",
-      "uitleg": "Dat doet de celkern."
-     },
-     {
-      "t": "Licht vangen voor de plant",
-      "uitleg": "Dat doen de bladgroenkorrels."
-     }
-    ]
-   },
-   {
-    "vraag": "Wat vangt een bladgroenkorrel?",
-    "goed": 2,
-    "opties": [
      {
       "t": "Water uit de grond",
       "uitleg": "Water komt via de wortels binnen. Een bladgroenkorrel vangt licht."
@@ -62,10 +72,6 @@
      {
       "t": "Zuurstof uit de lucht",
       "uitleg": "Een bladgroenkorrel vangt licht. In deze bouwsteen zie je wat de plant daarmee doet."
-     },
-     {
-      "t": "Licht van de zon",
-      "uitleg": "Goed. In deze bouwsteen zie je wat de plant met dat licht doet."
      }
     ]
    }
@@ -144,7 +150,7 @@
     },
     {
      "t": "Hij groeit ervan en leeft ervan",
-     "uitleg": "Goed. Glucose is bouwstof en brandstof."
+     "uitleg": "Goed. Glucose is bouwstof en brandstof. Van glucose maakt de plant grotere stoffen om te groeien. In je boek heet dat maken van grote stoffen uit kleine assimilatie; verbranding (4.2) heet dissimilatie. Samen horen ze bij de stofwisseling (1.1)."
     },
     {
      "t": "Hij maakt er zuurstof voor ons van",

@@ -1,0 +1,560 @@
+{
+ "id": "expert-7",
+ "blok": 7,
+ "titel": "Expert · Samenleven",
+ "intro": "Je past ecosysteem, kringloop en selectie toe op twee nieuwe situaties: een sloot naast een weiland en olifanten in Afrika. Met een mini-proefje om thuis te doen.",
+ "opdrachten": [
+  {
+   "id": "e7-1",
+   "titel": "Dode vissen in de sloot",
+   "sub": "Hoe kan mest op een weiland vissen in de sloot ernaast doden?",
+   "context": [
+    "Naast een weiland ligt een sloot. In het voorjaar rijdt de boer mest uit over het gras. In mest zitten veel mineralen, zoals stikstof.",
+    "Na een paar regenbuien ligt er op de sloot een dikke laag kroos: kleine groene plantjes die op het water drijven. De waterplanten onder water worden bruin en slap. Een paar weken later drijven er dode vissen."
+   ],
+   "svg": "<g transform=\"translate(0,-80)\"><path d=\"M0,150 H230 Q262,152 280,190 L318,300 Q330,318 360,318 H430 Q456,318 468,296 L510,190 Q524,156 560,150 H640 V360 H0 Z\" style=\"fill:rgba(140,100,60,.18);stroke:#8A6A40;stroke-width:2.2\"/><path d=\"M268,170 H522 L510,190 L468,296 Q456,318 430,318 H360 Q330,318 318,300 L280,190 Z\" style=\"fill:rgba(91,164,201,.18);stroke:none\"/><path d=\"M268,170 H522\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><ellipse cx=\"272.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"279.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"286.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"294.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"301.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"309.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"316.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"323.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"331.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"338.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"346.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"353.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"360.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"368.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"375.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"383.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"390.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"397.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"405.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"412.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"420.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"427.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"434.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"442.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"449.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"457.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"464.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"471.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"479.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"486.6\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"494.0\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"501.4\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"508.8\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><ellipse cx=\"516.2\" cy=\"168\" rx=\"4.6\" ry=\"2.6\" style=\"fill:rgba(125,179,90,.75);stroke:#7DB35A;stroke-width:1\"/><path d=\"M14,150 l-4,-14 M14,150 l3,-16 M14,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M30,150 l-4,-14 M30,150 l3,-16 M30,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M46,150 l-4,-14 M46,150 l3,-16 M46,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M62,150 l-4,-14 M62,150 l3,-16 M62,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M78,150 l-4,-14 M78,150 l3,-16 M78,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M94,150 l-4,-14 M94,150 l3,-16 M94,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M110,150 l-4,-14 M110,150 l3,-16 M110,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M126,150 l-4,-14 M126,150 l3,-16 M126,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M142,150 l-4,-14 M142,150 l3,-16 M142,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M158,150 l-4,-14 M158,150 l3,-16 M158,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M174,150 l-4,-14 M174,150 l3,-16 M174,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M190,150 l-4,-14 M190,150 l3,-16 M190,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M206,150 l-4,-14 M206,150 l3,-16 M206,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M222,150 l-4,-14 M222,150 l3,-16 M222,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M566,150 l-4,-14 M566,150 l3,-16 M566,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M582,150 l-4,-14 M582,150 l3,-16 M582,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M598,150 l-4,-14 M598,150 l3,-16 M598,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M614,150 l-4,-14 M614,150 l3,-16 M614,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><path d=\"M630,150 l-4,-14 M630,150 l3,-16 M630,150 l8,-11\" style=\"fill:none;stroke:#7DB35A;stroke-width:1.8\"/><ellipse cx=\"60\" cy=\"146\" rx=\"14\" ry=\"5\" style=\"fill:rgba(120,90,50,.55);stroke:#6E5230;stroke-width:1.4\"/><ellipse cx=\"130\" cy=\"146\" rx=\"14\" ry=\"5\" style=\"fill:rgba(120,90,50,.55);stroke:#6E5230;stroke-width:1.4\"/><ellipse cx=\"196\" cy=\"146\" rx=\"14\" ry=\"5\" style=\"fill:rgba(120,90,50,.55);stroke:#6E5230;stroke-width:1.4\"/><path d=\"M372,316 Q366,270 380,236 Q388,220 382,204\" style=\"fill:none;stroke:#C9A35C;stroke-width:3\"/><path d=\"M378,270 q16,-6 22,4 M374,250 q-16,-4 -20,8\" style=\"fill:none;stroke:#C9A35C;stroke-width:2.4\"/><path d=\"M430,316 Q440,280 428,250\" style=\"fill:none;stroke:#C9A35C;stroke-width:3\"/><g transform=\"translate(468,184) scale(1,-1)\"><path d=\"M-8,-9 L0,-17 L8,-9\" style=\"fill:rgba(180,190,200,.35);stroke:var(--oe-lijn);stroke-width:1.6\"/><path d=\"M-26,0 Q-6,-12 16,0 Q-6,12 -26,0 Z M16,0 L28,-9 L28,9 Z\" style=\"fill:rgba(180,190,200,.35);stroke:var(--oe-lijn);stroke-width:1.8\"/><path d=\"M-22,2 Q-6,10 12,2\" style=\"fill:rgba(235,238,242,.55);stroke:none\"/><path d=\"M-17,-3 l4,4 M-13,-3 l-4,4\" style=\"stroke:var(--oe-lijn);stroke-width:1.4\"/></g><text x=\"110\" y=\"110\" text-anchor=\"middle\" style=\"font:600 19px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">weiland met mest</text><text x=\"395\" y=\"118\" text-anchor=\"middle\" style=\"font:600 19px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">kroos op het water</text><path d=\"M395,126 V158\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"486\" y=\"150\" text-anchor=\"middle\" style=\"font:600 18px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">sloot</text><text x=\"240\" y=\"290\" text-anchor=\"end\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">waterplant</text><path d=\"M244,285 L366,270\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:1.2;opacity:.6\"/><text x=\"320\" y=\"352\" text-anchor=\"middle\" style=\"font:600 15px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">niet op schaal</text></g>",
+   "breed": 640,
+   "hoog": 285,
+   "alt": "Doorsnede van een weiland met mest en een sloot ernaast. Op het water een dichte laag kroos, onder water slappe bruine waterplanten en een dode vis die met de buik boven aan het oppervlak drijft.",
+   "oefeningen": [
+    {
+     "id": "e7-1a",
+     "soort": "puzzel",
+     "titel": "Van mest naar kroos",
+     "opdracht": "Volg wat er gebeurt, stap voor stap.",
+     "stappen": [
+      {
+       "vraag": "De mineralen uit de mest: wat voor factor zijn ze voor de planten in de sloot?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "een biotische factor",
+          "een abiotische factor",
+          "geen factor, ze horen er niet bij"
+         ],
+         "antwoord": "een abiotische factor"
+        }
+       ],
+       "uitleg": "Mineralen leven niet: een abiotische factor. Ze spoelen met de regen de sloot in."
+      },
+      {
+       "vraag": "Waarom groeit het kroos ineens zo hard?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "het krijgt meer mineralen, want die spoelen erin",
+          "het eet de mest op, want het is een consument",
+          "het krijgt meer zuurstof, want mest maakt zuurstof"
+         ],
+         "antwoord": "het krijgt meer mineralen, want die spoelen erin"
+        }
+       ],
+       "uitleg": "Kroos is een producent: het maakt zijn voedsel zelf met licht. Uit het water haalt het water en mineralen. Meer mineralen: veel snellere groei."
+      },
+      {
+       "vraag": "Waarom worden de waterplanten onder het kroos bruin en slap?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "het kroos eet ze op",
+          "de mest is giftig voor ze",
+          "er komt bijna geen licht meer bij"
+         ],
+         "antwoord": "er komt bijna geen licht meer bij"
+        }
+       ],
+       "uitleg": "Het kroos ligt als een dek op het water. Daaronder is het donker. Zonder licht geen fotosynthese: de waterplanten gaan dood."
+      }
+     ]
+    },
+    {
+     "id": "e7-1b",
+     "soort": "puzzel",
+     "titel": "Waar blijft de zuurstof?",
+     "opdracht": "Vissen halen zuurstof uit het water. Waterplanten onder water maken die zuurstof.",
+     "stappen": [
+      {
+       "vraag": "Wie breekt de dode waterplanten af?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "het kroos: een producent",
+          "bacteriën en schimmels: reducenten",
+          "de vissen: consumenten"
+         ],
+         "antwoord": "bacteriën en schimmels: reducenten"
+        }
+       ],
+       "uitleg": "Reducenten breken dode resten af tot mineralen en koolstofdioxide."
+      },
+      {
+       "vraag": "Bacteriën die afbreken, gebruiken zuurstof. Er is veel dood materiaal. Wat gebeurt er met de zuurstof in het water?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "die neemt af",
+          "die neemt toe",
+          "die blijft gelijk"
+         ],
+         "antwoord": "die neemt af"
+        }
+       ],
+       "uitleg": "Veel dode planten = veel afbraak = veel zuurstof verbruikt. En de waterplanten die zuurstof maakten, zijn dood."
+      },
+      {
+       "vraag": "Bij het afbreken komen weer mineralen vrij. Wat doen die?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "ze verdwijnen uit de sloot",
+          "ze worden weer zuurstof",
+          "ze laten het kroos nog harder groeien"
+         ],
+         "antwoord": "ze laten het kroos nog harder groeien"
+        }
+       ],
+       "uitleg": "De mineralen gaan rond: van dood blad terug naar een producent. Hier maakt dat het probleem nog groter."
+      }
+     ]
+    },
+    {
+     "id": "e7-1c",
+     "soort": "uitleg",
+     "titel": "Leg het uit",
+     "opdracht": "Leg uit waarom er na een paar weken dode vissen in de sloot liggen. Begin bij de mest op het weiland en eindig bij de vissen.",
+     "zinsstarters": [
+      "De mest …",
+      "Het kroos …",
+      "Onder water …"
+     ],
+     "begrippen": [
+      {
+       "naam": "begin bij de boer",
+       "varianten": [
+        "mest",
+        "mineraal",
+        "mineralen",
+        "stikstof",
+        "bemest"
+       ]
+      },
+      {
+       "naam": "onder het kroos",
+       "varianten": [
+        "licht",
+        "donker",
+        "zonlicht",
+        "fotosynthese"
+       ]
+      },
+      {
+       "naam": "wie opruimt",
+       "varianten": [
+        "reducent",
+        "bacterie",
+        "bacterien",
+        "schimmel",
+        "afbreken",
+        "afgebroken",
+        "afbraak",
+        "rotten",
+        "verrotten"
+       ]
+      },
+      {
+       "naam": "wat vissen nodig hebben",
+       "varianten": [
+        "zuurstof",
+        "stikken",
+        "adem"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik begin bij de mest en eindig bij de vissen.",
+      "Ik leg uit waarom de waterplanten doodgaan.",
+      "Ik noem wie de dode planten afbreekt en wat dat met het water doet."
+     ],
+     "model": [
+      "De mest bevat veel mineralen. Met de regen spoelen ze de sloot in. Het kroos is een producent en groeit daardoor heel hard.",
+      "Het kroos ligt als een dek op het water. Daaronder komt bijna geen licht. De waterplanten kunnen geen fotosynthese meer doen en gaan dood. Ze maken dus ook geen zuurstof meer.",
+      "Bacteriën en schimmels (reducenten) breken de dode planten af. Daarbij gebruiken ze veel zuurstof. Er blijft te weinig zuurstof over voor de vissen, en ze stikken."
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "Stikstof gaat rond",
+    "href": "films/ecologie/7-stikstof-gaat-rond.html",
+    "tekst": "Hoe stikstof rondgaat tussen lucht, bodem, planten en dieren, en waarom een sloot naast een weiland groen wordt."
+   }
+  },
+  {
+   "id": "e7-2",
+   "titel": "Olifanten zonder slagtanden",
+   "sub": "Hoe een oorlog een olifantenpopulatie veranderde.",
+   "context": [
+    "In Mozambique ligt het natuurpark Gorongosa. Van 1977 tot 1992 was er oorlog. Strijders schoten heel veel olifanten dood, om het ivoor van hun slagtanden te verkopen. Van ruim 2500 olifanten bleven er ongeveer 200 over.",
+    "Sommige olifanten krijgen van nature geen slagtanden. Dat zit in hun DNA. Onderzoekers telden de vrouwtjes vóór en na de oorlog."
+   ],
+   "svg": "<path d=\"M120,255.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,210.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,165.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,120.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,75.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,30.0 H560\" style=\"stroke:var(--oe-lijn,#3A4658);stroke-width:1;opacity:.28\"/><path d=\"M120,300 H574 M566,294 L574,300 L566,306\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M120,300 V16 M114,24 L120,16 L126,24\" style=\"stroke:#E07A5F;stroke-width:2.5\"/><path d=\"M113,300.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"306.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">0</text><path d=\"M113,255.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"261.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">10</text><path d=\"M113,210.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"216.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">20</text><path d=\"M113,165.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"171.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">30</text><path d=\"M113,120.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"126.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">40</text><path d=\"M113,75.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"81.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">50</text><path d=\"M113,30.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"108\" y=\"36.0\" text-anchor=\"end\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:20px\">60</text><text x=\"340.0\" y=\"356\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:21px\">vrouwtjes olifanten in Gorongosa</text><text transform=\"translate(58,165.0) rotate(-90)\" text-anchor=\"middle\" style=\"fill:#E07A5F;font-weight:700;font-size:21px\">zonder slagtanden (%)</text><rect x=\"175.0\" y=\"216.8\" width=\"110.0\" height=\"83.2\" style=\"fill:rgba(224,122,95,.4);stroke:#E07A5F\"/><text x=\"230.0\" y=\"326\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:19px\">vóór de oorlog</text><rect x=\"395.0\" y=\"71.0\" width=\"110.0\" height=\"229.0\" style=\"fill:rgba(224,122,95,.4);stroke:#E07A5F\"/><text x=\"450.0\" y=\"326\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);stroke:none;font-size:19px\">na de oorlog</text>",
+   "breed": 640,
+   "hoog": 390,
+   "alt": "Staafdiagram: vóór de oorlog had 18,5 procent van de vrouwtjes olifanten geen slagtanden, na de oorlog 50,9 procent.",
+   "oefeningen": [
+    {
+     "id": "e7-2a",
+     "soort": "puzzel",
+     "titel": "Lees de grafiek",
+     "opdracht": "Het staafdiagram laat zien welk deel van de vrouwtjes geen slagtanden had.",
+     "stappen": [
+      {
+       "vraag": "Hoeveel procent van de vrouwtjes had vóór de oorlog geen slagtanden?",
+       "velden": [
+        {
+         "label": "%",
+         "antwoord": 18.5,
+         "marge": 1.5
+        }
+       ],
+       "uitleg": "Ongeveer 18,5 %: bijna 1 op de 5.",
+       "tip": "Lees af op de y-as, links, waar de staaf ophoudt."
+      },
+      {
+       "vraag": "En na de oorlog?",
+       "velden": [
+        {
+         "label": "%",
+         "antwoord": 51,
+         "marge": 2
+        }
+       ],
+       "uitleg": "Ongeveer 51 %: ongeveer de helft."
+      },
+      {
+       "vraag": "Wat is hier de variatie?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "jaren met en zonder oorlog",
+          "olifanten met en zonder slagtanden",
+          "parken met en zonder strijders"
+         ],
+         "antwoord": "olifanten met en zonder slagtanden"
+        }
+       ],
+       "uitleg": "Variatie = verschillen tussen individuen van één soort. Hier: wel of geen slagtanden."
+      },
+      {
+       "vraag": "Welke olifanten werden in de oorlog vaker doodgeschoten?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "die met slagtanden, want daar zat ivoor aan",
+          "die zonder slagtanden, want die vielen meer op",
+          "allebei even vaak, want strijders keken niet"
+         ],
+         "antwoord": "die met slagtanden, want daar zat ivoor aan"
+        }
+       ],
+       "uitleg": "De strijders wilden ivoor. Een olifant zonder slagtanden leverde niets op."
+      }
+     ]
+    },
+    {
+     "id": "e7-2b",
+     "soort": "puzzel",
+     "titel": "Klopt dit?",
+     "opdracht": "Drie uitspraken over de olifanten van Gorongosa.",
+     "stappen": [
+      {
+       "vraag": "Een krant schrijft: \"De olifanten lieten hun slagtanden weg, om niet te worden doodgeschoten.\" Klopt dat?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "ja, want ze wilden overleven",
+          "nee, want olifanten veranderen nooit",
+          "nee, want die variatie was er al"
+         ],
+         "antwoord": "nee, want die variatie was er al"
+        }
+       ],
+       "uitleg": "Vóór de oorlog had al bijna 1 op de 5 geen slagtanden. Een olifant kiest dat niet. Wie geen slagtanden had, overleefde vaker."
+      },
+      {
+       "vraag": "Wie \"kiest\" hier welke olifanten overleven?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "de olifanten zelf",
+          "de strijders met hun geweren",
+          "het weer in die jaren"
+         ],
+         "antwoord": "de strijders met hun geweren"
+        }
+       ],
+       "uitleg": "Hier selecteert de mens. Dat werkt net als natuurlijke selectie: wie beter past bij de omgeving (hier: zonder ivoor), overleeft vaker."
+      },
+      {
+       "vraag": "De oorlog is voorbij en er wordt veel minder gestroopt. Wat verwacht je over veel generaties?",
+       "velden": [
+        {
+         "label": "kies",
+         "opties": [
+          "dat het deel zonder slagtanden langzaam weer daalt",
+          "dat alle olifanten hun slagtanden verliezen",
+          "dat de slagtanden bij de olifanten terugkomen"
+         ],
+         "antwoord": "dat het deel zonder slagtanden langzaam weer daalt"
+        }
+       ],
+       "uitleg": "Slagtanden zijn nuttig, bijvoorbeeld om te graven en schors van bomen te halen. Zonder stropers zijn ze geen nadeel meer. Wat het beste past, hangt af van de omgeving."
+      }
+     ]
+    },
+    {
+     "id": "e7-2c",
+     "soort": "uitleg",
+     "titel": "Leg het uit",
+     "opdracht": "Leg uit hoe het kan dat na de oorlog veel meer vrouwtjes geen slagtanden hadden. Gebruik variatie en selectie.",
+     "zinsstarters": [
+      "Vóór de oorlog …",
+      "In de oorlog …",
+      "Na de oorlog …"
+     ],
+     "begrippen": [
+      {
+       "naam": "verschillen",
+       "varianten": [
+        "variatie",
+        "verschil",
+        "van nature",
+        "waren er al",
+        "was er al",
+        "al voor de oorlog",
+        "in hun dna",
+        "in het dna"
+       ]
+      },
+      {
+       "naam": "wie overleefde",
+       "varianten": [
+        "selectie",
+        "overleef",
+        "overleven",
+        "overleefden",
+        "bleven leven",
+        "bleven over",
+        "doodgeschoten",
+        "gedood"
+       ]
+      },
+      {
+       "naam": "de volgende generatie",
+       "varianten": [
+        "jongen",
+        "jong",
+        "kalf",
+        "kalveren",
+        "nakomeling",
+        "nakomelingen",
+        "doorgeven",
+        "doorgegeven",
+        "erven",
+        "erfden",
+        "geërfd",
+        "volgende generatie",
+        "dochters"
+       ]
+      }
+     ],
+     "checklist": [
+      "Ik zeg wat er al vóór de oorlog verschilde.",
+      "Ik leg uit welke olifanten vaker overleefden, en waarom.",
+      "Ik zeg wat er met de volgende generatie gebeurt.",
+      "Ik leg uit dat geen olifant zelf veranderde."
+     ],
+     "model": [
+      "Vóór de oorlog was er al variatie: bijna 1 op de 5 vrouwtjes had van nature geen slagtanden. Dat zit in hun DNA.",
+      "In de oorlog schoten strijders vooral olifanten met slagtanden dood, voor het ivoor. Olifanten zonder slagtanden overleefden vaker. Dat is selectie, hier door de mens.",
+      "De overlevers kregen jongen en gaven hun DNA door. Zo had na de oorlog ongeveer de helft van de vrouwtjes geen slagtanden. Geen olifant is veranderd: de populatie is veranderd."
+     ]
+    }
+   ],
+   "brug": {
+    "titel": "De mens als selectiefactor",
+    "href": "films/evolutie/4-de-mens-als-selectiefactor.html",
+    "tekst": "Meer voorbeelden waarin de mens bepaalt wie overleeft: van antibiotica tot fokken."
+   }
+  }
+ ],
+ "proefje": {
+  "id": "p7",
+  "titel": "Wie eet je brood op?",
+  "doel": "Je ontdekt hoe de temperatuur het werk van reducenten (schimmels) op brood verandert.",
+  "spullen": [
+   "2 sneetjes van hetzelfde brood (liefst van de bakker)",
+   "2 diepvrieszakjes die goed dichtgaan",
+   "een theelepel en water",
+   "een stift",
+   "een koelkast en een kastje of doos",
+   "je telefoon voor foto's"
+  ],
+  "veilig": [
+   "Doe de zakjes goed dicht en maak ze daarna niet meer open.",
+   "Niet aan de schimmel ruiken en het brood niet eten.",
+   "Gooi de dichte zakjes na afloop weg in de vuilnisbak (niet bij het gft).",
+   "Heb je astma of last van schimmel? Laat iemand anders de zakjes vullen en weggooien.",
+   "Vraag thuis of je de koelkast een week mag gebruiken."
+  ],
+  "voorspel": "In welk zakje zie je na een week de meeste schimmel: in het kastje of in de koelkast? Waarom denk je dat?",
+  "stappen": [
+   "Schrijf met de stift op het ene zakje \"A kastje\" en op het andere \"B koelkast\", met de datum.",
+   "Leg beide sneetjes een uur open op een bord in de keuken.",
+   "Druppel op elk sneetje één theelepel water. Het brood is dan vochtig, niet nat.",
+   "Doe elk sneetje in zijn zakje en sluit het goed.",
+   "Zet zakje A in een kastje of doos in huis. Daar is het donker, net als in de koelkast. Zet zakje B in de koelkast.",
+   "Kijk elke dag door het zakje heen en maak een foto. Schrijf op: geen, een beetje of veel schimmel.",
+   "Vergelijk na een week. Gooi de dichte zakjes daarna weg."
+  ],
+  "oefeningen": [
+   {
+    "id": "p7a",
+    "soort": "puzzel",
+    "titel": "Wat zag je?",
+    "opdracht": "Vergelijk je twee zakjes na een week.",
+    "stappen": [
+     {
+      "vraag": "In welk zakje zat na een week de meeste schimmel?",
+      "velden": [
+       {
+        "label": "kies",
+        "opties": [
+         "in zakje B, in de koelkast",
+         "in allebei evenveel",
+         "in zakje A, in het kastje"
+        ],
+        "antwoord": "in zakje A, in het kastje"
+       }
+      ],
+      "uitleg": "Meestal zie je in het kastje na 3 tot 7 dagen groene, grijze of zwarte plekken. In de koelkast veel minder of nog niets."
+     },
+     {
+      "vraag": "Welke abiotische factor was anders tussen de twee zakjes?",
+      "velden": [
+       {
+        "label": "kies",
+        "opties": [
+         "het licht",
+         "de temperatuur",
+         "het water"
+        ],
+        "antwoord": "de temperatuur"
+       }
+      ],
+      "uitleg": "Allebei donker en allebei evenveel water. Alleen de temperatuur verschilde: een eerlijke proef."
+     },
+     {
+      "vraag": "Wat is de schimmel in het ecosysteem?",
+      "velden": [
+       {
+        "label": "kies",
+        "opties": [
+         "een reducent",
+         "een producent",
+         "een consument"
+        ],
+        "antwoord": "een reducent"
+       }
+      ],
+      "uitleg": "Schimmel breekt het brood af. Zo halen reducenten hun voedsel uit dode resten, net als bij blad op de bosgrond."
+     },
+     {
+      "vraag": "Waar kwam de schimmel vandaan?",
+      "velden": [
+       {
+        "label": "kies",
+        "opties": [
+         "vanzelf uit het brood",
+         "uit het water van de kraan",
+         "van sporen uit de lucht"
+        ],
+        "antwoord": "van sporen uit de lucht"
+       }
+      ],
+      "uitleg": "Schimmelsporen zweven overal in de lucht. Ze landden op het brood toen het open lag. Schimmel ontstaat niet vanzelf."
+     }
+    ]
+   },
+   {
+    "id": "p7b",
+    "soort": "uitleg",
+    "titel": "Leg je resultaat uit",
+    "opdracht": "Leg uit waarom het brood in de koelkast minder schimmelde. Ging het bij jou anders? Schrijf dan ook op wat de reden kan zijn.",
+    "zinsstarters": [
+     "De schimmel …",
+     "In de koelkast …",
+     "Bij mij …"
+    ],
+    "begrippen": [
+     {
+      "naam": "wie het brood afbreekt",
+      "varianten": [
+       "reducent",
+       "reducenten",
+       "afbreken",
+       "afbreekt",
+       "afgebroken",
+       "afbraak"
+      ]
+     },
+     {
+      "naam": "wat er anders was",
+      "varianten": [
+       "temperatuur",
+       "koud",
+       "kou",
+       "kouder",
+       "warm",
+       "warmer",
+       "graden"
+      ]
+     },
+     {
+      "naam": "hoe snel",
+      "varianten": [
+       "langzaam",
+       "langzamer",
+       "trager",
+       "minder snel",
+       "minder hard",
+       "sneller",
+       "groeit minder",
+       "groeien minder",
+       "groeide minder"
+      ]
+     }
+    ],
+    "checklist": [
+     "Ik zeg welke rol de schimmel heeft.",
+     "Ik noem wat er anders was tussen de zakjes.",
+     "Ik leg uit wat dat met de schimmel doet."
+    ],
+    "model": [
+     "De schimmel is een reducent: hij breekt het brood af en haalt er zo zijn voedsel uit.",
+     "In de koelkast is het koud. Bij een lage temperatuur groeien schimmels veel langzamer. In het kastje is het warmer, dus daar groeide de schimmel sneller.",
+     "Kou doodt de schimmel niet, hij remt hem alleen. Daarom bewaar je eten in de koelkast. Ging het bij jou anders? Misschien zat er in het brood een middel tegen schimmel, was het brood te droog, of ging een zakje niet goed dicht."
+    ]
+   }
+  ]
+ }
+}
