@@ -54,7 +54,7 @@ Geen nagemaakte stem van een echt persoon; wel deze stijlkenmerken:
 ## 4. Geluid
 
 - Eén stem, rustig tempo (iets langzamer dan in de films), echte pauzes tussen de hoofdstukken.
-- **Geen muziek en geen geluidjes** (Kamiel 9 dec 2026: 'dat deuntje met het beginding, doe dat maar niet, begin maar gewoon meteen'): geen intromuziek, geen overgangsdeuntje tussen hoofdstukken, geen piepje. Elk hoofdstuk begint na 0,25 s stilte meteen met de stem; na een denkvraag alleen stilte. (De oude `geluid/intro.mp3` en `overgang.mp3` blijven alleen als archief staan.)
+- **Geen muziek en geen geluidjes** (Kamiel 9 dec 2026: 'dat deuntje met het beginding, doe dat maar niet, begin maar gewoon meteen'): geen intromuziek, geen overgangsdeuntje tussen hoofdstukken, geen piepje. Elk hoofdstuk begint na 0,25 s stilte meteen met de stem; na een denkvraag alleen stilte. Volume: vaste versterking naar −16 LUFS met een begrenzer, géén meeregelende loudnorm (Kamiel 10 dec 2026: 'er zit een soort ruis achter'; zonder intromuziek schroefde loudnorm de pauzes op tot hoorbare ruis). (De oude `geluid/intro.mp3` en `overgang.mp3` blijven alleen als archief staan.)
 - Samenstellen met `python3 podcasts/bouw.py <aflevering> <map met ruwe takes>`.
 - mp3 mono 64 kbit/s, gemasterd op −16 LUFS / −1,5 dBTP (als de films). ± 0,5 MB per minuut, dus een aflevering ± 5 MB.
 
