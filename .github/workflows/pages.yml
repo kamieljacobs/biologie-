@@ -29,8 +29,15 @@ jobs:
       - name: Werkmappen weglaten
         run: |
           find . -type d -name bron -not -path './.git/*' -prune -exec rm -rf {} +
-          rm -rf .git .github
+          rm -rf .git .github bibliotheek examens/bronnen img/kunst/varianten referentie
           touch .nojekyll
+          du -sh .
+      # Pages kan ±1 GB aan; de spraak-mp3's (128 kbps, samen ±1,5 GB) gaan voor de site naar 48 kbps mono 24 kHz
+      # (±36 % van de grootte, spraak blijft goed verstaanbaar, lengte verschilt < 10 ms). De repo houdt de originelen.
+      - name: Audio kleiner maken
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          find . -name '*.mp3' -print0 | xargs -0 -P "$(nproc)" -I{} sh -c 'ffmpeg -v error -y -i "$1" -ac 1 -ar 24000 -codec:a libmp3lame -b:a 48k "$1.tmp.mp3" && mv "$1.tmp.mp3" "$1"' _ {}
           du -sh .
       - uses: actions/upload-pages-artifact@v3
         with:
