@@ -324,7 +324,7 @@ def blok2():
         ([1, 2, 6, 8], 'Laag 2 · de helft zelf', 'Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een cel is omgeven door een celmembraan. Eén werkwoord past nergens.', ('eet',)),
         (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('eet', 'groeit')),
     ]):
-        svg, vak = blokkaart_svg(open_k)
+        svg, vak = blokkaart_svg(open_k, rand=True)
         svg = svg.replace('bk-pijl', f'bk-pijl-2{k}')
         o = {'id': f'b2-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
              'breed': 1040, 'hoog': 620, 'vakbreed': 150, 'vakjes': vak}
@@ -619,8 +619,8 @@ def _rand(c, r, naar):
 OPDR1 = 'Schrijf twee of drie zinnen. Gebruik daarin de begrippen die bij de zinsstarters horen. Klik daarna op Bekijk je uitleg: je ziet dan welke begrippen je gebruikt hebt, en een voorbeelduitleg.'
 
 
-P11 = {'cellen': (460, 30), 'stofwisseling': (590, 76), 'groei en ontwikkeling': (565, 405),
-       'voortplanting': (225, 422), 'reageren op prikkels': (118, 232), 'beweging': (130, 76)}
+P11 = {'cellen': (492, 30), 'stofwisseling': (590, 76), 'groei en ontwikkeling': (565, 405),
+       'voortplanting': (200, 425), 'reageren op prikkels': (128, 232), 'beweging': (130, 76)}
 UITLEG11 = {'cellen': 'alle organismen zijn opgebouwd uit heel kleine bouwsteentjes: cellen',
             'stofwisseling': 'stoffen opnemen, omzetten en afvalstoffen afgeven: eten (of zelf voedsel maken), ademen, uitscheiden',
             'groei en ontwikkeling': 'een organisme wordt groter en verandert: een kuiken wordt een vogel',
@@ -661,8 +661,8 @@ def b11():
                 {'t': 'Nee, want het staat stil in het glas', 'uitleg': 'Stilstaan zegt niet zoveel: een plant staat ook stil, en leeft wel. Het kristal mist de meeste kenmerken van leven.'}]},
             {'vraag': 'Een plant loopt niet weg en eet niets. Leeft een plant echt?', 'goed': 2, 'opties': [
                 {'t': 'Nee, want een plant beweegt niet', 'uitleg': 'Een plant beweegt wel, alleen heel traag: zijn blaadjes draaien naar het licht.'},
-                {'t': 'Ja, want een plant is groen', 'uitleg': 'Groen zijn is geen kenmerk van leven. Een plant leeft omdat hij alle zes de kenmerken heeft.'},
-                {'t': 'Ja, hij heeft alle zes de kenmerken', 'uitleg': 'Goed. Cellen, stofwisseling, groei, voortplanting, reageren en (trage) beweging: een plant heeft ze allemaal.'}]},
+                {'t': 'Ja, want een plant is altijd groen', 'uitleg': 'Groen zijn is geen kenmerk van leven. Een plant leeft omdat hij alle zes de kenmerken heeft.'},
+                {'t': 'Ja, hij heeft alle zes kenmerken', 'uitleg': 'Goed. Cellen, stofwisseling, groei, voortplanting, reageren en (trage) beweging: een plant heeft ze allemaal.'}]},
             {'vraag': 'Een houten tafel. Leeft hij, leefde hij of heeft hij nooit geleefd?', 'goed': 0, 'opties': [
                 {'t': 'Hij leefde: hout komt van een boom', 'uitleg': 'Goed. De boom leefde. Het hout bestaat nog uit de cellen van die boom, maar die leven niet meer.'},
                 {'t': 'Hij leeft: hout bestaat uit cellen', 'uitleg': 'Er zitten cellen in het hout, maar ze leven niet meer: geen stofwisseling, geen groei.'},
@@ -792,7 +792,7 @@ def b13():
                 {'t': 'Dat zegt niets over de soort', 'uitleg': 'Het zegt juist veel: alleen organismen die samen vruchtbare jongen krijgen, zijn één soort.'}]},
             {'vraag': 'Waarom heeft elke soort een wetenschappelijke naam?', 'goed': 2, 'opties': [
                 {'t': 'Omdat gewone namen vaak te lang zijn', 'uitleg': 'Het gaat niet om de lengte. Merel, blackbird en Amsel: drie talen, drie namen, één soort.'},
-                {'t': 'Omdat alleen biologen hem mogen weten', 'uitleg': 'Iedereen mag hem gebruiken. Het is juist een naam voor de hele wereld.'},
+                {'t': 'Omdat alleen biologen hem mogen gebruiken', 'uitleg': 'Iedereen mag hem gebruiken. Het is juist een naam voor de hele wereld.'},
                 {'t': 'Omdat hij overal ter wereld hetzelfde is', 'uitleg': 'Goed. In elk land en elke taal betekent Homo sapiens hetzelfde: de mens.'}]},
             {'vraag': 'Bij welk rijk hoort gist, waarmee je brood bakt?', 'goed': 1, 'opties': [
                 {'t': 'Bij de planten', 'uitleg': 'Gist heeft geen bladgroen en maakt geen voedsel met licht.'},
@@ -815,7 +815,7 @@ def b13():
                          'checklist': ['Ik zeg wanneer organismen bij één soort horen.', 'Ik zeg wat ik weet over de muilezel.', 'Ik geef antwoord op de vraag, met een reden.'],
                          'model': ['Organismen horen bij één soort als ze samen jongen krijgen die zelf ook weer jongen kunnen krijgen: vruchtbare nakomelingen.',
                                    'Een paard en een ezel krijgen samen wel een jong, maar die muilezel kan zelf geen jongen krijgen. Hij is niet vruchtbaar.',
-                                   'Dus horen het paard en de ezel niet bij dezelfde soort: het zijn twee soorten. Extra: ze lijken wel veel op elkaar, en horen bij hetzelfde geslacht, Equus.']}},
+                                   'Dus horen het paard en de ezel niet bij dezelfde soort: het zijn twee soorten. Extra: ze lijken wel veel op elkaar, en hebben dezelfde geslachtsnaam: Equus.']}},
     }
 
 
