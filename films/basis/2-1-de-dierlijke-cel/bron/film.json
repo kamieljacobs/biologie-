@@ -1,0 +1,62 @@
+{
+ "slug": "2-1-de-dierlijke-cel",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=2-1",
+ "title": "De dierlijke cel",
+ "sub": "celmembraan, cytoplasma, mitochondrium en celkern",
+ "puzzle": "Je valt met je fiets en je knie ligt open. Een week later is de wond dicht. Waar komt die nieuwe huid vandaan?",
+ "meta": "blok 2 de cel · 2.1",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 2 De cel",
+ "lead": "Je kijkt heel dichtbij naar de huid van een geschaafde knie en ziet dat hij uit cellen bestaat, net als je botten, bloed, spieren en hersenen. Bij de wond deelt een cel zich in tweeën. Dan zoom je in op één cel: een bolletje vol onderdelen, met een celmembraan, cytoplasma, mitochondriën en een celkern.",
+ "endHaak": "waarom kan een rode bloedcel zich niet delen, en een huidcel wel?",
+ "minis": {
+  "Hoofdstuk 1 — Alles is cel": "Waar bestaat je huid uit?",
+  "Hoofdstuk 2 — Wat zit er in een cel?": "Welke vier delen heeft een cel?",
+  "Samenvatting": "Wat doet elk deel?",
+  "Raadsel": "Waarom deelt een rode bloedcel niet?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage uit het castboek, zonder naam: de leerling (16). Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q07": {
+   "q": "Hoe ziet een cel eruit?",
+   "correct": 2,
+   "explain": "Een cel is een bolletje vol kleine onderdelen. Op papier tekenen we hem als een rondje, maar hij is niet plat. En hij is ook geen leeg zakje met water: er zitten veel onderdelen in."
+  },
+  "q13": {
+   "q": "Welke cel heeft de meeste mitochondriën?",
+   "correct": 1,
+   "explain": "Een spiercel zit vol mitochondriën. Spieren gebruiken veel energie, en die energie halen mitochondriën met zuurstof uit voedingsstoffen."
+  }
+ },
+ "glossary": [
+  {
+   "t": "cel",
+   "d": "Kleinste levende bouwsteen van een organisme."
+  },
+  {
+   "t": "celdeling",
+   "d": "Uit één cel worden er twee. Zo komen er nieuwe cellen bij, bijvoorbeeld als een wond dichtgroeit."
+  },
+  {
+   "t": "celmembraan",
+   "d": "Dun vlies om de cel; bepaalt welke stoffen erin en eruit gaan."
+  },
+  {
+   "t": "cytoplasma",
+   "d": "De gelei-achtige vloeistof in de cel, waarin de onderdelen liggen."
+  },
+  {
+   "t": "celkern",
+   "d": "Bevat de erfelijke informatie (DNA): de instructies voor de cel. Regelt wat de cel doet en is nodig als de cel zich deelt."
+  },
+  {
+   "t": "mitochondrium",
+   "d": "Haalt met zuurstof energie uit voedingsstoffen; die energie gebruikt de cel. Meervoud: mitochondriën."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Welk deel van een cel bepaalt welke stoffen de cel in en uit gaan? <span class=\"pts\">(1p)</span><br>A de celkern<br>B het celmembraan<br>C het cytoplasma</p>\n<details><summary>Antwoord</summary><p>B. Het celmembraan is het dunne vlies om de cel. Het laat bijvoorbeeld voedingsstoffen en zuurstof naar binnen (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een leerling zegt: 'Je krijgt energie van je eten. Je cellen hoeven daar niets voor te doen.' Welke uitspraak klopt? <span class=\"pts\">(1p)</span><br>A Dat klopt: de energie zit in het eten en gaat zo je spieren in.<br>B Dat klopt: de celkern maakt de energie uit het eten.<br>C Dat klopt niet: mitochondriën halen met zuurstof energie uit voedingsstoffen.</p>\n<details><summary>Antwoord</summary><p>C. De energie komt pas vrij in de mitochondriën van je cellen. Daarvoor is zuurstof nodig (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> In een boek staat een cel getekend als een plat rondje met een stip erin. Leg uit waarom dat geen goed beeld is van een echte cel. Noem in je antwoord twee dingen. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Een echte cel is niet plat maar een bolletje (1p). Een cel is ook niet leeg: in het cytoplasma liggen veel onderdelen, zoals mitochondriën en de celkern (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 2 De cel, bouwsteen 2.1. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie (ook bruikbaar in de onderbouw of als herhaling). Taal B1. De film noemt alleen celmembraan, cytoplasma, celkern en mitochondrium; ER, golgi en ribosomen komen niet bij naam voor. Plantencel en bacterie volgen in 2.2, afmetingen in µm in 2.3.</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel (rode bloedcel zonder kern deelt niet, huidcel wel). Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (kern = instructies, regelt wat de cel doet en wanneer hij zich deelt), niet het antwoord.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Van een herkenbaar moment (een schaafwond op de knie) naar de cel. Looks: Schema voor de straat, de vergelijking en de samenvatting; Micro (donker, rustige textuur) binnen zoomcirkels en als de cel het hele beeld vult. Kleuren: celkern paars, mitochondrium koraal, celmembraan lichte dubbele lijn, zuurstof teal, voedingsstof oker (glucosering), energie koraal, focus goud.</p>\n<ul><li><b>Cold open</b> De leerling is gevallen; een week later is de knie dicht. Vraag: waar komt de nieuwe huid vandaan?</li>\n<li><b>H1 Alles is cel</b> Zoomcirkel op de knie: huid als weefsel van tegen elkaar gedrukte, bolle cellen. Vier kleine zoomcirkels (hersenen, spier, bot, bloed) laten zien dat ook die uit cellen bestaan (misconceptie M3); ± 30 000 miljard cellen. Bij de wondrand wordt een cel langer, snoert in en wordt twee (celdeling); nieuwe cellen schuiven de wond in. Voorspelvraag: hoe ziet een cel eruit (plat rondje, zakje met water of bolletje vol onderdelen; M1 en M2)?</li>\n<li><b>H2 Wat zit er in een cel?</b> Eén dierlijke cel groot in beeld; de vier delen lichten één voor één op. Celmembraan: voedingsstoffen en zuurstof gaan naar binnen. Cytoplasma: gelei waarin de onderdelen liggen. Mitochondrium: zoomcirkel met zuurstof en voedingsstof erin, energie eruit (M4). Voorspelvraag: huidcel of spiercel met de meeste mitochondriën. Celkern als laatste: draadjes (DNA) als instructies, signalen naar de delen van de cel, een kleine cel die zich deelt. Slot: de cel draait als bol naast een doorgestreept plat rondje.</li>\n<li><b>Samenvatting</b> De cel met de vier namen en hun taak.</li>\n<li><b>Raadsel</b> Huidcel met kern naast een rode bloedcel zonder kern; blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Aantal cellen in het menselijk lichaam</td><td>ongeveer dertigduizend miljard (3 × 10<sup>13</sup>)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Levensduur rode bloedcel</td><td>ongeveer vier maanden (± 120 dagen)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Rode bloedcel zonder kern</td><td>rijpe rode bloedcellen van zoogdieren hebben geen kern en delen niet</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Spiercel en mitochondriën</td><td>spiercellen hebben veel mitochondriën; huidcellen relatief weinig</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Wondgenezing</td><td>huidcellen aan de wondrand delen en schuiven de wond in</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>De film toont vier delen van de cel; een echte cel heeft veel meer onderdelen (ER, golgi, ribosomen, celskelet …), die hier niet genoemd worden.</li>\n<li>'Instructies' staat voor de erfelijke informatie (DNA) in de kern. Dat de kern 'bepaalt wanneer de cel zich deelt' is vereenvoudigd: ook signalen van buiten de cel spelen mee.</li>\n<li>Mitochondriën halen energie uit voedingsstoffen met zuurstof; dat deze energie in ATP wordt opgeslagen, en hoe de verbranding verloopt, komt in blok 4.</li>\n<li>Bij wondgenezing gaat het niet alleen om delen: cellen schuiven ook de wond in. Een schaafwond geneest vooral vanuit de opperhuid; de film laat dit in één beeld zien.</li>\n<li>Het aantal cellen is een schatting (ongeveer dertigduizend miljard); rode bloedcellen zijn daarvan het grootste deel.</li>\n<li>De cellen zijn niet op schaal getekend; afmetingen volgen in 2.3.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 2.1: leerlingen benoemen de vier delen in de tekening van de dierlijke cel en schrijven bij elk deel één zin over de taak.</li>\n<li>Laat leerlingen met klei of een zakje gelei een cel als bolletje bouwen (misconceptie 'plat rondje').</li></ul>\n</section>\n"
+}

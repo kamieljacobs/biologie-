@@ -48,5 +48,22 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 4. Werkblad → pdf renderen en bekijken.
 5. Pilot = blok 2 De cel; Kamiel keurt, lessen naar dit bestand, daarna de andere blokken.
 
+## Hoe het gebouwd is (pilot blok 2, 10 dec 2026)
+- **Films**: `films/basis/<nr>-<slug>.html` met bronmap (FILMDATA-straat van de Wat word jij?-films, `alleen: basis`, sitebalk terug naar `basis/bouwsteen.html?b=<id>`). Reeksbrief in elke bronmap (`bron/reeksbrief.md`). Gedeelde celtekeningen: `bron/src/teken_basis.js` (dierlijke cel, plantencel, bacterie, lichtmicroscoop); de opdrachten tekenen dezelfde cellen als SVG (`basis/bron/tekeningen.py`). Niet in `HOOFDSTUKKEN` en niet in het hoofdmenu tot Kamiel de pilot goedkeurt.
+- **Opdrachten**: één pagina `basis/bouwsteen.html?b=<id>` en `basis/blok.html?b=<n>`, gevuld door `basis/basis.js` uit `basis/data/<id>.json`. Ophalen = eigen meerkeuze (uitleg per optie, eerste keuze telt, 'Opnieuw' = nieuwe poging); aanvulkaarten en blokkaart = `js/oefenen.js` (soort `schema` of `puzzel`) via `BKOefenen`, ongewijzigd: 'gegeven' namen staan als tekst in de tekening, open plekken zijn vakjes; raadsel = soort `uitleg` met zinsstarters erboven.
+- **Data en werkbladen uit één bron**: `python3 basis/bron/maak.py` (teksten + tekeningen → JSON), `python3 basis/bron/werkbladen.py` (dezelfde JSON → A4-pdf werkblad + antwoordblad, QR naar de bouwsteen), `python3 basis/bron/versies.py` (?v= van oefenen.js, basis.js, basis.css).
+- **Voortgang**: localStorage `basis-voortgang`; niveau Gestart → Basis (ophalen ≥ 3/4 in één keer) → Gevorderd (+ kaart 2) → Expert (+ kaart 3 en het raadsel, ≥ 12 woorden). De film telt als gekeken na de klik op 'Bekijk de film'.
+
+## Lessen uit de pilot (10 dec 2026)
+1. **Een raadsel als vaste slotbeat botst met de B15-vertelvorm 'raadsel'**: die trekking opnieuw doen (P1). De blinde beoordelaar vond het raadsel 'voorgezegd' als de film én de opdracht er te dicht bij komen: in beeld geen labels die de oorzaak noemen ('DEELT NIET'), en zinsstarters neutraal ('Zonder celkern …' i.p.v. 'Daardoor kan hij …').
+2. **Drie behandelingen per film waren hier krap**: twee van de drie films bleven nipt; pas een uitgewerkte combinatie won (2.1 duidelijk, 2.2 nog nipt). Voor korte films van 3–4 min: meteen een combinatie uitschrijven na ronde 1 scheelt een ronde.
+3. **Eerst feiten, dan inspreken**: in 2.3 moesten drie alinea's en later nog twee opnieuw (haar ± 70 µm i.p.v. 100; 'de eerste microscopen hadden één lens' klopt niet). Het feitenonderzoek vóór het inspreken laten afronden, ook als dat een half uur wacht kost.
+4. **Opdrachten: de controleur als zwakke leerling vond 10 echte problemen**, o.a. kaart 1 met maar één naam (niets te kiezen: nu altijd ≥ 1 afleider), 'Controleer' verklapte de sleutel (nu pas na twee pogingen), het juiste antwoord was vaak de langste optie of steeds B (nu even lange opties, letters gemengd), afleiders uit een latere film (alleen woorden uit deze film), en het raadsel van 2.3 met drie vragen in één (nu genummerd).
+5. **oefenen.js stuurt bij 'Leg het uit' buiten Klas live geen `oe-resultaat`**: basis.js meet het raadsel zelf bij de knop. Niet in oefenen.js aangepast (Klas live hangt ervan af).
+6. **Groottes in de films**: de frisse beeldreview vond bij alle drie celfilms verhoudingsfouten (bloedcel groter dan huidcel, bacterie te groot naast een mitochondrium, yoghurtbeker en microscoop te groot naast personen). Voor de volgende blokken in de bouwbrief zetten: per object de echte maat (µm of cm) en de schaal per scène vooraf vastleggen.
+7. **Werkbladen**: labels als tekst in de tekening werken ook op papier; een begrippenkaart met lange werkwoorden past niet in vakjes, dus op papier genummerde rondjes + regels. Stap 3 op een nieuwe pagina beginnen.
+8. **Luisterpagina's overgeslagen** (Kamiel 10 dec 2026: 'ik denk dat AI in de toekomst alles perfect kan verbeteren'): risicowoorden blijven op de wachtlijst in `bron/uitspraak.md`, met de blinde Scribe-transcriptie als grove check.
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
+- 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); wacht op Kamiels keuring. Daarna Basis in het hoofdmenu en de volgende blokken (aanbevolen: blok 1 en 8.2).

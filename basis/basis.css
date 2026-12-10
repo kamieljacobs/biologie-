@@ -1,0 +1,70 @@
+/* Basis biologie: bouwsteenpagina, blokkaart en voortgang. Kleuren alleen via de variabelen van tools/huisstijl.css. */
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+.bs-stand{margin-top:14px;display:flex;align-items:center;gap:10px}
+.bs-meter{display:inline-flex;gap:4px}
+.bs-plek .bs-meter i{width:10px;height:6px}
+.bs-meter i{width:22px;height:8px;border-radius:4px;background:var(--line2)}
+.bs-meter i.aan{background:var(--goud)}
+.bs-niveau{font:600 12px/1 var(--meta);letter-spacing:.08em;text-transform:uppercase;color:var(--text3)}
+.bs-niveau.n2,.bs-niveau.n3{color:var(--goud-text)}
+.bs-niveau.n4{color:var(--groen)}
+.bs-stap{background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:16px 18px 18px;margin:16px 0}
+.bs-stap.af{border-color:color-mix(in srgb,var(--groen) 55%,transparent)}
+.bs-stapkop{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:start;margin-bottom:12px}
+.bs-stapnr{width:40px;height:40px;border-radius:50%;background:var(--goud);color:var(--goud-ink);display:flex;align-items:center;justify-content:center;font:700 19px var(--titel)}
+.bs-stapkop h2{font-size:24px;margin:4px 0 2px}
+.bs-stapkop p{margin:0;color:var(--text2);font-size:16px;max-width:62ch}
+.bs-vink{opacity:0;color:var(--groen);font:700 22px var(--tekst);margin-top:6px}
+.bs-stap.af .bs-vink{opacity:1}
+.bs-film{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bs-filmtitel{color:var(--text2)}
+.bs-meer{margin-top:14px;padding:10px 14px;border:1px dashed var(--line2);border-radius:12px}
+.bs-meer .mono{color:var(--paars)}
+.bs-meer p{margin:6px 0 0;color:var(--text2);font-size:15.5px}
+/* ophalen */
+.bs-mc{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:mc}
+.bs-vraag{counter-increment:mc}
+.bs-vraagtekst{margin:0 0 8px;font-weight:600}
+.bs-vraagtekst::before{content:counter(mc) ". ";color:var(--goud-text)}
+.bs-opties{display:grid;gap:8px}
+.bs-optie{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:46px;padding:10px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--surface2);color:var(--text);font-size:16px;line-height:1.35}
+.bs-optie b{font:600 13px/1.6 var(--meta);color:var(--goud-text)}
+.bs-optie:hover{border-color:var(--goud)}
+.bs-optie.goed{border-color:var(--groen);background:var(--groen-soft)}
+.bs-optie.fout{border-color:var(--koraal);background:var(--koraal-soft)}
+.bs-terug{margin:8px 0 0;font-size:15.5px;color:var(--text2)}
+.bs-terug:empty{display:none}
+.bs-terug.goed b{color:var(--groen)}.bs-terug.fout b{color:var(--koraal)}
+.bs-score{margin:14px 0 8px;font-weight:600}
+/* lagen */
+.bs-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:-1px;position:relative;z-index:1}
+.bs-tab{display:flex;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line2);border-bottom:0;border-radius:12px 12px 0 0;background:var(--surface2);color:var(--text2);text-align:left;font-size:15px;line-height:1.2;min-height:48px}
+.bs-tab .n{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--goud);color:var(--goud-text);display:flex;align-items:center;justify-content:center;font:700 14px var(--meta)}
+.bs-tab .v{margin-left:auto;color:var(--groen);opacity:0;font-weight:700}
+.bs-tab.klaar .v{opacity:1}
+.bs-tab[aria-selected="true"]{background:var(--surface);color:var(--text);box-shadow:inset 0 3px 0 var(--goud)}
+.bs-panelen{border:1px solid var(--line2);border-radius:0 0 12px 12px;padding:12px;background:var(--surface)}
+.bs-paneel .oe-kaart{border:0;background:none}
+.bs-paneel .oe-kaart>summary{padding:4px 2px 10px;min-height:0;cursor:default}
+.bs-paneel .oe-kaart>summary .oe-pijl{display:none}
+.bs-paneel .oe-inhoud{padding:0 2px 6px}
+.bs-paneel .bs-slot{display:none}
+.bs-paneel.dicht .oe-kaart{display:none}
+.bs-paneel.dicht .bs-slot{display:block;padding:20px;text-align:center;color:var(--text2)}
+.bs-verder{margin:10px 2px 4px}
+/* raadsel */
+.bs-raadsel{margin:0 0 14px;padding:14px 18px;border-left:4px solid var(--paars);background:var(--paars-soft);border-radius:0 12px 12px 0;font:600 18px/1.45 var(--tekst)}
+.bs-stap .oe-kaart{background:var(--surface2)}
+.bs-starters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+.bs-starters .mono{flex-basis:100%;color:var(--text3);font-size:11px}
+.bs-starter{border:1px dashed var(--paars);background:none;color:var(--text);border-radius:999px;padding:6px 12px;font-size:15px;min-height:36px}
+.bs-starter:hover{background:var(--paars-soft)}
+.bs-verder-nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 30px}
+.bs-print{margin-left:auto;color:var(--text2);font-size:15px}
+.bs-fout{padding:40px 0;color:var(--text2)}
+@media (max-width:600px){.bs-tabs .t{display:none}.bs-tab{justify-content:center}.bs-print{margin-left:0}}
+@media print{.sitenav,.bs-verder-nav{display:none}}
+/* sleutel pas na twee pogingen (de foute regels van oefenen.js noemen het goede antwoord) */
+.bs-paneel .oe-terug li.fout{display:none}
+.bs-paneel.toon-sleutel .oe-terug li.fout{display:list-item}
+.bs-sleutel{margin-left:4px}

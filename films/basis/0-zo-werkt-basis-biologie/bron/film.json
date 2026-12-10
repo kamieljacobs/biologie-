@@ -1,0 +1,34 @@
+{
+ "slug": "0-zo-werkt-basis-biologie",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "title": "Zo werkt Basis biologie",
+ "sub": "de handleiding bij de leerlijn",
+ "puzzle": "Vier stappen, elke bouwsteen hetzelfde.",
+ "meta": "handleiding",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "terugHref": "../../basis/index.html",
+ "seriesline": "Biologie bij Kamiel · Basis biologie",
+ "lead": "Een korte handleiding bij de leerlijn Basis biologie voor leerlingen die nog nooit biologie hadden. Je ziet dat de leerlijn acht blokken heeft met elk drie bouwstenen, hoe elke bouwsteen in vier vaste stappen gaat (kijken, ophalen, aanvullen, raadsel), hoe je voortgang van basis naar expert kleurt, wat de blokkaart is en dat er ook een werkblad op papier is.",
+ "endHaak": "",
+ "minis": {
+  "Hoofdstuk 1": "Hoe groot is de leerlijn?",
+  "Hoofdstuk 2": "Wat doe je in een bouwsteen?",
+  "Hoofdstuk 3": "Hoe zie je hoe ver je bent?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage uit het castboek, zonder naam: de leerling. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {},
+ "glossary": [
+  {
+   "t": "bouwsteen",
+   "d": "Een onderdeel van de leerlijn van ongeveer een kwartier: een film, vier vragen, drie aanvulkaarten en een raadsel."
+  },
+  {
+   "t": "blokkaart",
+   "d": "Een begrippenkaart na drie bouwstenen. Daarop verbind je alle begrippen van het blok met pijlen."
+  }
+ ],
+ "sections": "<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Handleidingfilm bij de leerlijn Basis biologie (<code>basis/</code>), bedoeld voor leerlingen zonder onderbouwbiologie die in havo 4 of vwo 4 starten. Geen vakinhoudelijke uitlegfilm: er zijn geen voorspelvragen, geen checkvragen en geen raadsel. De film is de ingang van de leerlijn en laat in ongeveer twee minuten zien hoe een bouwsteen werkt, zodat de leerling bij de eerste bouwsteen niet na hoeft te denken over de vorm.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Look Schema, zonder zoomcirkels. De leerling (een castpersonage, zonder naam) zit met een laptop aan tafel. Vaste kleuren voor de vier stappen: kijken teal, ophalen oker, aanvullen groen, raadsel paars; goud = de stap waar de stem op dat moment over praat.</p>\n<ul><li><b>Cold open</b> De leerling met wolkjes 'CEL?', 'DNA?' en 'µM?' en de kaart 'nog nooit biologie gehad?'. Het scherm wisselt van 'HAVO 4 · BIOLOGIE' naar 'BASIS BIOLOGIE'.</li>\n<li><b>H1 De leerlijn</b> Acht blokken als tegels met elk drie bolletjes: 8 × 3 = 24 bouwstenen. Eén bouwsteen opent: ± 15–20 min (een kwartier op de klok).</li>\n<li><b>H2 Elke bouwsteen: vier stappen</b> Vier kaarten naast elkaar die één voor één oplichten: film (3–4 min, eindigt met een raadsel), ophalen (vier vragen, bij een fout een uitleg), aanvullen (drie kaarten: bijna vol, half, bijna leeg), raadsel (zinsstarters, daarna voorbeeldantwoord).</li>\n<li><b>H3 Van basis naar expert</b> Per bouwsteen vier stippen die kleuren van basis naar expert, op wat je kunt en niet op punten; de blokkaart verbindt de begrippen van het blok; de voortgang staat alleen op het eigen apparaat; elk werkblad is ook op papier.</li>\n<li><b>Slot</b> De leerling kiest blok 2 (het enige blok dat nu open staat, de andere blokken zijn dicht) en begint bij bouwsteen 2.1.</li></ul>\n<p>Het raadsel wordt in stap 4 van de bouwsteen opgelost; modeluitleg daar. In deze film staat geen raadsel.</p>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>8 blokken × 3 bouwstenen</td><td>24 bouwstenen</td><td>✓</td><td>zie bron/bronnen.md (ontwerp Basis biologie, <code>basis/ONTWERP.md</code>)</td></tr>\n<tr><td>Duur van een bouwsteen</td><td>± 15–20 minuten</td><td>≈ (ontwerpdoel)</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Film per bouwsteen</td><td>3–4 minuten</td><td>✓ (ontwerp)</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Vragen per bouwsteen</td><td>vier ophaalvragen, drie aanvulkaarten</td><td>✓ (ontwerp)</td><td>zie bron/bronnen.md</td></tr></table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>De voortgangskleur ('basis' tot 'expert') is in de film één stippenrij; in de leerlijn hangt hij af van de ophaalvragen en de laatste aanvulkaart, niet van punten.</li>\n<li>De blokkaart in beeld bevat een voorbeeld van begrippen uit blok 2; de echte kaart staat in de leerlijn.</li>\n<li>Het ontwerp van de bouwstenenkaart (volgorde van de blokken) komt niet aan bod; de leerling begint bij een blok dat open staat.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen deze film kijken vóór de eerste bouwsteen; verwijs daarna naar de pagina Basis biologie en de bouwsteenpagina's.</li>\n<li>Wie liever op papier werkt: elke bouwsteen heeft een werkblad (A4) met apart antwoordblad.</li></ul></section>\n"
+}

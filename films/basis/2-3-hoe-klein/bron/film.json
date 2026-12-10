@@ -1,0 +1,58 @@
+{
+ "slug": "2-3-hoe-klein",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=2-3",
+ "title": "Hoe klein?",
+ "sub": "microscoop en schaal",
+ "puzzle": "Een haar zie je nog net. Hoe klein is een cel dan eigenlijk?",
+ "meta": "blok 2 de cel · 2.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 2 De cel",
+ "lead": "Je zoomt in op één millimeter van een liniaal en deelt hem in duizend micrometers. Daarna zet je een haar, een wangcel, een rode bloedcel en een bacterie naast elkaar, op echte schaal, en zie je waar de grens van je oog ligt. Bij de lichtmicroscoop leer je de vergroting uitrekenen (oculair keer objectief) en reken je terug van het beeld naar de echte grootte.",
+ "endHaak": "hoe groot is de wangcel op de foto echt, en kun je hem zonder microscoop zien?",
+ "minis": {
+  "Hoofdstuk 1 — Van millimeter naar micrometer": "Hoeveel micrometer gaan er in een millimeter?",
+  "Hoofdstuk 2 — De microscoop": "Tel je de vergrotingen op of vermenigvuldig je ze?",
+  "Samenvatting": "Welke drie regels heb je nodig?",
+  "Raadsel": "Is die cel echt twee centimeter?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, de docent (in practicumkleding) en een klasgenoot als figurant. De schaalreeks (haar, wangcel, rode bloedcel, bacterie) staat op echte onderlinge schaal; maten zijn gemiddelden. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q04": {
+   "q": "Hoeveel micrometer passen er in één millimeter?",
+   "correct": 1,
+   "explain": "Duizend. Een micrometer (µm) is een duizendste millimeter. Honderd is een veelgemaakte fout: dan denk je aan centimeters en meters."
+  },
+  "q11": {
+   "q": "De docent zet de microscoop van 100 keer op 400 keer. Wat zie je dan?",
+   "correct": 0,
+   "explain": "Minder cellen, maar groter. Je kijkt naar een kleiner stukje van het preparaat; dat stukje wordt groter in beeld. Sterker vergroten betekent dus niet meer zien."
+  }
+ },
+ "glossary": [
+  {
+   "t": "micrometer (µm)",
+   "d": "Een duizendste millimeter. In één millimeter passen duizend micrometer."
+  },
+  {
+   "t": "lichtmicroscoop",
+   "d": "Microscoop die met licht en lenzen een vergroot beeld maakt."
+  },
+  {
+   "t": "oculair",
+   "d": "De lens waar je in kijkt."
+  },
+  {
+   "t": "objectief",
+   "d": "De lens vlak boven het preparaat."
+  },
+  {
+   "t": "vergroting",
+   "d": "Hoeveel keer groter het beeld is dan het echte voorwerp. Bij een microscoop: vergroting oculair × vergroting objectief."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Een microscoop heeft een oculair van 10× en je kiest het objectief van 10×. Hoeveel keer vergroot de microscoop dan?<br>a. 20 keer<br>b. 100 keer<br>c. 1000 keer <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. 100 keer. Je vermenigvuldigt de vergrotingen: 10 × 10 = 100. Optellen (10 + 10 = 20) is fout.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Hoeveel micrometer is een halve millimeter (0,5 mm)?<br>a. 50 µm<br>b. 500 µm<br>c. 5000 µm <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. 500 µm. In één millimeter passen 1000 micrometer, dus in een halve millimeter 500.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een klasgenoot zegt: 'Ik zet de microscoop van 100 keer op 400 keer. Dan zie ik meer cellen.' Klopt dat? Leg uit. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Nee, je ziet minder cellen (1p). Bij een sterkere vergroting kijk je naar een kleiner stukje van het preparaat; dat stukje wordt groter in beeld (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 2 De cel, bouwsteen 2.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Bouwt voort op 2.1 (de dierlijke cel) en 2.2 (plantencel, dierencel, bacterie). Geen elektronenmicroscoop, geen nanometer, geen oplossend vermogen als begrip; scherpstellen en diafragma niet in detail.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Klassiek opgebouwd: cold open, twee hoofdstukken, samenvatting, raadsel. Look Schema (liniaal, schaalreeks, microscoop als lijntekening); Micro alleen in de ronde beeldvelden van de microscoop. Kleuren: goud = focus en rekenstappen, teal = beeldveld, koraal = let op / fout.</p>\n<ul><li><b>Cold open</b> De leerling legt een haar op een liniaal; een zoomcirkel laat zien dat hij veel dunner is dan het streepje van één millimeter. Puzzelkaart: hoe klein is een cel?</li>\n<li><b>H1 Van millimeter naar micrometer</b> Doorlopende inzoom op één millimeter (schaalbalk linksonder van 1 cm naar 1 mm). Vraag: honderd, duizend of tienduizend micrometer? Daarna wordt de millimeter in 10, 100 en 1000 stukjes verdeeld. Dan de schaalreeks op één grondlijn, op echte onderlinge schaal (6 beeldpunten per µm): haar in doorsnede (± 70 µm), wangcel (± 60 µm), rode bloedcel (± 8 µm), bacterie (± 2 µm). Een gouden stippellijn bij 100 µm is de grens van het blote oog; een haar zie je toch, omdat hij heel lang is.</li>\n<li><b>H2 De microscoop</b> De docent wijst oculair, objectief en preparaat aan. Oculair 10×, objectieven 4×, 10×, 40×; 10 × 40 = 400 (en kort doorgestreept 10 + 40). Vraag: wat zie je bij 400× in plaats van 100×? Daarna twee beeldvelden: een kader in het 100×-veld laat zien welk stukje het 400×-veld toont. Rekenvoorbeeld: een rode bloedcel van 3 mm op het scherm = 3000 µm, ÷ 400 = 7,5 µm. Eén zin over de eerste microscopen in Delft (één lensje; naam en jaartal niet in de stem).</li>\n<li><b>Samenvatting</b> Drie regels: 1 mm = 1000 µm · vergroting = oculair × objectief · echt = beeld ÷ vergroting.</li>\n<li><b>Raadsel</b> Een foto van een wangcel bij 400×, op de foto 2 cm breed; een klasgenoot zegt dat de cel 2 cm is. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film rekent bewust een ander voorbeeld voor.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Millimeter en micrometer</td><td>1 mm = 1000 µm</td><td>✓</td><td>definitie (SI)</td></tr>\n<tr><td>Dikte van een hoofdhaar</td><td>ongeveer 70 µm (60–80 µm)</td><td>✓</td><td>Wolfram 2003 via BioNumbers BNID 114258; zie bron/bronnen.md</td></tr>\n<tr><td>Wangslijmvliescel</td><td>ongeveer 60 µm (gemeten 50–80 µm)</td><td>≈</td><td>J Cytol 2013; Diagnostics 2023; zie bron/bronnen.md</td></tr>\n<tr><td>Rode bloedcel</td><td>ongeveer 8 µm (in het rekenvoorbeeld 7,5 µm)</td><td>✓</td><td>OpenStax Biology 2e 4.1; BioNumbers BNID 108239</td></tr>\n<tr><td>Bacterie</td><td>ongeveer 2 µm (E. coli); bacteriën meestal 1–5 µm</td><td>✓ / ≈</td><td>Britannica; BioNumbers BNID 102065; OpenStax 4.2</td></tr>\n<tr><td>Grens van het blote oog</td><td>ongeveer 100 µm (0,1 mm); goede ogen tot ± 40–50 µm</td><td>≈</td><td>Alberts, MBoC; BBC Science Focus; zie bron/bronnen.md</td></tr>\n<tr><td>Vergroting</td><td>oculair × objectief; 10×, met 4×, 10×, 40×; bij meer vergroting een kleiner beeldveld</td><td>✓</td><td>OpenStax 4.1; LibreTexts labhandboek (NWTC)</td></tr>\n<tr><td>Eerste microscopen in Delft</td><td>ruim 300 jaar geleden, één lensje, al bacteriën gezien</td><td>✓ / ≈</td><td>Lane 2015 (Phil Trans R Soc B); Britannica</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Alle maten zijn gemiddelden; een haar is 60–80 µm (soms dunner of dikker), een wangcel 50–80 µm.</li>\n<li>De grens van het oog (± 0,1 mm) is afgerond; goede ogen zien los nog dingen van ± 0,04–0,05 mm. Een wangcel ligt dus net op de grens.</li>\n<li>De haar staat in de schaalreeks als doorsnede (rond); de cellen in de beeldvelden zijn getekend als de reekscel van 2.1, zonder mitochondriën (die zie je met een schoolmicroscoop niet).</li>\n<li>Het rekenvoorbeeld gebruikt de grootte 'op het scherm' als beeld bij een vergroting van 400 keer; bij een echte foto of scherm hangt de vergroting ook van de camera en het scherm af.</li>\n<li>De eerste microscopen in Delft zijn die van Antoni van Leeuwenhoek (vanaf ± 1674); hij vergrootte ongeveer 200 tot 300 keer.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 2.3 (stap 1–4) en het werkblad van blok 2: in stap 4 lossen leerlingen het raadsel op met de drie regels.</li>\n<li>Laat leerlingen een haar onder de microscoop leggen bij 40× en 100× en de dikte schatten met het beeldveld (meet eerst met een doorzichtig liniaaltje hoe breed het beeldveld bij 40× is).</li>\n<li>Bespreek de misvatting 'sterker vergroten = meer zien' met twee tekeningen van hetzelfde preparaat bij 100× en 400×.</li></ul>\n</section>\n"
+}

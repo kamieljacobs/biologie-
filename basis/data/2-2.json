@@ -1,0 +1,318 @@
+{
+ "id": "2-2",
+ "code": "2.2",
+ "blok": 2,
+ "blokTitel": "De cel",
+ "titel": "Plantencel, dierencel, bacterie",
+ "intro": "Wat heeft een plantencel extra, en wat mist een bacterie?",
+ "film": {
+  "href": "films/basis/2-2-plantencel-dierencel-bacterie.html",
+  "titel": "Plantencel, dierencel, bacterie",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Alles is cel",
+   "href": "films/onderbouw/32a/1-alles-is-cel/index.html",
+   "tekst": "Waarom wordt sla slap, en weer stevig in koud water? Over de vacuole en de celwand."
+  },
+  {
+   "titel": "Microben: vriend en vijand",
+   "href": "films/onderbouw/32c/3-microben-vriend-en-vijand/index.html",
+   "tekst": "Meer over bacteriën: welke helpen je en welke maken je ziek?"
+  }
+ ],
+ "begrippen": [
+  "celwand",
+  "vacuole",
+  "bladgroenkorrel",
+  "bacterie"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Welk deel zit in een plantencel, maar niet in een dierlijke cel?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Een celkern",
+     "uitleg": "Een celkern hebben ze allebei."
+    },
+    {
+     "t": "Een celwand",
+     "uitleg": "Goed. De stevige celwand zit om een plantencel. Ook bacteriën (en schimmels) hebben er een."
+    },
+    {
+     "t": "Mitochondriën",
+     "uitleg": "Mitochondriën hebben ze allebei: ook een plant gebruikt energie."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat doen bladgroenkorrels?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Ze maken de cel stevig",
+     "uitleg": "De celwand en de vacuole maken de cel stevig."
+    },
+    {
+     "t": "Ze bevatten de instructies",
+     "uitleg": "De instructies (DNA) liggen in de celkern."
+    },
+    {
+     "t": "Ze vangen licht voor voedsel",
+     "uitleg": "Goed. Met het licht maakt de plant zijn eigen voedsel."
+    }
+   ]
+  },
+  {
+   "vraag": "Een heel kleine cel heeft een celwand, maar geen celkern. Wat voor cel is dit?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Een bacterie",
+     "uitleg": "Goed. Een bacterie heeft geen kern. Het DNA ligt los in de cel."
+    },
+    {
+     "t": "Een plantencel",
+     "uitleg": "Een plantencel heeft wel een celkern."
+    },
+    {
+     "t": "Een dierlijke cel",
+     "uitleg": "Een dierlijke cel heeft een kern en geen celwand."
+    }
+   ]
+  },
+  {
+   "vraag": "Een cel uit een ui is niet groen. Is het toch een plantencel?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Nee, een plantencel is altijd groen",
+     "uitleg": "Bladgroen zit alleen in groene delen. In een ui komt geen licht."
+    },
+    {
+     "t": "Ja, hij heeft celwand en kern",
+     "uitleg": "Goed. Celwand én kern: dat is een plantencel, ook zonder bladgroen."
+    },
+    {
+     "t": "Nee, zonder groen is het een bacterie",
+     "uitleg": "Een uiencel heeft een celkern. Een bacterie niet."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "22-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Zes namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<path fill-rule=\"evenodd\" d=\"M154.0,75.0 H486.0 A34,34 0 0 1 520.0,109.0 V341.0 A34,34 0 0 1 486.0,375.0 H154.0 A34,34 0 0 1 120.0,341.0 V109.0 A34,34 0 0 1 154.0,75.0 Z M156.0,87.0 H484.0 A24,24 0 0 1 508.0,111.0 V339.0 A24,24 0 0 1 484.0,363.0 H156.0 A24,24 0 0 1 132.0,339.0 V111.0 A24,24 0 0 1 156.0,87.0 Z\" style=\"fill:rgba(127,196,143,.22);stroke:#7FC48F;stroke-width:2.6\"/><rect x=\"135.0\" y=\"90.0\" width=\"370\" height=\"270\" rx=\"23\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M452.4,233.0 C452.9,237.1 453.1,241.3 452.7,245.4 C452.3,249.5 451.4,253.7 450.0,257.7 C448.6,261.6 446.6,265.6 444.2,269.3 C441.8,272.9 438.8,276.5 435.5,279.7 C432.3,282.9 428.5,285.9 424.7,288.7 C420.9,291.5 416.7,293.9 412.5,296.3 C408.4,298.6 404.0,300.7 399.8,302.7 C395.5,304.7 391.2,306.6 386.8,308.4 C382.5,310.3 378.1,312.1 373.7,313.8 C369.2,315.6 364.7,317.3 360.0,319.0 C355.4,320.6 350.6,322.2 345.6,323.6 C340.5,324.9 335.3,326.2 330.0,327.0 C324.7,327.9 319.1,328.5 313.6,328.6 C308.1,328.7 302.4,328.4 296.9,327.6 C291.5,326.8 286.0,325.4 281.0,323.7 C276.0,321.9 271.1,319.6 266.7,317.0 C262.3,314.5 258.3,311.4 254.7,308.2 C251.2,305.0 248.0,301.5 245.2,298.0 C242.4,294.5 240.1,290.8 237.9,287.2 C235.7,283.6 233.8,280.0 232.0,276.4 C230.1,272.8 228.4,269.3 226.7,265.8 C225.0,262.3 223.3,258.8 221.7,255.2 C220.1,251.7 218.4,248.1 216.9,244.4 C215.4,240.7 213.9,236.9 212.8,233.0 C211.7,229.1 210.7,225.0 210.3,220.9 C209.9,216.8 209.8,212.6 210.4,208.4 C210.9,204.3 212.0,200.1 213.7,196.1 C215.4,192.1 217.7,188.1 220.5,184.5 C223.3,180.9 226.7,177.5 230.4,174.4 C234.0,171.3 238.3,168.5 242.6,166.0 C246.9,163.5 251.6,161.3 256.3,159.3 C260.9,157.3 265.8,155.7 270.6,154.1 C275.4,152.6 280.3,151.3 285.2,150.0 C290.1,148.8 294.9,147.7 299.9,146.7 C304.8,145.8 309.7,144.9 314.7,144.2 C319.8,143.5 324.9,142.9 330.0,142.5 C335.1,142.2 340.4,142.0 345.6,142.2 C350.8,142.3 356.1,142.8 361.3,143.6 C366.4,144.4 371.6,145.5 376.5,147.0 C381.4,148.4 386.2,150.3 390.7,152.4 C395.2,154.5 399.5,157.0 403.4,159.6 C407.4,162.3 411.1,165.2 414.5,168.2 C417.9,171.2 421.0,174.5 423.9,177.7 C426.9,181.0 429.5,184.4 432.0,187.8 C434.6,191.3 436.9,194.8 439.0,198.4 C441.2,202.0 443.2,205.6 445.0,209.4 C446.8,213.1 448.4,217.0 449.6,220.9 C450.9,224.9 451.9,228.9 452.4,233.0 Z\" style=\"fill:rgba(91,164,201,.20);stroke:#5BA4C9;stroke-width:2.2\"/><circle cx=\"182.0\" cy=\"145.0\" r=\"34\" style=\"fill:rgba(110,90,158,.30);stroke:#A392D6;stroke-width:2.5\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"10\" style=\"fill:rgba(163,146,214,.55);stroke:none\"/><g transform=\"translate(270.0,109.0) rotate(5)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(360.0,108.0) rotate(-4)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(450.0,115.0) rotate(20)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(488.0,215.0) rotate(88)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(480.0,303.0) rotate(115)\"><ellipse rx=\"21.0\" ry=\"11.55\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(390.0,342.0) rotate(3)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(290.0,341.0) rotate(-8)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(156.0,275.0) rotate(85)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(204.0,317.0) rotate(30)\"><rect x=\"-17.0\" y=\"-7.14\" width=\"34\" height=\"14.28\" rx=\"7.14\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.5,-4.1 L-9.5,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-3.1,4.1 L-3.1,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.4,-4.1 L3.4,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.9,4.1 L9.9,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g><g transform=\"translate(425.0,330.0) rotate(-35)\"><rect x=\"-16.0\" y=\"-6.72\" width=\"32\" height=\"13.44\" rx=\"6.72\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.0,-3.7 L-9.0,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-2.9,3.7 L-2.9,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.2,-3.7 L3.2,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.3,3.7 L9.3,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g><line x1=\"70\" y1=\"400\" x2=\"124.0\" y2=\"285.0\" class=\"wijs\"/><circle cx=\"124.0\" cy=\"285.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"18.5\" y=\"383\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"70.0\" y=\"406\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">celwand</text><line x1=\"600\" y1=\"400\" x2=\"505.0\" y2=\"245.0\" class=\"wijs\"/><circle cx=\"505.0\" cy=\"245.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"526.5\" y=\"383\" width=\"147\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"600.0\" y=\"406\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">celmembraan</text><line x1=\"210\" y1=\"425\" x2=\"230.0\" y2=\"345.0\" class=\"wijs\"/><circle cx=\"230.0\" cy=\"345.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"142.0\" y=\"408\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"210.0\" y=\"431\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">cytoplasma</text><line x1=\"70\" y1=\"40\" x2=\"182.0\" y2=\"145.0\" class=\"wijs\"/><circle cx=\"182.0\" cy=\"145.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"18.5\" y=\"23\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"70.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">celkern</text><line x1=\"330\" y1=\"28\" x2=\"360.0\" y2=\"108.0\" class=\"wijs\"/><circle cx=\"360.0\" cy=\"108.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"234.5\" y=\"11\" width=\"191\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"330.0\" y=\"34\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">bladgroenkorrel</text><line x1=\"420\" y1=\"425\" x2=\"204.0\" y2=\"317.0\" class=\"wijs\"/><circle cx=\"204.0\" cy=\"317.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"335.5\" y=\"408\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"420.0\" y=\"431\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">mitochondrium</text>",
+   "breed": 700,
+   "hoog": 440,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "vacuole",
+     "x": 610,
+     "y": 215,
+     "punt": [
+      360,
+      245
+     ],
+     "uitleg": "grote ruimte met vocht; houdt de cel stevig"
+    }
+   ],
+   "afleiders": [
+    "bacterie"
+   ]
+  },
+  {
+   "id": "22-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de drie extra delen",
+   "opdracht": "Een plantencel heeft drie delen die een dierlijke cel niet heeft. Zet ze op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<path fill-rule=\"evenodd\" d=\"M154.0,75.0 H486.0 A34,34 0 0 1 520.0,109.0 V341.0 A34,34 0 0 1 486.0,375.0 H154.0 A34,34 0 0 1 120.0,341.0 V109.0 A34,34 0 0 1 154.0,75.0 Z M156.0,87.0 H484.0 A24,24 0 0 1 508.0,111.0 V339.0 A24,24 0 0 1 484.0,363.0 H156.0 A24,24 0 0 1 132.0,339.0 V111.0 A24,24 0 0 1 156.0,87.0 Z\" style=\"fill:rgba(127,196,143,.22);stroke:#7FC48F;stroke-width:2.6\"/><rect x=\"135.0\" y=\"90.0\" width=\"370\" height=\"270\" rx=\"23\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M452.4,233.0 C452.9,237.1 453.1,241.3 452.7,245.4 C452.3,249.5 451.4,253.7 450.0,257.7 C448.6,261.6 446.6,265.6 444.2,269.3 C441.8,272.9 438.8,276.5 435.5,279.7 C432.3,282.9 428.5,285.9 424.7,288.7 C420.9,291.5 416.7,293.9 412.5,296.3 C408.4,298.6 404.0,300.7 399.8,302.7 C395.5,304.7 391.2,306.6 386.8,308.4 C382.5,310.3 378.1,312.1 373.7,313.8 C369.2,315.6 364.7,317.3 360.0,319.0 C355.4,320.6 350.6,322.2 345.6,323.6 C340.5,324.9 335.3,326.2 330.0,327.0 C324.7,327.9 319.1,328.5 313.6,328.6 C308.1,328.7 302.4,328.4 296.9,327.6 C291.5,326.8 286.0,325.4 281.0,323.7 C276.0,321.9 271.1,319.6 266.7,317.0 C262.3,314.5 258.3,311.4 254.7,308.2 C251.2,305.0 248.0,301.5 245.2,298.0 C242.4,294.5 240.1,290.8 237.9,287.2 C235.7,283.6 233.8,280.0 232.0,276.4 C230.1,272.8 228.4,269.3 226.7,265.8 C225.0,262.3 223.3,258.8 221.7,255.2 C220.1,251.7 218.4,248.1 216.9,244.4 C215.4,240.7 213.9,236.9 212.8,233.0 C211.7,229.1 210.7,225.0 210.3,220.9 C209.9,216.8 209.8,212.6 210.4,208.4 C210.9,204.3 212.0,200.1 213.7,196.1 C215.4,192.1 217.7,188.1 220.5,184.5 C223.3,180.9 226.7,177.5 230.4,174.4 C234.0,171.3 238.3,168.5 242.6,166.0 C246.9,163.5 251.6,161.3 256.3,159.3 C260.9,157.3 265.8,155.7 270.6,154.1 C275.4,152.6 280.3,151.3 285.2,150.0 C290.1,148.8 294.9,147.7 299.9,146.7 C304.8,145.8 309.7,144.9 314.7,144.2 C319.8,143.5 324.9,142.9 330.0,142.5 C335.1,142.2 340.4,142.0 345.6,142.2 C350.8,142.3 356.1,142.8 361.3,143.6 C366.4,144.4 371.6,145.5 376.5,147.0 C381.4,148.4 386.2,150.3 390.7,152.4 C395.2,154.5 399.5,157.0 403.4,159.6 C407.4,162.3 411.1,165.2 414.5,168.2 C417.9,171.2 421.0,174.5 423.9,177.7 C426.9,181.0 429.5,184.4 432.0,187.8 C434.6,191.3 436.9,194.8 439.0,198.4 C441.2,202.0 443.2,205.6 445.0,209.4 C446.8,213.1 448.4,217.0 449.6,220.9 C450.9,224.9 451.9,228.9 452.4,233.0 Z\" style=\"fill:rgba(91,164,201,.20);stroke:#5BA4C9;stroke-width:2.2\"/><circle cx=\"182.0\" cy=\"145.0\" r=\"34\" style=\"fill:rgba(110,90,158,.30);stroke:#A392D6;stroke-width:2.5\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"10\" style=\"fill:rgba(163,146,214,.55);stroke:none\"/><g transform=\"translate(270.0,109.0) rotate(5)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(360.0,108.0) rotate(-4)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(450.0,115.0) rotate(20)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(488.0,215.0) rotate(88)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(480.0,303.0) rotate(115)\"><ellipse rx=\"21.0\" ry=\"11.55\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(390.0,342.0) rotate(3)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(290.0,341.0) rotate(-8)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(156.0,275.0) rotate(85)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(204.0,317.0) rotate(30)\"><rect x=\"-17.0\" y=\"-7.14\" width=\"34\" height=\"14.28\" rx=\"7.14\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.5,-4.1 L-9.5,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-3.1,4.1 L-3.1,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.4,-4.1 L3.4,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.9,4.1 L9.9,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g><g transform=\"translate(425.0,330.0) rotate(-35)\"><rect x=\"-16.0\" y=\"-6.72\" width=\"32\" height=\"13.44\" rx=\"6.72\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.0,-3.7 L-9.0,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-2.9,3.7 L-2.9,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.2,-3.7 L3.2,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.3,3.7 L9.3,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g><line x1=\"600\" y1=\"400\" x2=\"505.0\" y2=\"245.0\" class=\"wijs\"/><circle cx=\"505.0\" cy=\"245.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"526.5\" y=\"383\" width=\"147\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"600.0\" y=\"406\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">celmembraan</text><line x1=\"210\" y1=\"425\" x2=\"230.0\" y2=\"345.0\" class=\"wijs\"/><circle cx=\"230.0\" cy=\"345.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"142.0\" y=\"408\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"210.0\" y=\"431\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">cytoplasma</text><line x1=\"70\" y1=\"40\" x2=\"182.0\" y2=\"145.0\" class=\"wijs\"/><circle cx=\"182.0\" cy=\"145.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"18.5\" y=\"23\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"70.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">celkern</text><line x1=\"420\" y1=\"425\" x2=\"204.0\" y2=\"317.0\" class=\"wijs\"/><circle cx=\"204.0\" cy=\"317.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"335.5\" y=\"408\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"420.0\" y=\"431\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">mitochondrium</text>",
+   "breed": 700,
+   "hoog": 440,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "bladgroenkorrel",
+     "x": 330,
+     "y": 28,
+     "punt": [
+      360.0,
+      108.0
+     ],
+     "uitleg": "vangt licht; daarmee maakt de plant voedsel"
+    },
+    {
+     "naam": "vacuole",
+     "x": 610,
+     "y": 215,
+     "punt": [
+      360,
+      245
+     ],
+     "uitleg": "grote ruimte met vocht; houdt de cel stevig"
+    },
+    {
+     "naam": "celwand",
+     "x": 70,
+     "y": 400,
+     "punt": [
+      124.0,
+      285
+     ],
+     "uitleg": "stevige laag buiten het celmembraan; geeft stevigheid"
+    }
+   ],
+   "afleiders": [
+    "bacterie"
+   ]
+  },
+  {
+   "id": "22-laag3",
+   "soort": "schema",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Zet alle zeven namen op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<path fill-rule=\"evenodd\" d=\"M154.0,75.0 H486.0 A34,34 0 0 1 520.0,109.0 V341.0 A34,34 0 0 1 486.0,375.0 H154.0 A34,34 0 0 1 120.0,341.0 V109.0 A34,34 0 0 1 154.0,75.0 Z M156.0,87.0 H484.0 A24,24 0 0 1 508.0,111.0 V339.0 A24,24 0 0 1 484.0,363.0 H156.0 A24,24 0 0 1 132.0,339.0 V111.0 A24,24 0 0 1 156.0,87.0 Z\" style=\"fill:rgba(127,196,143,.22);stroke:#7FC48F;stroke-width:2.6\"/><rect x=\"135.0\" y=\"90.0\" width=\"370\" height=\"270\" rx=\"23\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M452.4,233.0 C452.9,237.1 453.1,241.3 452.7,245.4 C452.3,249.5 451.4,253.7 450.0,257.7 C448.6,261.6 446.6,265.6 444.2,269.3 C441.8,272.9 438.8,276.5 435.5,279.7 C432.3,282.9 428.5,285.9 424.7,288.7 C420.9,291.5 416.7,293.9 412.5,296.3 C408.4,298.6 404.0,300.7 399.8,302.7 C395.5,304.7 391.2,306.6 386.8,308.4 C382.5,310.3 378.1,312.1 373.7,313.8 C369.2,315.6 364.7,317.3 360.0,319.0 C355.4,320.6 350.6,322.2 345.6,323.6 C340.5,324.9 335.3,326.2 330.0,327.0 C324.7,327.9 319.1,328.5 313.6,328.6 C308.1,328.7 302.4,328.4 296.9,327.6 C291.5,326.8 286.0,325.4 281.0,323.7 C276.0,321.9 271.1,319.6 266.7,317.0 C262.3,314.5 258.3,311.4 254.7,308.2 C251.2,305.0 248.0,301.5 245.2,298.0 C242.4,294.5 240.1,290.8 237.9,287.2 C235.7,283.6 233.8,280.0 232.0,276.4 C230.1,272.8 228.4,269.3 226.7,265.8 C225.0,262.3 223.3,258.8 221.7,255.2 C220.1,251.7 218.4,248.1 216.9,244.4 C215.4,240.7 213.9,236.9 212.8,233.0 C211.7,229.1 210.7,225.0 210.3,220.9 C209.9,216.8 209.8,212.6 210.4,208.4 C210.9,204.3 212.0,200.1 213.7,196.1 C215.4,192.1 217.7,188.1 220.5,184.5 C223.3,180.9 226.7,177.5 230.4,174.4 C234.0,171.3 238.3,168.5 242.6,166.0 C246.9,163.5 251.6,161.3 256.3,159.3 C260.9,157.3 265.8,155.7 270.6,154.1 C275.4,152.6 280.3,151.3 285.2,150.0 C290.1,148.8 294.9,147.7 299.9,146.7 C304.8,145.8 309.7,144.9 314.7,144.2 C319.8,143.5 324.9,142.9 330.0,142.5 C335.1,142.2 340.4,142.0 345.6,142.2 C350.8,142.3 356.1,142.8 361.3,143.6 C366.4,144.4 371.6,145.5 376.5,147.0 C381.4,148.4 386.2,150.3 390.7,152.4 C395.2,154.5 399.5,157.0 403.4,159.6 C407.4,162.3 411.1,165.2 414.5,168.2 C417.9,171.2 421.0,174.5 423.9,177.7 C426.9,181.0 429.5,184.4 432.0,187.8 C434.6,191.3 436.9,194.8 439.0,198.4 C441.2,202.0 443.2,205.6 445.0,209.4 C446.8,213.1 448.4,217.0 449.6,220.9 C450.9,224.9 451.9,228.9 452.4,233.0 Z\" style=\"fill:rgba(91,164,201,.20);stroke:#5BA4C9;stroke-width:2.2\"/><circle cx=\"182.0\" cy=\"145.0\" r=\"34\" style=\"fill:rgba(110,90,158,.30);stroke:#A392D6;stroke-width:2.5\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"10\" style=\"fill:rgba(163,146,214,.55);stroke:none\"/><g transform=\"translate(270.0,109.0) rotate(5)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(360.0,108.0) rotate(-4)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(450.0,115.0) rotate(20)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(488.0,215.0) rotate(88)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(480.0,303.0) rotate(115)\"><ellipse rx=\"21.0\" ry=\"11.55\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.1\" y=\"-5.1\" width=\"10\" height=\"10.2\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(390.0,342.0) rotate(3)\"><ellipse rx=\"23.0\" ry=\"12.65\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-16.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"6.0\" y=\"-5.6\" width=\"10\" height=\"11.1\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(290.0,341.0) rotate(-8)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(156.0,275.0) rotate(85)\"><ellipse rx=\"22.0\" ry=\"12.100000000000001\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><rect x=\"-15.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"-5.0\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/><rect x=\"5.6\" y=\"-5.3\" width=\"10\" height=\"10.6\" rx=\"2\" style=\"fill:#5FA86E;stroke:none;opacity:.8\"/></g><g transform=\"translate(204.0,317.0) rotate(30)\"><rect x=\"-17.0\" y=\"-7.14\" width=\"34\" height=\"14.28\" rx=\"7.14\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.5,-4.1 L-9.5,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-3.1,4.1 L-3.1,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.4,-4.1 L3.4,1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.9,4.1 L9.9,-1.7\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g><g transform=\"translate(425.0,330.0) rotate(-35)\"><rect x=\"-16.0\" y=\"-6.72\" width=\"32\" height=\"13.44\" rx=\"6.72\" style=\"fill:rgba(216,142,122,.28);stroke:#D88E7A;stroke-width:2\"/><path d=\"M-9.0,-3.7 L-9.0,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M-2.9,3.7 L-2.9,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M3.2,-3.7 L3.2,1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/><path d=\"M9.3,3.7 L9.3,-1.6\" style=\"stroke:#D88E7A;stroke-width:1.6\"/></g>",
+   "breed": 700,
+   "hoog": 440,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "bladgroenkorrel",
+     "x": 330,
+     "y": 28,
+     "punt": [
+      360.0,
+      108.0
+     ],
+     "uitleg": "vangt licht; daarmee maakt de plant voedsel"
+    },
+    {
+     "naam": "celkern",
+     "x": 70,
+     "y": 40,
+     "punt": [
+      182.0,
+      145.0
+     ],
+     "uitleg": "bevat de instructies (DNA)"
+    },
+    {
+     "naam": "vacuole",
+     "x": 610,
+     "y": 215,
+     "punt": [
+      360,
+      245
+     ],
+     "uitleg": "grote ruimte met vocht; houdt de cel stevig"
+    },
+    {
+     "naam": "celwand",
+     "x": 70,
+     "y": 400,
+     "punt": [
+      124.0,
+      285
+     ],
+     "uitleg": "stevige laag buiten het celmembraan; geeft stevigheid"
+    },
+    {
+     "naam": "cytoplasma",
+     "x": 210,
+     "y": 425,
+     "punt": [
+      230.0,
+      345.0
+     ],
+     "uitleg": "de gelei waarin de onderdelen liggen"
+    },
+    {
+     "naam": "mitochondrium",
+     "x": 420,
+     "y": 425,
+     "punt": [
+      204.0,
+      317.0
+     ],
+     "uitleg": "haalt energie uit voedingsstoffen; ook planten hebben ze"
+    },
+    {
+     "naam": "celmembraan",
+     "x": 600,
+     "y": 400,
+     "punt": [
+      505.0,
+      245
+     ],
+     "uitleg": "het vlies binnen de celwand; bepaalt wat erin en eruit gaat"
+    }
+   ],
+   "afleiders": [
+    "bacterie"
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Penicilline is een medicijn tegen bacteriën. Een bacterie kan daardoor geen goede celwand meer maken. Dan gaat hij kapot. Het medicijn komt via je bloed ook bij je eigen cellen. Toch gaan die niet kapot. Hoe kan dat?",
+  "zinsstarters": [
+   "Penicilline werkt op …",
+   "Jouw eigen cellen …",
+   "Daardoor …"
+  ],
+  "oefening": {
+   "id": "22-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.",
+   "begrippen": [
+    {
+     "naam": "celwand",
+     "varianten": [
+      "celwand",
+      "wand"
+     ]
+    },
+    {
+     "naam": "bacterie",
+     "varianten": [
+      "bacterie"
+     ]
+    },
+    {
+     "naam": "jouw eigen cellen",
+     "varianten": [
+      "dierlijke cel",
+      "dierlijke cellen",
+      "eigen cel",
+      "eigen cellen",
+      "mijn cel",
+      "mijn cellen",
+      "jouw cel",
+      "jouw cellen",
+      "je cellen",
+      "lichaamscel",
+      "lichaamscellen",
+      "menselijke cel",
+      "menselijke cellen"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg waar penicilline op werkt.",
+    "Ik zeg wat een dierlijke cel niet heeft.",
+    "Ik leg het verband: daardoor raakt het medicijn mijn cellen niet."
+   ],
+   "model": [
+    "Penicilline werkt op de celwand: een bacterie kan geen goede celwand meer maken en gaat kapot.",
+    "Jouw cellen zijn dierlijke cellen. Een dierlijke cel heeft geen celwand. Daardoor heeft penicilline bij jouw cellen niets om kapot te maken, en doet het ze geen kwaad."
+   ]
+  }
+ }
+}

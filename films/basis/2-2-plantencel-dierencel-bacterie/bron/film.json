@@ -1,0 +1,58 @@
+{
+ "slug": "2-2-plantencel-dierencel-bacterie",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=2-2",
+ "title": "Plantencel, dierencel, bacterie",
+ "sub": "drie soorten cellen herkennen",
+ "puzzle": "Drie glaasjes onder de microscoop, zonder naam: één uit een slablad, één uit je mond, één uit yoghurt. Welke is welke?",
+ "meta": "blok 2 de cel · 2.2",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 2 De cel",
+ "lead": "Drie glaasjes zonder naam liggen onder de microscoop. Met een herkenningskaart van drie vragen (zit er een kern in? is er een celwand? zie je bladgroen?) ontdek je welke cel uit een slablad komt, welke uit je mond en welke uit yoghurt. Je ziet wat een plantencel extra heeft (celwand, grote vacuole, bladgroenkorrels), dat een plantencel ook mitochondriën heeft, en dat een bacterie geen kern heeft: het DNA ligt los in de cel. Aan het eind volgt een raadsel over een medicijn tegen bacteriën.",
+ "endHaak": "waarom doet een medicijn tegen bacteriën je eigen cellen geen kwaad?",
+ "minis": {
+  "Hoofdstuk 1 — Kern of geen kern": "Heeft elke cel een kern?",
+  "Hoofdstuk 2 — Celwand en bladgroen": "Wat heeft een plantencel extra?",
+  "Samenvatting": "Welke cel is welke?",
+  "Raadsel": "Hoe kan dat?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage uit het castboek, zonder naam: de leerling (16) in practicumkleding. De cellen en de microscoop zijn schematisch en niet op schaal; de herkenningskaart is een hulpmiddel van de film. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q06": {
+   "q": "De cellen in glaasje drie hebben geen kern. Hebben ze dan ook geen DNA?",
+   "correct": 1,
+   "explain": "Wel DNA: bij een bacterie ligt het los in het cytoplasma, als een kluwen. Een cel zonder kern met los DNA is een bacterie. Mitochondriën hebben wel een klein beetje eigen DNA, maar een bacterie heeft geen mitochondriën."
+  },
+  "q14": {
+   "q": "Een plantencel heeft bladgroenkorrels. Heeft hij ook mitochondriën?",
+   "correct": 2,
+   "explain": "Ja. Ook een plantencel gebruikt de hele dag energie, ook in het donker. Bladgroenkorrels vangen licht; mitochondriën leveren de cel energie. Een plantencel heeft dus allebei, ook in de wortels."
+  }
+ },
+ "glossary": [
+  {
+   "t": "celwand",
+   "d": "Stevige laag buiten het celmembraan. Geeft de cel stevigheid en vorm. Bij planten is hij van cellulose; ook bacteriën hebben een celwand, dierlijke cellen niet."
+  },
+  {
+   "t": "vacuole",
+   "d": "Grote ruimte met vocht in een plantencel. Houdt de cel stevig."
+  },
+  {
+   "t": "bladgroenkorrel",
+   "d": "Groen deeltje in groene plantendelen. Vangt licht; daarmee maakt de plant zijn eigen voedsel."
+  },
+  {
+   "t": "bacterie",
+   "d": "Eencellig organisme zonder celkern. Het DNA ligt los in het cytoplasma. Veel kleiner dan een plantencel of dierlijke cel."
+  },
+  {
+   "t": "herkenningskaart",
+   "d": "De drie vragen uit de film: zit er een kern in? Is er een celwand? Zie je bladgroen? Kijk altijd eerst naar de kern."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Je ziet onder de microscoop een cel met een celkern en een celwand, maar zonder bladgroenkorrels. Wat voor cel is dit? <span class=\"pts\">(1p)</span></p>\n<p>a. een bacterie &nbsp; b. een dierlijke cel &nbsp; c. een plantencel</p>\n<details><summary>Antwoord</summary><p>c. Een celkern en een celwand: dat is een plantencel. Bladgroen zit alleen in groene delen; een cel uit een ui of een wortel heeft geen bladgroen, maar is wel een plantencel (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Welk onderdeel heeft een bacterie <i>niet</i>? <span class=\"pts\">(1p)</span></p>\n<p>a. een celkern &nbsp; b. DNA &nbsp; c. een celwand</p>\n<details><summary>Antwoord</summary><p>a. Een bacterie heeft geen celkern. Hij heeft wel DNA (dat ligt los in het cytoplasma) en wel een celwand (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een klasgenoot zegt: 'Een plant heeft geen mitochondriën nodig, want hij heeft bladgroenkorrels.' Leg uit waarom dat niet klopt. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Ook een plantencel gebruikt de hele dag energie, ook in het donker; die energie komt uit de mitochondriën (1p). Bladgroenkorrels vangen licht om voedsel te maken; dat is een andere taak, dus een plantencel heeft allebei (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 2 De cel, bouwsteen 2.2. Voor leerlingen die in havo 4 of vwo 4 met biologie beginnen zonder onderbouwbiologie; ook bruikbaar als herhaling. Bouwt voort op 2.1 (celmembraan, cytoplasma, celkern en mitochondrium; in deze film in één zin herhaald). Nieuw: celwand, vacuole, bladgroenkorrel en bacterie. Niet in deze film: fotosynthese als proces (blok 4.1), osmose en turgor (blok 3.3), afmetingen in micrometer (2.3).</p>\n<p><b>Het raadsel</b> (penicilline doet je eigen cellen geen kwaad) wordt niet in de film beantwoord: het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft wel de bouwstenen: een dierlijke cel heeft geen celwand, een bacterie wel.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Een herkenningskaart (het 'dossier' van de film) wordt stap voor stap gevuld: drie vragen (KERN? · CELWAND? · BLADGROEN?) bij drie glaasjes zonder naam. Micro alleen in de ronde beeldvelden; kaart, vergelijking en raadsel in Schema. Kleuren: celkern paars, mitochondrium koraal, bladgroenkorrel groen, vacuole teal, celwand van de plant groen (dikke lichte rand), bacterie teal met los DNA, focus goud, 'let op' koraal.</p>\n<ul><li><b>Cold open</b> De leerling aan de microscoop, drie glaasjes met etiket 1, 2, 3, en een slablad, een wattenstaafje en een bakje yoghurt met elk een vraagteken. Puzzel: welke cel hoort waar?</li>\n<li><b>H1 Kern of geen kern</b> Herhaling van de cel uit je mond (vier delen). Drie beeldvelden; kaartregel KERN?: 1 ja, 2 ja, 3 nee. De staafjes van glaasje 3 zijn heel klein: een rij past over één wangcel (vereenvoudigd). Vraag: geen kern, dan ook geen DNA? Antwoord: het DNA ligt los in het cytoplasma; een heel kleine cel zonder kern met los DNA is een bacterie, een eigen soort cel. Glaasje 3 komt uit de yoghurt (melkzuurbacteriën); niet elke bacterie maakt ziek.</li>\n<li><b>H2 Celwand en bladgroen</b> Glaasje 1 groot: celwand (stevigheid, een plant blijft overeind), grote vacuole (ook stevig), bladgroenkorrels (vangen licht, eigen voedsel): een plantencel. Let op: ook de bacterie heeft een celwand, dus kijk eerst naar de kern. Vraag: heeft een plantencel ook mitochondriën? Ja (energie, ook in het donker). Uiencel: plantencel zonder bladgroen.</li>\n<li><b>Samenvatting</b> De volle kaart boven drie cellen op één grondlijn; glaasje 2 is de dierlijke cel.</li>\n<li><b>Raadsel</b> Penicilline: een bacterie kan geen goede celwand meer maken en gaat kapot; het medicijn komt via het bloed ook bij je eigen cellen, toch geen kwaad. Hoe kan dat? (blijft open)</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Plantencel</td><td>celwand, grote vacuole, bladgroenkorrels; ook celmembraan, cytoplasma, celkern en mitochondriën</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Bladgroen alleen in groene delen</td><td>een uiencel heeft geen bladgroen, maar is wel een plantencel</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Bacterie</td><td>geen celkern, DNA los in het cytoplasma, wel een celwand</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Grootte</td><td>tientallen bacteriën naast elkaar over één wangcel (wangcel ± 50–60 µm, melkzuurbacterie ± 1 µm breed en enkele µm lang)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Yoghurt</td><td>melkzuurbacteriën maken yoghurt van melk</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Penicilline</td><td>remt de opbouw van de celwand van bacteriën; dierlijke cellen hebben geen celwand</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>De cellen en de beeldvelden zijn niet op schaal; de rij bacteriën over de wangcel is vereenvoudigd (in beeld 'VEREENVOUDIGD').</li>\n<li>'Een heel kleine cel zonder kern, met los DNA' is een herkenningsregel voor deze drie glaasjes. Ook sommige dierlijke cellen hebben geen kern (een rode bloedcel), maar die hebben ook geen los DNA.</li>\n<li>De celwand van een plant (cellulose) en die van een bacterie zijn van verschillende stoffen; de film noemt alleen dat beide een celwand hebben.</li>\n<li>Mitochondriën hebben een klein beetje eigen DNA; de film gaat daar niet op in (alleen in de uitleg bij vraag 1).</li>\n<li>Melkzuurbacteriën in yoghurt zijn in werkelijkheid staafjes én bolletjes; de film tekent alleen staafjes.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina (Basis biologie, bouwsteen 2.2) en het werkblad: leerlingen vullen zelf een herkenningskaart in bij foto's of tekeningen van onbekende cellen.</li>\n<li>Als practicum: wangslijmvlies, een rokje van een ui en een blaadje waterpest naast elkaar onder de microscoop; laat leerlingen met de drie vragen bepalen wat ze zien.</li>\n<li>Laat het raadsel eerst in tweetallen beredeneren met de kaart; de modeluitleg staat in stap 4 van de bouwsteen.</li></ul>\n</section>\n"
+}

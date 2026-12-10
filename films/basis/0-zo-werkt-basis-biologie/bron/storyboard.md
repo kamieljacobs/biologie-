@@ -1,0 +1,13 @@
+# Storyboard b00 Zo werkt Basis biologie
+- title: titel links, rechts vier stapkaartjes (1 kijken teal, 2 ophalen oker, 3 aanvullen groen, 4 raadsel paars).
+- s01 Cold open: leerling (Noor, zonder naam) aan tafel met laptop; wolkjes CEL?, DNA?, µM?; kaart 'NOG NOOIT BIOLOGIE GEHAD?' (vinkje bij 'geen probleem'); scherm wisselt van 'HAVO 4 · BIOLOGIE' naar 'BASIS BIOLOGIE' met 8 tegels.
+- s03 H1: acht blokkentegels met drie bolletjes (goud bij 'drie'), '8 × 3 = 24 BOUWSTENEN'; bij 'kost' opent bouwsteen 2.1 met klokje '± 15–20 MIN'.
+- s04: vier stapkaarten op een rij (alle volledig zichtbaar), tag 'ALLEEN NADENKEN OVER DE BIOLOGIE'.
+- s05 stap 1: kaart 1 licht op (goud rand): filmscherm, klok 3–4 MIN, groot vraagteken 'RAADSEL', tag 'NOG NIET OPLOSSEN'.
+- s06 stap 2: kaart 2: vier vraagrijen met vinkjes, bij 'fout' een kruis en een uitlegvak.
+- s07 stap 3: kaart 3: drie kaarten op elkaar (3, 2, 1 gevulde knopen); 'eerste' en 'laatste' lichten goud op.
+- s08 stap 4: kaart 4: zinsstarters 'DIT KOMT DOORDAT …' en 'DAARDOOR …' vullen zich; voorbeeldantwoord klapt open.
+- s09 H3: kaart blok 2 met drie bouwstenen en vier stippen die van basis naar expert kleuren; 'PUNTEN' doorgekruist, 'WAT JE KUNT' met vinkje.
+- s10: drie bouwsteentegels wijzen naar de BLOKKAART met acht begrippen en pijlen.
+- s11: laptop met voortgangsstippen en slotje 'ALLEEN OP JOUW APPARAAT'; printer schuift A4-werkblad uit 'OOK OP PAPIER'.
+- s12 Slot: leerling kijkt naar de blokkentegels; muis klikt blok 2 (de rest dicht met slotje), bouwsteen 2.1 licht op, tag 'BEGIN BIJ EEN BLOK DAT OPEN STAAT'.

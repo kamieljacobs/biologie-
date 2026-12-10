@@ -1,0 +1,19 @@
+# Storyboard · Basis 2.2 (per segment wat er in beeld is)
+- title: titel links; rechts drie ronde beeldvelden met etiket 1 (plantencellen), 2 (wangcellen), 3 (staafjes).
+- s01: Schema-lab: de leerling (Noor, practicum) aan de lichtmicroscoop; drie glaasjes 1-2-3 op tafel (lichten goud op); slablad, wattenstaafje, yoghurt verschijnen met vraagteken op hun woord; kaart 'Welke cel hoort waar?'.
+- s02: titelkaart.
+- s03: Micro vol beeld: cel uit je mond, labels celmembraan, cytoplasma, celkern, mitochondrium op hun woord; bij 'Nu' Schema: drie beeldvelden + herkenningskaart; regel KERN?: vink 1 (kernen omcirkeld), vink 2, kruis 3 ('GEEN KERN').
+- s04: groot veld 3 vol staafjes ('HEEL KLEIN'); bij 'Tientallen' een wangcel met een rij van 24 staafjes erover ('VEREENVOUDIGD'); kaart rij KERN? oplichtend bij 'kern'.
+- s05: één groot staafje zonder DNA, vraagteken bij 'DNA', 'WAT DENK JE?'.
+- q06: vraagkaart (b juist).
+- s07: 'Antwoord b: het DNA ligt los'; DNA-kluwen verschijnt, labels DNA (los, als een kluwen), cytoplasma, bacterie; kolom 3 van de kaart goud; tag 'eigen soort cel'.
+- s08: yoghurtbakje met zoomcirkel (etiket 3) vol staafjes, label melkzuurbacteriën; de leerling blij en wijzend bij 'ziek'.
+- s09: groot veld 1: plantencel, celwand in focus, label celwand/stevig, gouden rand bij 'stevigheid'; kaart rij CELWAND? met vink bij 1; plantje in pot bij 'blijft overeind'.
+- s10: zelfde cel, vacuole in focus, label vacuole (vocht → houdt de cel stevig).
+- s11: rij BLADGROEN?; bladgroenkorrels in focus, gouden lichtstralen, drie okerkleurige voedseldeeltjes ('EIGEN VOEDSEL'); bij 'dus' kolom 1 goud en naam 'plantencel'.
+- s12: 'LET OP'; groot staafje met koraal rand om de celwand, label celwand (houdt de bacterie heel); kaart: vink celwand bij 3 met koraal ring; bij 'Daarom' rij KERN? goud + 'eerst de kern'.
+- s13: plantencel zonder mitochondriën, twee vraagtekens op hun plek; 'WAT DENK JE?'.
+- q14: vraagkaart (c juist).
+- s15: 'Antwoord c: …'; mitochondriën lichten op (label), koraal ringen bij 'energie', maan + rest gedimd bij 'donker'; bij 'Bladgroen' kaart weg, ui met zoomcirkel naar uiencellen zonder bladgroen ('GEEN BLADGROEN', 'plantencel').
+- s16: brede kaart bovenaan, kolommen lichten op per celtype, ontbrekende kruisjes vullen zich; drie cellen op één grondlijn (plantencel, dierlijke cel, bacterie) met naam, 'NIET OP SCHAAL'.
+- s17: 'RAADSEL'; doosje penicilline; bacterie links scheurt open bij 'kapot'; eigen cel rechts; teal pijlen naar beide; groen vinkje bij 'kwaad'; kaart 'Hoe kan dat?' blijft staan.

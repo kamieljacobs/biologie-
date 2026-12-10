@@ -1,0 +1,5 @@
+# QA b00
+Gecontroleerd: contactsheet in twee rondes (voorlopige tijden en echte tijden), cuecheck zonder meldingen, C10-checklist: beeld = ondertitel, labels direct bij het onderdeel, niets onder y 880 behalve ondertitels, beeld gevuld op t=0, geen celtekeningen nodig.
+Hersteld: leerling te klein aan tafel (h 580 naar 760); tegelnummers '2.1' overlapten de naam (naam schuift nu mee met de breedte van het nummer); muis in slotscène liep naar blok 1 (nu naar blok 2).
+Audio: 11 takes, loudnorm -16 LUFS, silalign (s08: 3 van 4 leestekens gekoppeld, s12: 1 van 2; woordtijden kunnen daar ± 0,2 s afwijken). Scribe-woordtijden van s01, s04, s05, s08, s09, s10 beschikbaar als nauwkeuriger alternatief.
+Over: 'outfit basis' bestaat niet in het castboek, dus Noor draagt haar standaardkleding. 'Slot' verschijnt als hoofdstukkaart (kop uit het script); eventueel kaart onderdrukken. Geen raadsel, geen vragen, geen brief.md (zoals gevraagd). In s12 staat alleen blok 2 open (volgens basis/index.html: 'blok 2 staat open', rest 'komt nog'); herzien zodra meer blokken open gaan.
