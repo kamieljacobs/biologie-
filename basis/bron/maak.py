@@ -823,7 +823,7 @@ def b13():
 KNOPEN1 = {'kenmerken van leven': (170, 70), 'organisme': (570, 70), 'ecosysteem': (880, 70),
            'weefsel': (190, 250), 'orgaan': (570, 250), 'populatie': (880, 250),
            'cel': (190, 430), 'soort': (880, 420),
-           'rijk': (520, 570), 'wetenschappelijke naam': (880, 570)}
+           'rijk': (520, 570), 'wetenschappelijke naam': (858, 570)}
 LINKS1 = [  # werkwoorden passen alleen op hun eigen pijl (controleur 10 dec 2026)
           ('organisme', 'kenmerken van leven', 'heeft alle zes', 0.5, 'Een organisme heeft alle zes de kenmerken van leven.'),
           ('orgaan', 'organisme', 'is een deel van', 0.5, 'Een orgaan is een deel van een organisme.'),
