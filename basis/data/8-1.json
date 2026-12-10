@@ -1,0 +1,355 @@
+{
+ "id": "8-1",
+ "code": "8.1",
+ "blok": 8,
+ "blokTitel": "Werken als bioloog",
+ "titel": "Onderzoek opzetten",
+ "intro": "Van een vraag naar een eerlijke proef: hypothese, en wat je verandert, meet en gelijk houdt.",
+ "film": {
+  "href": "films/basis/8-1-onderzoek-opzetten.html",
+  "titel": "Onderzoek opzetten",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Onderzoek doen in de biologie",
+   "href": "films/cellen/onderzoek-doen/index.html",
+   "tekst": "Een langere film (havo 4 / vwo 4) met een kiemproef: ook controlegroep, meetfouten en betrouwbaar onderzoek."
+  }
+ ],
+ "begrippen": [
+  "onderzoeksvraag",
+  "hypothese",
+  "variabele",
+  "onafhankelijke variabele",
+  "afhankelijke variabele"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Welke zin is een onderzoeksvraag?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Wat doet licht met de groei van kers?",
+     "uitleg": "Goed. Een vraag die je met een proef beantwoordt: je verandert het licht en meet de groei."
+    },
+    {
+     "t": "Kers groeit beter in het licht, want hij heeft licht nodig.",
+     "uitleg": "Dit is een verwachting met een reden: een hypothese. Geen vraag."
+    },
+    {
+     "t": "Ik zet morgen drie bakjes kers in de vensterbank.",
+     "uitleg": "Dit is een plan. Een onderzoeksvraag is een vraag."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat is een hypothese?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "De vraag die je wilt beantwoorden",
+     "uitleg": "Dat is de onderzoeksvraag. Een hypothese is geen vraag."
+    },
+    {
+     "t": "De uitkomst die je hebt gemeten",
+     "uitleg": "Een hypothese schrijf je vóór de proef. Het is wat je verwacht."
+    },
+    {
+     "t": "Een verwachting, met een reden erbij",
+     "uitleg": "Goed. Bijvoorbeeld: warm water geeft meer gas, want warmte versnelt gist."
+    }
+   ]
+  },
+  {
+   "vraag": "In de gistproef verander je de temperatuur en meet je de ballon. Wat is de afhankelijke variabele?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "De temperatuur van het water",
+     "uitleg": "Die verander je zelf. Dat is de onafhankelijke variabele."
+    },
+    {
+     "t": "De grootte van de ballon",
+     "uitleg": "Goed. Die meet je, en hij hangt af van de temperatuur."
+    },
+    {
+     "t": "De hoeveelheid suiker in de fles",
+     "uitleg": "Die houd je juist gelijk in alle flessen."
+    }
+   ]
+  },
+  {
+   "vraag": "Waarom doe je drie flessen per temperatuur, en niet één?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Eén fles kan toevallig afwijken",
+     "uitleg": "Goed. Lijken drie flessen op elkaar, dan is de uitkomst geen toeval."
+    },
+    {
+     "t": "Dan komt er bij elkaar meer gas",
+     "uitleg": "Het gaat niet om meer gas, maar om zekerheid: één fles kan toevallig lekken."
+    },
+    {
+     "t": "Dan kun je meer dingen veranderen",
+     "uitleg": "Je verandert juist maar één ding tegelijk."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "81-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "De gistproef uit de film. Twee namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<rect x=\"42\" y=\"311.8\" width=\"156\" height=\"66.2\" style=\"fill:rgba(46,111,191,.18);stroke:none\"/><path d=\"M40,270 V380 H200 V270\" style=\"stroke-width:2.5\"/><rect x=\"175\" y=\"240\" width=\"10\" height=\"128\" rx=\"5\"/><circle cx=\"180\" cy=\"364\" r=\"7\" style=\"fill:#E07A5F;stroke:none\"/><text x=\"180\" y=\"230\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700\">10 °C</text><clipPath id=\"fl106372\"><path d=\"M92.0,232.0 L92.0,264.0 L63.5,367.0 Q63.5,372.0 69.5,372.0 L142.5,372.0 Q148.5,372.0 148.5,367.0 L120.0,264.0 L120.0,232.0 Z\"/></clipPath><rect x=\"63.5\" y=\"336.0\" width=\"85.0\" height=\"36.0\" clip-path=\"url(#fl106372)\" style=\"fill:rgba(201,163,92,.35);stroke:none\"/><path d=\"M92.0,232.0 L92.0,264.0 L63.5,367.0 Q63.5,372.0 69.5,372.0 L142.5,372.0 Q148.5,372.0 148.5,367.0 L120.0,264.0 L120.0,232.0\" style=\"stroke-width:2.5\"/><rect x=\"90.0\" y=\"223.0\" width=\"32.0\" height=\"12.0\" rx=\"3\"/><path d=\"M94.8,223.0 C92.0,217.7 95.0,213.3 95.0,208.9 A11.0,11.0 0 0 1 117.0,208.9 C117.0,213.3 120.0,217.7 117.2,223.0 Z\" style=\"fill:rgba(216,226,236,.15)\"/><rect x=\"237\" y=\"311.8\" width=\"156\" height=\"66.2\" style=\"fill:rgba(46,111,191,.18);stroke:none\"/><path d=\"M235,270 V380 H395 V270\" style=\"stroke-width:2.5\"/><rect x=\"370\" y=\"240\" width=\"10\" height=\"128\" rx=\"5\"/><circle cx=\"375\" cy=\"364\" r=\"7\" style=\"fill:#E07A5F;stroke:none\"/><text x=\"375\" y=\"230\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700\">30 °C</text><clipPath id=\"fl301372\"><path d=\"M287.0,232.0 L287.0,264.0 L258.5,367.0 Q258.5,372.0 264.5,372.0 L337.5,372.0 Q343.5,372.0 343.5,367.0 L315.0,264.0 L315.0,232.0 Z\"/></clipPath><rect x=\"258.5\" y=\"336.0\" width=\"85.0\" height=\"36.0\" clip-path=\"url(#fl301372)\" style=\"fill:rgba(201,163,92,.35);stroke:none\"/><path d=\"M287.0,232.0 L287.0,264.0 L258.5,367.0 Q258.5,372.0 264.5,372.0 L337.5,372.0 Q343.5,372.0 343.5,367.0 L315.0,264.0 L315.0,232.0\" style=\"stroke-width:2.5\"/><rect x=\"285.0\" y=\"223.0\" width=\"32.0\" height=\"12.0\" rx=\"3\"/><path d=\"M289.8,223.0 C287.0,211.7 240.5,187.5 240.5,163.3 A60.5,60.5 0 0 1 361.5,163.3 C361.5,187.5 315.0,211.7 312.2,223.0 Z\" style=\"fill:rgba(216,226,236,.15)\"/><rect x=\"432\" y=\"311.8\" width=\"156\" height=\"66.2\" style=\"fill:rgba(46,111,191,.18);stroke:none\"/><path d=\"M430,270 V380 H590 V270\" style=\"stroke-width:2.5\"/><rect x=\"565\" y=\"240\" width=\"10\" height=\"128\" rx=\"5\"/><circle cx=\"570\" cy=\"364\" r=\"7\" style=\"fill:#E07A5F;stroke:none\"/><text x=\"570\" y=\"230\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700\">50 °C</text><clipPath id=\"fl496372\"><path d=\"M482.0,232.0 L482.0,264.0 L453.5,367.0 Q453.5,372.0 459.5,372.0 L532.5,372.0 Q538.5,372.0 538.5,367.0 L510.0,264.0 L510.0,232.0 Z\"/></clipPath><rect x=\"453.5\" y=\"336.0\" width=\"85.0\" height=\"36.0\" clip-path=\"url(#fl496372)\" style=\"fill:rgba(201,163,92,.35);stroke:none\"/><path d=\"M482.0,232.0 L482.0,264.0 L453.5,367.0 Q453.5,372.0 459.5,372.0 L532.5,372.0 Q538.5,372.0 538.5,367.0 L510.0,264.0 L510.0,232.0\" style=\"stroke-width:2.5\"/><rect x=\"480.0\" y=\"223.0\" width=\"32.0\" height=\"12.0\" rx=\"3\"/><path d=\"M482.0,223.0 Q487.6,210.0 498.0,206.0 Q510.0,212.0 510.0,223.0 Z\"/><line x1=\"470\" y1=\"40\" x2=\"375.0\" y2=\"260.0\" class=\"wijs\"/><circle cx=\"375.0\" cy=\"260.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"325.0\" y=\"23\" width=\"290\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"470.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">onafhankelijke variabele</text><line x1=\"300\" y1=\"440\" x2=\"301.0\" y2=\"354.0\" class=\"wijs\"/><circle cx=\"301.0\" cy=\"354.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"215.5\" y=\"423\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"300.0\" y=\"446\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">gelijk houden</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 250,
+   "vakjes": [
+    {
+     "naam": "afhankelijke variabele",
+     "x": 120,
+     "y": 40,
+     "punt": [
+      301,
+      108.8
+     ],
+     "uitleg": "de grootte van de ballon: die meet je; hij hangt af van de temperatuur"
+    }
+   ],
+   "afleiders": [
+    "hypothese"
+   ]
+  },
+  {
+   "id": "81-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<g transform=\"translate(0,-120)\"><path d=\"M40,150 H70 V250 H40 Z\" style=\"fill:rgba(224,182,74,.3)\"/><path d=\"M70,165 L100,140 M70,200 H104 M70,235 L100,260\" class=\"acc\"/><text x=\"55\" y=\"138\" text-anchor=\"middle\" style=\"font-size:22px\">LAMP</text><path d=\"M55,250 V320 M30,320 H80\"/><path d=\"M70,320 H630\" class=\"zacht\"/><rect x=\"145\" y=\"290\" width=\"90\" height=\"30\" rx=\"5\"/><path d=\"M155,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"150\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"160\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M169,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"164\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"174\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M183,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"178\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"188\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M197,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"192\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"202\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M211,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"206\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"216\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M225,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"220\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"230\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.75);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M70,350\" /><text x=\"190\" y=\"350\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:24px\">20 cm</text><rect x=\"325\" y=\"290\" width=\"90\" height=\"30\" rx=\"5\"/><path d=\"M335,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"330\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"340\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M349,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"344\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"354\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M363,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"358\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"368\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M377,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"372\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"382\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M391,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"386\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"396\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M405,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"400\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"410\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.45);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M70,350\" /><text x=\"370\" y=\"350\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:24px\">50 cm</text><rect x=\"505\" y=\"290\" width=\"90\" height=\"30\" rx=\"5\"/><path d=\"M515,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"510\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"520\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M529,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"524\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"534\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M543,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"538\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"548\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M557,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"552\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"562\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M571,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"566\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"576\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M585,290 V252\" style=\"stroke:#7FC48F;stroke-width:2\"/><ellipse cx=\"580\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><ellipse cx=\"590\" cy=\"252\" rx=\"6\" ry=\"3.5\" style=\"fill:rgba(127,196,143,0.2);stroke:#7FC48F;stroke-width:1.5\"/><path d=\"M70,350\" /><text x=\"550\" y=\"350\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:24px\">80 cm</text></g>",
+   "breed": 640,
+   "hoog": 250,
+   "opdracht": "Een leerling wil weten of tuinkers beter groeit bij meer licht. Ze zet drie bakjes tuinkers op 20, 50 en 80 cm van een lamp. Na een week knipt ze de plantjes af en weegt ze. De onderzoeksvraag staat er al: wat is het effect van de afstand tot de lamp op de massa van tuinkers?",
+   "stappen": [
+    {
+     "vraag": "Wat is de onafhankelijke variabele (wat verandert ze zelf)?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de massa van de plantjes",
+        "de afstand tot de lamp",
+        "de hoeveelheid water"
+       ],
+       "antwoord": "de afstand tot de lamp"
+      }
+     ],
+     "uitleg": "Ze zet de bakjes zelf op 20, 50 en 80 cm. Dat verandert zij expres."
+    },
+    {
+     "vraag": "Wat is de afhankelijke variabele (wat meet ze)?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de massa van de plantjes",
+        "de afstand tot de lamp",
+        "de soort zaadjes"
+       ],
+       "antwoord": "de massa van de plantjes"
+      }
+     ],
+     "uitleg": "Ze meet de massa (hoeveel gram). Die hangt af van de afstand tot de lamp. Lengte is hier geen goede maat: kers in het donker schiet door en wordt lang en dun."
+    },
+    {
+     "vraag": "Welke van deze houdt ze gelijk in alle drie de bakjes?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de afstand tot de lamp",
+        "de massa van de plantjes",
+        "de hoeveelheid water"
+       ],
+       "antwoord": "de hoeveelheid water"
+      }
+     ],
+     "uitleg": "Krijgt één bakje meer water, dan weet je niet meer of het verschil door het licht komt. Ook de soort zaadjes, de aarde en de temperatuur houdt ze gelijk."
+    }
+   ]
+  },
+  {
+   "id": "81-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "svg": "<path d=\"M80,230 A90,95 0 1 0 260,230 Z\" style=\"fill:rgba(240,230,200,0.35)\"/><path d=\"M80,230 A90,95 0 1 0 260,230 Z\" style=\"fill:rgba(140,90,58,0.1);stroke:none\"/><path d=\"M80,230 A90,95 0 1 0 260,230 Z\"/><circle cx=\"156\" cy=\"270\" r=\"5\" class=\"vul\"/><circle cx=\"184\" cy=\"270\" r=\"5\" class=\"vul\"/><text x=\"170\" y=\"380\" text-anchor=\"middle\">MET CITROENSAP</text><path d=\"M360,230 A90,95 0 1 0 540,230 Z\" style=\"fill:rgba(240,230,200,0.35)\"/><path d=\"M360,230 A90,95 0 1 0 540,230 Z\" style=\"fill:rgba(140,90,58,0.6);stroke:none\"/><path d=\"M360,230 A90,95 0 1 0 540,230 Z\"/><circle cx=\"436\" cy=\"270\" r=\"5\" class=\"vul\"/><circle cx=\"464\" cy=\"270\" r=\"5\" class=\"vul\"/><text x=\"450\" y=\"380\" text-anchor=\"middle\">ZONDER</text><path d=\"M120,150 q8,-30 20,-6 q-6,18 -20,6 z\" style=\"fill:rgba(224,182,74,.35)\"/>",
+   "breed": 640,
+   "hoog": 400,
+   "opdracht": "Een gesneden appel wordt bruin. Twee leerlingen willen weten of citroensap dat tegengaat. Zet hun proef op.",
+   "stappen": [
+    {
+     "vraag": "Welke zin is een goede onderzoeksvraag?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "Is citroensap eigenlijk zuur?",
+        "Wat doet citroensap met het bruin worden van appel?",
+        "Wij gaan appels snijden met citroensap."
+       ],
+       "antwoord": "Wat doet citroensap met het bruin worden van appel?"
+      }
+     ],
+     "uitleg": "Een onderzoeksvraag is een vraag. Erin staat wat je verandert (citroensap) en wat je meet (hoe bruin)."
+    },
+    {
+     "vraag": "Welke zin is een goede hypothese?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "Met citroensap minder bruin, want het sap is zuur.",
+        "Wordt appel minder bruin met citroensap?",
+        "Appel wordt bruin, want er komt lucht bij."
+       ],
+       "antwoord": "Met citroensap minder bruin, want het sap is zuur."
+      }
+     ],
+     "uitleg": "Een hypothese is een verwachting over je proef, mét een reden. Geen vraag. \"Appel wordt bruin, want er komt lucht bij\" zegt niets over het citroensap."
+    },
+    {
+     "vraag": "Wat is de onafhankelijke variabele?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hoe bruin het plakje wordt",
+        "de soort appel",
+        "wel of geen citroensap"
+       ],
+       "antwoord": "wel of geen citroensap"
+      }
+     ],
+     "uitleg": "Dat veranderen ze zelf: het ene plakje krijgt citroensap, het andere niet."
+    },
+    {
+     "vraag": "Wat is de afhankelijke variabele?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "wel of geen citroensap",
+        "hoe bruin het plakje wordt",
+        "de dikte van het plakje"
+       ],
+       "antwoord": "hoe bruin het plakje wordt"
+      }
+     ],
+     "uitleg": "Dat meten ze, bijvoorbeeld na 30 minuten met een kleurenkaart."
+    },
+    {
+     "vraag": "Wat moeten ze gelijk houden?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zelfde appel, even dik, even lang wachten",
+        "rode appel met sap, groene appel zonder",
+        "plakje met sap in de koelkast, de ander niet"
+       ],
+       "antwoord": "zelfde appel, even dik, even lang wachten"
+      }
+     ],
+     "uitleg": "Alleen het citroensap mag anders zijn. Andere appel of de koelkast erbij: dan weet je niet meer waar het verschil door komt."
+    },
+    {
+     "vraag": "Hoe weten ze dat hun uitkomst geen toeval is?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "één plakje met sap heel goed bekijken",
+        "het plakje zonder sap langer laten liggen",
+        "een paar plakjes met, een paar zonder sap"
+       ],
+       "antwoord": "een paar plakjes met, een paar zonder sap"
+      }
+     ],
+     "uitleg": "Herhalen: met meer plakjes per groep zie je of het verschil steeds terugkomt."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Twee leerlingen willen weten of planten beter groeien met muziek. Plant A staat bij het raam, met muziek. Plant B staat in een donkere kast, zonder muziek. Na drie weken is plant A veel groter. Ze zeggen: muziek helpt. (1) Wat is er mis met deze proef? (2) Hoe zou jij hem eerlijk opzetten?",
+  "zinsstarters": [
+   "Plant A en plant B verschillen in …",
+   "Daarom weet je niet …",
+   "Ik zou …"
+  ],
+  "oefening": {
+   "id": "81-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "licht",
+     "varianten": [
+      "licht",
+      "raam",
+      "donker",
+      "kast",
+      "zon"
+     ]
+    },
+    {
+     "naam": "eerlijke proef",
+     "varianten": [
+      "één ding",
+      "een ding",
+      "1 ding",
+      "alleen de muziek",
+      "alleen muziek",
+      "maar één",
+      "behalve",
+      "hetzelfde",
+      "dezelfde plek",
+      "zelfde plek",
+      "gelijk houden",
+      "gelijk laten",
+      "rest gelijk"
+     ]
+    },
+    {
+     "naam": "herhalen",
+     "varianten": [
+      "herhal",
+      "herhaal",
+      "meer plant",
+      "meerdere plant",
+      "paar plant",
+      "drie plant",
+      "vijf plant",
+      "tien plant",
+      "planten per",
+      "plantjes per",
+      "meer plantjes"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik noem wat er naast de muziek nog meer anders was.",
+    "Ik leg uit waarom je dan niet weet waar het verschil door komt.",
+    "Ik beschrijf een eerlijke proef: alleen de muziek anders, de rest gelijk, en meer planten per groep."
+   ],
+   "model": [
+    "Er zijn twee dingen tegelijk anders: muziek én licht. Plant A staat in het licht, plant B in een donkere kast. Een plant heeft licht nodig om te groeien.",
+    "Daardoor weet je niet of plant A groter is door de muziek of door het licht. Waarschijnlijk komt het vooral door het licht.",
+    "Eerlijk: zet beide groepen op dezelfde plek, met evenveel licht, water en dezelfde aarde. Alleen de muziek is anders. Neem een paar planten per groep, zodat één plant geen toeval kan geven."
+   ]
+  }
+ }
+}

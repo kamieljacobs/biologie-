@@ -266,7 +266,7 @@ LINKS = [  # (van, naar, werkwoord); werkwoorden uniek, zodat er maar één goed
 ]
 
 
-def blokkaart_svg(open_k):
+def blokkaart_svg(open_k, KNOPEN=KNOPEN, LINKS=LINKS, kfont=19, rand=False, lfont=16):
     import math
     s = '<defs><marker id="bk-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--oe-lijn);stroke:none"/></marker></defs>'
     vak = []
@@ -276,18 +276,28 @@ def blokkaart_svg(open_k):
         d = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / d, (y2 - y1) / d
         ax, ay = x1 + ux * 80, y1 + uy * 30
         bx, by = x2 - ux * 90, y2 - uy * 34
+        if rand:  # pijlen precies van rand tot rand van de (brede) knopen
+            def _r(n_, sgn):
+                hw = (kfont * 13 / 19 * len(n_) + 34) / 2 + 8; hh = 32
+                k_ = min(hw / abs(ux) if ux else 1e9, hh / abs(uy) if uy else 1e9)
+                return k_
+            ka, kb = _r(a, 1), _r(b, -1)
+            ax, ay = x1 + ux * ka, y1 + uy * ka
+            bx, by = x2 - ux * kb, y2 - uy * kb
         s += f'<line x1="{ax:.0f}" y1="{ay:.0f}" x2="{bx:.0f}" y2="{by:.0f}" style="stroke-width:2" marker-end="url(#bk-pijl)"/>'
         mx, my = x1 + (x2 - x1) * tm, y1 + (y2 - y1) * tm
+        if rand and abs(uy) < 0.2: my -= 26  # label boven een liggende pijl, pijlpunt blijft zichtbaar
         if k in open_k:
             vak.append({'naam': ww, 'x': round(mx), 'y': round(my), 'punt': [round(mx), round(my)], 'uitleg': f'{a} {ww} {b}'})
+            if rand: vak[-1].update({'van': a, 'naar': b})
         else:
-            w = 9.5 * len(ww) + 22
-            s += (f'<rect x="{mx-w/2:.0f}" y="{my-14:.0f}" width="{w:.0f}" height="28" rx="6" style="fill:var(--oe-veld,#121A26);stroke:none"/>'
-                  f'<text x="{mx:.0f}" y="{my+6:.0f}" text-anchor="middle" style="font:italic 600 16px \'Source Sans 3\',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none">{ww}</text>')
+            w = 9.5 * lfont / 16 * len(ww) + 22
+            s += (f'<rect x="{mx-w/2:.0f}" y="{my-lfont*14/16:.0f}" width="{w:.0f}" height="{lfont*28/16:.0f}" rx="6" style="fill:var(--oe-veld,#121A26);stroke:none"/>'
+                  f'<text x="{mx:.0f}" y="{my+6:.0f}" text-anchor="middle" style="font:italic 600 {lfont}px \'Source Sans 3\',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none">{ww}</text>')
     for n, (x, y) in KNOPEN.items():
-        w = 13 * len(n) + 34
+        w = kfont * 13 / 19 * len(n) + 34
         s += (f'<rect x="{x-w/2:.0f}" y="{y-24}" width="{w:.0f}" height="48" rx="12" style="fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6"/>'
-              f'<text x="{x}" y="{y+7}" text-anchor="middle" style="font:700 19px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none">{n}</text>')
+              f'<text x="{x}" y="{y+7}" text-anchor="middle" style="font:700 {kfont}px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none">{n}</text>')
     return s, vak
 
 
@@ -310,8 +320,276 @@ def blok2():
             'bouwstenen': ['2-1', '2-2', '2-3'], 'lagen': lagen}
 
 
+# ================================================================== blok 8 Werken als bioloog
+RAADSEL_OPDR = 'Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.'
+
+# ------------------------------------------------------------------ 8.1 Onderzoek opzetten
+P81 = {'onafhankelijke variabele': (470, 40), 'afhankelijke variabele': (120, 40), 'gelijk houden': (300, 440)}
+UITLEG81 = {'onafhankelijke variabele': 'de temperatuur: die verander je zelf (10, 30 en 50 °C)',
+            'afhankelijke variabele': 'de grootte van de ballon: die meet je; hij hangt af van de temperatuur',
+            'gelijk houden': 'evenveel gist, suiker en water in dezelfde flessen: alleen de temperatuur is anders'}
+
+
+def b81():
+    svg, ank = T.gistproef()
+    ank8 = {'onafhankelijke variabele': ank['thermometer'], 'afhankelijke variabele': ank['ballon'], 'gelijk houden': ank['vloeistof']}
+    gegeven = ''.join(geg(n, x, y, ank8[n]) for n, (x, y) in P81.items() if n != 'afhankelijke variabele')
+    laag1 = {'id': '81-laag1', 'soort': 'schema', 'titel': 'Kaart 1 · bijna alles gegeven',
+             'opdracht': 'De gistproef uit de film. Twee namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.',
+             'svg': svg + gegeven, 'breed': 640, 'hoog': 470, 'vakbreed': 250,
+             'vakjes': [{'naam': 'afhankelijke variabele', 'x': 120, 'y': 40, 'punt': [round(ank8['afhankelijke variabele'][0], 1), round(ank8['afhankelijke variabele'][1], 1)], 'uitleg': UITLEG81['afhankelijke variabele']}],
+             'afleiders': ['hypothese']}
+    kers = T.kers_lamp()
+    laag2 = {'id': '81-laag2', 'soort': 'puzzel', 'titel': 'Kaart 2 · de helft zelf', 'svg': '<g transform="translate(0,-120)">' + kers + '</g>', 'breed': 640, 'hoog': 250,
+             'opdracht': 'Een leerling wil weten of tuinkers beter groeit bij meer licht. Ze zet drie bakjes tuinkers op 20, 50 en 80 cm van een lamp. Na een week knipt ze de plantjes af en weegt ze. De onderzoeksvraag staat er al: wat is het effect van de afstand tot de lamp op de massa van tuinkers?',
+             'stappen': [
+                 {'vraag': 'Wat is de onafhankelijke variabele (wat verandert ze zelf)?', 'velden': [{'label': 'kies', 'opties': ['de massa van de plantjes', 'de hoeveelheid water', 'de afstand tot de lamp'], 'antwoord': 'de afstand tot de lamp'}],
+                  'uitleg': 'Ze zet de bakjes zelf op 20, 50 en 80 cm. Dat verandert zij expres.'},
+                 {'vraag': 'Wat is de afhankelijke variabele (wat meet ze)?', 'velden': [{'label': 'kies', 'opties': ['de afstand tot de lamp', 'de massa van de plantjes', 'de soort zaadjes'], 'antwoord': 'de massa van de plantjes'}],
+                  'uitleg': 'Ze meet de massa (hoeveel gram). Die hangt af van de afstand tot de lamp. Lengte is hier geen goede maat: kers in het donker schiet door en wordt lang en dun.'},
+                 {'vraag': 'Welke van deze houdt ze gelijk in alle drie de bakjes?', 'velden': [{'label': 'kies', 'opties': ['de afstand tot de lamp', 'de massa van de plantjes', 'de hoeveelheid water'], 'antwoord': 'de hoeveelheid water'}],
+                  'uitleg': 'Krijgt één bakje meer water, dan weet je niet meer of het verschil door het licht komt. Ook de soort zaadjes, de aarde en de temperatuur houdt ze gelijk.'}]}
+    laag3 = {'id': '81-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': T.appel(), 'breed': 640, 'hoog': 400,
+             'opdracht': 'Een gesneden appel wordt bruin. Twee leerlingen willen weten of citroensap dat tegengaat. Zet hun proef op.',
+             'stappen': [
+                 {'vraag': 'Welke zin is een goede onderzoeksvraag?', 'velden': [{'label': 'kies', 'opties': ['Is citroensap eigenlijk zuur?', 'Wij gaan appels snijden met citroensap.', 'Wat doet citroensap met het bruin worden van appel?'], 'antwoord': 'Wat doet citroensap met het bruin worden van appel?'}],
+                  'uitleg': 'Een onderzoeksvraag is een vraag. Erin staat wat je verandert (citroensap) en wat je meet (hoe bruin).'},
+                 {'vraag': 'Welke zin is een goede hypothese?', 'velden': [{'label': 'kies', 'opties': ['Wordt appel minder bruin met citroensap?', 'Met citroensap minder bruin, want het sap is zuur.', 'Appel wordt bruin, want er komt lucht bij.'], 'antwoord': 'Met citroensap minder bruin, want het sap is zuur.'}],
+                  'uitleg': 'Een hypothese is een verwachting over je proef, mét een reden. Geen vraag. "Appel wordt bruin, want er komt lucht bij" zegt niets over het citroensap.'},
+                 {'vraag': 'Wat is de onafhankelijke variabele?', 'velden': [{'label': 'kies', 'opties': ['hoe bruin het plakje wordt', 'de soort appel', 'wel of geen citroensap'], 'antwoord': 'wel of geen citroensap'}],
+                  'uitleg': 'Dat veranderen ze zelf: het ene plakje krijgt citroensap, het andere niet.'},
+                 {'vraag': 'Wat is de afhankelijke variabele?', 'velden': [{'label': 'kies', 'opties': ['wel of geen citroensap', 'hoe bruin het plakje wordt', 'de dikte van het plakje'], 'antwoord': 'hoe bruin het plakje wordt'}],
+                  'uitleg': 'Dat meten ze, bijvoorbeeld na 30 minuten met een kleurenkaart.'},
+                 {'vraag': 'Wat moeten ze gelijk houden?', 'velden': [{'label': 'kies', 'opties': ['rode appel met sap, groene appel zonder', 'zelfde appel, even dik, even lang wachten', 'plakje met sap in de koelkast, de ander niet'], 'antwoord': 'zelfde appel, even dik, even lang wachten'}],
+                  'uitleg': 'Alleen het citroensap mag anders zijn. Andere appel of de koelkast erbij: dan weet je niet meer waar het verschil door komt.'},
+                 {'vraag': 'Hoe weten ze dat hun uitkomst geen toeval is?', 'velden': [{'label': 'kies', 'opties': ['één plakje met sap heel goed bekijken', 'het plakje zonder sap langer laten liggen', 'een paar plakjes met, een paar zonder sap'], 'antwoord': 'een paar plakjes met, een paar zonder sap'}],
+                  'uitleg': 'Herhalen: met meer plakjes per groep zie je of het verschil steeds terugkomt.'}]}
+    return {
+        'id': '8-1', 'code': '8.1', 'blok': 8, 'blokTitel': 'Werken als bioloog', 'titel': 'Onderzoek opzetten',
+        'intro': 'Van een vraag naar een eerlijke proef: hypothese, en wat je verandert, meet en gelijk houdt.',
+        'film': {'href': 'films/basis/8-1-onderzoek-opzetten.html', 'titel': 'Onderzoek opzetten', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Onderzoek doen in de biologie', 'href': 'films/cellen/onderzoek-doen/index.html', 'tekst': 'Een langere film (havo 4 / vwo 4) met een kiemproef: ook controlegroep, meetfouten en betrouwbaar onderzoek.'}],
+        'begrippen': ['onderzoeksvraag', 'hypothese', 'variabele', 'onafhankelijke variabele', 'afhankelijke variabele'],
+        'ophalen': [
+            {'vraag': 'Welke zin is een onderzoeksvraag?', 'goed': 0, 'opties': [
+                {'t': 'Wat doet licht met de groei van kers?', 'uitleg': 'Goed. Een vraag die je met een proef beantwoordt: je verandert het licht en meet de groei.'},
+                {'t': 'Kers groeit beter in het licht, want hij heeft licht nodig.', 'uitleg': 'Dit is een verwachting met een reden: een hypothese. Geen vraag.'},
+                {'t': 'Ik zet morgen drie bakjes kers in de vensterbank.', 'uitleg': 'Dit is een plan. Een onderzoeksvraag is een vraag.'}]},
+            {'vraag': 'Wat is een hypothese?', 'goed': 2, 'opties': [
+                {'t': 'De vraag die je wilt beantwoorden', 'uitleg': 'Dat is de onderzoeksvraag. Een hypothese is geen vraag.'},
+                {'t': 'De uitkomst die je hebt gemeten', 'uitleg': 'Een hypothese schrijf je vóór de proef. Het is wat je verwacht.'},
+                {'t': 'Een verwachting, met een reden erbij', 'uitleg': 'Goed. Bijvoorbeeld: warm water geeft meer gas, want warmte versnelt gist.'}]},
+            {'vraag': 'In de gistproef verander je de temperatuur en meet je de ballon. Wat is de afhankelijke variabele?', 'goed': 1, 'opties': [
+                {'t': 'De temperatuur van het water', 'uitleg': 'Die verander je zelf. Dat is de onafhankelijke variabele.'},
+                {'t': 'De grootte van de ballon', 'uitleg': 'Goed. Die meet je, en hij hangt af van de temperatuur.'},
+                {'t': 'De hoeveelheid suiker in de fles', 'uitleg': 'Die houd je juist gelijk in alle flessen.'}]},
+            {'vraag': 'Waarom doe je drie flessen per temperatuur, en niet één?', 'goed': 0, 'opties': [
+                {'t': 'Eén fles kan toevallig afwijken', 'uitleg': 'Goed. Lijken drie flessen op elkaar, dan is de uitkomst geen toeval.'},
+                {'t': 'Dan komt er bij elkaar meer gas', 'uitleg': 'Het gaat niet om meer gas, maar om zekerheid: één fles kan toevallig lekken.'},
+                {'t': 'Dan kun je meer dingen veranderen', 'uitleg': 'Je verandert juist maar één ding tegelijk.'}]},
+        ],
+        'lagen': [laag1, laag2, laag3],
+        'raadsel': {
+            'tekst': 'Twee leerlingen willen weten of planten beter groeien met muziek. Plant A staat bij het raam, met muziek. Plant B staat in een donkere kast, zonder muziek. Na drie weken is plant A veel groter. Ze zeggen: muziek helpt. (1) Wat is er mis met deze proef? (2) Hoe zou jij hem eerlijk opzetten?',
+            'zinsstarters': ['Plant A en plant B verschillen in …', 'Daarom weet je niet …', 'Ik zou …'],
+            'oefening': {'id': '81-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op', 'opdracht': RAADSEL_OPDR,
+                         'begrippen': [{'naam': 'licht', 'varianten': ['licht', 'raam', 'donker', 'kast', 'zon']},
+                                       {'naam': 'eerlijke proef', 'varianten': ['één ding', 'een ding', '1 ding', 'alleen de muziek', 'alleen muziek', 'maar één', 'behalve', 'hetzelfde', 'dezelfde plek', 'zelfde plek', 'gelijk houden', 'gelijk laten', 'rest gelijk']},
+                                       {'naam': 'herhalen', 'varianten': ['herhal', 'herhaal', 'meer plant', 'meerdere plant', 'paar plant', 'drie plant', 'vijf plant', 'tien plant', 'planten per', 'plantjes per', 'meer plantjes']}],
+                         'checklist': ['Ik noem wat er naast de muziek nog meer anders was.', 'Ik leg uit waarom je dan niet weet waar het verschil door komt.', 'Ik beschrijf een eerlijke proef: alleen de muziek anders, de rest gelijk, en meer planten per groep.'],
+                         'model': ['Er zijn twee dingen tegelijk anders: muziek én licht. Plant A staat in het licht, plant B in een donkere kast. Een plant heeft licht nodig om te groeien.',
+                                   'Daardoor weet je niet of plant A groter is door de muziek of door het licht. Waarschijnlijk komt het vooral door het licht.',
+                                   'Eerlijk: zet beide groepen op dezelfde plek, met evenveel licht, water en dezelfde aarde. Alleen de muziek is anders. Neem een paar planten per groep, zodat één plant geen toeval kan geven.']}},
+    }
+
+
+# ------------------------------------------------------------------ 8.2 Grafieken en tabellen lezen
+TEMP = [(10, 4), (20, 12), (30, 22), (40, 16), (50, 2)]
+TIJD = [(0, 0), (10, 6), (20, 13), (30, 19), (40, 22), (50, 22), (60, 22)]
+
+
+def b82():
+    g1 = T.grafiek_svg(TEMP, 0, 50, 10, 0, 25, 5, 'temperatuur (°C)', 'hoogte ballon (cm)', hl=20)
+    g2 = T.grafiek_svg(TIJD, 0, 60, 10, 0, 25, 5, 'tijd (min)', 'hoogte ballon (cm)')
+    tab = T.tabel_svg([('dag', 'nummer', T.TEAL), ('lengte kers', 'mm', T.KORAAL)], [[0, 0], [1, 2], [2, 6], [3, 12], [4, 20], [5, 26], [6, 30]], x=110, y=20, kw=(200, 240), rh=40)
+    lagen = [
+        {'id': '82-laag1', 'soort': 'puzzel', 'titel': 'Kaart 1 · bijna alles voorgedaan', 'svg': g1, 'breed': 640, 'hoog': 400,
+         'opdracht': 'De grafiek van de gistproef. Bij 20 °C is het aflezen al voorgedaan met de gouden stippellijn.',
+         'stappen': [{'vraag': 'Volg de stippellijn: omhoog vanaf 20 °C tot de lijn, dan opzij naar de y-as. Hoe hoog is de ballon?', 'velden': [{'label': 'cm', 'antwoord': 12, 'marge': 1}],
+                      'uitleg': 'Bij 20 °C komt de stippellijn uit bij 12 op de y-as: de ballon is 12 cm hoog.', 'tip': 'Lees af op de verticale as, links.'}]},
+        {'id': '82-laag2', 'soort': 'puzzel', 'titel': 'Kaart 2 · de helft zelf', 'svg': g2, 'breed': 640, 'hoog': 400,
+         'opdracht': 'Dezelfde proef bij 30 °C, minuut voor minuut gemeten.',
+         'stappen': [{'vraag': 'Wat staat er op de x-as?', 'velden': [{'label': 'kies', 'opties': ['de tijd, in minuten', 'de hoogte van de ballon, in cm', 'de temperatuur, in °C'], 'antwoord': 'de tijd, in minuten'}],
+                      'uitleg': 'Op de x-as staat de tijd: daar kies je zelf wanneer je meet.'},
+                     {'vraag': 'Lees af: hoe hoog is de ballon na 25 minuten? (Daar is niet gemeten: lees af op de lijn.)', 'velden': [{'label': 'cm', 'antwoord': 16, 'marge': 1}],
+                      'uitleg': 'Halverwege 13 cm (20 min) en 19 cm (30 min): ongeveer 16 cm.', 'tip': 'Omhoog vanaf 25 tot de lijn, dan opzij.'},
+                     {'vraag': 'Wat doet de lijn van 0 tot 40 minuten?', 'velden': [{'label': 'kies', 'opties': ['hij daalt', 'hij stijgt', 'hij blijft gelijk'], 'antwoord': 'hij stijgt'}],
+                      'uitleg': 'De lijn gaat omhoog: de ballon wordt steeds groter, van 0 tot 22 cm.'}]},
+        {'id': '82-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': tab, 'breed': 640, 'hoog': 384,
+         'opdracht': 'Een leerling meet een week lang hoe lang tuinkers is. Je gaat haar tabel lezen en er een grafiek bij kiezen. Op het werkblad teken je de grafiek ook zelf.',
+         'tekenen': 'Op papier: teken de grafiek van de tabel in het assenkruis. Zet bij elke as wat erop staat en de eenheid.',
+         'stappen': [{'vraag': 'Wat zet je op de x-as van de grafiek?', 'velden': [{'label': 'kies', 'opties': ['de dag', 'de lengte van de kers'], 'antwoord': 'de dag'}],
+                      'uitleg': 'De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as.'},
+                     {'vraag': 'Welk soort grafiek past?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram'], 'antwoord': 'een lijngrafiek'}],
+                      'uitleg': 'De tijd loopt door van dag 0 tot dag 6. Dan past een lijngrafiek.'},
+                     {'vraag': 'Hoeveel millimeter groeit de kers tussen dag 2 en dag 4?', 'velden': [{'label': 'mm', 'antwoord': 14}],
+                      'uitleg': 'Dag 4: 20 mm. Dag 2: 6 mm. 20 − 6 = 14 mm.'},
+                     {'vraag': 'Je vergelijkt de lengte van kers bij drie kleuren licht: rood, blauw en wit. Welke grafiek past dan?', 'velden': [{'label': 'kies', 'opties': ['een lijngrafiek', 'een staafdiagram'], 'antwoord': 'een staafdiagram'}],
+                      'uitleg': 'Rood, blauw en wit zijn losse groepen. Er zit niets tussen. Dan teken je staven.'}]},
+    ]
+    return {
+        'id': '8-2', 'code': '8.2', 'blok': 8, 'blokTitel': 'Werken als bioloog', 'titel': 'Grafieken en tabellen lezen',
+        'intro': 'Meetresultaten in een tabel en een grafiek: wat staat waar, hoe lees je af, en wat doet de lijn?',
+        'film': {'href': 'films/basis/8-2-grafieken-en-tabellen-lezen.html', 'titel': 'Grafieken en tabellen lezen', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Onderzoek doen in de biologie', 'href': 'films/cellen/onderzoek-doen/index.html', 'tekst': 'Wat zegt een grafiek wel en niet? Over meetfouten en over verband of oorzaak.'}],
+        'begrippen': ['tabel', 'x-as', 'y-as', 'lijngrafiek', 'staafdiagram'],
+        'ophalen': [
+            {'vraag': 'Wat staat er in de kop van een kolom in een tabel?', 'goed': 1, 'opties': [
+                {'t': 'Alleen het eerste meetgetal', 'uitleg': 'De getallen staan in de rijen eronder. De kop zegt wat er gemeten is.'},
+                {'t': 'Wat er gemeten is, met de eenheid', 'uitleg': 'Goed. Bijvoorbeeld: hoogte ballon (cm). Zonder eenheid zegt een getal niets.'},
+                {'t': 'De naam van de onderzoeker', 'uitleg': 'De kop zegt wat er in de kolom staat, met de eenheid.'}]},
+            {'vraag': 'Wat zet je op de y-as, de verticale as?', 'goed': 2, 'opties': [
+                {'t': 'Wat je zelf verandert', 'uitleg': 'Wat je verandert komt op de x-as, de liggende as.'},
+                {'t': 'Altijd de tijd', 'uitleg': 'Tijd is iets wat je zelf kiest. Die komt meestal op de x-as.'},
+                {'t': 'Wat je meet', 'uitleg': 'Goed. Bij de gistproef: de hoogte van de ballon.'}]},
+            {'vraag': 'Je vergelijkt drie soorten gist. Welke grafiek past?', 'goed': 0, 'opties': [
+                {'t': 'Een staafdiagram', 'uitleg': 'Goed. Drie soorten zijn losse groepen; er zit niets tussen.'},
+                {'t': 'Een lijngrafiek', 'uitleg': 'Een lijn gebruik je als de getallen doorlopen, zoals temperatuur of tijd. Soorten lopen niet door.'},
+                {'t': 'Dat maakt niet uit', 'uitleg': 'Het maakt wel uit. Een lijn suggereert dat er iets tussen de soorten zit. Bij losse groepen teken je staven.'}]},
+            {'vraag': 'Bij 25 °C is niet gemeten. Hoe vind je de hoogte daar toch?', 'goed': 2, 'opties': [
+                {'t': 'Neem de waarde die bij 20 °C hoort', 'uitleg': 'Dan neem je een ander punt. Tussen twee meetpunten lees je af op de lijn.'},
+                {'t': 'Zonder meting kun je niets zeggen', 'uitleg': 'Een schatting kan wel: de lijn tussen twee meetpunten geeft hem.'},
+                {'t': 'Lees af op de lijn tussen 20 en 30 °C', 'uitleg': 'Goed. Omhoog vanaf 25 °C tot de lijn, dan opzij naar de y-as.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Een grafiek laat de hartslag zien van een leerling tijdens het hardlopen. Van minuut 2 tot minuut 4 loopt de lijn vlak, bij 150 slagen per minuut. Een klasgenoot zegt: toen stond haar hart stil. (1) Wat is er mis? (2) Wat deed haar hartslag echt in die twee minuten?',
+            'zinsstarters': ['De lijn loopt vlak bij …', 'Een vlakke lijn betekent …', 'Een hart dat stilstaat …'],
+            'oefening': {'id': '82-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op', 'opdracht': RAADSEL_OPDR,
+                         'begrippen': [{'naam': 'vlakke lijn', 'varianten': ['gelijk', 'hetzelfde', 'constant', 'even snel', 'veranderde niet', 'verandert niet']},
+                                       {'naam': 'aflezen', 'varianten': ['150']},
+                                       {'naam': 'stilstaan', 'varianten': ['0', 'nul', 'x-as', 'x as', 'onderaan', 'beneden', 'onderin', 'helemaal onder']}],
+                         'checklist': ['Ik zeg wat een vlakke lijn betekent.', 'Ik lees de hartslag af in die twee minuten.', 'Ik leg uit hoe de lijn eruit zou zien als het hart stilstond.'],
+                         'model': ['Een vlakke lijn betekent niet dat er niets gebeurt. Het betekent dat de hartslag gelijk bleef.',
+                                   'Van minuut 2 tot minuut 4 klopte haar hart steeds 150 keer per minuut: snel, maar niet sneller of langzamer.',
+                                   'Als het hart had stilgestaan, was de hartslag 0. Dan lag de lijn helemaal onderaan, op de x-as.']}},
+    }
+
+
+# ------------------------------------------------------------------ 8.3 Binas en rekenen
+def b83():
+    lagen = [
+        {'id': '83-laag1', 'soort': 'puzzel', 'titel': 'Kaart 1 · bijna alles voorgedaan', 'svg': T.maatbeker(), 'breed': 640, 'hoog': 400,
+         'opdracht': 'Eén liter is 1000 milliliter. Van groot (liter) naar klein (milliliter): keer 1000.',
+         'stappen': [{'vraag': 'Een glas bevat 0,25 liter. Voorgedaan: 0,25 × 1000 = … mL', 'velden': [{'label': 'mL', 'antwoord': 250}],
+                      'uitleg': '0,25 × 1000 = 250 mL.', 'tip': 'Keer 1000: de komma drie plaatsen naar rechts.'}]},
+        {'id': '83-laag2', 'soort': 'puzzel', 'titel': 'Kaart 2 · de helft zelf', 'svg': T.honderd_blokjes(21), 'breed': 640, 'hoog': 370,
+         'opdracht': 'Lucht bestaat voor 21 % uit zuurstof. Procent betekent: per honderd. Een kind ademt rustig 300 mL lucht in.',
+         'stappen': [{'vraag': 'Stap 1 is voorgedaan: 300 ÷ 100 = 3. Hoeveel mL zuurstof zit er in 300 mL lucht? 3 × 21 = … mL', 'velden': [{'label': 'mL', 'antwoord': 63}],
+                      'uitleg': '3 × 21 = 63 mL zuurstof.'},
+                     {'vraag': 'Is 21 % van 300 mL hetzelfde als 21 mL?', 'velden': [{'label': 'kies', 'opties': ['ja', 'nee'], 'antwoord': 'nee'}],
+                      'uitleg': 'Nee. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL.'}]},
+        {'id': '83-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': T.ademteug(), 'breed': 640, 'hoog': 380,
+         'opdracht': 'Bij één ademteug adem je 500 mL lucht in en 500 mL uit. Ingeademde lucht bevat 21 % zuurstof, uitgeademde lucht 16 %.',
+         'stappen': [{'vraag': 'Hoeveel mL zuurstof adem je in?', 'tip': 'Deel door 100, keer het procent.', 'velden': [{'label': 'mL', 'antwoord': 105}], 'uitleg': '500 ÷ 100 = 5; 5 × 21 = 105 mL.'},
+                     {'vraag': 'Hoeveel mL zuurstof adem je uit?', 'velden': [{'label': 'mL', 'antwoord': 80}], 'uitleg': '5 × 16 = 80 mL.'},
+                     {'vraag': 'Hoeveel mL zuurstof houdt je lichaam per ademteug over?', 'velden': [{'label': 'mL', 'antwoord': 25}], 'uitleg': '105 − 80 = 25 mL. Die zuurstof gaat in je bloed.'},
+                     {'vraag': 'Een vitaminetablet bevat 0,5 gram vitamine C. Hoeveel milligram is dat?', 'tip': 'Eén gram is 1000 milligram.', 'velden': [{'label': 'mg', 'antwoord': 500}], 'uitleg': '0,5 × 1000 = 500 mg.'}]},
+    ]
+    return {
+        'id': '8-3', 'code': '8.3', 'blok': 8, 'blokTitel': 'Werken als bioloog', 'titel': 'Binas en rekenen',
+        'intro': 'Opzoeken in Binas, kijken naar de eenheid, en rekenen met procent en met liter, milliliter, gram en milligram.',
+        'film': {'href': 'films/basis/8-3-binas-en-rekenen.html', 'titel': 'Binas en rekenen', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Adem in, adem uit', 'href': 'films/gaswisseling/1-adem-in-adem-uit.html', 'tekst': 'Wat gebeurt er met de lucht die je inademt? Over je longen en gaswisseling.'}],
+        'begrippen': ['Binas', 'register', 'eenheid', 'procent', 'milliliter'],
+        'ophalen': [
+            {'vraag': 'Hoe vind je iets in Binas?', 'goed': 2, 'opties': [
+                {'t': 'Je bladert vanaf de eerste bladzijde', 'uitleg': 'Dat kan, maar het duurt lang. Achterin staat het register.'},
+                {'t': 'Je zoekt het bladzijdenummer op', 'uitleg': 'Binas werkt met tabelnummers. Het register verwijst naar een tabel.'},
+                {'t': 'Via het register achterin, naar een tabel', 'uitleg': 'Goed. Het register is een lijst van a tot z, met bij elk woord het nummer van de tabel.'}]},
+            {'vraag': 'Hoeveel milliliter is 2 liter?', 'goed': 0, 'opties': [
+                {'t': '2000 mL', 'uitleg': 'Goed. 2 × 1000 = 2000 mL.'},
+                {'t': '200 mL', 'uitleg': 'Eén liter is 1000 mL, geen 100. Dus 2 × 1000.'},
+                {'t': '0,002 mL', 'uitleg': 'Dat is de verkeerde kant op. Van liter naar milliliter doe je keer 1000.'}]},
+            {'vraag': 'Wat betekent 21 procent?', 'goed': 1, 'opties': [
+                {'t': 'Precies 21 milliliter', 'uitleg': 'Procent is geen hoeveelheid. Hoeveel het is, hangt af van het geheel.'},
+                {'t': '21 van elke 100', 'uitleg': 'Goed. Procent = per honderd.'},
+                {'t': '21 van elke 1000', 'uitleg': 'Procent is per honderd, niet per duizend.'}]},
+            {'vraag': 'Hoeveel is 10 procent van 400 mL?', 'goed': 2, 'opties': [
+                {'t': '10 mL', 'uitleg': 'Deel eerst door 100: 400 ÷ 100 = 4. Dan keer 10.'},
+                {'t': '4 mL', 'uitleg': 'Dat is 1 procent. Je moet nog keer 10.'},
+                {'t': '40 mL', 'uitleg': 'Goed. 400 ÷ 100 = 4; 4 × 10 = 40 mL.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Op een pak melk staat: per 100 mL 4,7 gram koolhydraten. Je schenkt een glas van 250 mL in. Een klasgenoot zegt: in mijn glas zit dus 4,7 gram koolhydraten. (1) Wat is er mis? (2) Hoeveel gram zit er echt in het glas?',
+            'zinsstarters': ['Op het pak staat …', 'Dat klopt niet, want …', 'In het glas zit …'],
+            'oefening': {'id': '83-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op', 'opdracht': 'Schrijf je uitleg met je berekening erin. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.',
+                         'begrippen': [{'naam': 'per 100 mL', 'varianten': ['per 100', 'per honderd', '100 ml', 'honderd milliliter', 'honderd ml']},
+                                       {'naam': 'omrekenen', 'varianten': ['2,5', '2.5', 'tweeënhalf', 'tweeenhalf', 'twee en een half', 'tweeënhalve']},
+                                       {'naam': 'gram', 'varianten': ['11,75', '11.75', '11,8', '11.8', '12 g', '12 gram', 'twaalf', 'ruim elf', 'bijna 12']}],
+                         'checklist': ['Ik zeg wat "per 100 mL" betekent.', 'Ik reken uit hoeveel keer 100 mL er in het glas zit.', 'Ik reken het aantal gram koolhydraten in het glas uit.'],
+                         'model': ['Op het pak staat de hoeveelheid per 100 mL. Het glas bevat geen 100 mL, maar 250 mL.',
+                                   'Het glas is 250 ÷ 100 = 2,5 keer zo groot. Dus 2,5 × 4,7 = 11,75 gram.',
+                                   'In het glas zit dus ongeveer 12 gram koolhydraten, en niet 4,7 gram.']}},
+    }
+
+
+# ------------------------------------------------------------------ blokkaart 8
+KNOPEN8 = {  # vlak 1200 × 780
+    'onderzoeksvraag': (190, 60), 'proef': (600, 60), 'hypothese': (1010, 60),
+    'onafhankelijke variabele': (190, 250), 'afhankelijke variabele': (1010, 250),
+    'x-as': (190, 440), 'tabel': (600, 440), 'y-as': (1010, 440),
+    'grafiek': (190, 600), 'Binas': (600, 600), 'register': (1010, 600),
+    'eenheid': (600, 740),
+}
+LINKS8 = [
+    ('proef', 'onderzoeksvraag', 'beantwoordt'),
+    ('hypothese', 'proef', 'voorspelt de uitkomst van'),
+    ('proef', 'onafhankelijke variabele', 'verandert maar één'),
+    ('proef', 'afhankelijke variabele', 'meet de'),
+    ('onafhankelijke variabele', 'x-as', 'komt horizontaal op de'),
+    ('afhankelijke variabele', 'y-as', 'komt verticaal op de'),
+    ('afhankelijke variabele', 'tabel', 'noteer je eerst in een'),
+    ('tabel', 'grafiek', 'maak je zichtbaar in een', 0.62),
+    ('Binas', 'register', 'heeft achterin een'),
+    ('Binas', 'eenheid', 'noemt bij elk getal de'),
+]
+
+
+def blok8():
+    lagen = []
+    alle = list(range(len(LINKS8)))
+    for k, (open_k, titel, opdr, afl) in enumerate([
+        ([3], 'Laag 1 · bijna alles gegeven', 'Op deze begrippenkaart staan de begrippen van blok 8 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.', ('rekent uit',)),
+        ([0, 4, 7, 9], 'Laag 2 · de helft zelf', 'Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een proef meet de afhankelijke variabele. Eén werkwoord past nergens.', ('rekent uit',)),
+        (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('rekent uit', 'groeit in')),
+    ]):
+        svg, vak = blokkaart_svg(open_k, KNOPEN8, LINKS8, kfont=22, rand=True, lfont=20)
+        o = {'id': f'b8-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
+             'breed': 1200, 'hoog': 790, 'vakbreed': 170, 'vakjes': vak, 'afleiders': list(afl)}
+        lagen.append(o)
+    return {'id': 'blok-8', 'blok': 8, 'titel': 'Blokkaart Werken als bioloog',
+            'intro': 'Alle begrippen van blok 8 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: thermometer → meet de → temperatuur.',
+            'bouwstenen': ['8-1', '8-2', '8-3'], 'voorbeeld': 'een thermometer → meet de → temperatuur', 'lagen': lagen}
+
+
+def rouleer(d):
+    """Zet in keuzelijsten van puzzels het goede antwoord op een wisselende plek (0, 1, 2, …), deterministisch."""
+    k = 0
+    for o in d.get('lagen', []):
+        for st in o.get('stappen', []):
+            for v in st['velden']:
+                if 'opties' in v:
+                    op = [x for x in v['opties'] if x != v['antwoord']]
+                    pos = (k * 2 + 1) % len(v['opties'])
+                    v['opties'] = op[:pos] + [v['antwoord']] + op[pos:]
+                    k += 1
+    return d
+
+
 if __name__ == '__main__':
-    for d in (b21(), b22(), b23(), blok2()):
+    for d in (b21(), b22(), b23(), blok2(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

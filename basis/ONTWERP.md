@@ -64,6 +64,19 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 7. **Werkbladen**: labels als tekst in de tekening werken ook op papier; een begrippenkaart met lange werkwoorden past niet in vakjes, dus op papier genummerde rondjes + regels. Stap 3 op een nieuwe pagina beginnen.
 8. **Luisterpagina's overgeslagen** (Kamiel 10 dec 2026: 'ik denk dat AI in de toekomst alles perfect kan verbeteren'): risicowoorden blijven op de wachtlijst in `bron/uitspraak.md`, met de blinde Scribe-transcriptie als grove check.
 
+## Lessen uit blok 8 (10 dec 2026)
+1. **Na ronde 1 meteen combineren werkt**: bij alle drie films waren de drie behandelingen nipt; de uitgeschreven combinatie (geraamte A, vondsten uit B en C) won in ronde 2 telkens duidelijk (56–50, 57–52, 52–48). Voortaan standaard.
+2. **Vragen uit lekte in alle drie films** via een eigen antwoordlabel ('antwoord c: …') dat met `regel()` werd getekend: `scripts/antwoordtekst.py` vangt dat niet. In de bouwbrief: een antwoordlabel kijkt zelf naar `state.vragen` en toont bij 'uit' alleen de inhoud. De frisse beeldreviewer test `?vragen=uit` rond elke vraag.
+3. **Ook de opdrachten kunnen het raadsel voorzeggen**: in 8.2 vroegen een ophaalvraag en een kaart al naar 'de vlakke lijn'. Per bouwsteen nagaan: welke opdracht beantwoordt het raadsel al half? En de begrippen bij het raadsel staan op het werkblad ('Gebruik deze begrippen'): geef ze neutrale namen (bv. 'vlakke lijn', 'aflezen', niet '150 slagen per minuut', 'hartslag 0').
+4. **Begrippencheck van het raadsel testen met echte zinnen** (een goede en een foute per raadsel): varianten matchen als stukje tekst, dus 'gelijk' vinkte ook 'tegelijk' aan, en '4,7 gram' gaf het vinkje 'gram' bij een fout antwoord. Laat een uitkomstbegrip alleen afgaan op de uitkomst (11,75 / 12).
+5. **Keuzelijsten in puzzels**: het goede antwoord stond vaak bovenaan of was de enige met 'want'. `rouleer()` in maak.py zet het nu op een wisselende plek; geef ook een afleider een 'want'.
+6. **Vakinhoud van een aanvulkaart**: tuinkers in weinig licht schiet door (wordt juist langer), dus 'lengte' was een foute maat; nu de massa. Ook kleine contexten in de opdrachten langs het bronnenlogboek halen.
+7. **Beeld**: in alle drie raadsels was de uitspraak van de klasgenoot een denkwolk terwijl de stem 'zegt' zegt: spreekballon met staartje. Personen niet door elkaar laten lopen (8.2: arm door de leerling), geen halfdoorzichtige handen, een iconisch voorwerp (Binas-icoon) in een kaartje zodat het niet als voorwerp op schaal gelezen wordt, eenheden niet in hoofdletters (`metaText` maakt 'mL' tot 'ML').
+8. **De Scribe-transcriptie zegt weinig over uitspraak**: ze gaf de stem-invoer letterlijk terug ('Bienas', 'iks-as'). Klemtoon en klank blijven op de wachtlijst voor Kamiel.
+9. **Werkmap**: kopieer bij het opzetten ook `src/scenes.js` (de kop r. 1–32); zonder dat bestand pakten de helpers hem uit de bronmap van 2.3.
+10. **Werkbladen**: tekeningen bij puzzels groter (72 mm), blokkaart groot (118 mm); kaarten breken niet, dus 4–5 bladen per bouwsteen.
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
 - 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
+- 10 dec 2026 (avond): blok 8 Werken als bioloog af (8.1 Onderzoek opzetten, 8.2 Grafieken en tabellen lezen, 8.3 Binas en rekenen, blokkaart, werkbladen); één doorlopende gistproef als rode draad; nog niet door Kamiel bekeken.

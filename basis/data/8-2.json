@@ -1,0 +1,299 @@
+{
+ "id": "8-2",
+ "code": "8.2",
+ "blok": 8,
+ "blokTitel": "Werken als bioloog",
+ "titel": "Grafieken en tabellen lezen",
+ "intro": "Meetresultaten in een tabel en een grafiek: wat staat waar, hoe lees je af, en wat doet de lijn?",
+ "film": {
+  "href": "films/basis/8-2-grafieken-en-tabellen-lezen.html",
+  "titel": "Grafieken en tabellen lezen",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Onderzoek doen in de biologie",
+   "href": "films/cellen/onderzoek-doen/index.html",
+   "tekst": "Wat zegt een grafiek wel en niet? Over meetfouten en over verband of oorzaak."
+  }
+ ],
+ "begrippen": [
+  "tabel",
+  "x-as",
+  "y-as",
+  "lijngrafiek",
+  "staafdiagram"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat staat er in de kop van een kolom in een tabel?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Alleen het eerste meetgetal",
+     "uitleg": "De getallen staan in de rijen eronder. De kop zegt wat er gemeten is."
+    },
+    {
+     "t": "Wat er gemeten is, met de eenheid",
+     "uitleg": "Goed. Bijvoorbeeld: hoogte ballon (cm). Zonder eenheid zegt een getal niets."
+    },
+    {
+     "t": "De naam van de onderzoeker",
+     "uitleg": "De kop zegt wat er in de kolom staat, met de eenheid."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat zet je op de y-as, de verticale as?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Wat je zelf verandert",
+     "uitleg": "Wat je verandert komt op de x-as, de liggende as."
+    },
+    {
+     "t": "Altijd de tijd",
+     "uitleg": "Tijd is iets wat je zelf kiest. Die komt meestal op de x-as."
+    },
+    {
+     "t": "Wat je meet",
+     "uitleg": "Goed. Bij de gistproef: de hoogte van de ballon."
+    }
+   ]
+  },
+  {
+   "vraag": "Je vergelijkt drie soorten gist. Welke grafiek past?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Een staafdiagram",
+     "uitleg": "Goed. Drie soorten zijn losse groepen; er zit niets tussen."
+    },
+    {
+     "t": "Een lijngrafiek",
+     "uitleg": "Een lijn gebruik je als de getallen doorlopen, zoals temperatuur of tijd. Soorten lopen niet door."
+    },
+    {
+     "t": "Dat maakt niet uit",
+     "uitleg": "Het maakt wel uit. Een lijn suggereert dat er iets tussen de soorten zit. Bij losse groepen teken je staven."
+    }
+   ]
+  },
+  {
+   "vraag": "Bij 25 °C is niet gemeten. Hoe vind je de hoogte daar toch?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Neem de waarde die bij 20 °C hoort",
+     "uitleg": "Dan neem je een ander punt. Tussen twee meetpunten lees je af op de lijn."
+    },
+    {
+     "t": "Zonder meting kun je niets zeggen",
+     "uitleg": "Een schatting kan wel: de lijn tussen twee meetpunten geeft hem."
+    },
+    {
+     "t": "Lees af op de lijn tussen 20 en 30 °C",
+     "uitleg": "Goed. Omhoog vanaf 25 °C tot de lijn, dan opzij naar de y-as."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "82-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<path d=\"M110,264.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,208.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,152.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,96.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,40.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,320 H584 M576,314 L584,320 L576,326\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M110,320 V26 M104,34 L110,26 L116,34\" style=\"stroke:#E07A5F;stroke-width:2.5\"/><path d=\"M110.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"110.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">0</text><path d=\"M202.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"202.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">10</text><path d=\"M294.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"294.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">20</text><path d=\"M386.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"386.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">30</text><path d=\"M478.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"478.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">40</text><path d=\"M570.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"570.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">50</text><path d=\"M103,320.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"326.0\" text-anchor=\"end\" style=\"font-size:20px\">0</text><path d=\"M103,264.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"270.0\" text-anchor=\"end\" style=\"font-size:20px\">5</text><path d=\"M103,208.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"214.0\" text-anchor=\"end\" style=\"font-size:20px\">10</text><path d=\"M103,152.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"158.0\" text-anchor=\"end\" style=\"font-size:20px\">15</text><path d=\"M103,96.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"102.0\" text-anchor=\"end\" style=\"font-size:20px\">20</text><path d=\"M103,40.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"46.0\" text-anchor=\"end\" style=\"font-size:20px\">25</text><text x=\"340.0\" y=\"376\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:21px\">temperatuur (°C)</text><text transform=\"translate(48,180.0) rotate(-90)\" text-anchor=\"middle\" style=\"fill:#E07A5F;font-weight:700;font-size:21px\">hoogte ballon (cm)</text><path d=\"M202.0,275.2 L294.0,185.6 L386.0,73.6 L478.0,140.8 L570.0,297.6\" style=\"stroke:#E07A5F;stroke-width:3.5\"/><circle cx=\"202.0\" cy=\"275.2\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"294.0\" cy=\"185.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"386.0\" cy=\"73.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"478.0\" cy=\"140.8\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"570.0\" cy=\"297.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><path d=\"M294.0,320 V185.6 H110\" class=\"acc\" style=\"stroke-width:2.5;stroke-dasharray:7 6\"/>",
+   "breed": 640,
+   "hoog": 400,
+   "opdracht": "De grafiek van de gistproef. Bij 20 °C is het aflezen al voorgedaan met de gouden stippellijn.",
+   "stappen": [
+    {
+     "vraag": "Volg de stippellijn: omhoog vanaf 20 °C tot de lijn, dan opzij naar de y-as. Hoe hoog is de ballon?",
+     "velden": [
+      {
+       "label": "cm",
+       "antwoord": 12,
+       "marge": 1
+      }
+     ],
+     "uitleg": "Bij 20 °C komt de stippellijn uit bij 12 op de y-as: de ballon is 12 cm hoog.",
+     "tip": "Lees af op de verticale as, links."
+    }
+   ]
+  },
+  {
+   "id": "82-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<path d=\"M110,264.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,208.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,152.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,96.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,40.0 H570\" class=\"zacht\" style=\"stroke-width:1\"/><path d=\"M110,320 H584 M576,314 L584,320 L576,326\" style=\"stroke:#5BA4C9;stroke-width:2.5\"/><path d=\"M110,320 V26 M104,34 L110,26 L116,34\" style=\"stroke:#E07A5F;stroke-width:2.5\"/><path d=\"M110.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"110.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">0</text><path d=\"M186.7,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"186.7\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">10</text><path d=\"M263.3,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"263.3\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">20</text><path d=\"M340.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"340.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">30</text><path d=\"M416.7,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"416.7\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">40</text><path d=\"M493.3,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"493.3\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">50</text><path d=\"M570.0,320 v7\" style=\"stroke:#5BA4C9\"/><text x=\"570.0\" y=\"346\" text-anchor=\"middle\" style=\"font-size:20px\">60</text><path d=\"M103,320.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"326.0\" text-anchor=\"end\" style=\"font-size:20px\">0</text><path d=\"M103,264.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"270.0\" text-anchor=\"end\" style=\"font-size:20px\">5</text><path d=\"M103,208.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"214.0\" text-anchor=\"end\" style=\"font-size:20px\">10</text><path d=\"M103,152.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"158.0\" text-anchor=\"end\" style=\"font-size:20px\">15</text><path d=\"M103,96.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"102.0\" text-anchor=\"end\" style=\"font-size:20px\">20</text><path d=\"M103,40.0 h7\" style=\"stroke:#E07A5F\"/><text x=\"98\" y=\"46.0\" text-anchor=\"end\" style=\"font-size:20px\">25</text><text x=\"340.0\" y=\"376\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:21px\">tijd (min)</text><text transform=\"translate(48,180.0) rotate(-90)\" text-anchor=\"middle\" style=\"fill:#E07A5F;font-weight:700;font-size:21px\">hoogte ballon (cm)</text><path d=\"M110.0,320.0 L186.7,252.8 L263.3,174.4 L340.0,107.2 L416.7,73.6 L493.3,73.6 L570.0,73.6\" style=\"stroke:#E07A5F;stroke-width:3.5\"/><circle cx=\"110.0\" cy=\"320.0\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"186.7\" cy=\"252.8\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"263.3\" cy=\"174.4\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"340.0\" cy=\"107.2\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"416.7\" cy=\"73.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"493.3\" cy=\"73.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/><circle cx=\"570.0\" cy=\"73.6\" r=\"5.5\" style=\"fill:var(--oe-veld,#121A26);stroke:#E07A5F;stroke-width:2.5\"/>",
+   "breed": 640,
+   "hoog": 400,
+   "opdracht": "Dezelfde proef bij 30 °C, minuut voor minuut gemeten.",
+   "stappen": [
+    {
+     "vraag": "Wat staat er op de x-as?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de hoogte van de ballon, in cm",
+        "de tijd, in minuten",
+        "de temperatuur, in °C"
+       ],
+       "antwoord": "de tijd, in minuten"
+      }
+     ],
+     "uitleg": "Op de x-as staat de tijd: daar kies je zelf wanneer je meet."
+    },
+    {
+     "vraag": "Lees af: hoe hoog is de ballon na 25 minuten? (Daar is niet gemeten: lees af op de lijn.)",
+     "velden": [
+      {
+       "label": "cm",
+       "antwoord": 16,
+       "marge": 1
+      }
+     ],
+     "uitleg": "Halverwege 13 cm (20 min) en 19 cm (30 min): ongeveer 16 cm.",
+     "tip": "Omhoog vanaf 25 tot de lijn, dan opzij."
+    },
+    {
+     "vraag": "Wat doet de lijn van 0 tot 40 minuten?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hij stijgt",
+        "hij daalt",
+        "hij blijft gelijk"
+       ],
+       "antwoord": "hij stijgt"
+      }
+     ],
+     "uitleg": "De lijn gaat omhoog: de ballon wordt steeds groter, van 0 tot 22 cm."
+    }
+   ]
+  },
+  {
+   "id": "82-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "svg": "<rect x=\"110\" y=\"20\" width=\"440\" height=\"344\" rx=\"8\" style=\"fill:var(--oe-kaart2,#22314D)\"/><text x=\"210.0\" y=\"48\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700;font-size:22px\">dag</text><text x=\"210.0\" y=\"72\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-size:18px\">(nummer)</text><text x=\"430.0\" y=\"48\" text-anchor=\"middle\" style=\"fill:#E07A5F;font-weight:700;font-size:22px\">lengte kers</text><text x=\"430.0\" y=\"72\" text-anchor=\"middle\" style=\"fill:#E07A5F;font-size:18px\">(mm)</text><path d=\"M310,26 V358\" class=\"zacht\"/><path d=\"M116,84 H544\"/><text x=\"210.0\" y=\"111\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">0</text><text x=\"430.0\" y=\"111\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">0</text><text x=\"210.0\" y=\"151\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">1</text><text x=\"430.0\" y=\"151\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">2</text><text x=\"210.0\" y=\"191\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">2</text><text x=\"430.0\" y=\"191\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">6</text><text x=\"210.0\" y=\"231\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">3</text><text x=\"430.0\" y=\"231\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">12</text><text x=\"210.0\" y=\"271\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">4</text><text x=\"430.0\" y=\"271\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">20</text><text x=\"210.0\" y=\"311\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">5</text><text x=\"430.0\" y=\"311\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">26</text><text x=\"210.0\" y=\"351\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">6</text><text x=\"430.0\" y=\"351\" text-anchor=\"middle\" style=\"fill:var(--oe-tekst,#1B2433);font-size:22px\">30</text>",
+   "breed": 640,
+   "hoog": 384,
+   "opdracht": "Een leerling meet een week lang hoe lang tuinkers is. Je gaat haar tabel lezen en er een grafiek bij kiezen. Op het werkblad teken je de grafiek ook zelf.",
+   "tekenen": "Op papier: teken de grafiek van de tabel in het assenkruis. Zet bij elke as wat erop staat en de eenheid.",
+   "stappen": [
+    {
+     "vraag": "Wat zet je op de x-as van de grafiek?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de lengte van de kers",
+        "de dag"
+       ],
+       "antwoord": "de dag"
+      }
+     ],
+     "uitleg": "De dag kies je zelf; de lengte meet je. Wat je meet komt op de y-as."
+    },
+    {
+     "vraag": "Welk soort grafiek past?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "een staafdiagram",
+        "een lijngrafiek"
+       ],
+       "antwoord": "een lijngrafiek"
+      }
+     ],
+     "uitleg": "De tijd loopt door van dag 0 tot dag 6. Dan past een lijngrafiek."
+    },
+    {
+     "vraag": "Hoeveel millimeter groeit de kers tussen dag 2 en dag 4?",
+     "velden": [
+      {
+       "label": "mm",
+       "antwoord": 14
+      }
+     ],
+     "uitleg": "Dag 4: 20 mm. Dag 2: 6 mm. 20 − 6 = 14 mm."
+    },
+    {
+     "vraag": "Je vergelijkt de lengte van kers bij drie kleuren licht: rood, blauw en wit. Welke grafiek past dan?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "een lijngrafiek",
+        "een staafdiagram"
+       ],
+       "antwoord": "een staafdiagram"
+      }
+     ],
+     "uitleg": "Rood, blauw en wit zijn losse groepen. Er zit niets tussen. Dan teken je staven."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Een grafiek laat de hartslag zien van een leerling tijdens het hardlopen. Van minuut 2 tot minuut 4 loopt de lijn vlak, bij 150 slagen per minuut. Een klasgenoot zegt: toen stond haar hart stil. (1) Wat is er mis? (2) Wat deed haar hartslag echt in die twee minuten?",
+  "zinsstarters": [
+   "De lijn loopt vlak bij …",
+   "Een vlakke lijn betekent …",
+   "Een hart dat stilstaat …"
+  ],
+  "oefening": {
+   "id": "82-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "vlakke lijn",
+     "varianten": [
+      "gelijk",
+      "hetzelfde",
+      "constant",
+      "even snel",
+      "veranderde niet",
+      "verandert niet"
+     ]
+    },
+    {
+     "naam": "aflezen",
+     "varianten": [
+      "150"
+     ]
+    },
+    {
+     "naam": "stilstaan",
+     "varianten": [
+      "0",
+      "nul",
+      "x-as",
+      "x as",
+      "onderaan",
+      "beneden",
+      "onderin",
+      "helemaal onder"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg wat een vlakke lijn betekent.",
+    "Ik lees de hartslag af in die twee minuten.",
+    "Ik leg uit hoe de lijn eruit zou zien als het hart stilstond."
+   ],
+   "model": [
+    "Een vlakke lijn betekent niet dat er niets gebeurt. Het betekent dat de hartslag gelijk bleef.",
+    "Van minuut 2 tot minuut 4 klopte haar hart steeds 150 keer per minuut: snel, maar niet sneller of langzamer.",
+    "Als het hart had stilgestaan, was de hartslag 0. Dan lag de lijn helemaal onderaan, op de x-as."
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+# Storyboard — Basis 8.2 Grafieken en tabellen lezen (zoals gebouwd, 10 dec 2026)
+
+- **title** — klein schrift met een kale grafiek (piek, zonder getallen of as-titels) en een gistfles rechtsonder, titel op leeg navy; titel en puzzelvraag links.
+- **s01** — schrift van dichtbij: vijf getallen 4 12 22 16 2 in een rij; goud vraagteken bij 'meteen'; bij 'En nu?' kale assen met vijf punten onder de getallen; de lijn tekent bij 'grafiek', gouden ring om de piek bij 'patroon'; geen hand (weggelaten na review).
+- **s02** — titelkaart.
+- **s03** — de leerling (noor, practicum, 600 px = 1,65 m) houdt haar schriftje; labtafel (90 cm) met vijf kleine flessen (14 cm) met ballonnen van verschillende grootte; zoomcirkel 'VAN DICHTBIJ' met dezelfde flessen groot en de temperaturen 10–50 (teal); bij 'gemeten' een gouden meetring om de ballonnen, één voor één; bij 'tabel' wordt de zoomcirkel 'HAAR SCHRIFT' met een lege tabel (alleen koppen).
+- **s04** — schrift: tabel met twee kolommen, rijen verschijnen; gouden rand om de kopregel bij 'kop'; linker kop licht op + 'wat ze veranderde' (teal), eenheid °C omcirkeld; rechter kop + 'wat ze mat' (koraal), eenheid cm omcirkeld; bij 'Zonder eenheid' rechts een kaal '22' met 'MM? CM? METER?' en een koraal kruis.
+- **s05** — zelfde tabel; rij 30 goud met haar vinger, fles 30 °C met grote ballon en '22 cm'; rij 50 goud, fles 50 °C met slappe ballon en '2 cm'.
+- **s06** — de leerling met schriftje, de docent (visser, practicum, 620 px) wijst ernaar en praat; zoomcirkel 'HAAR SCHRIFT' met kale, kleurloze assen zonder getallen; bij 'temperatuur' een neutraal label 'TEMPERATUUR (°C)' met een vraagteken boven het assenstelsel (niet bij een as).
+- **q07** — vraagkaart (y-as / x-as / zelf kiezen).
+- **s08** — 'antwoord b: op de x-as'; assenstelsel met getallen; x-as wordt teal met 'x-as · wat je verandert' en titel 'TEMPERATUUR (°C)'; y-as koraal met 'y-as · wat je meet' en titel 'HOOGTE BALLON (cm)'; bij 'eenheid' lichten (°C) en (cm) goud op.
+- **s09** — vijf punten; de lijn tekent mee met haar vinger; bij 'vijfendertig' een teal streepje '35' op de x-as en rechts de tabel zonder rij voor 35 (geen vraagteken op de plek van het antwoord).
+- **q10** — vraagkaart (± 22 / ± 16 / ± 19 cm).
+- **s11** — 'antwoord c: ongeveer negentien'; in de tabel schuift een lege, koraal gestippelde rij '35' tussen 30 en 40; vinger en gouden stippellijn vanaf 35 omhoog naar de lijn, dan opzij naar de y-as; '± 19 cm' (goud) in de grafiek en '± 19' in de lege rij.
+- **s12** — temperatuurgrafiek; vinger loopt over de lijn; stijgend stuk goud 'stijgt', ring om de top 'hoogste punt · bij 30 °C', dalend stuk goud 'daalt'.
+- **s13** — links drie flessen (bakkersgist, wijngist, biergist) met koraal kruisjes ertussen bij 'niets tussen'; rechts in het schrift assen 'SOORT GIST' / 'HOOGTE BALLON (cm)'; bij 'lijn' een lijn door drie punten, doorgekruist; bij 'staven' groeien drie staven, label 'staafdiagram'.
+- **s14** — bladzijde slaat om; nieuwe grafiek 'TIJD (min)' tegen hoogte; de lijn tekent minuut na minuut mee, minutenteller en een fles bij 30 °C waarvan de ballon meegroeit; ring om 40 op de x-as; vlakke stuk goud 'blijft gelijk', '22 cm' bij de ballon; suikerklontje wordt een gestippelde hoogte 'SUIKER OP'.
+- **s15** — schrift met tabel ('tabel · precieze getallen') en kleine grafiek met de aflees-stippellijn bij 35 ('grafiek · het patroon'); rechts 'x-as wat je verandert' (teal), 'y-as wat je meet' (koraal), drie lijntjes stijgen · dalen · gelijk.
+- **s16** — grafiek hartslag (0–200 slagen per minuut) tegen tijd (0–6 min), lijn zonder punten; vlak stuk 2–4 min goud, ringen om 2 en 4 en om 150 op de y-as; een klasgenoot (sam, figurant, zonder naam) wijst met spreekballon 'Toen stond haar hart stil!'; raadselkaart 'RAADSEL · Wat is er mis? · Wat deed haar hartslag echt?'; blijft staan tot het einde.

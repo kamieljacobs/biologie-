@@ -1,0 +1,59 @@
+{
+ "slug": "8-2-grafieken-en-tabellen-lezen",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=8-2",
+ "title": "Grafieken en tabellen lezen",
+ "sub": "tabel, x-as, y-as en aflezen",
+ "puzzle": "Vijf getallen in een schrift. Wat vertellen ze je, en hoe zie je dat in één keer?",
+ "meta": "blok 8 werken als bioloog · 8.2",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 8 Werken als bioloog",
+ "lead": "De gistproef is klaar: bij vijf temperaturen is de ballon gemeten. Je zet de metingen in een tabel met een kop en een eenheid, en maakt er een grafiek van: wat je verandert op de x-as, wat je meet op de y-as. Je leest een waarde af die niet in de tabel staat, beschrijft wat de lijn doet en ziet wanneer je een staafdiagram kiest.",
+ "endHaak": "wat deed de hartslag van de hardloopster echt toen de lijn vlak liep?",
+ "minis": {
+  "Hoofdstuk 1": "Wat staat er boven elke kolom?",
+  "Hoofdstuk 2": "Hoe lees je een waarde af die je niet gemeten hebt?",
+  "Hoofdstuk 3": "Stijgt de lijn, daalt hij of blijft hij gelijk?",
+  "Samenvatting": "Wanneer gebruik je een tabel, en wanneer een grafiek?",
+  "Raadsel": "Wat zegt een vlakke lijn?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, de docent (in practicumkleding) en een klasgenoot als figurant. De gistmetingen zijn voorbeeldmetingen van een klas (gestileerd); de vorm volgt echte schoolproeven. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q07": {
+   "q": "De leerling maakt een grafiek van haar metingen. Op welke as komt de temperatuur?",
+   "correct": 1,
+   "explain": "Op de x-as, de liggende as. De temperatuur heeft ze zelf veranderd. Wat je verandert, komt op de x-as; wat je meet (de hoogte van de ballon), komt op de y-as."
+  },
+  "q10": {
+   "q": "Ze heeft bij 35 °C niet gemeten. Hoe groot was de ballon daar ongeveer?",
+   "correct": 2,
+   "explain": "Ongeveer negentien centimeter. Ga vanaf 35 °C recht omhoog naar de lijn en dan opzij naar de y-as. Je kunt ook tussen twee meetpunten aflezen, niet alleen bij de punten zelf."
+  }
+ },
+ "glossary": [
+  {
+   "t": "tabel",
+   "d": "Rijen en kolommen met meetwaarden; elke kolom heeft een kop met de eenheid."
+  },
+  {
+   "t": "x-as",
+   "d": "De horizontale (liggende) as; daar zet je wat je verandert."
+  },
+  {
+   "t": "y-as",
+   "d": "De verticale (staande) as; daar zet je wat je meet."
+  },
+  {
+   "t": "lijngrafiek",
+   "d": "Meetpunten met een lijn ertussen; voor getallen die doorlopen, zoals temperatuur of tijd."
+  },
+  {
+   "t": "staafdiagram",
+   "d": "Losse staven; voor groepen die niet doorlopen, zoals soorten gist."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Je meet hoe hoog een plant wordt bij verschillende hoeveelheden licht. Wat zet je op de y-as?<br>a. de hoeveelheid licht<br>b. de hoogte van de plant<br>c. de tijd in dagen <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. de hoogte van de plant. Die meet je; wat je meet komt op de y-as. De hoeveelheid licht verander je zelf, die komt op de x-as.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Je vergelijkt hoeveel gas vier soorten gist maken. Welke grafiek kies je?<br>a. een staafdiagram, want de soorten zijn losse groepen<br>b. een lijngrafiek, want je hebt meer dan drie metingen<br>c. een lijngrafiek, want gas loopt door <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>a. een staafdiagram. Soorten gist zijn losse groepen; er zit niets tussen twee soorten in. Een lijn tussen de groepen zou betekenen dat er waarden tussen liggen.</p></details></div>\n<div class=\"q\"><p><b>3.</b> In de grafiek van de gistproef in de tijd loopt de lijn na veertig minuten vlak, bij 22 cm. Een klasgenoot zegt: 'Toen was de ballon leeg.' Klopt dat? Leg uit. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Nee (1p). Een vlakke lijn betekent dat de waarde gelijk blijft: de ballon bleef 22 cm. Er kwam alleen geen gas meer bij (1p). Leeg (nul) zou betekenen dat de lijn op de x-as ligt.</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 8 Werken als bioloog, bouwsteen 8.2. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Bouwt voort op 8.1 (de gistproef opzetten: wat je verandert, meet en gelijk houdt). Geen correlatie of oorzaak, geen extrapoleren, geen schaalverdeling kiezen in detail; zelf een grafiek tekenen hoort bij de opdrachten.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Klassiek opgebouwd: cold open, drie hoofdstukken, samenvatting, raadsel. Look Schema; het schrift van de leerling is het vaste beeld (tabel, assenstelsel, staafdiagram). Kleurtaal van het hele blok: teal = wat je verandert (x-as), koraal = wat je meet (y-as), goud = aflezen en focus.</p>\n<ul><li><b>Cold open</b> Vijf getallen in een schrift; daaronder verschijnt dezelfde reeks als grafiek zonder getallen, met een duidelijke piek.</li>\n<li><b>H1 De tabel</b> De leerling heeft de ballonnen gemeten (vijf flessen, van dichtbij). In haar schrift een tabel met twee kolommen: links de temperatuur (°C), rechts de hoogte van de ballon (cm); de eenheden lichten op. Aflezen bij 30 °C (22 cm) en 50 °C (2 cm), met de twee flessen ernaast.</li>\n<li><b>H2 Aflezen</b> De docent vraagt er een grafiek van te maken. Vraag 1 (misvatting: wat je verandert komt op de y-as): de assen zijn tijdens de vraag neutraal, zonder titels en getallen. Daarna x-as teal (temperatuur), y-as koraal (hoogte), eenheden goud. Punten en lijn; vraag 2 (misvatting: je kunt alleen bij meetpunten aflezen): de ballon bij 35 °C, de tabel ernaast heeft geen rij voor 35. Aflezen met gouden stippellijnen: omhoog naar de lijn, opzij naar de y-as, ongeveer 19 cm.</li>\n<li><b>H3 Wat doet de lijn?</b> Stijgt, hoogste punt bij 30 °C, daalt. Bij drie soorten gist een staafdiagram in plaats van een lijn (misvatting: een lijn tussen losse groepen). Op de volgende bladzijde de ballon bij 30 °C in de tijd: de lijn wordt na 40 minuten vlak; de ballon blijft even groot, want de suiker is op (de vlakke lijn ligt níet op nul).</li>\n<li><b>Samenvatting</b> Tabel voor precieze getallen, grafiek voor het patroon; x-as = wat je verandert, y-as = wat je meet; stijgt, daalt of blijft gelijk.</li>\n<li><b>Raadsel</b> Hartslag tijdens het hardlopen, vlak van minuut 2 tot 4 bij 150 slagen per minuut; een klasgenoot zegt dat haar hart toen stilstond. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film laat de vlakke lijn alleen bij de gist zien.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Hoogte van de ballon boven de hals na 1 uur bij 10, 20, 30, 40, 50 °C</td><td>4, 12, 22, 16, 2 cm (35 °C afgelezen: ± 19 cm)</td><td>≈</td><td><b>voorbeeldmetingen van een klas</b> (gestileerd); vorm volgens echte schoolproeven: meeste gas rond 30–35 °C, minder bij 40 °C, bijna niets bij 50 °C (NVON LA 2.10.1; UBC Expedition)</td></tr>\n<tr><td>Ballon bij 30 °C in de tijd</td><td>0, 6, 13, 19, 22, 22, 22 cm (0–60 min); vlak na ± 40 min</td><td>≈</td><td>voorbeeldmetingen; gasproductie stopt als de suiker op is (Wikipedia, Ethanol fermentation); het tijdstip hangt af van de hoeveelheid suiker en gist</td></tr>\n<tr><td>Drie soorten gist (staafdiagram)</td><td>bakkersgist 20, wijngist 14, biergist 9 cm</td><td>—</td><td>verzonnen voorbeeld om de vorm van een staafdiagram te laten zien; geen meting</td></tr>\n<tr><td>x-as / y-as, tabelkop met eenheid, lijngrafiek of staafdiagram</td><td>wat je verandert op de x-as, wat je meet op de y-as</td><td>✓</td><td>conventie in methodes en syllabus (vaardigheden)</td></tr>\n<tr><td>Hartslag tijdens hardlopen (raadsel)</td><td>van 70 naar 150 slagen per minuut, vlak van minuut 2 tot 4</td><td>≈</td><td>plausibele waarde voor een tiener bij rustig hardlopen; alleen context</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>De gistmetingen zijn voorbeeldmetingen, geen echte meetserie: in een echte klas liggen de waarden anders en spreiden de herhalingen.</li>\n<li>Waarom de gist bij 50 °C bijna stopt (te warm, eiwitten raken beschadigd) wordt niet uitgelegd.</li>\n<li>Aflezen tussen twee meetpunten gaat ervan uit dat de lijn tussen de punten recht loopt; in werkelijkheid kan de top tussen 30 en 40 °C liggen.</li>\n<li>De hoogte van de ballon boven de hals (gemeten met een liniaal) staat voor de hoeveelheid gas; de ballon rekt niet precies gelijkmatig uit.</li>\n<li>De drie gistsoorten in het staafdiagram zijn een verzonnen voorbeeld.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 8.2 (stap 1–4) en het werkblad van blok 8: in stap 4 lossen leerlingen het raadsel van de hartslag op; daar staat de modeluitleg.</li>\n<li>Laat leerlingen hun eigen metingen uit de gistproef van 8.1 in een tabel zetten en er een lijngrafiek van tekenen (x-as temperatuur, y-as hoogte, eenheden erbij).</li>\n<li>Geef een paar grafieken uit het nieuws of een app (temperatuur, stappen per dag) en laat leerlingen per grafiek zeggen: wat staat op de x-as, wat op de y-as, en wat doet de lijn?</li></ul>\n</section>\n"
+}

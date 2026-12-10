@@ -164,3 +164,173 @@ def microscoop(x=150, y=40, s=1.0):
 
 
 MICRO_ANK = {'oculair': (128 - 12, 20), 'objectief': (129, 190), 'preparaat': (100, 211), 'lamp': (129, 300)}
+
+
+# ------------------------------------------------------------------ blok 8 Werken als bioloog
+# Kleurtaal als in de films: teal = wat je verandert, koraal = wat je meet, grijs = gelijk houden, goud = focus.
+TEAL, KORAAL, OKER = '#5BA4C9', '#E07A5F', '#C9A35C'
+
+
+def gistfles(x, yb, s=1.0, ballon=0.0):
+    """Erlenmeyer met gist en suikerwater, ballon op de hals. (x, yb) = midden onderkant; ballon = doorsnede in px."""
+    u = 10 * s
+    H, B, N, nh = 14 * u, 4.25 * u, 1.4 * u, 3.2 * u
+    yt = yb - H
+    pad = (f'M{x-N:.1f},{yt:.1f} L{x-N:.1f},{yt+nh:.1f} L{x-B:.1f},{yb-5*s:.1f} Q{x-B:.1f},{yb:.1f} {x-B+6*s:.1f},{yb:.1f} '
+           f'L{x+B-6*s:.1f},{yb:.1f} Q{x+B:.1f},{yb:.1f} {x+B:.1f},{yb-5*s:.1f} L{x+N:.1f},{yt+nh:.1f} L{x+N:.1f},{yt:.1f}')
+    yv = yb - 3.6 * u
+    s_ = f'<clipPath id="fl{int(x)}{int(yb)}"><path d="{pad} Z"/></clipPath>'
+    s_ += f'<rect x="{x-B:.1f}" y="{yv:.1f}" width="{2*B:.1f}" height="{yb-yv:.1f}" clip-path="url(#fl{int(x)}{int(yb)})" style="fill:rgba(201,163,92,.35);stroke:none"/>'
+    s_ += f'<path d="{pad}" style="stroke-width:2.5"/>'
+    s_ += f'<rect x="{x-N-2:.1f}" y="{yt-9*s:.1f}" width="{2*N+4:.1f}" height="{12*s:.1f}" rx="3"/>'
+    if ballon > 12 * s:
+        r = ballon / 2; cy = yt - 9 * s - r * 0.92 - 4 * s
+        s_ += f'<path d="M{x-N*0.8:.1f},{yt-9*s:.1f} C{x-N:.1f},{cy+r*0.8:.1f} {x-r:.1f},{cy+r*0.4:.1f} {x-r:.1f},{cy:.1f} A{r:.1f},{r:.1f} 0 0 1 {x+r:.1f},{cy:.1f} C{x+r:.1f},{cy+r*0.4:.1f} {x+N:.1f},{cy+r*0.8:.1f} {x+N*0.8:.1f},{yt-9*s:.1f} Z" style="fill:rgba(216,226,236,.15)"/>'
+        top = cy - r
+    else:
+        s_ += f'<path d="M{x-N:.1f},{yt-9*s:.1f} Q{x-N*0.6:.1f},{yt-22*s:.1f} {x+2*s:.1f},{yt-26*s:.1f} Q{x+14*s:.1f},{yt-20*s:.1f} {x+N:.1f},{yt-9*s:.1f} Z"/>'
+        top = yt - 26 * s
+    return s_, {'ballon': (x, top + 6), 'vloeistof': (x, yb - 18 * s), 'fles': (x, yb - H * 0.45)}
+
+
+def waterbak_svg(x, yb, w, h, temp=None):
+    yw = yb - h * 0.62
+    s = f'<rect x="{x+2}" y="{yw:.1f}" width="{w-4}" height="{yb-yw-2:.1f}" style="fill:rgba(46,111,191,.18);stroke:none"/>'
+    s += f'<path d="M{x},{yb-h} V{yb} H{x+w} V{yb-h}" style="stroke-width:2.5"/>'
+    tx = x + w - 20
+    s += f'<rect x="{tx-5}" y="{yb-h-30}" width="10" height="{h+18}" rx="5"/><circle cx="{tx}" cy="{yb-16}" r="7" style="fill:{KORAAL};stroke:none"/>'
+    if temp is not None:
+        s += f'<text x="{tx}" y="{yb-h-40}" text-anchor="middle" style="fill:{TEAL};font-weight:700">{temp} °C</text>'
+    return s, {'thermometer': (tx, yb - h - 10), 'water': (x + w * 0.3, yb - h * 0.3)}
+
+
+def gistproef():
+    """Drie waterbakken (10, 30, 50 °C) met een gistfles; ankers voor de puzzel/schema."""
+    s = ''; ank = {}
+    for i, (T, b) in enumerate([(10, 22), (30, 121), (50, 0)]):  # doorsnede = 0,55 × hoogte (4 / 22 / 2 cm) bij 10 px per cm
+        x0 = 40 + i * 195
+        w_, a1 = waterbak_svg(x0, 380, 160, 110, T)
+        f_, a2 = gistfles(x0 + 66, 372, 1.0, b)
+        s += w_ + f_
+        if i == 1: ank.update(a1); ank.update(a2)
+    return s, ank
+
+
+def kers_lamp():
+    """Lamp links; drie bakjes tuinkers op 20, 50 en 80 cm ervandaan (1 cm = 6 px). Hoe verder, hoe minder groen (laag 2 van 8.1)."""
+    s = '<path d="M40,150 H70 V250 H40 Z" style="fill:rgba(224,182,74,.3)"/><path d="M70,165 L100,140 M70,200 H104 M70,235 L100,260" class="acc"/>'
+    s += '<text x="55" y="138" text-anchor="middle" style="font-size:22px">LAMP</text><path d="M55,250 V320 M30,320 H80"/>'
+    s += '<path d="M70,320 H630" class="zacht"/>'
+    for i, cm in enumerate([20, 50, 80]):
+        xx = 70 + cm * 6 - 45
+        s += f'<rect x="{xx}" y="290" width="90" height="30" rx="5"/>'
+        a = [0.75, 0.45, 0.2][i]
+        for k in range(6):
+            px = xx + 10 + k * 14
+            s += f'<path d="M{px},290 V252" style="stroke:#7FC48F;stroke-width:2"/><ellipse cx="{px-5}" cy="252" rx="6" ry="3.5" style="fill:rgba(127,196,143,{a});stroke:#7FC48F;stroke-width:1.5"/><ellipse cx="{px+5}" cy="252" rx="6" ry="3.5" style="fill:rgba(127,196,143,{a});stroke:#7FC48F;stroke-width:1.5"/>'
+        s += f'<path d="M70,{350+i*0}" /><text x="{xx+45}" y="350" text-anchor="middle" style="fill:{TEAL};font-weight:700;font-size:24px">{cm} cm</text>'
+    return s
+
+
+def appel():
+    """Twee halve appelplakjes: links met citroensap, rechts zonder (laag 3 van 8.1)."""
+    s = ''
+    for i, (xx, bruin) in enumerate([(170, 0.1), (450, 0.6)]):
+        s += f'<path d="M{xx-90},230 A90,95 0 1 0 {xx+90},230 Z" style="fill:rgba(240,230,200,{0.35})"/>'
+        s += f'<path d="M{xx-90},230 A90,95 0 1 0 {xx+90},230 Z" style="fill:rgba(140,90,58,{bruin});stroke:none"/>'
+        s += f'<path d="M{xx-90},230 A90,95 0 1 0 {xx+90},230 Z"/>'
+        s += f'<circle cx="{xx-14}" cy="270" r="5" class="vul"/><circle cx="{xx+14}" cy="270" r="5" class="vul"/>'
+        s += f'<text x="{xx}" y="380" text-anchor="middle">{"MET CITROENSAP" if i == 0 else "ZONDER"}</text>'
+    s += '<path d="M120,150 q8,-30 20,-6 q-6,18 -20,6 z" style="fill:rgba(224,182,74,.35)"/>'
+    return s
+
+
+def grafiek_svg(punten, xmin, xmax, xstap, ymin, ymax, ystap, xtitel, ytitel, hl=None, x0=110, y0=40, w=460, h=280, staven=None, lijn=True):
+    """Lijngrafiek of staafdiagram als SVG; hl = x-waarde om met gouden stippellijnen af te lezen."""
+    X = lambda v: x0 + (v - xmin) / (xmax - xmin) * w
+    Y = lambda v: y0 + h - (v - ymin) / (ymax - ymin) * h
+    s = ''
+    v = ymin + ystap
+    while v <= ymax + 1e-9:
+        s += f'<path d="M{x0},{Y(v):.1f} H{x0+w}" class="zacht" style="stroke-width:1"/>'; v += ystap
+    s += f'<path d="M{x0},{y0+h} H{x0+w+14} M{x0+w+6},{y0+h-6} L{x0+w+14},{y0+h} L{x0+w+6},{y0+h+6}" style="stroke:{TEAL};stroke-width:2.5"/>'
+    s += f'<path d="M{x0},{y0+h} V{y0-14} M{x0-6},{y0-6} L{x0},{y0-14} L{x0+6},{y0-6}" style="stroke:{KORAAL};stroke-width:2.5"/>'
+    if not staven:
+        v = xmin
+        while v <= xmax + 1e-9:
+            s += f'<path d="M{X(v):.1f},{y0+h} v7" style="stroke:{TEAL}"/><text x="{X(v):.1f}" y="{y0+h+26}" text-anchor="middle" style="font-size:20px">{str(v).replace(".", ",")}</text>'; v += xstap
+    v = ymin
+    while v <= ymax + 1e-9:
+        s += f'<path d="M{x0-7},{Y(v):.1f} h7" style="stroke:{KORAAL}"/><text x="{x0-12}" y="{Y(v)+6:.1f}" text-anchor="end" style="font-size:20px">{str(v).replace(".", ",")}</text>'; v += ystap
+    s += f'<text x="{x0+w/2}" y="{y0+h+56}" text-anchor="middle" style="fill:{TEAL};font-weight:700;font-size:21px">{xtitel}</text>'
+    s += f'<text transform="translate({x0-62},{y0+h/2}) rotate(-90)" text-anchor="middle" style="fill:{KORAAL};font-weight:700;font-size:21px">{ytitel}</text>'
+    if staven:
+        n = len(staven); bw = w / n * 0.5
+        for i, (lab, val) in enumerate(staven):
+            cx = x0 + w * (i + .5) / n
+            s += f'<rect x="{cx-bw/2:.1f}" y="{Y(val):.1f}" width="{bw:.1f}" height="{y0+h-Y(val):.1f}" style="fill:rgba(224,122,95,.4);stroke:{KORAAL}"/><text x="{cx:.1f}" y="{y0+h+26}" text-anchor="middle">{lab}</text>'
+    elif punten:
+        if lijn:
+            s += '<path d="M' + ' L'.join(f'{X(a):.1f},{Y(b):.1f}' for a, b in punten) + f'" style="stroke:{KORAAL};stroke-width:3.5"/>'
+        for a, b in punten:
+            s += f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="5.5" style="fill:var(--oe-veld,#121A26);stroke:{KORAAL};stroke-width:2.5"/>'
+    if hl is not None:
+        for i in range(len(punten) - 1):
+            (a0, b0), (a1, b1) = punten[i], punten[i + 1]
+            if a0 <= hl <= a1:
+                vy = b0 + (b1 - b0) * (hl - a0) / (a1 - a0)
+                s += f'<path d="M{X(hl):.1f},{y0+h} V{Y(vy):.1f} H{x0}" class="acc" style="stroke-width:2.5;stroke-dasharray:7 6"/>'
+                break
+    return s
+
+
+def tabel_svg(koppen, rijen, x=60, y=30, kw=(240, 260), rh=40):
+    """Tabel als SVG: koppen = [(naam, eenheid, kleur)], rijen = [[...]]"""
+    W_ = sum(kw); kh = 64
+    s = f'<rect x="{x}" y="{y}" width="{W_}" height="{kh + rh*len(rijen)}" rx="8" style="fill:var(--oe-kaart2,#22314D)"/>'
+    cx = x
+    for (naam, eenh, kl), w_ in zip(koppen, kw):
+        s += f'<text x="{cx+w_/2}" y="{y+28}" text-anchor="middle" style="fill:{kl};font-weight:700;font-size:22px">{naam}</text><text x="{cx+w_/2}" y="{y+52}" text-anchor="middle" style="fill:{kl};font-size:18px">({eenh})</text>'
+        if cx > x: s += f'<path d="M{cx},{y+6} V{y+kh+rh*len(rijen)-6}" class="zacht"/>'
+        cx += w_
+    s += f'<path d="M{x+6},{y+kh} H{x+W_-6}"/>'
+    for i, r in enumerate(rijen):
+        cx = x
+        for v, w_ in zip(r, kw):
+            s += f'<text x="{cx+w_/2}" y="{y+kh+rh*i+27}" text-anchor="middle" style="fill:var(--oe-tekst,#1B2433);font-size:22px">{v}</text>'; cx += w_
+    return s
+
+
+def maatbeker():
+    """Maatbeker van 1 liter met 1000 mL-schaal, half gevuld (8.3 laag 1)."""
+    s = '<path d="M200,60 L210,380 H390 L400,60" style="stroke-width:2.5"/><rect x="211" y="305" width="178" height="74" style="fill:rgba(46,111,191,.2);stroke:none"/>'
+    for k in range(11):
+        yy = 380 - k * 30
+        s += f'<path d="M{392-k*0.3:.0f},{yy} h-{24 if k % 5 == 0 else 12}"/>'
+        if k % 5 == 0: s += f'<text x="420" y="{yy+5}">{k*100} mL</text>'
+    s += '<text x="300" y="40" text-anchor="middle" style="font-weight:700">1 LITER</text>'
+    return s
+
+
+def honderd_blokjes(n_vol=21, x=180, y=40, z=28):
+    """10 × 10 blokjes, n_vol gekleurd: procent = per honderd."""
+    s = ''
+    for i in range(100):
+        r, k = divmod(i, 10)
+        st = f'fill:rgba(224,182,74,.55);stroke:#E0B64A' if i < n_vol else 'fill:none'
+        s += f'<rect x="{x+k*z}" y="{y+r*z}" width="{z-4}" height="{z-4}" rx="3" style="{st}"/>'
+    s += f'<text x="{x+5*z}" y="{y+10*z+30}" text-anchor="middle">{n_vol} VAN DE 100 = {n_vol} %</text>'
+    return s
+
+
+def ademteug():
+    """Twee staven: ingeademde en uitgeademde lucht, met het deel zuurstof (8.3 laag 3)."""
+    s = ''
+    for i, (lab, pct) in enumerate([('INGEADEMD', 21), ('UITGEADEMD', 16)]):
+        x0 = 140 + i * 230; top = 60; hh = 280
+        s += f'<rect x="{x0}" y="{top}" width="120" height="{hh}" rx="6"/>'
+        s += f'<rect x="{x0}" y="{top+hh-hh*pct/100:.0f}" width="120" height="{hh*pct/100:.0f}" rx="6" style="fill:rgba(91,164,201,.4);stroke:none"/>'
+        s += f'<text x="{x0+60}" y="{top+hh-hh*pct/100-10:.0f}" text-anchor="middle" style="fill:{TEAL};font-weight:700">{pct} %</text>'
+        s += f'<text x="{x0+60}" y="{top+hh+30}" text-anchor="middle">{lab}</text>'
+    s += '<text x="320" y="36" text-anchor="middle">ÉÉN ADEMTEUG = 500 mL · BLAUW = ZUURSTOF</text>'
+    return s

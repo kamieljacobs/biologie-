@@ -1,0 +1,274 @@
+{
+ "id": "8-3",
+ "code": "8.3",
+ "blok": 8,
+ "blokTitel": "Werken als bioloog",
+ "titel": "Binas en rekenen",
+ "intro": "Opzoeken in Binas, kijken naar de eenheid, en rekenen met procent en met liter, milliliter, gram en milligram.",
+ "film": {
+  "href": "films/basis/8-3-binas-en-rekenen.html",
+  "titel": "Binas en rekenen",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Adem in, adem uit",
+   "href": "films/gaswisseling/1-adem-in-adem-uit.html",
+   "tekst": "Wat gebeurt er met de lucht die je inademt? Over je longen en gaswisseling."
+  }
+ ],
+ "begrippen": [
+  "Binas",
+  "register",
+  "eenheid",
+  "procent",
+  "milliliter"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Hoe vind je iets in Binas?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Je bladert vanaf de eerste bladzijde",
+     "uitleg": "Dat kan, maar het duurt lang. Achterin staat het register."
+    },
+    {
+     "t": "Je zoekt het bladzijdenummer op",
+     "uitleg": "Binas werkt met tabelnummers. Het register verwijst naar een tabel."
+    },
+    {
+     "t": "Via het register achterin, naar een tabel",
+     "uitleg": "Goed. Het register is een lijst van a tot z, met bij elk woord het nummer van de tabel."
+    }
+   ]
+  },
+  {
+   "vraag": "Hoeveel milliliter is 2 liter?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "2000 mL",
+     "uitleg": "Goed. 2 × 1000 = 2000 mL."
+    },
+    {
+     "t": "200 mL",
+     "uitleg": "Eén liter is 1000 mL, geen 100. Dus 2 × 1000."
+    },
+    {
+     "t": "0,002 mL",
+     "uitleg": "Dat is de verkeerde kant op. Van liter naar milliliter doe je keer 1000."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat betekent 21 procent?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Precies 21 milliliter",
+     "uitleg": "Procent is geen hoeveelheid. Hoeveel het is, hangt af van het geheel."
+    },
+    {
+     "t": "21 van elke 100",
+     "uitleg": "Goed. Procent = per honderd."
+    },
+    {
+     "t": "21 van elke 1000",
+     "uitleg": "Procent is per honderd, niet per duizend."
+    }
+   ]
+  },
+  {
+   "vraag": "Hoeveel is 10 procent van 400 mL?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "10 mL",
+     "uitleg": "Deel eerst door 100: 400 ÷ 100 = 4. Dan keer 10."
+    },
+    {
+     "t": "4 mL",
+     "uitleg": "Dat is 1 procent. Je moet nog keer 10."
+    },
+    {
+     "t": "40 mL",
+     "uitleg": "Goed. 400 ÷ 100 = 4; 4 × 10 = 40 mL."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "83-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<path d=\"M200,60 L210,380 H390 L400,60\" style=\"stroke-width:2.5\"/><rect x=\"211\" y=\"305\" width=\"178\" height=\"74\" style=\"fill:rgba(46,111,191,.2);stroke:none\"/><path d=\"M392,380 h-24\"/><text x=\"420\" y=\"385\">0 mL</text><path d=\"M392,350 h-12\"/><path d=\"M391,320 h-12\"/><path d=\"M391,290 h-12\"/><path d=\"M391,260 h-12\"/><path d=\"M390,230 h-24\"/><text x=\"420\" y=\"235\">500 mL</text><path d=\"M390,200 h-12\"/><path d=\"M390,170 h-12\"/><path d=\"M390,140 h-12\"/><path d=\"M389,110 h-12\"/><path d=\"M389,80 h-24\"/><text x=\"420\" y=\"85\">1000 mL</text><text x=\"300\" y=\"40\" text-anchor=\"middle\" style=\"font-weight:700\">1 LITER</text>",
+   "breed": 640,
+   "hoog": 400,
+   "opdracht": "Eén liter is 1000 milliliter. Van groot (liter) naar klein (milliliter): keer 1000.",
+   "stappen": [
+    {
+     "vraag": "Een glas bevat 0,25 liter. Voorgedaan: 0,25 × 1000 = … mL",
+     "velden": [
+      {
+       "label": "mL",
+       "antwoord": 250
+      }
+     ],
+     "uitleg": "0,25 × 1000 = 250 mL.",
+     "tip": "Keer 1000: de komma drie plaatsen naar rechts."
+    }
+   ]
+  },
+  {
+   "id": "83-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<rect x=\"180\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"208\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"236\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"264\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"292\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"320\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"348\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"376\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"404\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"432\" y=\"40\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"180\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"208\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"236\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"264\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"292\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"320\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"348\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"376\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"404\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"432\" y=\"68\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"180\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:rgba(224,182,74,.55);stroke:#E0B64A\"/><rect x=\"208\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"96\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"124\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"152\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"180\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"208\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"236\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"264\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"180\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"208\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"236\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"264\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"292\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"320\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"348\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"376\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"404\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><rect x=\"432\" y=\"292\" width=\"24\" height=\"24\" rx=\"3\" style=\"fill:none\"/><text x=\"320\" y=\"350\" text-anchor=\"middle\">21 VAN DE 100 = 21 %</text>",
+   "breed": 640,
+   "hoog": 370,
+   "opdracht": "Lucht bestaat voor 21 % uit zuurstof. Procent betekent: per honderd. Een kind ademt rustig 300 mL lucht in.",
+   "stappen": [
+    {
+     "vraag": "Stap 1 is voorgedaan: 300 ÷ 100 = 3. Hoeveel mL zuurstof zit er in 300 mL lucht? 3 × 21 = … mL",
+     "velden": [
+      {
+       "label": "mL",
+       "antwoord": 63
+      }
+     ],
+     "uitleg": "3 × 21 = 63 mL zuurstof."
+    },
+    {
+     "vraag": "Is 21 % van 300 mL hetzelfde als 21 mL?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ja",
+        "nee"
+       ],
+       "antwoord": "nee"
+      }
+     ],
+     "uitleg": "Nee. 21 % is 21 van elke 100. In 300 mL zitten drie keer 100, dus 63 mL."
+    }
+   ]
+  },
+  {
+   "id": "83-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "svg": "<rect x=\"140\" y=\"60\" width=\"120\" height=\"280\" rx=\"6\"/><rect x=\"140\" y=\"281\" width=\"120\" height=\"59\" rx=\"6\" style=\"fill:rgba(91,164,201,.4);stroke:none\"/><text x=\"200\" y=\"271\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700\">21 %</text><text x=\"200\" y=\"370\" text-anchor=\"middle\">INGEADEMD</text><rect x=\"370\" y=\"60\" width=\"120\" height=\"280\" rx=\"6\"/><rect x=\"370\" y=\"295\" width=\"120\" height=\"45\" rx=\"6\" style=\"fill:rgba(91,164,201,.4);stroke:none\"/><text x=\"430\" y=\"285\" text-anchor=\"middle\" style=\"fill:#5BA4C9;font-weight:700\">16 %</text><text x=\"430\" y=\"370\" text-anchor=\"middle\">UITGEADEMD</text><text x=\"320\" y=\"36\" text-anchor=\"middle\">ÉÉN ADEMTEUG = 500 mL · BLAUW = ZUURSTOF</text>",
+   "breed": 640,
+   "hoog": 380,
+   "opdracht": "Bij één ademteug adem je 500 mL lucht in en 500 mL uit. Ingeademde lucht bevat 21 % zuurstof, uitgeademde lucht 16 %.",
+   "stappen": [
+    {
+     "vraag": "Hoeveel mL zuurstof adem je in?",
+     "tip": "Deel door 100, keer het procent.",
+     "velden": [
+      {
+       "label": "mL",
+       "antwoord": 105
+      }
+     ],
+     "uitleg": "500 ÷ 100 = 5; 5 × 21 = 105 mL."
+    },
+    {
+     "vraag": "Hoeveel mL zuurstof adem je uit?",
+     "velden": [
+      {
+       "label": "mL",
+       "antwoord": 80
+      }
+     ],
+     "uitleg": "5 × 16 = 80 mL."
+    },
+    {
+     "vraag": "Hoeveel mL zuurstof houdt je lichaam per ademteug over?",
+     "velden": [
+      {
+       "label": "mL",
+       "antwoord": 25
+      }
+     ],
+     "uitleg": "105 − 80 = 25 mL. Die zuurstof gaat in je bloed."
+    },
+    {
+     "vraag": "Een vitaminetablet bevat 0,5 gram vitamine C. Hoeveel milligram is dat?",
+     "tip": "Eén gram is 1000 milligram.",
+     "velden": [
+      {
+       "label": "mg",
+       "antwoord": 500
+      }
+     ],
+     "uitleg": "0,5 × 1000 = 500 mg."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Op een pak melk staat: per 100 mL 4,7 gram koolhydraten. Je schenkt een glas van 250 mL in. Een klasgenoot zegt: in mijn glas zit dus 4,7 gram koolhydraten. (1) Wat is er mis? (2) Hoeveel gram zit er echt in het glas?",
+  "zinsstarters": [
+   "Op het pak staat …",
+   "Dat klopt niet, want …",
+   "In het glas zit …"
+  ],
+  "oefening": {
+   "id": "83-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf je uitleg met je berekening erin. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "per 100 mL",
+     "varianten": [
+      "per 100",
+      "per honderd",
+      "100 ml",
+      "honderd milliliter",
+      "honderd ml"
+     ]
+    },
+    {
+     "naam": "omrekenen",
+     "varianten": [
+      "2,5",
+      "2.5",
+      "tweeënhalf",
+      "tweeenhalf",
+      "twee en een half",
+      "tweeënhalve"
+     ]
+    },
+    {
+     "naam": "gram",
+     "varianten": [
+      "11,75",
+      "11.75",
+      "11,8",
+      "11.8",
+      "12 g",
+      "12 gram",
+      "twaalf",
+      "ruim elf",
+      "bijna 12"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg wat \"per 100 mL\" betekent.",
+    "Ik reken uit hoeveel keer 100 mL er in het glas zit.",
+    "Ik reken het aantal gram koolhydraten in het glas uit."
+   ],
+   "model": [
+    "Op het pak staat de hoeveelheid per 100 mL. Het glas bevat geen 100 mL, maar 250 mL.",
+    "Het glas is 250 ÷ 100 = 2,5 keer zo groot. Dus 2,5 × 4,7 = 11,75 gram.",
+    "In het glas zit dus ongeveer 12 gram koolhydraten, en niet 4,7 gram."
+   ]
+  }
+ }
+}

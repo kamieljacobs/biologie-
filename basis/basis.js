@@ -222,7 +222,7 @@
     thema(); new MutationObserver(thema).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
     var verder = el('nav', 'bs-verder-nav');
-    var volg = { '2-1': '2-2', '2-2': '2-3' }[d.id];
+    var volg = (function (m) { return m && m[2] !== '3' ? m[1] + '-' + (+m[2] + 1) : null; })(/^(\d+)-([12])$/.exec(d.id) && /^(\d+)-(\d)$/.exec(d.id));
     verder.innerHTML = (volg ? '<a class="knop" href="bouwsteen.html?b=' + volg + '">Volgende bouwsteen →</a>' : '<a class="knop" href="blok.html?b=' + d.blok + '">Naar de blokkaart →</a>') +
       '<a class="knop stil" href="index.html#b' + d.blok + '">Terug naar de leerlijn</a>' +
       '<span class="bs-print">Op papier: <a href="werkbladen/' + d.id + '-werkblad.pdf">werkblad (pdf)</a> · <a href="werkbladen/' + d.id + '-antwoorden.pdf">antwoordblad</a></span>';

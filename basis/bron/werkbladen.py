@@ -49,8 +49,11 @@ ol.mc .bol.vol{background:#2C7A43;border-color:#2C7A43}
 .teken svg text{fill:var(--oe-zacht);stroke:none;font:500 15px 'IBM Plex Mono',monospace}
 .teken svg .acc{stroke:var(--oe-goud)} .teken svg .vul{fill:var(--oe-lijn);stroke:none} .teken svg .zacht{opacity:.45}
 .teken svg .wijs{stroke:#545F70;stroke-width:1.2;stroke-dasharray:4 4} .teken svg .wijspunt{fill:#9A6E0C;stroke:none}
-.teken.klein svg{height:42mm}
-.klad{border:1px dashed #9AA3B2;border-radius:2mm;height:26mm;margin-top:2mm;padding:1mm 2mm;font-size:8.5pt;color:#6B7687}
+.teken.klein svg{height:72mm}
+.teken.mini svg{height:38mm}
+.teken.groot svg{height:118mm}
+.raster{display:block;margin:2mm auto 0;width:120mm;height:80mm}
+.klad{border:1px dashed #9AA3B2;border-radius:2mm;height:18mm;margin-top:2mm;padding:1mm 2mm;font-size:8.5pt;color:#6B7687}
 .bank{display:flex;flex-wrap:wrap;gap:2mm;margin-top:2mm;font-size:10.5pt}
 .bank b{font:600 8pt 'IBM Plex Mono',monospace;color:#8A650C;letter-spacing:.06em;align-self:center}
 .bank span{border:1px dashed #3A4658;border-radius:5mm;padding:.6mm 3mm}
@@ -79,11 +82,11 @@ def schema_svg(o, antwoorden=False):
     """de tekening met lege genummerde vakjes (of ingevuld op het antwoordblad)"""
     W, H, VB = o.get('breed', 640), o.get('hoog', 440), o.get('vakbreed', 150)
     s = o['svg']
-    if o['id'].startswith('b2'):  # blokkaart: genummerde rondjes op de pijl, antwoorden op regels eronder
+    if __import__('re').match(r'b\d+-laag', o['id']):  # blokkaart: genummerde rondjes op de pijl, antwoorden op regels eronder
         for k, v in enumerate(o['vakjes']):
             s += f'<circle cx="{v["x"]}" cy="{v["y"]}" r="17" style="fill:#fff;stroke:#9A6E0C;stroke-width:2"/><text x="{v["x"]}" y="{v["y"]+6}" text-anchor="middle" style="font:700 17px \'IBM Plex Mono\';fill:#8A650C">{k+1}</text>'
-        regels = ''.join(f'<div class="stap"><div><b>{k+1}.</b> {E(o["vakjes"][k]["uitleg"].split(" ")[0])} → … → {E(o["vakjes"][k]["uitleg"].split(" ")[-1])}</div><div class="lijn">{E(v["naam"]) if antwoorden else ""}</div></div>' for k, v in enumerate(o['vakjes']))
-        return f'<div class="teken"><svg viewBox="0 0 {W} {H}">{s}</svg></div>' + regels
+        regels = ''.join(f'<div class="stap"><div><b>{k+1}.</b> {E(o["vakjes"][k].get("van") or o["vakjes"][k]["uitleg"].split(" ")[0])} → … → {E(o["vakjes"][k].get("naar") or o["vakjes"][k]["uitleg"].split(" ")[-1])}</div><div class="lijn">{E(v["naam"]) if antwoorden else ""}</div></div>' for k, v in enumerate(o['vakjes']))
+        return f'<div class="teken groot"><svg viewBox="0 0 {W} {H}">{s}</svg></div>' + regels
     for k, v in enumerate(o['vakjes']):
         w = max(VB, 9.5 * len(v['naam']) + 30)
         s += f'<line class="wijs" x1="{v["x"]}" y1="{v["y"]}" x2="{v["punt"][0]}" y2="{v["punt"][1]}"/><circle class="wijspunt" cx="{v["punt"][0]}" cy="{v["punt"][1]}" r="4.5"/>'
@@ -97,25 +100,27 @@ def schema_svg(o, antwoorden=False):
 def laag_html(o, antwoorden):
     opdr = (o['opdracht'].replace('Sleep de goede naam naar het vakje', 'Schrijf de goede naam in het vakje')
             .replace('Sleep het goede werkwoord naar het vakje', 'Schrijf het goede werkwoord op de regel'))
+    lang = o['soort'] == 'puzzel' and len(o.get('stappen', [])) > 3
     h = f'<div class="kaart"><h3>{E(o["titel"])}</h3><p>{E(opdr)}</p>'
     if o['soort'] == 'schema':
         h += schema_svg(o, antwoorden)
         namen = sorted([v['naam'] for v in o['vakjes']] + o.get('afleiders', []), key=str.lower)
         if not antwoorden:
             h += '<div class="bank"><b>NAMEN</b>' + ''.join(f'<span>{E(n)}</span>' for n in namen) + '</div>'
-            h += '<p class="hulp" style="margin-top:2mm">' + ('Schrijf bij elk nummer het goede werkwoord op de regel.' if o['id'].startswith('b2') else 'Schrijf bij elk nummer de goede naam in het vakje.') + '</p>'
+            h += '<p class="hulp" style="margin-top:2mm">' + ('Schrijf bij elk nummer het goede werkwoord op de regel.' if __import__('re').match(r'b\d+-laag', o['id']) else 'Schrijf bij elk nummer de goede naam in het vakje.') + '</p>'
         else:
             h += '<ol style="margin:2mm 0 0;font-size:10pt">' + ''.join(f'<li><b>{E(v["naam"])}</b>: {E(v.get("uitleg", ""))}</li>' for v in o['vakjes']) + '</ol>'
             if o.get('afleiders'):
                 h += f'<p class="hulp">Hoort er niet bij: {E(", ".join(o["afleiders"]))}.</p>'
     elif o['soort'] == 'puzzel':
         if o.get('svg'):
-            h += f'<div class="teken klein" style="margin:0 auto 2mm"><svg viewBox="0 0 {o.get("breed",640)} {o.get("hoog",400)}">{o["svg"]}</svg></div>'
+            h += f'<div class="teken klein{" mini" if lang else ""}" style="margin:0 auto 2mm"><svg viewBox="0 0 {o.get("breed",640)} {o.get("hoog",400)}">{o["svg"]}</svg></div>'
         for k, st in enumerate(o['stappen']):
             for v in st['velden']:
                 if 'opties' in v:
                     ant = v['antwoord']
-                    keuze = ' &nbsp; '.join(('● ' if antwoorden and x == ant else '○ ') + E(x) for x in v['opties'])
+                    sep = '<br>' if max(len(x) for x in v['opties']) > 22 else ' &nbsp; '
+                    keuze = sep.join(('● ' if antwoorden and x == ant else '○ ') + E(x) for x in v['opties'])
                     h += f'<div class="stap"><div><b>{k+1}.</b> {E(st["vraag"])}<br><span style="font-size:10.5pt">{keuze}</span></div><div></div></div>'
                 else:
                     a = v['antwoord'] if not isinstance(v['antwoord'], list) else v['antwoord'][0]
@@ -125,7 +130,11 @@ def laag_html(o, antwoorden):
                 h += f'<p class="hulp" style="margin:0 0 1mm 5mm">Tip: {E(st["tip"])}</p>'
             if antwoorden and st.get('uitleg'):
                 h += f'<p class="ant">{E(st["uitleg"])}</p>'
-        if not antwoorden:
+        if o.get('tekenen') and not antwoorden:
+            g = ''.join(f'<path d="M{20+k*20},10 V250" style="stroke:#C9CED6;stroke-width:.6"/>' for k in range(19)) + ''.join(f'<path d="M20,{10+k*20} H380" style="stroke:#C9CED6;stroke-width:.6"/>' for k in range(13))
+            g += '<path d="M20,250 H390 M20,250 V0" style="stroke:#3A4658;stroke-width:1.4"/>'
+            h += f'<p style="margin:2mm 0 0">{E(o["tekenen"])}</p><svg class="raster" viewBox="0 0 400 260">{g}</svg>'
+        if not antwoorden and any('opties' not in v for st in o['stappen'] for v in st['velden']):
             h += '<div class="klad">Ruimte om te rekenen</div>'
     return h + '</div>'
 
@@ -143,7 +152,7 @@ def pagina(d, antwoorden):
         h += '<p><span class="antwoord-kop">ANTWOORDEN</span></p>'
     h += f'</div><div><img src="{qr_data(url)}" alt=""><div class="qrtekst">{"Online oefenen" if blok else "Film en online oefenen"}</div></div></div>'
     if blok:
-        h += f'<section class="mag-breken"><h2><span class="nr">✦</span>Begrippenkaart in drie lagen</h2><p class="hulp">Lees elke pijl als een zin, bijvoorbeeld: een cel → wordt geregeld door → celkern. Begin bij laag 1; laag 3 doe je helemaal zelf.</p>'
+        h += f'<section class="mag-breken"><h2><span class="nr">✦</span>Begrippenkaart in drie lagen</h2><p class="hulp">Lees elke pijl als een zin, bijvoorbeeld: ' + E(d.get('voorbeeld', 'een cel → wordt geregeld door → celkern')) + '. Begin bij laag 1; laag 3 doe je helemaal zelf.</p>'
         h += ''.join(laag_html(o, antwoorden) for o in d['lagen']) + '</section>'
         return h
     if not antwoorden:
