@@ -205,6 +205,8 @@ def doc(d, antwoorden):
     return f'<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{voet}{pagina(d, antwoorden)}</body></html>'
 
 
+
+
 def main():
     png = sys.argv[sys.argv.index('--png') + 1] if '--png' in sys.argv else None
     with sync_playwright() as p:

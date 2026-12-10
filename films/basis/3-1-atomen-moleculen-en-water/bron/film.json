@@ -1,0 +1,58 @@
+{
+ "slug": "3-1-atomen-moleculen-en-water",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=3-1",
+ "title": "Atomen, moleculen en water",
+ "sub": "waar je van gemaakt bent, en wat water doet",
+ "puzzle": "Ruim de helft van wat je weegt, is water. Waar ben je van gemaakt?",
+ "meta": "blok 3 stoffen van het leven · 3.1",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 3 Stoffen van het leven",
+ "lead": "Je staat op een weegschaal: ruim de helft van je gewicht is water. Daarna zoom je in op je hand, van cellen tot atomen. Je ziet dat alles uit zo'n negentig soorten atomen bestaat, dat atomen in groepjes vastzitten als moleculen, en hoe een watermolecuul eruitziet. Met een suikerklontje in thee zie je wat oplossen is, en bij een kampvuur dat atomen niet verdwijnen.",
+ "endHaak": "hoe kunnen atomen uit brood en kaas een deel van jouw spieren worden?",
+ "minis": {
+  "Hoofdstuk 1 — Alles is atomen": "Is een atoom hetzelfde als een molecuul?",
+  "Hoofdstuk 2 — Water lost op": "Waar blijft de suiker in je thee?",
+  "Samenvatting": "Wat verdwijnt er niet?",
+  "Raadsel": "Hoe wordt een boterham een deel van jou?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage uit het castboek, zonder naam: de leerling (16). Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q06": {
+   "q": "Wat voor atomen zitten er in jou?",
+   "correct": 2,
+   "explain": "Jouw atomen zijn van dezelfde soorten als die in lucht, water en je telefoon. Er bestaan geen speciale 'levende' atomen, en een atoom leeft zelf niet: leven begint pas bij de cel."
+  },
+  "q13": {
+   "q": "Waar is de suiker nu?",
+   "correct": 0,
+   "explain": "De suiker zit nog in de thee: het klontje is uiteengevallen in losse suikermoleculen tussen de watermoleculen. Je proeft het (zoet), de weegschaal wijst hetzelfde aan, en als het water verdampt, blijft de suiker achter."
+  }
+ },
+ "glossary": [
+  {
+   "t": "atoom",
+   "d": "Het kleinste deeltje van een stof dat bij een scheikundige verandering niet verandert; er zijn zo'n 90 soorten in de natuur."
+  },
+  {
+   "t": "molecuul",
+   "d": "Een groepje atomen dat stevig aan elkaar vastzit."
+  },
+  {
+   "t": "watermolecuul",
+   "d": "Twee waterstofatomen en één zuurstofatoom (H₂O)."
+  },
+  {
+   "t": "oplossen",
+   "d": "Een stof valt uiteen in losse deeltjes die zich tussen de watermoleculen verspreiden; de stof is niet weg."
+  },
+  {
+   "t": "oplosmiddel",
+   "d": "De vloeistof waarin een stof oplost; in levende wezens is dat water."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Uit hoeveel atomen bestaat één watermolecuul? <span class=\"pts\">(1p)</span><br>A uit twee: één waterstofatoom en één zuurstofatoom<br>B uit drie: twee waterstofatomen en één zuurstofatoom<br>C uit drie: één waterstofatoom en twee zuurstofatomen</p>\n<details><summary>Antwoord</summary><p>B. Een watermolecuul bestaat uit twee waterstofatomen en één zuurstofatoom (H₂O) (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een leerling zegt: 'Als hout verbrandt, zijn de atomen van het hout weg.' Welke uitspraak klopt? <span class=\"pts\">(1p)</span><br>A Dat klopt: alleen een beetje as blijft over, de rest is verdwenen.<br>B Dat klopt niet: de atomen zitten nu in nieuwe moleculen in de lucht en een paar in de as.<br>C Dat klopt niet: alle atomen blijven in de as achter.</p>\n<details><summary>Antwoord</summary><p>B. Atomen verdwijnen niet. De moleculen van het hout vallen uit elkaar en met dezelfde atomen ontstaan nieuwe moleculen, die vooral de lucht in gaan (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Je lost een schep zout op in een glas water. Je ziet het zout niet meer. Leg uit waar het zout is gebleven en hoe je kunt laten zien dat het er nog is. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Het zout is uiteengevallen in losse deeltjes die tussen de watermoleculen zitten: het is opgelost, niet weg (1p). Bewijs, bijvoorbeeld: het water smaakt zout, het glas weegt evenveel als water en zout samen, of als je het water laat verdampen blijft het zout achter (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 3 Stoffen van het leven, bouwsteen 3.1. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie en zonder scheikunde (ook bruikbaar in de onderbouw of als herhaling). Taal B1. Begrippen: atoom, molecuul, watermolecuul, oplossen, oplosmiddel. Niet in deze film: protonen en elektronen, ionen, soorten bindingen, polariteit, waterstofbruggen, het periodiek systeem, koolhydraten, vetten en eiwitten bij naam (3.2), diffusie (3.3), vertering en verbranding (blok 4).</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel (atomen uit een boterham met kaas zitten weken later in je spieren). Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (jij en je eten bestaan uit dezelfde soorten atomen; atomen verdwijnen niet; moleculen vallen uit elkaar en met dezelfde atomen ontstaan nieuwe; water lost op en vervoert, ook in je bloed), niet het antwoord, en laat geen eten zien dat een lichaam in gaat.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Van een herkenbaar moment (op de weegschaal staan) naar atomen. Looks: Schema voor badkamer, keukentafel, moleculen en samenvatting; Macro kort voor de vensterbank en het kampvuur; Micro alleen in zoomcirkels met cellen. Moleculen staan altijd in een zoomcirkel of op een eigen vlak met 'niet op schaal'. Kleuren: zuurstof koraal, waterstof licht en klein, koolstof donkergrijs, stikstof lichtblauw; water = V-vorm; tafelsuiker (sucrose) = oker zeshoek + vijfhoek; zout = lichtgrijze blokjes; focus goud.</p>\n<ul><li><b>Cold open</b> De leerling op de weegschaal; haar silhouet loopt voor ruim de helft vol met water. Vraag: waar ben je van gemaakt?</li>\n<li><b>H1 Alles is atomen</b> Zoom van de hand naar huidcellen en daarin naar losse atomen. Rij van ± 90 bolletjes, vier lichten op (C, H, O, N). Voorspelvraag 1 (misconcepties M4 en M1): dezelfde soorten atomen als in lucht, water en een telefoon; een atoom leeft niet, een cel wel. Atoom ≠ molecuul (M2): losse bolletjes klikken in groepjes. Het watermolecuul groot (twee H, één O, V-vorm).</li>\n<li><b>H2 Water lost op</b> Lichaam ± 60 % water, cel ± 70 %. Suikerklontje in thee op een keukenweegschaal (glas én klontje staan erop). Voorspelvraag 2 (M3): in de zoomcirkel vallen suikermoleculen los tussen de watermoleculen (oplossen, oplosmiddel); de weegschaal wijst vóór en na hetzelfde aan (312 g); op een schoteltje in de zon verdampt het water en blijft een kleverig laagje suiker achter. Water vervoert stoffen in je bloed en vult je cytoplasma. Kampvuur (M5): het hout lijkt op, een paar atomen blijven in de as, de meeste zweven in nieuwe moleculen de lucht in. Een groepje van 1 C, 4 H en 4 O valt uit elkaar en vormt nieuwe moleculen met dezelfde atomen; bouwblokjes: van torentje naar bootje.</li>\n<li><b>Samenvatting</b> Vier kaartjes (atoom, molecuul, water, oplossen) en 'atomen verdwijnen niet'.</li>\n<li><b>Raadsel</b> Boterham met kaas op een bordje, de leerling in sportkleding met een zoomcirkel op spiercellen, gestippelde pijl met vraagteken; blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Soorten atomen in de natuur</td><td>zo'n negentig (90–92)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>C, H, O, N in je lichaam</td><td>'vooral' deze vier (± 96 % van het gewicht, ± 99 % van de atomen)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Water in je lichaam</td><td>ruim de helft, ongeveer zestig procent (volwassenen 50–60 %)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Water in een cel</td><td>ongeveer zeventig procent</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Watermolecuul</td><td>twee H en één O, hoek ± 105° (104,5°)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Massa bij oplossen</td><td>vóór en na even zwaar (312 g is een voorbeeldgetal)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Indampen</td><td>water verdampt, suiker blijft achter (dun laagje op een schoteltje, zomerzon)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>As van hout</td><td>'een paar' atomen in de as (as ± 0,3–0,6 % van droog hout)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Atomen als gekleurde bolletjes; je kunt ze niet met een gewone microscoop zien. 'Soorten atomen' staat voor elementen.</li>\n<li>'Atomen zitten in kleine groepjes vast' geldt voor stoffen die uit moleculen bestaan. Zout en metalen vormen roosters (geen moleculen), edelgassen bestaan uit losse atomen, en grote moleculen (eiwitten, zetmeel, 3.2) zijn geen kleine groepjes.</li>\n<li>Telefoon: een telefoon bevat koolstof en waterstof (kunststof, batterij), zuurstof (glas, oxiden) en stikstof (nitriden), maar vooral ook andere soorten (metalen, silicium). De film zegt alleen dat er geen aparte 'levende' soorten atomen bestaan.</li>\n<li>'Ongeveer zestig procent water' geldt voor jongeren en de meeste volwassenen; bij volwassen vrouwen ± 55 %, bij ouderen lager.</li>\n<li>Indampen: een dun laagje thee op een schoteltje is in de zomerzon in een à twee dagen grotendeels verdampt (± 3–7 mm water per dag); een vol glas duurt veel langer. Wat overblijft is eerst kleverig en stroperig, en er blijven ook theestofjes achter.</li>\n<li>'Atomen verdwijnen niet' geldt voor alle gewone (scheikundige) veranderingen; bij radioactief verval veranderen atomen wel, maar dat speelt hier geen rol. Verbranding wordt niet uitgelegd (blok 4); de gassen worden niet genoemd.</li>\n<li>Zout in bloed bestaat in werkelijkheid uit ionen; die worden hier niet benoemd.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 3.1: leerlingen tekenen een watermolecuul en een suikerklontje dat oplost, en schrijven bij elk plaatje één zin.</li>\n<li>Proefje: weeg een glas water met een schoteltje zout of suiker ernaast op een keukenweegschaal, los het op en weeg opnieuw. Zet daarna een beetje van de oplossing op een schoteltje in de vensterbank en kijk na een paar dagen.</li></ul>\n</section>\n"
+}

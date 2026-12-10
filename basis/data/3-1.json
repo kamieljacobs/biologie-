@@ -1,0 +1,329 @@
+{
+ "id": "3-1",
+ "code": "3.1",
+ "blok": 3,
+ "blokTitel": "Stoffen van het leven",
+ "titel": "Atomen, moleculen en water",
+ "intro": "Waar ben je van gemaakt? En waar blijft suiker als hij oplost?",
+ "terugblik": {
+  "titel": "Eerst even terug: blok 2",
+  "tekst": "Drie vragen over De cel. Ze tellen niet mee voor je niveau. Weet je het niet meer? Kijk dan de film van die bouwsteen nog even terug.",
+  "vragen": [
+   {
+    "vraag": "Wat ligt er in de celkern? (2.1)",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "De energie voor de cel",
+      "uitleg": "Energie halen gebeurt in de mitochondriën."
+     },
+     {
+      "t": "Het vocht dat de cel stevig houdt",
+      "uitleg": "Dat is de vacuole, in een plantencel."
+     },
+     {
+      "t": "De instructies voor de cel (DNA)",
+      "uitleg": "Goed. Daarmee regelt de kern wat de cel doet."
+     }
+    ]
+   },
+   {
+    "vraag": "Welke drie delen heeft een plantencel extra, vergeleken met een dierlijke cel? (2.2)",
+    "goed": 0,
+    "opties": [
+     {
+      "t": "Celwand, vacuole en bladgroenkorrels",
+      "uitleg": "Goed."
+     },
+     {
+      "t": "Celkern, celmembraan en cytoplasma",
+      "uitleg": "Die heeft een dierlijke cel ook."
+     },
+     {
+      "t": "Mitochondriën, celkern en celwand",
+      "uitleg": "Mitochondriën en een kern heeft een dierlijke cel ook."
+     }
+    ]
+   },
+   {
+    "vraag": "Hoeveel micrometer is één millimeter? (2.3)",
+    "goed": 1,
+    "opties": [
+     {
+      "t": "100 micrometer",
+      "uitleg": "Te weinig: in één millimeter passen duizend micrometer."
+     },
+     {
+      "t": "1000 micrometer",
+      "uitleg": "Goed."
+     },
+     {
+      "t": "10 micrometer",
+      "uitleg": "Veel te weinig: een cel is al zo'n 10 tot 100 micrometer."
+     }
+    ]
+   }
+  ]
+ },
+ "film": {
+  "href": "films/basis/3-1-atomen-moleculen-en-water.html",
+  "titel": "Atomen, moleculen en water",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Van molecuul tot biosfeer",
+   "href": "films/cellen/van-molecuul-tot-biosfeer.html",
+   "tekst": "Voor havo 4 en vwo 4: van atoom en molecuul tot cel, organisme en de hele aarde. Leeft een virus eigenlijk?"
+  }
+ ],
+ "begrippen": [
+  "atoom",
+  "molecuul",
+  "watermolecuul",
+  "oplossen",
+  "oplosmiddel"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat is een molecuul?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Gewoon een ander woord voor een atoom",
+     "uitleg": "Een atoom en een molecuul zijn niet hetzelfde. Een molecuul is een groepje atomen."
+    },
+    {
+     "t": "Een groepje atomen dat vastzit",
+     "uitleg": "Goed. Een watermolecuul is bijvoorbeeld een groepje van drie atomen."
+    },
+    {
+     "t": "Een heel klein levend celletje, net als een cel",
+     "uitleg": "Moleculen leven niet. Leven begint pas bij de cel."
+    }
+   ]
+  },
+  {
+   "vraag": "Waaruit bestaat een watermolecuul?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Twee waterstof en één zuurstof",
+     "uitleg": "Goed. Dat is H₂O."
+    },
+    {
+     "t": "Eén waterstof en twee zuurstof",
+     "uitleg": "Andersom: twee kleine waterstofatomen aan één zuurstofatoom."
+    },
+    {
+     "t": "Eén waterstof en één zuurstof",
+     "uitleg": "Er zitten twee waterstofatomen aan het zuurstofatoom."
+    }
+   ]
+  },
+  {
+   "vraag": "Je roert een suikerklontje door je thee. Je ziet het niet meer. Wat is er gebeurd?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "De suiker is verdwenen",
+     "uitleg": "De suiker is er nog: je proeft hem, en thee en klontje wegen samen nog net zoveel."
+    },
+    {
+     "t": "De suiker is water geworden",
+     "uitleg": "Laat je het water verdampen, dan blijft er gewoon suiker over."
+    },
+    {
+     "t": "De suiker is opgelost",
+     "uitleg": "Goed. Het klontje is uiteengevallen in losse suikermoleculen tussen de watermoleculen."
+    }
+   ]
+  },
+  {
+   "vraag": "Een kampvuur is uitgebrand. Er ligt nog maar een hoopje as. Waar zijn de meeste atomen van het hout?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Ze zijn opgebrand en bestaan niet meer",
+     "uitleg": "Atomen verdwijnen niet. Ze zitten nu in andere moleculen."
+    },
+    {
+     "t": "In nieuwe moleculen in de lucht",
+     "uitleg": "Goed. Een paar blijven in de as, de meeste zweven in nieuwe moleculen de lucht in."
+    },
+    {
+     "t": "Allemaal in het hoopje as",
+     "uitleg": "Dan zou de as net zo zwaar zijn als het hout. Er blijven maar een paar atomen in de as."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "31-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Een glas suikerwater, heel ver ingezoomd. Drie namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<path d=\"M60,120 L76,380 Q78,396 94,396 L176,396 Q192,396 194,380 L210,120\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.6\"/><path d=\"M66,190 L76,380 Q78,392 94,392 L176,392 Q190,392 194,380 L204,190 Z\" style=\"fill:rgba(91,164,201,.18);stroke:none\"/><path d=\"M66,190 Q135,198 204,190\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><circle cx=\"150\" cy=\"300\" r=\"10\" class=\"acc\" style=\"fill:none;stroke-width:2.4\"/><path d=\"M158,292 L318,118 M158,308 L318,402\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/><circle cx=\"440\" cy=\"260\" r=\"145\" style=\"fill:rgba(91,164,201,.08);stroke:#5BA4C9;stroke-width:2.6\"/><circle cx=\"439.2\" cy=\"247.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"416.3\" cy=\"248.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"427.6\" cy=\"239.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"540.0\" cy=\"250.6\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"532.7\" cy=\"228.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"544.7\" cy=\"236.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"464.8\" cy=\"362.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"452.7\" cy=\"382.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.3\" cy=\"368.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"419.1\" cy=\"184.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"407.2\" cy=\"203.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"405.6\" cy=\"189.5\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"487.7\" cy=\"184.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"481.1\" cy=\"206.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"476.0\" cy=\"193.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"472.0\" cy=\"256.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.5\" cy=\"277.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"469.5\" cy=\"270.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.8\" cy=\"241.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"372.6\" cy=\"262.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"367.9\" cy=\"249.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"505.4\" cy=\"348.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.9\" cy=\"344.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"496.0\" cy=\"337.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"534.7\" cy=\"291.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"557.4\" cy=\"293.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"545.0\" cy=\"301.3\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.9\" cy=\"362.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"395.8\" cy=\"345.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"394.2\" cy=\"360.1\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"429.4\" cy=\"146.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.9\" cy=\"141.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"442.5\" cy=\"152.6\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><g transform=\"rotate(50 414.5 303.8)\"><polygon points=\"411.7,308.8 403.0,313.8 394.3,308.8 394.3,298.8 403.0,293.8 411.7,298.8\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"411.5\" y1=\"303.8\" x2=\"419.0\" y2=\"303.8\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"429.8,295.2 436.0,303.8 429.8,312.3 419.7,309.0 419.7,298.5\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(273 347.8 196.2)\"><polygon points=\"344.9,201.2 336.3,206.2 327.6,201.2 327.6,191.2 336.3,186.2 344.9,191.2\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"344.8\" y1=\"196.2\" x2=\"352.3\" y2=\"196.2\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"363.0,187.6 369.3,196.2 363.0,204.7 353.0,201.5 353.0,190.9\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(238 356.1 317.3)\"><polygon points=\"353.2,322.3 344.6,327.3 335.9,322.3 335.9,312.3 344.6,307.3 353.2,312.3\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"353.1\" y1=\"317.3\" x2=\"360.6\" y2=\"317.3\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"371.4,308.7 377.6,317.3 371.4,325.8 361.3,322.6 361.3,312.0\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><text x=\"440\" y=\"431\" text-anchor=\"middle\" class=\"mono\" style=\"font:600 13px 'IBM Plex Mono',monospace;fill:var(--oe-zacht,#A9B5C6);stroke:none;letter-spacing:.06em\">VEEL KLEINER DAN EEN CEL · NIET OP SCHAAL</text><circle cx=\"740.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"740.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"659.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"659.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"700.0\" cy=\"150.0\" r=\"39.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"700.0\" y=\"164.7\" text-anchor=\"middle\" style=\"font:700 41px 'Source Sans 3',sans-serif;fill:#FFFFFF;stroke:none\">O</text><path d=\"M442,233 Q564,90 660,140\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/><line x1=\"300\" y1=\"40\" x2=\"427.6\" y2=\"239.2\" class=\"wijs\"/><circle cx=\"427.6\" cy=\"239.2\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"215.5\" y=\"23\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"300.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">watermolecuul</text><line x1=\"690\" y1=\"300\" x2=\"645.5\" y2=\"195.0\" class=\"wijs\"/><circle cx=\"645.5\" cy=\"195.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"600.0\" y=\"283\" width=\"180\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"690.0\" y=\"306\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">waterstofatoom</text><line x1=\"150\" y1=\"420\" x2=\"414.5\" y2=\"303.8\" class=\"wijs\"/><circle cx=\"414.5\" cy=\"303.8\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"49.0\" y=\"403\" width=\"202\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"150.0\" y=\"426\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">opgeloste suiker</text>",
+   "breed": 820,
+   "hoog": 460,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "zuurstofatoom",
+     "x": 700,
+     "y": 45,
+     "punt": [
+      700,
+      150
+     ],
+     "uitleg": "het grote atoom in het midden van een watermolecuul (O)"
+    }
+   ],
+   "afleiders": [
+    "koolstofatoom"
+   ]
+  },
+  {
+   "id": "31-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Twee namen staan er al. Zet de andere twee op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<path d=\"M60,120 L76,380 Q78,396 94,396 L176,396 Q192,396 194,380 L210,120\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.6\"/><path d=\"M66,190 L76,380 Q78,392 94,392 L176,392 Q190,392 194,380 L204,190 Z\" style=\"fill:rgba(91,164,201,.18);stroke:none\"/><path d=\"M66,190 Q135,198 204,190\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><circle cx=\"150\" cy=\"300\" r=\"10\" class=\"acc\" style=\"fill:none;stroke-width:2.4\"/><path d=\"M158,292 L318,118 M158,308 L318,402\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/><circle cx=\"440\" cy=\"260\" r=\"145\" style=\"fill:rgba(91,164,201,.08);stroke:#5BA4C9;stroke-width:2.6\"/><circle cx=\"439.2\" cy=\"247.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"416.3\" cy=\"248.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"427.6\" cy=\"239.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"540.0\" cy=\"250.6\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"532.7\" cy=\"228.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"544.7\" cy=\"236.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"464.8\" cy=\"362.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"452.7\" cy=\"382.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.3\" cy=\"368.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"419.1\" cy=\"184.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"407.2\" cy=\"203.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"405.6\" cy=\"189.5\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"487.7\" cy=\"184.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"481.1\" cy=\"206.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"476.0\" cy=\"193.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"472.0\" cy=\"256.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.5\" cy=\"277.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"469.5\" cy=\"270.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.8\" cy=\"241.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"372.6\" cy=\"262.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"367.9\" cy=\"249.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"505.4\" cy=\"348.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.9\" cy=\"344.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"496.0\" cy=\"337.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"534.7\" cy=\"291.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"557.4\" cy=\"293.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"545.0\" cy=\"301.3\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.9\" cy=\"362.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"395.8\" cy=\"345.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"394.2\" cy=\"360.1\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"429.4\" cy=\"146.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.9\" cy=\"141.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"442.5\" cy=\"152.6\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><g transform=\"rotate(50 414.5 303.8)\"><polygon points=\"411.7,308.8 403.0,313.8 394.3,308.8 394.3,298.8 403.0,293.8 411.7,298.8\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"411.5\" y1=\"303.8\" x2=\"419.0\" y2=\"303.8\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"429.8,295.2 436.0,303.8 429.8,312.3 419.7,309.0 419.7,298.5\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(273 347.8 196.2)\"><polygon points=\"344.9,201.2 336.3,206.2 327.6,201.2 327.6,191.2 336.3,186.2 344.9,191.2\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"344.8\" y1=\"196.2\" x2=\"352.3\" y2=\"196.2\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"363.0,187.6 369.3,196.2 363.0,204.7 353.0,201.5 353.0,190.9\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(238 356.1 317.3)\"><polygon points=\"353.2,322.3 344.6,327.3 335.9,322.3 335.9,312.3 344.6,307.3 353.2,312.3\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"353.1\" y1=\"317.3\" x2=\"360.6\" y2=\"317.3\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"371.4,308.7 377.6,317.3 371.4,325.8 361.3,322.6 361.3,312.0\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><text x=\"440\" y=\"431\" text-anchor=\"middle\" class=\"mono\" style=\"font:600 13px 'IBM Plex Mono',monospace;fill:var(--oe-zacht,#A9B5C6);stroke:none;letter-spacing:.06em\">VEEL KLEINER DAN EEN CEL · NIET OP SCHAAL</text><circle cx=\"740.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"740.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"659.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"659.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"700.0\" cy=\"150.0\" r=\"39.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"700.0\" y=\"164.7\" text-anchor=\"middle\" style=\"font:700 41px 'Source Sans 3',sans-serif;fill:#FFFFFF;stroke:none\">O</text><path d=\"M442,233 Q564,90 660,140\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/><line x1=\"300\" y1=\"40\" x2=\"427.6\" y2=\"239.2\" class=\"wijs\"/><circle cx=\"427.6\" cy=\"239.2\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"215.5\" y=\"23\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"300.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">watermolecuul</text><line x1=\"700\" y1=\"45\" x2=\"700.0\" y2=\"150.0\" class=\"wijs\"/><circle cx=\"700.0\" cy=\"150.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"615.5\" y=\"28\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"700.0\" y=\"51\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">zuurstofatoom</text>",
+   "breed": 820,
+   "hoog": 460,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "waterstofatoom",
+     "x": 690,
+     "y": 300,
+     "punt": [
+      645.5,
+      195.0
+     ],
+     "uitleg": "een van de twee kleine atomen van een watermolecuul (H)"
+    },
+    {
+     "naam": "opgeloste suiker",
+     "x": 150,
+     "y": 420,
+     "punt": [
+      414.5,
+      303.8
+     ],
+     "uitleg": "een los suikermolecuul tussen de watermoleculen: de suiker is niet weg"
+    }
+   ],
+   "afleiders": [
+    "cel"
+   ]
+  },
+  {
+   "id": "31-laag3",
+   "soort": "schema",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Zet alle vier de namen op de goede plek. Twee namen horen er niet bij.",
+   "svg": "<path d=\"M60,120 L76,380 Q78,396 94,396 L176,396 Q192,396 194,380 L210,120\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.6\"/><path d=\"M66,190 L76,380 Q78,392 94,392 L176,392 Q190,392 194,380 L204,190 Z\" style=\"fill:rgba(91,164,201,.18);stroke:none\"/><path d=\"M66,190 Q135,198 204,190\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><circle cx=\"150\" cy=\"300\" r=\"10\" class=\"acc\" style=\"fill:none;stroke-width:2.4\"/><path d=\"M158,292 L318,118 M158,308 L318,402\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/><circle cx=\"440\" cy=\"260\" r=\"145\" style=\"fill:rgba(91,164,201,.08);stroke:#5BA4C9;stroke-width:2.6\"/><circle cx=\"439.2\" cy=\"247.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"416.3\" cy=\"248.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"427.6\" cy=\"239.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"540.0\" cy=\"250.6\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"532.7\" cy=\"228.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"544.7\" cy=\"236.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"464.8\" cy=\"362.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"452.7\" cy=\"382.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.3\" cy=\"368.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"419.1\" cy=\"184.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"407.2\" cy=\"203.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"405.6\" cy=\"189.5\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"487.7\" cy=\"184.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"481.1\" cy=\"206.5\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"476.0\" cy=\"193.0\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"472.0\" cy=\"256.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.5\" cy=\"277.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"469.5\" cy=\"270.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.8\" cy=\"241.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"372.6\" cy=\"262.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"367.9\" cy=\"249.2\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"505.4\" cy=\"348.8\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"482.9\" cy=\"344.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"496.0\" cy=\"337.9\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"534.7\" cy=\"291.1\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"557.4\" cy=\"293.9\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"545.0\" cy=\"301.3\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"379.9\" cy=\"362.2\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"395.8\" cy=\"345.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"394.2\" cy=\"360.1\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"429.4\" cy=\"146.4\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"451.9\" cy=\"141.7\" r=\"7.2\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"442.5\" cy=\"152.6\" r=\"11.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><g transform=\"rotate(50 414.5 303.8)\"><polygon points=\"411.7,308.8 403.0,313.8 394.3,308.8 394.3,298.8 403.0,293.8 411.7,298.8\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"411.5\" y1=\"303.8\" x2=\"419.0\" y2=\"303.8\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"429.8,295.2 436.0,303.8 429.8,312.3 419.7,309.0 419.7,298.5\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(273 347.8 196.2)\"><polygon points=\"344.9,201.2 336.3,206.2 327.6,201.2 327.6,191.2 336.3,186.2 344.9,191.2\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"344.8\" y1=\"196.2\" x2=\"352.3\" y2=\"196.2\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"363.0,187.6 369.3,196.2 363.0,204.7 353.0,201.5 353.0,190.9\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><g transform=\"rotate(238 356.1 317.3)\"><polygon points=\"353.2,322.3 344.6,327.3 335.9,322.3 335.9,312.3 344.6,307.3 353.2,312.3\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/><line x1=\"353.1\" y1=\"317.3\" x2=\"360.6\" y2=\"317.3\" style=\"stroke:#D7A84A;stroke-width:2\"/><polygon points=\"371.4,308.7 377.6,317.3 371.4,325.8 361.3,322.6 361.3,312.0\" style=\"fill:#D7A84A47;stroke:#D7A84A;stroke-width:2\"/></g><text x=\"440\" y=\"431\" text-anchor=\"middle\" class=\"mono\" style=\"font:600 13px 'IBM Plex Mono',monospace;fill:var(--oe-zacht,#A9B5C6);stroke:none;letter-spacing:.06em\">VEEL KLEINER DAN EEN CEL · NIET OP SCHAAL</text><circle cx=\"740.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"740.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"659.5\" cy=\"181.0\" r=\"25.5\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"659.5\" y=\"190.7\" text-anchor=\"middle\" style=\"font:700 27px 'Source Sans 3',sans-serif;fill:#1B2433;stroke:none\">H</text><circle cx=\"700.0\" cy=\"150.0\" r=\"39.0\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1.2\"/><text x=\"700.0\" y=\"164.7\" text-anchor=\"middle\" style=\"font:700 41px 'Source Sans 3',sans-serif;fill:#FFFFFF;stroke:none\">O</text><path d=\"M442,233 Q564,90 660,140\" style=\"fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5\"/>",
+   "breed": 820,
+   "hoog": 460,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "watermolecuul",
+     "x": 300,
+     "y": 40,
+     "punt": [
+      427.6,
+      239.2
+     ],
+     "uitleg": "een groepje van drie atomen dat vastzit: twee waterstof en één zuurstof"
+    },
+    {
+     "naam": "zuurstofatoom",
+     "x": 700,
+     "y": 45,
+     "punt": [
+      700,
+      150
+     ],
+     "uitleg": "het grote atoom in het midden van een watermolecuul (O)"
+    },
+    {
+     "naam": "waterstofatoom",
+     "x": 690,
+     "y": 300,
+     "punt": [
+      645.5,
+      195.0
+     ],
+     "uitleg": "een van de twee kleine atomen van een watermolecuul (H)"
+    },
+    {
+     "naam": "opgeloste suiker",
+     "x": 150,
+     "y": 420,
+     "punt": [
+      414.5,
+      303.8
+     ],
+     "uitleg": "een los suikermolecuul tussen de watermoleculen: de suiker is niet weg"
+    }
+   ],
+   "afleiders": [
+    "koolstofatoom",
+    "cel"
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Je eet een boterham met kaas. Een paar weken later zitten atomen uit die boterham in je eigen spieren. Hoe kunnen atomen uit brood en kaas een deel van jou worden?",
+  "zinsstarters": [
+   "Brood en kaas bestaan uit …",
+   "Atomen …",
+   "In je lichaam …"
+  ],
+  "oefening": {
+   "id": "31-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.",
+   "begrippen": [
+    {
+     "naam": "atoom",
+     "varianten": [
+      "atoom",
+      "atomen"
+     ]
+    },
+    {
+     "naam": "molecuul",
+     "varianten": [
+      "molecuul",
+      "moleculen"
+     ]
+    },
+    {
+     "naam": "water of bloed",
+     "varianten": [
+      "water",
+      "bloed",
+      "opgelost",
+      "oplossen",
+      "vervoer"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg waar eten en mijn lichaam uit bestaan.",
+    "Ik zeg wat er met de moleculen en de atomen gebeurt.",
+    "Ik zeg hoe de stoffen bij mijn spieren komen."
+   ],
+   "model": [
+    "Brood en kaas bestaan uit moleculen, gemaakt van dezelfde soorten atomen als jij: vooral koolstof, waterstof, zuurstof en stikstof.",
+    "Atomen verdwijnen niet. Moleculen kunnen uit elkaar vallen. Kleine stukken lossen op in water, en je bloed (vooral water) vervoert opgeloste stoffen door je lichaam.",
+    "Met dezelfde atomen ontstaan nieuwe moleculen, zoals met blokjes waarmee je iets nieuws bouwt. Zo kunnen atomen uit je boterham in je spieren terechtkomen."
+   ]
+  }
+ }
+}

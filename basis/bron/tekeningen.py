@@ -619,3 +619,189 @@ def spijsvertering():
     s += '<path d="M340,222 C360,198 412,200 422,230 C432,262 412,292 378,300 C356,305 340,296 344,284 C356,288 378,284 390,268 C400,252 390,236 374,236 C362,236 354,244 346,238 Z" style="fill:rgba(224,122,95,.32);stroke:#E07A5F;stroke-width:2.4"/>'
     ank = {'mond': (320, 92), 'slokdarm': (321, 165), 'maag': (402, 246), 'dunne darm': (340, 396), 'dikke darm': (438, 400)}
     return s, ank
+# ================================================================== blok 3 Stoffen van het leven
+# Vaste reekskleuren (hw REEKSBRIEF blok 3): O koraal, H licht, C grijs, N lichtblauw; glucose oker zeshoek;
+# eiwit = kralenketen; vet = kopje met drie staarten (geel); zout = lichtgrijze blokjes.
+O_KL, H_KL, C_KL, N_KL, OKER, GEEL = '#D88E7A', '#DDE4EE', '#6F7A8A', '#7FB2E5', '#D7A84A', '#E8C65A'
+
+
+def atoom(x, y, r, soort):
+    kl = {'O': O_KL, 'H': H_KL, 'C': C_KL, 'N': N_KL}[soort]
+    tk = '#1B2433' if soort in ('H',) else '#FFFFFF'
+    fs = max(10, r * 1.05)
+    return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" style="fill:{kl};stroke:rgba(0,0,0,.25);stroke-width:1.2"/>'
+            f'<text x="{x:.1f}" y="{y + fs*0.36:.1f}" text-anchor="middle" style="font:700 {fs:.0f}px \'Source Sans 3\',sans-serif;fill:{tk};stroke:none">{soort}</text>')
+
+
+def water(x, y, s=1.0, hoek=0, letters=True):
+    """watermolecuul: O met twee H in een V (± 105°); s=1 → O straal 13"""
+    ro, rh, d = 13 * s, 8.5 * s, 17 * s
+    g = ''
+    for a in (-52.5, 52.5):
+        t = math.radians(hoek + 90 + a)
+        hx, hy = x + d * math.cos(t), y + d * math.sin(t)
+        g += (atoom(hx, hy, rh, 'H') if letters else f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{rh:.1f}" style="fill:{H_KL};stroke:rgba(0,0,0,.25);stroke-width:1"/>')
+    g += atoom(x, y, ro, 'O') if letters else f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ro:.1f}" style="fill:{O_KL};stroke:rgba(0,0,0,.25);stroke-width:1"/>'
+    return g
+
+
+def zeshoek(x, y, r, kl=OKER, vul=.28, rot=0, lw=2.2):
+    p = ' '.join(f'{x + r*math.cos(math.radians(rot + 30 + 60*i)):.1f},{y + r*math.sin(math.radians(rot + 30 + 60*i)):.1f}' for i in range(6))
+    a = int(vul * 255)
+    return f'<polygon points="{p}" style="fill:{kl}{a:02x};stroke:{kl};stroke-width:{lw}"/>'
+
+
+def zoutblokje(x, y, s=9, rot=0):
+    return f'<rect x="{x-s/2:.1f}" y="{y-s/2:.1f}" width="{s}" height="{s}" rx="1.5" transform="rotate({rot} {x:.1f} {y:.1f})" style="fill:#B8C2D0;stroke:#8C97A8;stroke-width:1"/>'
+
+
+def suiker_dubbel(x, y, r=12, rot=0):
+    """suikermolecuul (tafelsuiker) zoals in film 3.1: zeshoek + vijfhoek, oker"""
+    g = f'<g transform="rotate({rot:.0f} {x:.1f} {y:.1f})">' + zeshoek(x - r * 1.15, y, r, lw=2)
+    p5 = ' '.join(f'{x + r*1.25 + r*0.9*math.cos(math.radians(-90 + 72*i + 18)):.1f},{y + r*0.9*math.sin(math.radians(-90 + 72*i + 18)):.1f}' for i in range(5))
+    g += f'<line x1="{x - r*0.3:.1f}" y1="{y:.1f}" x2="{x + r*0.45:.1f}" y2="{y:.1f}" style="stroke:{OKER};stroke-width:2"/>'
+    return g + f'<polygon points="{p5}" style="fill:{OKER}47;stroke:{OKER};stroke-width:2"/></g>'
+
+
+def suikerwater_zoom():
+    """3.1: glas suikerwater (links) → zoomcirkel met watermoleculen en opgeloste suiker (rechts) → één watermolecuul groot."""
+    s = ''
+    # glas (± 12 cm hoog, niet op schaal met de deeltjes: zie meta-tekst)
+    s += '<path d="M60,120 L76,380 Q78,396 94,396 L176,396 Q192,396 194,380 L210,120" style="fill:none;stroke:var(--oe-lijn);stroke-width:2.6"/>'
+    s += '<path d="M66,190 L76,380 Q78,392 94,392 L176,392 Q190,392 194,380 L204,190 Z" style="fill:rgba(91,164,201,.18);stroke:none"/>'
+    s += '<path d="M66,190 Q135,198 204,190" style="fill:none;stroke:#5BA4C9;stroke-width:2"/>'
+    s += '<circle cx="150" cy="300" r="10" class="acc" style="fill:none;stroke-width:2.4"/>'
+    # zoomlijnen
+    s += '<path d="M158,292 L318,118 M158,308 L318,402" style="fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5"/>'
+    # zoomcirkel
+    cx, cy, R = 440, 260, 145
+    s += f'<circle cx="{cx}" cy="{cy}" r="{R}" style="fill:rgba(91,164,201,.08);stroke:#5BA4C9;stroke-width:2.6"/>'
+    rnd = random.Random(31)
+    plekken = []
+    for _ in range(400):
+        if len(plekken) >= 17: break
+        x, y = cx + rnd.uniform(-R + 26, R - 26), cy + rnd.uniform(-R + 26, R - 26)
+        if math.hypot(x - cx, y - cy) > R - 28: continue
+        if any(math.hypot(x - a, y - b) < 52 for a, b, _ in plekken): continue
+        plekken.append((x, y, rnd.uniform(0, 360)))
+    ank = {}
+    suiker = plekken[:3]; waters = plekken[3:]
+    for x, y, h in waters:
+        s += water(x, y, 0.85, h, letters=False)
+    for x, y, h in suiker:
+        s += suiker_dubbel(x, y, 10, rot=h)
+    ank['opgeloste suiker'] = (suiker[0][0], suiker[0][1])
+    wx, wy, _ = waters[0]
+    ank['watermolecuul'] = (wx, wy)
+    s += f'<text x="{cx}" y="{cy + R + 26}" text-anchor="middle" class="mono" style="font:600 13px \'IBM Plex Mono\',monospace;fill:var(--oe-zacht,#A9B5C6);stroke:none;letter-spacing:.06em">VEEL KLEINER DAN EEN CEL · NIET OP SCHAAL</text>'
+    # één watermolecuul groot, rechtsboven
+    bx, by = 700, 150
+    s += water(bx, by, 3.0, 0)
+    ank['zuurstofatoom'] = (bx, by)
+    t = math.radians(90 + 52.5)
+    ank['waterstofatoom'] = (bx + 17 * 3.0 * math.cos(t) - 14, by + 17 * 3.0 * math.sin(t) + 14)
+    s += f'<path d="M{wx+14:.0f},{wy-6:.0f} Q{(wx+bx)/2:.0f},{min(wy,by)-60:.0f} {bx-40},{by-10}" style="fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.4;stroke-dasharray:5 5"/>'
+    return s, ank
+
+
+def drie_moleculen():
+    """3.2: zetmeel (keten van glucose), eiwit (kralenketen van aminozuren die vouwt) en een vetmolecuul."""
+    s, ank = '', {}
+    # zetmeel: keten van zeshoeken met een kleine bocht
+    pts = []
+    for i in range(9):
+        x = 70 + i * 40; y = 95 + 12 * math.sin(i * 0.8)
+        pts.append((x, y))
+    for i in range(len(pts) - 1):
+        (a, b), (c, d) = pts[i], pts[i + 1]
+        s += f'<line x1="{a+16:.1f}" y1="{b:.1f}" x2="{c-16:.1f}" y2="{d:.1f}" style="stroke:{OKER};stroke-width:2.6"/>'
+    for i, (x, y) in enumerate(pts):
+        s += zeshoek(x, y, 16, vul=.5 if i == 4 else .28, lw=3 if i == 4 else 2.2)
+    s += '<path d="M52,128 L52,136 L396,136 L396,128" style="fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:2"/>'
+    ank['zetmeel'] = (150, 136); ank['glucose'] = pts[4]
+    s += zeshoek(pts[4][0], pts[4][1], 22, kl='#E0B64A', vul=0, lw=1.8)
+    # eiwit: kralenketen die opvouwt
+    kl = ['#D88E7A', '#5BA4C9', '#8FC47A', '#B49AD9']
+    rnd = random.Random(7)
+    keten = []
+    for i in range(24):
+        if i < 9:
+            x, y = 70 + i * 26, 245
+        else:
+            u = (i - 9) / 15
+            a = math.pi + u * 2 * math.pi * 1.15
+            rr = 64 - 26 * u
+            x, y = 366 + rr * math.cos(a), 245 + rr * 0.85 * math.sin(a)
+        keten.append((x, y))
+    for i in range(len(keten) - 1):
+        (a, b), (c, d) = keten[i], keten[i + 1]
+        s += f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{d:.1f}" style="stroke:var(--oe-lijn);stroke-width:2"/>'
+    for i, (x, y) in enumerate(keten):
+        s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" style="fill:{kl[rnd.randrange(4)]};stroke:rgba(0,0,0,.3);stroke-width:1.2"/>'
+    s += f'<circle cx="{keten[3][0]:.1f}" cy="{keten[3][1]:.1f}" r="15" class="acc" style="fill:none;stroke-width:2"/>'
+    s += '<ellipse cx="368" cy="245" rx="84" ry="70" style="fill:none;stroke:var(--oe-zacht,#A9B5C6);stroke-width:1.8;stroke-dasharray:6 5"/>'
+    ank['aminozuur'] = keten[3]; ank['eiwit'] = (368 + 84 * 0.8, 245 - 70 * 0.6)
+    # vet: kopje met drie staarten
+    hx, hy = 330, 365
+    s += f'<rect x="{hx-18}" y="{hy-48}" width="36" height="96" rx="10" style="fill:{GEEL}55;stroke:{GEEL};stroke-width:2.4"/>'
+    for k, yy in enumerate((hy - 32, hy, hy + 32)):
+        d = f'M{hx+18},{yy}'
+        for j in range(1, 11):
+            d += f' L{hx + 18 + j*16},{yy + (6 if j % 2 else -6)}'
+        s += f'<path d="{d}" style="fill:none;stroke:{GEEL};stroke-width:3;stroke-linejoin:round"/>'
+    ank['vet'] = (hx, hy)
+    return s, ank
+
+
+def beker_membraan(links, rechts, soort='suiker', pijl=None, seed=5):
+    """3.3: bak met een halfdoorlatend membraan in het midden (stippellijn met gaatjes).
+    links/rechts = aantal opgeloste deeltjes; soort 'suiker' (zeshoek) of 'zout' (blokje); pijl 'links'/'rechts' = waterpijl."""
+    s = '<rect x="40" y="60" width="560" height="300" rx="14" style="fill:rgba(91,164,201,.12);stroke:var(--oe-lijn);stroke-width:2.6"/>'
+    for y in range(64, 360, 22):
+        s += f'<line x1="320" y1="{y}" x2="320" y2="{y+12}" style="stroke:#E0B64A;stroke-width:5;stroke-linecap:round"/>'
+    rnd = random.Random(seed)
+    alle = []
+    def vul(x0, x1, n, deel):
+        out = ''; pl = []
+        for _ in range(2000):
+            if len(pl) >= n: break
+            x, y = rnd.uniform(x0, x1), rnd.uniform(90, 330)
+            if any(math.hypot(x - a, y - b) < 40 for a, b in alle): continue
+            pl.append((x, y)); alle.append((x, y))
+        for x, y in pl:
+            out += deel(x, y)
+        return out, pl
+    # watermoleculen (klein) aan beide kanten
+    for x0, x1 in ((70, 295), (345, 570)):
+        w, _ = vul(x0, x1, 9, lambda x, y: water(x, y, 0.55, rnd.uniform(0, 360), letters=False))
+        s += w
+    deel = (lambda x, y: zeshoek(x, y, 12, rot=rnd.uniform(0, 60))) if soort == 'suiker' else (lambda x, y: zoutblokje(x, y, 15, rnd.uniform(0, 45)))
+    a, pl1 = vul(70, 295, links, deel); b, pl2 = vul(345, 570, rechts, deel)
+    s += a + b
+    if pijl:
+        x1, x2 = (380, 260) if pijl == 'links' else (260, 380)
+        s += f'<path d="M{x1},40 L{x2},40" style="stroke:#5BA4C9;stroke-width:4;fill:none"/><path d="M{x2},40 l{12 if pijl=="links" else -12},-8 v16 z" style="fill:#5BA4C9;stroke:none"/>'
+    s += '<text x="180" y="392" text-anchor="middle" style="font:700 18px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">LINKS</text>'
+    s += '<text x="460" y="392" text-anchor="middle" style="font:700 18px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">RECHTS</text>'
+    return s
+
+
+def cel_in_zeewater():
+    """3.3 kaart 3: één plantencel (celwand, membraan, vacuole) in zeewater met veel zout erbuiten."""
+    s = '<rect x="30" y="40" width="580" height="330" rx="16" style="fill:rgba(91,164,201,.12);stroke:var(--oe-lijn);stroke-width:2.4"/>'
+    s += '<rect x="200" y="110" width="240" height="190" rx="26" style="fill:rgba(127,196,143,.10);stroke:#7FC48F;stroke-width:7"/>'
+    s += '<rect x="212" y="122" width="216" height="166" rx="20" style="fill:none;stroke:var(--oe-lijn);stroke-width:2"/>'
+    s += '<rect x="250" y="145" width="150" height="118" rx="36" style="fill:rgba(91,164,201,.25);stroke:#5BA4C9;stroke-width:2"/>'
+    s += '<circle cx="235" cy="160" r="15" style="fill:rgba(140,123,191,.4);stroke:#8C7BBF;stroke-width:2"/>'
+    rnd = random.Random(9)
+    for x, y in ((300, 190), (350, 230)):
+        s += zoutblokje(x, y, 13, rnd.uniform(0, 45))
+    pl = []
+    for _ in range(3000):
+        if len(pl) >= 18: break
+        x, y = rnd.uniform(52, 588), rnd.uniform(62, 350)
+        if 180 < x < 460 and 90 < y < 320: continue
+        if any(math.hypot(x - a, y - b) < 42 for a, b in pl): continue
+        pl.append((x, y)); s += zoutblokje(x, y, 14, rnd.uniform(0, 45))
+    s += '<text x="320" y="395" text-anchor="middle" style="font:700 17px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">EEN PLANTENCEL IN ZEEWATER</text>'
+    return s

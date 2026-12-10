@@ -12,7 +12,7 @@ Per blok: **blokkaart** in 3 lagen (unieke werkwoorden op de pijlen) + werkblad.
 
 ## Werkwijze
 1. **Haal binnen** volgens CLAUDE.md 'Snelste start', plus `git sparse-checkout add '/basis/**' '/js/**' '/scripts/**' '/films/basis/**' '/films/vervolg/sport-9-topsport-en-school/bron/**'`.
-2. **Engine**: werkmap `hw/` buiten de repo. Kopieer `films/basis/8-3-binas-en-rekenen/bron/bouw/*` en `bron/src/*` naar `hw/engine/` (laat `src/scenes.js` staan: de kop r. 1–32 is nodig; `bouw/pak_basis.py` zet een film terug in `films/basis/`, `bouw/maakinfo_basis.py` schrijft info.md) (build.py leest al `terugHref` uit film.py). Straat: `films/vervolg/BOUWEN.md`; volledig voorbeeld per film: `films/basis/2-1-de-dierlijke-cel/bron/` (film.py, sections.html, src/scenes_b21.js, teken_b21.js, reeksbrief.md, brief.md). Gedeelde reekstekeningen in `teken_basis.js`: breid dat bestand uit met de tekeningen van het nieuwe blok en kopieer het daarna naar elke bronmap.
+2. **Engine**: werkmap `hw/` buiten de repo. Kopieer `films/basis/8-3-binas-en-rekenen/bron/bouw/*` en `bron/src/*` naar `hw/engine/` (laat `src/scenes.js` staan: de kop r. 1–32 is nodig; `bouw/pak_basis.py` zet een film terug in `films/basis/`, `bouw/maakinfo_basis.py` schrijft info.md) (build.py leest al `terugHref` uit film.py). Straat: `films/vervolg/BOUWEN.md`; volledig voorbeeld per film: `films/basis/2-1-de-dierlijke-cel/bron/` (film.py, sections.html, src/scenes_b21.js, teken_b21.js, reeksbrief.md, brief.md). Gedeelde reekstekeningen in `teken_basis.js`: breid dat bestand uit met de tekeningen van het nieuwe blok en kopieer het daarna naar elke bronmap. Sinds blok 3 bevat `teken_basis.js` ook de moleculen (atoom, watermolecuul, glucose, zetmeel, eiwitketen, vet, zout, beker, membraan; nieuwste versie in `films/basis/3-3-diffusie-en-osmose/bron/src/`).
 3. **Reeksbrief** per blok (naar `films/basis/2-1-de-dierlijke-cel/bron/reeksbrief.md`): grenzen per film (wat níet, want dat komt in een ander blok), kleuren, cast (Noor als leerling, mevrouw Visser als docent, nooit een naam in beeld of stem), per object de echte maat en de schaal per scène (les 6).
 4. **Feiten eerst** (les 3): bronnenlogboek af vóór het inspreken.
 5. **Helpers**: één per film, met een bouwbrief zoals `basis/bron/BRIEF-BOUW8.md` (nieuwste; pas blok en paden aan). Zet daarin ook de lessen uit ONTWERP.md 'Lessen uit blok 8' (antwoordlabel bij Vragen uit, spreekballon, geen overlap van personen). Daarna een frisse beeldreviewer per film (C10-checklist, groottes, labels), herstel, herbouw.
@@ -30,7 +30,7 @@ Vaste tekst (vul `<N>` en `<naam>` in):
 
 > Ga verder met Basis biologie op mijn site (repo kamieljacobs/biologie-). Haal de repo binnen volgens "Snelste start" in CLAUDE.md en volg basis/WERKPROMPT.md. Bouw blok <N> "<naam>" helemaal af (3 films, opdrachten online en als werkblad met antwoordblad, blokkaart), op dezelfde manier als de pilot blok 2. Werk zelfstandig met meerdere feedbackrondes en sluit af met commit + push en een korte lijst wat ik moet bekijken.
 
-Volgorde en namen: 1 Wat is leven? · 8 Werken als bioloog · 3 Stoffen van het leven · 4 Energie · 5 Je lichaam als systeem · 6 Doorgeven · 7 Samenleven.
+Volgorde en namen: 1 Wat is leven? · 8 Werken als bioloog · 3 Stoffen van het leven (af, 10 dec 2026) · 4 Energie · 5 Je lichaam als systeem · 6 Doorgeven · 7 Samenleven.
 
 Als laatste, na alle acht blokken:
 

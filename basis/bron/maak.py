@@ -261,6 +261,213 @@ def b23():
     }
 
 
+# ------------------------------------------------------------------ 3.1 Atomen, moleculen en water
+P31 = {'watermolecuul': (300, 40), 'zuurstofatoom': (700, 45), 'waterstofatoom': (690, 300), 'opgeloste suiker': (150, 420)}
+UITLEG31 = {'watermolecuul': 'een groepje van drie atomen dat vastzit: twee waterstof en één zuurstof',
+            'zuurstofatoom': 'het grote atoom in het midden van een watermolecuul (O)',
+            'waterstofatoom': 'een van de twee kleine atomen van een watermolecuul (H)',
+            'opgeloste suiker': 'een los suikermolecuul tussen de watermoleculen: de suiker is niet weg'}
+
+TERUG3 = {'titel': 'Eerst even terug: blok 2', 'tekst': 'Drie vragen over De cel. Ze tellen niet mee voor je niveau. Weet je het niet meer? Kijk dan de film van die bouwsteen nog even terug.',
+          'vragen': [
+              {'vraag': 'Wat ligt er in de celkern? (2.1)', 'goed': 2, 'opties': [
+                  {'t': 'De energie voor de cel', 'uitleg': 'Energie halen gebeurt in de mitochondriën.'},
+                  {'t': 'Het vocht dat de cel stevig houdt', 'uitleg': 'Dat is de vacuole, in een plantencel.'},
+                  {'t': 'De instructies voor de cel (DNA)', 'uitleg': 'Goed. Daarmee regelt de kern wat de cel doet.'}]},
+              {'vraag': 'Welke drie delen heeft een plantencel extra, vergeleken met een dierlijke cel? (2.2)', 'goed': 0, 'opties': [
+                  {'t': 'Celwand, vacuole en bladgroenkorrels', 'uitleg': 'Goed.'},
+                  {'t': 'Celkern, celmembraan en cytoplasma', 'uitleg': 'Die heeft een dierlijke cel ook.'},
+                  {'t': 'Mitochondriën, celkern en celwand', 'uitleg': 'Mitochondriën en een kern heeft een dierlijke cel ook.'}]},
+              {'vraag': 'Hoeveel micrometer is één millimeter? (2.3)', 'goed': 1, 'opties': [
+                  {'t': '100 micrometer', 'uitleg': 'Te weinig: in één millimeter passen duizend micrometer.'},
+                  {'t': '1000 micrometer', 'uitleg': 'Goed.'},
+                  {'t': '10 micrometer', 'uitleg': 'Veel te weinig: een cel is al zo\'n 10 tot 100 micrometer.'}]},
+          ]}
+
+
+def b31():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['zuurstofatoom'], 'Kaart 1 · bijna alles gegeven', 'Een glas suikerwater, heel ver ingezoomd. Drie namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('koolstofatoom',)),
+        (['waterstofatoom', 'opgeloste suiker'], 'Kaart 2 · de helft zelf', 'Twee namen staan er al. Zet de andere twee op de goede plek. Eén naam hoort er niet bij.', ('cel',)),
+        (list(P31), 'Kaart 3 · helemaal zelf', 'Zet alle vier de namen op de goede plek. Twee namen horen er niet bij.', ('koolstofatoom', 'cel')),
+    ]):
+        o = labelschema(T.suikerwater_zoom, P31, open_, f'31-laag{k+1}', titel, opdr, afl, breed=820, hoog=460, vakbreed=150)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG31[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '3-1', 'code': '3.1', 'blok': 3, 'blokTitel': 'Stoffen van het leven', 'titel': 'Atomen, moleculen en water',
+        'intro': 'Waar ben je van gemaakt? En waar blijft suiker als hij oplost?',
+        'terugblik': TERUG3,
+        'film': {'href': 'films/basis/3-1-atomen-moleculen-en-water.html', 'titel': 'Atomen, moleculen en water', 'duur': '± 3 min'},
+        'meer': [{'titel': 'Van molecuul tot biosfeer', 'href': 'films/cellen/van-molecuul-tot-biosfeer.html', 'tekst': 'Voor havo 4 en vwo 4: van atoom en molecuul tot cel, organisme en de hele aarde. Leeft een virus eigenlijk?'}],
+        'begrippen': ['atoom', 'molecuul', 'watermolecuul', 'oplossen', 'oplosmiddel'],
+        'ophalen': [
+            {'vraag': 'Wat is een molecuul?', 'goed': 1, 'opties': [
+                {'t': 'Gewoon een ander woord voor een atoom', 'uitleg': 'Een atoom en een molecuul zijn niet hetzelfde. Een molecuul is een groepje atomen.'},
+                {'t': 'Een groepje atomen dat vastzit', 'uitleg': 'Goed. Een watermolecuul is bijvoorbeeld een groepje van drie atomen.'},
+                {'t': 'Een heel klein levend celletje, net als een cel', 'uitleg': 'Moleculen leven niet. Leven begint pas bij de cel.'}]},
+            {'vraag': 'Waaruit bestaat een watermolecuul?', 'goed': 0, 'opties': [
+                {'t': 'Twee waterstof en één zuurstof', 'uitleg': 'Goed. Dat is H₂O.'},
+                {'t': 'Eén waterstof en twee zuurstof', 'uitleg': 'Andersom: twee kleine waterstofatomen aan één zuurstofatoom.'},
+                {'t': 'Eén waterstof en één zuurstof', 'uitleg': 'Er zitten twee waterstofatomen aan het zuurstofatoom.'}]},
+            {'vraag': 'Je roert een suikerklontje door je thee. Je ziet het niet meer. Wat is er gebeurd?', 'goed': 2, 'opties': [
+                {'t': 'De suiker is verdwenen', 'uitleg': 'De suiker is er nog: je proeft hem, en thee en klontje wegen samen nog net zoveel.'},
+                {'t': 'De suiker is water geworden', 'uitleg': 'Laat je het water verdampen, dan blijft er gewoon suiker over.'},
+                {'t': 'De suiker is opgelost', 'uitleg': 'Goed. Het klontje is uiteengevallen in losse suikermoleculen tussen de watermoleculen.'}]},
+            {'vraag': 'Een kampvuur is uitgebrand. Er ligt nog maar een hoopje as. Waar zijn de meeste atomen van het hout?', 'goed': 1, 'opties': [
+                {'t': 'Ze zijn opgebrand en bestaan niet meer', 'uitleg': 'Atomen verdwijnen niet. Ze zitten nu in andere moleculen.'},
+                {'t': 'In nieuwe moleculen in de lucht', 'uitleg': 'Goed. Een paar blijven in de as, de meeste zweven in nieuwe moleculen de lucht in.'},
+                {'t': 'Allemaal in het hoopje as', 'uitleg': 'Dan zou de as net zo zwaar zijn als het hout. Er blijven maar een paar atomen in de as.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Je eet een boterham met kaas. Een paar weken later zitten atomen uit die boterham in je eigen spieren. Hoe kunnen atomen uit brood en kaas een deel van jou worden?',
+            'zinsstarters': ['Brood en kaas bestaan uit …', 'Atomen …', 'In je lichaam …'],
+            'oefening': {'id': '31-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'atoom', 'varianten': ['atoom', 'atomen']},
+                                       {'naam': 'molecuul', 'varianten': ['molecuul', 'moleculen']},
+                                       {'naam': 'water of bloed', 'varianten': ['water', 'bloed', 'opgelost', 'oplossen', 'vervoer']}],
+                         'checklist': ['Ik zeg waar eten en mijn lichaam uit bestaan.', 'Ik zeg wat er met de moleculen en de atomen gebeurt.', 'Ik zeg hoe de stoffen bij mijn spieren komen.'],
+                         'model': ['Brood en kaas bestaan uit moleculen, gemaakt van dezelfde soorten atomen als jij: vooral koolstof, waterstof, zuurstof en stikstof.',
+                                   'Atomen verdwijnen niet. Moleculen kunnen uit elkaar vallen. Kleine stukken lossen op in water, en je bloed (vooral water) vervoert opgeloste stoffen door je lichaam.',
+                                   'Met dezelfde atomen ontstaan nieuwe moleculen, zoals met blokjes waarmee je iets nieuws bouwt. Zo kunnen atomen uit je boterham in je spieren terechtkomen.']}},
+    }
+
+
+# ------------------------------------------------------------------ 3.2 Koolhydraten, vetten, eiwitten
+P32 = {'zetmeel': (110, 180), 'glucose': (330, 40), 'aminozuur': (110, 320), 'eiwit': (560, 120), 'vet': (560, 290)}
+UITLEG32 = {'zetmeel': 'een lange keten van glucose; de voorraad van planten',
+            'glucose': 'één ringetje: een kleine suiker, brandstof voor je cellen',
+            'aminozuur': 'één kraal: de bouwsteen van een eiwit (er zijn 20 soorten)',
+            'eiwit': 'een keten van aminozuren die zich opvouwt',
+            'vet': 'een kopje met drie lange staarten'}
+
+
+def b32():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['glucose'], 'Kaart 1 · bijna alles gegeven', 'Vier namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('water',)),
+        (['zetmeel', 'aminozuur'], 'Kaart 2 · de helft zelf', 'Zet de ontbrekende namen op de goede plek. Let op: een keten en één bouwsteen ervan hebben elk een eigen naam. Eén naam hoort er niet bij.', ('water',)),
+        (list(P32), 'Kaart 3 · helemaal zelf', 'Zet alle vijf de namen op de goede plek. Twee namen horen er niet bij.', ('water', 'celmembraan')),
+    ]):
+        o = labelschema(T.drie_moleculen, P32, open_, f'32-laag{k+1}', titel, opdr, afl, breed=640, hoog=440, vakbreed=140)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG32[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '3-2', 'code': '3.2', 'blok': 3, 'blokTitel': 'Stoffen van het leven', 'titel': 'Koolhydraten, vetten, eiwitten',
+        'intro': 'Drie soorten grote moleculen: waar zijn ze van gemaakt, en wat doen ze?',
+        'film': {'href': 'films/basis/3-2-koolhydraten-vetten-eiwitten.html', 'titel': 'Koolhydraten, vetten, eiwitten', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Wat zit er in je eten?', 'href': 'films/voeding/1-wat-zit-er-in-je-eten.html', 'tekst': 'Voor havo 4 en vwo 4: voedingsstoffen, en waarom een vegan extra op eiwit let.'},
+                 {'titel': 'Voeding en beweging', 'href': 'films/onderbouw/32c/1-voeding-en-beweging/index.html', 'tekst': 'Wat heeft je lichaam nodig, en waarom werden zeelui ziek?'}],
+        'begrippen': ['koolhydraat', 'glucose', 'zetmeel', 'vet', 'eiwit', 'aminozuur'],
+        'ophalen': [
+            {'vraag': 'Waar is zetmeel van gemaakt?', 'goed': 0, 'opties': [
+                {'t': 'Uit glucose-ringetjes, aan elkaar vast', 'uitleg': 'Goed. Honderden tot duizenden glucose-ringetjes vormen samen één keten zetmeel.'},
+                {'t': 'Uit één grote suiker, in één stuk', 'uitleg': 'Zetmeel is geen één stuk. Het is een lange keten van kleine ringetjes.'},
+                {'t': 'Uit een eigen stof, los van suiker', 'uitleg': 'Zetmeel en suiker horen bij elkaar: zetmeel is een keten van glucose, een suiker.'}]},
+            {'vraag': 'In welk eten zit veel eiwit?', 'goed': 2, 'opties': [
+                {'t': 'In brood, pasta en aardappel', 'uitleg': 'Daarin zit vooral zetmeel: een koolhydraat.'},
+                {'t': 'In boter, olie en slagroom', 'uitleg': 'Daarin zit vooral vet.'},
+                {'t': 'In vlees, vis, bonen en ei', 'uitleg': 'Goed. Eiwit zit niet alleen in het wit van een ei.'}]},
+            {'vraag': 'Waarvoor gebruikt je lichaam vet?', 'goed': 1, 'opties': [
+                {'t': 'Vooral om je spieren mee te bouwen', 'uitleg': 'Spieren worden gebouwd met eiwitten.'},
+                {'t': 'Als voorraad en voor je celmembraan', 'uitleg': 'Goed. Vet is een voorraad energie, en elk celmembraan is gemaakt van een soort vet.'},
+                {'t': 'Voor niets: je lichaam heeft het niet nodig', 'uitleg': 'Je lichaam heeft vet nodig. Te veel is niet goed, maar zonder vet gaat het ook niet.'}]},
+            {'vraag': 'Hoe ziet een eiwit eruit?', 'goed': 0, 'opties': [
+                {'t': 'Als een opgevouwen keten van kralen', 'uitleg': 'Goed. Elke kraal is een aminozuur. De keten vouwt zich tot een eigen vorm.'},
+                {'t': 'Als een rond bolletje uit één stuk', 'uitleg': 'Een eiwit lijkt soms een bolletje, maar het is een keten die zich heeft opgevouwen.'},
+                {'t': 'Als een kopje met drie lange staartjes', 'uitleg': 'Zo ziet een vetmolecuul eruit.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Een zonnebloempit zit vol vet. Een aardappel zit vol zetmeel. Allebei zijn ze een voorraad voor een nieuwe plant. Een zonnebloempit is klein en licht; vogels nemen hem mee. Een aardappel ligt in de grond. Waarom is vet zo handig voor een klein, licht zaadje?',
+            'zinsstarters': ['Een zonnebloempit is …', 'Een aardappel is …', 'Vet …'],
+            'oefening': {'id': '32-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'vet', 'varianten': ['vet']},
+                                       {'naam': 'energie', 'varianten': ['energie']},
+                                       {'naam': 'per gram', 'varianten': ['gram', 'gewicht', 'licht', 'zwaar', 'weinig ruimte']}],
+                         'checklist': ['Ik zeg hoeveel energie er in een gram vet zit, vergeleken met zetmeel.', 'Ik leg uit waarom dat handig is voor iets kleins en lichts.', 'Ik zeg waarom een aardappel niet licht hoeft te zijn.'],
+                         'model': ['Een gram vet bevat ruim twee keer zoveel energie als een gram zetmeel.',
+                                   'Een zonnebloempit moet klein en licht blijven, anders kunnen vogels hem niet zo makkelijk meenemen. Met vet past er veel energie in weinig gewicht.',
+                                   'Een aardappel hoeft nergens heen. Hij mag zwaar zijn, dus zetmeel is daar geen probleem.']}},
+    }
+
+
+# ------------------------------------------------------------------ 3.3 Diffusie en osmose
+def b33():
+    def stap_conc(antw):
+        return {'vraag': 'Waar is de concentratie zout het hoogst?', 'velden': [{'label': 'kies', 'opties': ['links', 'rechts', 'overal even hoog'], 'antwoord': antw}],
+                'uitleg': f'{antw.capitalize()} zitten de meeste zoutdeeltjes in evenveel water.'}
+    stap_wat = {'vraag': 'Wat gaat er vooral door het membraan?', 'velden': [{'label': 'kies', 'opties': ['water', 'zout', 'allebei evenveel'], 'antwoord': 'water'}],
+                'uitleg': 'Het membraan is halfdoorlatend: water gaat er makkelijk door, zout bijna niet. Het zout blijft waar het is.'}
+    def stap_kant(antw):
+        return {'vraag': 'Welke kant gaat het water vooral op?', 'velden': [{'label': 'kies', 'opties': ['naar links', 'naar rechts', 'geen kant op'], 'antwoord': antw}],
+                'uitleg': 'Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose.'}
+    lagen = [
+        {'id': '33-laag1', 'soort': 'puzzel', 'titel': 'Kaart 1 · bijna alles voorgedaan', 'svg': T.beker_membraan(8, 2, 'zout', seed=5), 'breed': 640, 'hoog': 410,
+         'opdracht': 'Een bak met in het midden een halfdoorlatend membraan (gele stippellijn). Grijs blokje = zout, V-vormpje = watermolecuul. Je weet al: links is de concentratie zout het hoogst, en alleen het water kan door het membraan. Maak de laatste stap.',
+         'stappen': [stap_kant('naar links')]},
+        {'id': '33-laag2', 'soort': 'puzzel', 'titel': 'Kaart 2 · de helft zelf', 'svg': T.beker_membraan(2, 9, 'zout', seed=8), 'breed': 640, 'hoog': 410,
+         'opdracht': 'Weer een bak met een halfdoorlatend membraan. Kijk goed waar het zout zit. Je weet al: alleen het water kan door het membraan.',
+         'stappen': [stap_conc('rechts'), stap_kant('naar rechts')]},
+        {'id': '33-laag3', 'soort': 'puzzel', 'titel': 'Kaart 3 · helemaal zelf', 'svg': T.cel_in_zeewater(), 'breed': 640, 'hoog': 410,
+         'opdracht': 'Een plantje uit zoet water komt in zout zeewater terecht. Kijk naar de grijze blokjes (zout) binnen en buiten de cel. Wat gebeurt er? Werk het stap voor stap uit.',
+         'stappen': [
+             {'vraag': 'Waar is de concentratie opgeloste stof het hoogst?', 'velden': [{'label': 'kies', 'opties': ['in de cel', 'buiten de cel', 'overal even hoog'], 'antwoord': 'buiten de cel'}],
+              'uitleg': 'In het zeewater zit veel meer zout dan er opgeloste stof in de cel zit.', 'tip': 'Tel de grijze blokjes binnen en buiten.'},
+             {'vraag': 'Wat gaat er vooral door het celmembraan?', 'velden': [{'label': 'kies', 'opties': ['water', 'zout', 'allebei evenveel'], 'antwoord': 'water'}],
+              'uitleg': 'Het celmembraan is halfdoorlatend: water wel, zout bijna niet.'},
+             {'vraag': 'Welke kant gaat het water vooral op?', 'velden': [{'label': 'kies', 'opties': ['de cel in', 'de cel uit', 'geen kant op'], 'antwoord': 'de cel uit'}],
+              'uitleg': 'Water gaat naar de kant met de meeste opgeloste stof: hier is dat buiten de cel.'},
+             {'vraag': 'Wat gebeurt er met de cel?', 'velden': [{'label': 'kies', 'opties': ['hij wordt slap', 'hij wordt stevig', 'hij knapt'], 'antwoord': 'hij wordt slap'}],
+              'uitleg': 'De cel verliest water. De vacuole krimpt en de cel wordt slap. Knappen kan hier niet: de cel wordt juist kleiner.'}]},
+    ]
+    return {
+        'id': '3-3', 'code': '3.3', 'blok': 3, 'blokTitel': 'Stoffen van het leven', 'titel': 'Diffusie en osmose',
+        'intro': 'Waarom verspreidt een stof zich vanzelf, en waarom wordt komkommer met zout slap?',
+        'film': {'href': 'films/basis/3-3-diffusie-en-osmose.html', 'titel': 'Diffusie en osmose', 'duur': '± 3 min'},
+        'meer': [{'titel': 'Alles is cel', 'href': 'films/onderbouw/32a/1-alles-is-cel/index.html', 'tekst': 'Waarom wordt sla slap, en weer stevig in koud water?'},
+                 {'titel': 'Diffusie en osmose (havo 4 / vwo 4)', 'href': 'films/cellen/diffusie-osmose/index.html', 'tekst': 'De film uit het thema Cellen: verder dan de basis, met rode bloedcellen en transport door het membraan.'}],
+        'begrippen': ['diffusie', 'concentratie', 'halfdoorlatend', 'osmose'],
+        'ophalen': [
+            {'vraag': 'Je laat een druppel ranja in water vallen en roert niet. Waarom wordt toch het hele glas oranje?', 'goed': 2, 'opties': [
+                {'t': 'De kleurstof wil zich graag over het glas verspreiden', 'uitleg': 'Deeltjes willen niets. Ze botsen toevallig alle kanten op.'},
+                {'t': 'Het water trekt de kleurstof naar alle kanten', 'uitleg': 'Er trekt niets. De deeltjes bewegen vanzelf, zonder doel.'},
+                {'t': 'Deeltjes botsen kriskras, van veel naar weinig', 'uitleg': 'Goed. Zo gaan ze vanzelf van hoge naar lage concentratie: diffusie.'}]},
+            {'vraag': 'Glas A: één schepje zout in een glas water. Glas B: drie schepjes zout in een even groot glas water. Wat klopt over de concentratie zout?', 'goed': 0, 'opties': [
+                {'t': 'In glas B is hij het hoogst', 'uitleg': 'Goed. Meer zout in evenveel water: een hogere concentratie.'},
+                {'t': 'In glas A is hij het hoogst', 'uitleg': 'In A zit minder zout in evenveel water. De concentratie is daar lager.'},
+                {'t': 'Hij is in allebei de glazen even hoog', 'uitleg': 'Er is evenveel water, maar niet evenveel zout. Dan verschilt de concentratie.'}]},
+            {'vraag': 'Wat betekent het dat een celmembraan halfdoorlatend is?', 'goed': 1, 'opties': [
+                {'t': 'Er gaat maar de helft door', 'uitleg': '"Half" slaat niet op de hoeveelheid water, maar op wat er wel en niet door kan.'},
+                {'t': 'Water kan erdoor, veel opgeloste stoffen niet', 'uitleg': 'Goed. Water gaat er makkelijk door, zout bijvoorbeeld bijna niet.'},
+                {'t': 'Er kan niets door, want het is helemaal dicht', 'uitleg': 'Water gaat er juist makkelijk door.'}]},
+            {'vraag': 'Je strooit zout op plakjes komkommer. Ze worden slap. Wat is er door de celmembranen gegaan?', 'goed': 2, 'opties': [
+                {'t': 'Er is zout de cellen in gegaan', 'uitleg': 'Het zout komt bijna niet door het membraan. Het blijft buiten.'},
+                {'t': 'Er is water de cellen in gegaan', 'uitleg': 'Dan zou de komkommer juist stevig worden. Kijk welke kant de meeste opgeloste stof heeft.'},
+                {'t': 'Water ging de cellen uit', 'uitleg': 'Goed. Buiten zit nu de meeste opgeloste stof. Water gaat die kant op: osmose.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Een rozijn is een gedroogde druif, vol suiker. Je legt een rozijn een nacht in een glas gewoon water. De volgende ochtend is hij dik en rond. Hoe kan dat?',
+            'zinsstarters': ['In de rozijn …', 'In het glas …', 'Het water …'],
+            'oefening': {'id': '33-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': 'Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.',
+                         'begrippen': [{'naam': 'concentratie', 'varianten': ['concentratie', 'veel suiker', 'meeste suiker', 'meer suiker', 'opgeloste stof']},
+                                       {'naam': 'membraan', 'varianten': ['membraan', 'halfdoorlatend', 'vel', 'schil']},
+                                       {'naam': 'osmose', 'varianten': ['osmose']}],
+                         'checklist': ['Ik zeg aan welke kant de meeste opgeloste stof zit.', 'Ik zeg wat er door het membraan gaat en wat niet.', 'Ik leg uit waarom de rozijn dik wordt.'],
+                         'model': ['In de rozijn zit veel suiker: daar is de concentratie opgeloste stof hoog. In het glas gewoon water is die concentratie heel laag.',
+                                   'De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de meeste opgeloste stof: de rozijn in. Dat is osmose.',
+                                   'Zo neemt de rozijn water op. Hij wordt dik en rond.']}},
+    }
+
+
 # ------------------------------------------------------------------ blokkaart 2
 KNOPEN = {  # naam: (x, y) in een vlak van 1040 × 620
     'celmembraan': (150, 60), 'cel': (520, 60), 'microscoop': (890, 60),
@@ -1099,8 +1306,48 @@ def blok4():
             'intro': 'Alle begrippen van blok 4 op één kaart. Een pijl met een werkwoord maakt er een zin van: fotosynthese → maakt → glucose. Volg de kaart van het zonlicht tot de energie in je cellen.',
             'voorbeeld': 'fotosynthese → maakt → glucose', 'bouwstenen': ['4-1', '4-2', '4-3'], 'lagen': lagen}
 
+# ------------------------------------------------------------------ blokkaart 3
+KNOPEN3 = {  # naam: (x, y) in een vlak van 1240 × 660
+    'aminozuur': (110, 60), 'atoom': (450, 60), 'molecuul': (790, 60), 'diffusie': (1130, 60),
+    'eiwit': (110, 240), 'zetmeel': (450, 240), 'glucose': (790, 240), 'concentratie': (1130, 240),
+    'vet': (110, 420), 'energie': (450, 420), 'water': (790, 420), 'osmose': (1130, 420),
+    'celmembraan': (790, 600),
+}
+LINKS3 = [  # (van, naar, werkwoord[, plek 0..1]); werkwoorden uniek en elk bij één soort verband
+    ('molecuul', 'atoom', 'bestaat uit'),
+    ('glucose', 'molecuul', 'is een klein'),
+    ('glucose', 'zetmeel', 'is een ringetje in'),
+    ('aminozuur', 'eiwit', 'is een kraal in'),
+    ('vet', 'energie', 'bevat per gram veel'),
+    ('glucose', 'water', 'lost op in'),
+    ('diffusie', 'concentratie', 'gaat van hoge naar lage'),
+    ('osmose', 'water', 'verplaatst'),
+    ('water', 'celmembraan', 'gaat makkelijk door'),
+]
+
+
+def blok3():
+    lagen = []
+    alle = list(range(len(LINKS3)))
+    for k, (open_k, titel, opdr, afl) in enumerate([
+        ([4], 'Laag 1 · bijna alles gegeven', 'Op deze begrippenkaart staan de begrippen van blok 3 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.', ('verdwijnt',)),
+        ([2, 3, 5, 8], 'Laag 2 · de helft zelf', 'Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een molecuul bestaat uit atomen. Eén werkwoord past nergens.', ('verdwijnt',)),
+        (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('verdwijnt', 'smelt')),
+    ]):
+        svg, vak = blokkaart_svg(open_k, KNOPEN=KNOPEN3, LINKS=LINKS3, rand=True)
+        svg = svg.replace('bk-pijl', f'bk-pijl-3{k}')
+        o = {'id': f'b3-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
+             'breed': 1240, 'hoog': 660, 'vakbreed': 150, 'vakjes': vak}
+        if afl:
+            o['afleiders'] = list(afl)
+        lagen.append(o)
+    return {'id': 'blok-3', 'blok': 3, 'titel': 'Blokkaart Stoffen van het leven', 'voorbeeld': 'molecuul → bestaat uit → atoom',
+            'intro': 'Alle begrippen van blok 3 op één kaart. Een pijl met een werkwoord maakt er een zin van: molecuul → bestaat uit → atoom.',
+            'bouwstenen': ['3-1', '3-2', '3-3'], 'lagen': lagen}
+
+
 if __name__ == '__main__':
-    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
+    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), b31(), b32(), rouleer(b33()), blok3(), b41(), b42(), b43(), blok4(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

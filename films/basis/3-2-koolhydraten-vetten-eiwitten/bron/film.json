@@ -1,0 +1,62 @@
+{
+ "slug": "3-2-koolhydraten-vetten-eiwitten",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=3-2",
+ "title": "Koolhydraten, vetten, eiwitten",
+ "sub": "grote moleculen uit kleine bouwstenen, elk met een eigen taak",
+ "puzzle": "Je smeert boter op je brood en tikt een ei open. Zoom ver genoeg in, en je ziet drie soorten grote moleculen. Welke zijn het, en wat doen ze?",
+ "meta": "blok 3 stoffen van het leven · 3.2",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 3 Stoffen van het leven",
+ "lead": "Aan het ontbijt zoom je drie keer in: in je brood, in je ei en in de boter. Zo zie je drie soorten grote moleculen: zetmeel is een keten van glucose, een eiwit een keten van aminozuren die zich opvouwt, en een vetmolecuul een kopje met drie staarten. Daarna zie je wat ze doen: brandstof, voorraad en bouwstof. En je ontdekt welke stof per gram de meeste energie bevat.",
+ "endHaak": "waarom bewaart een klein, licht zaadje zijn voorraad als vet?",
+ "minis": {
+  "Hoofdstuk 1 — Drie keer inzoomen": "Waar zijn zetmeel, eiwit en vet van gemaakt?",
+  "Hoofdstuk 2 — Wat doen ze?": "Welke taak heeft elke stof?",
+  "Samenvatting": "Wat moet je onthouden?",
+  "Raadsel": "Waarom vet in een zaadje?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personage uit het castboek, zonder naam: de leerling (16). Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q05": {
+   "q": "Waar is zetmeel van gemaakt?",
+   "correct": 0,
+   "explain": "Zetmeel is een lange keten van kleine suikers: glucose. Honderden, soms duizenden zitten aan elkaar vast. Suiker en zetmeel horen dus bij elkaar: samen heten ze koolhydraten."
+  },
+  "q16": {
+   "q": "Je hebt van drie stoffen elk één gram. Waar zit de meeste energie in?",
+   "correct": 1,
+   "explain": "Een gram vet bevat ruim twee keer zoveel energie als een gram suiker, zetmeel of eiwit. Ook eiwit levert energie: energie komt niet alleen uit suiker."
+  }
+ },
+ "glossary": [
+  {
+   "t": "koolhydraat",
+   "d": "Stof uit de groep suikers en zetmeel; brandstof voor je cellen."
+  },
+  {
+   "t": "glucose",
+   "d": "Een kleine suiker; de bouwsteen van zetmeel en de brandstof die je bloed naar je cellen brengt."
+  },
+  {
+   "t": "zetmeel",
+   "d": "Een lange keten van glucose; de voorraad van planten (aardappel, graan)."
+  },
+  {
+   "t": "vet",
+   "d": "Stof met per gram veel energie; voorraad, en een soort vet zit in elk celmembraan."
+  },
+  {
+   "t": "eiwit",
+   "d": "Een lange keten van aminozuren die zich opvouwt; bouwstof en werker in je cellen."
+  },
+  {
+   "t": "aminozuur",
+   "d": "Bouwsteen van eiwitten; er zijn twintig soorten."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Waar is een eiwit van gemaakt? <span class=\"pts\">(1p)</span><br>A van een keten van glucose<br>B van drie lange staarten aan een kopje<br>C van een keten van aminozuren</p>\n<details><summary>Antwoord</summary><p>C. Een eiwit is een keten van vaak honderden aminozuren, die zich opvouwt tot een eigen vorm (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een leerling zegt: 'Vet is slecht. Je lichaam heeft het niet nodig.' Welke uitspraak klopt? <span class=\"pts\">(1p)</span><br>A Dat klopt: vet levert geen energie.<br>B Dat klopt niet: vet is een voorraad energie en elk celmembraan is gemaakt van een soort vet.<br>C Dat klopt niet: vet is de bouwstof van je spieren en je haar.</p>\n<details><summary>Antwoord</summary><p>B. Vet is een voorraad energie (ook in je eigen lichaam) en een soort vet is de bouwstof van elk celmembraan (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Op een pak suiker en op een zak meel staat 'koolhydraten'. Leg uit waarom suiker en zetmeel allebei koolhydraten zijn. Gebruik het woord glucose. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Zetmeel is een lange keten van glucose (1p). Glucose is een kleine suiker; suiker en zetmeel zijn dus van dezelfde bouwsteen gemaakt en horen bij dezelfde groep (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 3 Stoffen van het leven, bouwsteen 3.2. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie (ook bruikbaar in de onderbouw of als herhaling). Taal B1. Leerlingen kennen uit 3.1 atoom, molecuul en water. Nieuwe begrippen: koolhydraat, glucose, zetmeel, vet, eiwit, aminozuur. Niet in deze film: enzymen en vertering, verbranding, fotosynthese, DNA, glycogeen, cellulose, verzadigd en onverzadigd vet, kJ-getallen.</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel (zonnebloempit vol vet, aardappel vol zetmeel: waarom is vet handig voor een klein, licht zaadje?). Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (zetmeel is de voorraad van planten, vet is een voorraad, een gram vet bevat ruim twee keer zoveel energie als een gram zetmeel), niet het antwoord.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Van een ontbijt naar de moleculen. Look: Schema (navy) voor de keuken, het bord, de moleculen en de vergelijkingen; Micro alleen binnen zoomcirkels (cel, membraan, vetcellen, zetmeelkorrels). Moleculen staan nooit op schaal naast een cel of voorwerp: ze staan in een zoomcirkel met 'NIET OP SCHAAL'. Kleuren: glucose oker zeshoek, zetmeel een keten van oker zeshoeken, eiwit een kralenketen in vier kleuren die zich opvouwt, vet een geel kopje met drie staarten, membraanvet een geel kopje met twee staarten, water teal, energie koraal, focus goud.</p>\n<ul><li><b>Cold open</b> De leerling smeert boter op haar brood en tikt een ei open; haar spieren en haar haar lichten op. Boven brood, ei en boter drie vraagtekens: drie soorten grote moleculen. Welke?</li>\n<li><b>H1 Drie keer inzoomen</b> Steeds dezelfde maat: eten, bouwsteen, keten. Brood: een lange keten (zetmeel). Voorspelvraag: waar is zetmeel van gemaakt (misconceptie: zetmeel heeft niets met suiker te maken)? Antwoord: kleine ringetjes glucose, honderden tot duizenden; suiker en zetmeel samen zijn koolhydraten. Ei: een kralenketen van aminozuren (twintig soorten) die zich opvouwt tot een kluwen met een eigen vorm (misconceptie: een eiwit is een bolletje). Het wit van een ei is vooral water met eiwit erin; eiwit zit ook in dooier, vlees, vis en bonen (misconceptie: eiwit = wit van een ei). Boter: kopjes met drie staarten (vet); ook in olie en noten.</li>\n<li><b>H2 Wat doen ze?</b> Rustig, drie taken na elkaar. Glucose is brandstof (bloedvat, cel, zoomcirkel met glucose die de cel in gaat); planten bewaren glucose als zetmeel (aardappel, graankorrel). Vet: voorraad (ook vetcellen in je eigen lichaam) en bouwstof van elk celmembraan (kopjes met twee staarten); vet is niet alleen slecht. Eiwit: bouwstof van spieren en haar, en werker in de cel. Voorspelvraag: in welke gram zit de meeste energie (misconceptie: energie alleen uit suiker)? Energiemeters: vet ruim twee keer zo hoog.</li>\n<li><b>Samenvatting</b> Tabel van drie kolommen boven het ontbijtbord: koolhydraten, vetten, eiwitten met molecuul, voedingsmiddelen en taak.</li>\n<li><b>Raadsel</b> Zonnebloempit met een vogel naast een aardappel in de grond; blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Lengte van zetmeel</td><td>honderden, soms duizenden glucoses aan elkaar</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Soorten aminozuren</td><td>twintig</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Lengte van een eiwit</td><td>vaak honderden aminozuren (mediaan menselijk eiwit ± 375)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Eiwit van een ei</td><td>vooral water (± 88 %), met eiwit erin (± 11 %); geen getallen in de film</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Energie per gram</td><td>vet ruim twee keer zoveel als koolhydraten of eiwit (etiketwaarden 37 tegen 17 kJ per gram; geen getallen in de film)</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Celmembraan</td><td>gemaakt van een soort vet (fosfolipiden, twee staarten)</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Zonnebloempit en aardappel (raadsel)</td><td>pit ± 50–55 % olie; knol 16–20 % zetmeel naast ± 75 % water; pitten worden door vogels meegenomen, niet door de wind</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>'Drie soorten grote moleculen': de vierde groep (nucleïnezuren, DNA) komt in blok 6. Water is het grootste deel van je lichaam; de drie groepen zijn het grootste deel van de droge stof.</li>\n<li>Zetmeel is deels vertakt (amylopectine); de film toont één onvertakte keten.</li>\n<li>Een vetmolecuul (triglyceride) heeft geen zelfde bouw als zetmeel en eiwit: het is geen lange keten van gelijke bouwstenen, wel een groot molecuul. Het 'kopje' is glycerol, de staarten zijn vetzuren; die woorden noemt de film niet.</li>\n<li>'Elk celmembraan is gemaakt van een soort vet': membranen bestaan vooral uit fosfolipiden (vetachtige stoffen met twee staarten) en daarnaast eiwitten. In beeld: kopjes met twee staarten.</li>\n<li>Vet heeft meer taken dan de twee die de film noemt (o.a. isolatie, opname van sommige vitamines).</li>\n<li>'Kluwen' past bij bolvormige eiwitten; vezeleiwitten (zoals keratine in haar) vormen lange draden.</li>\n<li>De energie per gram is de waarde op etiketten. Opgeslagen zetmeel of glycogeen bevat ook water; per gram opgeslagen voorraad is het verschil met vet daardoor nog groter (Alberts: ± zes keer).</li>\n<li>Een zonnebloempit is botanisch een nootje (een droge vrucht met één zaad); de film noemt hem zaadje.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 3.2: leerlingen tekenen per groep de bouwsteen en de keten en zetten er een voedingsmiddel en een taak bij.</li>\n<li>Laat leerlingen op etiketten van drie producten (brood, pindakaas, kwark) opzoeken hoeveel koolhydraten, vet en eiwit erin zit, en welk product per 100 gram de meeste energie geeft.</li>\n<li>Kralenketting: laat leerlingen met kralen in vier kleuren een 'eiwit' rijgen en opvouwen; twee verschillende volgordes geven twee verschillende vormen.</li></ul>\n</section>\n"
+}

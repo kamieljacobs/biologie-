@@ -1,0 +1,242 @@
+{
+ "id": "blok-3",
+ "blok": 3,
+ "titel": "Blokkaart Stoffen van het leven",
+ "voorbeeld": "molecuul → bestaat uit → atoom",
+ "intro": "Alle begrippen van blok 3 op één kaart. Een pijl met een werkwoord maakt er een zin van: molecuul → bestaat uit → atoom.",
+ "bouwstenen": [
+  "3-1",
+  "3-2",
+  "3-3"
+ ],
+ "lagen": [
+  {
+   "id": "b3-laag1",
+   "soort": "schema",
+   "titel": "Laag 1 · bijna alles gegeven",
+   "opdracht": "Op deze begrippenkaart staan de begrippen van blok 3 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.",
+   "svg": "<defs><marker id=\"bk-pijl-307\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"713\" y1=\"60\" x2=\"508\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"557\" y=\"20\" width=\"126\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"620\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bestaat uit</text><line x1=\"790\" y1=\"208\" x2=\"790\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"722\" y=\"136\" width=\"136\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"790\" y=\"156\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een klein</text><line x1=\"720\" y1=\"240\" x2=\"520\" y2=\"240\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"524\" y=\"200\" width=\"193\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"620\" y=\"220\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een ringetje in</text><line x1=\"110\" y1=\"92\" x2=\"110\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"28\" y=\"136\" width=\"164\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"110\" y=\"156\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een kraal in</text><line x1=\"154\" y1=\"420\" x2=\"380\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><line x1=\"790\" y1=\"272\" x2=\"790\" y2=\"388\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"732\" y=\"316\" width=\"117\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"790\" y=\"336\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">lost op in</text><line x1=\"1130\" y1=\"92\" x2=\"1130\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"1010\" y=\"136\" width=\"240\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1130\" y=\"156\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">gaat van hoge naar lage</text><line x1=\"1066\" y1=\"420\" x2=\"848\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"902\" y=\"380\" width=\"117\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"960\" y=\"400\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">verplaatst</text><line x1=\"790\" y1=\"452\" x2=\"790\" y2=\"568\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-307)\"/><rect x=\"689\" y=\"496\" width=\"202\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"790\" y=\"516\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">gaat makkelijk door</text><rect x=\"34\" y=\"36\" width=\"151\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">aminozuur</text><rect x=\"400\" y=\"36\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">atoom</text><rect x=\"721\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">molecuul</text><rect x=\"1061\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">diffusie</text><rect x=\"60\" y=\"216\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">eiwit</text><rect x=\"388\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zetmeel</text><rect x=\"728\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">glucose</text><rect x=\"1035\" y=\"216\" width=\"190\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">concentratie</text><rect x=\"74\" y=\"396\" width=\"73\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">vet</text><rect x=\"388\" y=\"396\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">energie</text><rect x=\"740\" y=\"396\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">water</text><rect x=\"1074\" y=\"396\" width=\"112\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">osmose</text><rect x=\"702\" y=\"576\" width=\"177\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"607\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celmembraan</text>",
+   "breed": 1240,
+   "hoog": 660,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "bevat per gram veel",
+     "x": 280,
+     "y": 394,
+     "punt": [
+      280,
+      394
+     ],
+     "uitleg": "vet bevat per gram veel energie",
+     "van": "vet",
+     "naar": "energie",
+     "zin": "vet → … → energie"
+    }
+   ],
+   "afleiders": [
+    "verdwijnt"
+   ]
+  },
+  {
+   "id": "b3-laag2",
+   "soort": "schema",
+   "titel": "Laag 2 · de helft zelf",
+   "opdracht": "Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een molecuul bestaat uit atomen. Eén werkwoord past nergens.",
+   "svg": "<defs><marker id=\"bk-pijl-318\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"713\" y1=\"60\" x2=\"508\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"557\" y=\"20\" width=\"126\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"620\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bestaat uit</text><line x1=\"790\" y1=\"208\" x2=\"790\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"722\" y=\"136\" width=\"136\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"790\" y=\"156\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een klein</text><line x1=\"720\" y1=\"240\" x2=\"520\" y2=\"240\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><line x1=\"110\" y1=\"92\" x2=\"110\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><line x1=\"154\" y1=\"420\" x2=\"380\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"179\" y=\"380\" width=\"202\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"280\" y=\"400\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat per gram veel</text><line x1=\"790\" y1=\"272\" x2=\"790\" y2=\"388\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><line x1=\"1130\" y1=\"92\" x2=\"1130\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"1010\" y=\"136\" width=\"240\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1130\" y=\"156\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">gaat van hoge naar lage</text><line x1=\"1066\" y1=\"420\" x2=\"848\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"902\" y=\"380\" width=\"117\" height=\"28\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"960\" y=\"400\" text-anchor=\"middle\" style=\"font:italic 600 16px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">verplaatst</text><line x1=\"790\" y1=\"452\" x2=\"790\" y2=\"568\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-318)\"/><rect x=\"34\" y=\"36\" width=\"151\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">aminozuur</text><rect x=\"400\" y=\"36\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">atoom</text><rect x=\"721\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">molecuul</text><rect x=\"1061\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">diffusie</text><rect x=\"60\" y=\"216\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">eiwit</text><rect x=\"388\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zetmeel</text><rect x=\"728\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">glucose</text><rect x=\"1035\" y=\"216\" width=\"190\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">concentratie</text><rect x=\"74\" y=\"396\" width=\"73\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">vet</text><rect x=\"388\" y=\"396\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">energie</text><rect x=\"740\" y=\"396\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">water</text><rect x=\"1074\" y=\"396\" width=\"112\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">osmose</text><rect x=\"702\" y=\"576\" width=\"177\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"607\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celmembraan</text>",
+   "breed": 1240,
+   "hoog": 660,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "is een ringetje in",
+     "x": 620,
+     "y": 214,
+     "punt": [
+      620,
+      214
+     ],
+     "uitleg": "glucose is een ringetje in zetmeel",
+     "van": "glucose",
+     "naar": "zetmeel",
+     "zin": "glucose → … → zetmeel"
+    },
+    {
+     "naam": "is een kraal in",
+     "x": 110,
+     "y": 150,
+     "punt": [
+      110,
+      150
+     ],
+     "uitleg": "aminozuur is een kraal in eiwit",
+     "van": "aminozuur",
+     "naar": "eiwit",
+     "zin": "aminozuur → … → eiwit"
+    },
+    {
+     "naam": "lost op in",
+     "x": 790,
+     "y": 330,
+     "punt": [
+      790,
+      330
+     ],
+     "uitleg": "glucose lost op in water",
+     "van": "glucose",
+     "naar": "water",
+     "zin": "glucose → … → water"
+    },
+    {
+     "naam": "gaat makkelijk door",
+     "x": 790,
+     "y": 510,
+     "punt": [
+      790,
+      510
+     ],
+     "uitleg": "water gaat makkelijk door celmembraan",
+     "van": "water",
+     "naar": "celmembraan",
+     "zin": "water → … → celmembraan"
+    }
+   ],
+   "afleiders": [
+    "verdwijnt"
+   ]
+  },
+  {
+   "id": "b3-laag3",
+   "soort": "schema",
+   "titel": "Laag 3 · helemaal zelf",
+   "opdracht": "Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.",
+   "svg": "<defs><marker id=\"bk-pijl-329\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"713\" y1=\"60\" x2=\"508\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"790\" y1=\"208\" x2=\"790\" y2=\"92\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"720\" y1=\"240\" x2=\"520\" y2=\"240\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"110\" y1=\"92\" x2=\"110\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"154\" y1=\"420\" x2=\"380\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"790\" y1=\"272\" x2=\"790\" y2=\"388\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"1130\" y1=\"92\" x2=\"1130\" y2=\"208\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"1066\" y1=\"420\" x2=\"848\" y2=\"420\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><line x1=\"790\" y1=\"452\" x2=\"790\" y2=\"568\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl-329)\"/><rect x=\"34\" y=\"36\" width=\"151\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">aminozuur</text><rect x=\"400\" y=\"36\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">atoom</text><rect x=\"721\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">molecuul</text><rect x=\"1061\" y=\"36\" width=\"138\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"67\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">diffusie</text><rect x=\"60\" y=\"216\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">eiwit</text><rect x=\"388\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zetmeel</text><rect x=\"728\" y=\"216\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">glucose</text><rect x=\"1035\" y=\"216\" width=\"190\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"247\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">concentratie</text><rect x=\"74\" y=\"396\" width=\"73\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"110\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">vet</text><rect x=\"388\" y=\"396\" width=\"125\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"450\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">energie</text><rect x=\"740\" y=\"396\" width=\"99\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">water</text><rect x=\"1074\" y=\"396\" width=\"112\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1130\" y=\"427\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">osmose</text><rect x=\"702\" y=\"576\" width=\"177\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"790\" y=\"607\" text-anchor=\"middle\" style=\"font:700 19px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">celmembraan</text>",
+   "breed": 1240,
+   "hoog": 660,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "bestaat uit",
+     "x": 620,
+     "y": 34,
+     "punt": [
+      620,
+      34
+     ],
+     "uitleg": "molecuul bestaat uit atoom",
+     "van": "molecuul",
+     "naar": "atoom",
+     "zin": "molecuul → … → atoom"
+    },
+    {
+     "naam": "is een klein",
+     "x": 790,
+     "y": 150,
+     "punt": [
+      790,
+      150
+     ],
+     "uitleg": "glucose is een klein molecuul",
+     "van": "glucose",
+     "naar": "molecuul",
+     "zin": "glucose → … → molecuul"
+    },
+    {
+     "naam": "is een ringetje in",
+     "x": 620,
+     "y": 214,
+     "punt": [
+      620,
+      214
+     ],
+     "uitleg": "glucose is een ringetje in zetmeel",
+     "van": "glucose",
+     "naar": "zetmeel",
+     "zin": "glucose → … → zetmeel"
+    },
+    {
+     "naam": "is een kraal in",
+     "x": 110,
+     "y": 150,
+     "punt": [
+      110,
+      150
+     ],
+     "uitleg": "aminozuur is een kraal in eiwit",
+     "van": "aminozuur",
+     "naar": "eiwit",
+     "zin": "aminozuur → … → eiwit"
+    },
+    {
+     "naam": "bevat per gram veel",
+     "x": 280,
+     "y": 394,
+     "punt": [
+      280,
+      394
+     ],
+     "uitleg": "vet bevat per gram veel energie",
+     "van": "vet",
+     "naar": "energie",
+     "zin": "vet → … → energie"
+    },
+    {
+     "naam": "lost op in",
+     "x": 790,
+     "y": 330,
+     "punt": [
+      790,
+      330
+     ],
+     "uitleg": "glucose lost op in water",
+     "van": "glucose",
+     "naar": "water",
+     "zin": "glucose → … → water"
+    },
+    {
+     "naam": "gaat van hoge naar lage",
+     "x": 1130,
+     "y": 150,
+     "punt": [
+      1130,
+      150
+     ],
+     "uitleg": "diffusie gaat van hoge naar lage concentratie",
+     "van": "diffusie",
+     "naar": "concentratie",
+     "zin": "diffusie → … → concentratie"
+    },
+    {
+     "naam": "verplaatst",
+     "x": 960,
+     "y": 394,
+     "punt": [
+      960,
+      394
+     ],
+     "uitleg": "osmose verplaatst water",
+     "van": "osmose",
+     "naar": "water",
+     "zin": "osmose → … → water"
+    },
+    {
+     "naam": "gaat makkelijk door",
+     "x": 790,
+     "y": 510,
+     "punt": [
+      790,
+      510
+     ],
+     "uitleg": "water gaat makkelijk door celmembraan",
+     "van": "water",
+     "naar": "celmembraan",
+     "zin": "water → … → celmembraan"
+    }
+   ],
+   "afleiders": [
+    "verdwijnt",
+    "smelt"
+   ]
+  }
+ ]
+}

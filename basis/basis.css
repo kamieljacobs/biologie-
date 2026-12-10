@@ -72,3 +72,10 @@
 /* terugblik op het vorige blok (inklapbaar, telt niet mee) */
 .bs-terugblik>summary{list-style:none;cursor:pointer}.bs-terugblik>summary::-webkit-details-marker{display:none}
 .bs-terugblik .bs-stapnr{font-size:18px}.bs-terugblik:not([open]){opacity:.85}
+/* telefoon: tekening van een schema leesbaar houden (opzij schuiven) */
+@media (max-width:600px){
+  #basis-hier .oe-schema .oe-teken{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #basis-hier .oe-schema .oe-teken svg{min-width:560px}
+  #basis-hier[data-soort=blok] .oe-schema .oe-teken svg{min-width:960px}
+  #basis-hier .oe-schema .oe-teken::after{content:'← schuif de tekening opzij →';display:block;text-align:center;font:600 11px var(--meta,monospace);color:var(--text3);margin-top:4px;position:sticky;left:0}
+}

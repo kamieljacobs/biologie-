@@ -79,7 +79,7 @@
     var bw = function () {
       var o = stand(d.id).ophalen || {}, n = Object.keys(o).length, g = Object.keys(o).filter(function (k) { return o[k]; }).length;
       score.textContent = n < d.ophalen.length ? 'Beantwoord: ' + n + ' van ' + d.ophalen.length + '.' :
-        g + ' van de ' + d.ophalen.length + ' in één keer goed. ' + (g >= 3 ? 'Mooi: je hebt de basis te pakken.' : 'Lees de uitleg bij de fouten, of kijk de film nog eens. Klik daarna op Opnieuw om het nog een keer te proberen.');
+        g + ' van de ' + d.ophalen.length + ' in één keer goed. ' + (d.terugblik === true ? (g === d.ophalen.length ? 'Mooi: dat zit er nog in.' : 'Lees de uitleg bij de fouten. Twijfel je, kijk dan die film nog even terug.') : (g >= 3 ? 'Mooi: je hebt de basis te pakken.' : 'Lees de uitleg bij de fouten, of kijk de film nog eens. Klik daarna op Opnieuw om het nog een keer te proberen.'));
     };
     bw.ophalen = d.id; BIJWERK.push(bw);
   }
@@ -173,6 +173,8 @@
     m.kaart.addEventListener('click', function (e) {
       var b = e.target.closest('[data-a="bekijk"]'); if (!b || !veld) return;
       var n = veld.value.trim().split(/\s+/).filter(Boolean).length;
+      var tekst = veld.value.toLowerCase(), begr = (r.oefening.begrippen || []).filter(function (b) { return (b.varianten || [b.naam]).some(function (v) { return tekst.indexOf(String(v).toLowerCase()) >= 0; }); }).length;
+      if (n >= 12 && begr === 0) { meld.className = 'bs-terug fout'; meld.innerHTML = '<b>Gebruik de begrippen.</b> Er staat nog geen van de begrippen hierboven in je uitleg.'; return; }
       if (n >= 12) { zet(d.id, function (v) { v.raadsel = true; }); meld.className = 'bs-terug goed'; meld.innerHTML = '<b>Opgeslagen.</b> Vergelijk je uitleg met het voorbeeld en vink af wat je al hebt.'; }
       else { meld.className = 'bs-terug fout'; meld.innerHTML = '<b>Nog wat kort.</b> Schrijf minstens twee zinnen (± 12 woorden).'; }
     });
@@ -193,7 +195,7 @@
     if (d.terugblik) { // ONTWERP: het volgende blok start met 3 ophaalvragen uit het vorige (telt niet mee)
       var tb = el('details', 'bs-stap bs-terugblik', '<summary>' + stapKop('↺', d.terugblik.titel, d.terugblik.tekst) + '</summary>');
       var dt = el('div', 'bs-inhoud oe-blok'); tb.appendChild(dt); hier.appendChild(tb);
-      ophalen({ id: d.id + '-terugblik', ophalen: d.terugblik.vragen }, dt);
+      ophalen({ id: d.id + '-terugblik', terugblik: true, ophalen: d.terugblik.vragen }, dt);
     }
     var s1 = el('section', 'bs-stap', stapKop(1, 'Kijken', 'Een film van ' + d.film.duur.replace('± ', 'ongeveer ') + '. Aan het eind krijg je een raadsel. Dat los je in stap 4 op.'));
     var f = el('div', 'bs-film');

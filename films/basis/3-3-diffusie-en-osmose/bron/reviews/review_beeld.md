@@ -1,0 +1,52 @@
+# Frisse beeldreview 3.3 Diffusie en osmose (10 dec 2026)
+
+Reviewer: Claude (heeft het maken niet gezien). Ik heb niets aan de film veranderd.
+Basis: contactvel `/home/claude/scratch/rev33_sheet.png` (58 stills) plus extra stills in `/home/claude/scratch/rev33x/` (s01:1.2/2.9/7.0, s05:11.8, s12:9.6/10.6, s18:3.5/5.0, s20:1.5/4.5), naast de woordtijden in `words/`, `script_v2.md`, BEELDAFSPRAKEN, C10 en REEKSBRIEF.
+
+Wat in orde is: de leerling is het castpersonage zonder naam; het glas is ± 12 cm naast 165 cm (± 25 px tegen ± 330 px); moleculen staan alleen in een zoomcirkel of op een vlak met 'NIET OP SCHAAL' / 'VEEL KLEINER DAN EEN CEL'; zout ketst af zonder 'te groot'-vergelijking; de tellers ERUIT 17 / ERIN 7 en HEEN 3 / TERUG 3 kloppen met het verhaal; de antwoordtags hebben de vorm 'antwoord x: <inhoud>'; het raadselbeeld zegt niets voor (geen pijlen of water de rozijn in, het beeld laat alleen zien wat de stem zegt); geen rozijn, druif of suiker in H1/H2; de dierlijke cel is een klein icoon en lijkt niet op een druif.
+
+## Punten
+
+1. **s01, 0–3 s en s11, 0–2 s: de leerling zweeft voor de keukenkastjes.** Haar voeten staan op y ≈ 510 (van 657), maar de kastjes lopen door tot ± 645 en er is geen vloer. Op haar schaal (1 px ≈ 0,5 cm) zijn de kastjes ± 157 cm hoog, terwijl het werkblad wel op 90 cm ligt. Ernst **hoog** (opvallend in de eerste seconden, C10 'true size'). Voorstel: zet een vloerlijn op de hoogte van haar voeten en laat de kastjes daar eindigen (kastfront ± 180 px). Of zet haar voeten op de vloer en schaal haar mee, zodat het werkblad op 90 cm blijft.
+
+2. **s01, 0–2,4 s ('Je laat een druppel ranja … vallen') en s11, 0–1,5 s ('Je strooit zout'): de handeling is niet te lezen.** De ranjafles hangt onder het werkblad, naast en onder het glas, en er valt geen druppel in het glas. Bij s11 is het zoutvaatje onder de kom en vallen de korrels onder de kom. Ernst **midden**. Voorstel: hand en fles/vaatje boven de opening van het glas/de kom, met de tuit naar beneden. Laat één zichtbare oranje druppel (of een korrelstroom) in het glas/de kom vallen, getimed op 'vallen' (2,4 s) en 'strooit' (0,2 s).
+
+3. **s01, 3,2–8 s en s07–s10: het glas is bruin (thee/cola) in plaats van licht ranja-oranje.** Ook de lagen bij 5,3 s zijn grijsbruin. Ernst **midden** (stem zegt 'oranje'). Voorstel: vulling in een lichte, doorzichtige oranje tint (bv. C.oker/oranje op ± 45 % over het water). De streep en de druppel mogen voller oranje zijn.
+
+4. **s01, 3,2–8 s (close-up 'EEN TIJDJE LATER'): de compositie is leeg en heeft de verkeerde look.** Het glas staat helemaal links, ¾ van het beeld is leeg, en de achtergrond heeft het schemaraster in plaats van de keukenmuur/tegels uit het brede beeld. Ernst **laag**. Voorstel: glas naar het midden (of op ⅓ met de puzzelkaart rechts) en de achtergrond van de keuken voortzetten. Hetzelfde geldt voor de glasachtergrond in H1.
+
+5. **s03 (vanaf 0 s): de film springt zonder overgang van het oranje glas terug naar druppel + streep.** De cold open eindigt met een egaal oranje glas, en H1 begint weer met een druppel bovenin en een slinger. Dat is logisch voor de uitleg, maar zonder signaal. Ernst **laag**. Voorstel: meta 'TERUG NAAR HET BEGIN' of 'NET NA DE DRUPPEL' linksboven tijdens de eerste ± 2 s van s03.
+
+6. **s03–s10: het kleurstofdeeltje (twee oker/oranje zeshoekjes met een zigzag) lijkt op de glucosering en zetmeelketen uit 3.2.** In de dichte wolk (s03 12 s, s04) worden het ook kluwens die als kettingen lezen. De reeksbrief vraagt een 'eigen vorm, niet de oker glucosering'. Ernst **midden**. Voorstel: een eigen, compacte vorm zonder zeshoek, bv. een afgeronde driehoek of een klein klavertje in vol oranje (#E8873A), ± 1,5× een watermolecuul. Zigzagsporen alleen als vage lijntjes (zoals bij water), niet in de vorm van het deeltje zelf.
+
+7. **s05, 9,8–12 s ('Dat heet diffusie'): het label staat ver van wat het beeld laat zien.** Het pilletje 'diffusie / HOOG → LAAG' staat boven het glas, terwijl de pijl die de diffusie laat zien in de zoomcirkel staat, zonder label. Bij 10,45 s staat het label nog half doorzichtig, terwijl de stem het woord al zegt. Ernst **midden**. Voorstel: zet 'diffusie' direct bij de gouden pijl in de cirkel (net boven de pijl, binnen de cirkel), helemaal zichtbaar op 'diffusie' (10,3 s). 'HOOG → LAAG' mag eronder.
+
+8. **s06, 4,3–6,5 s ('In een piepkleine cel gaat het snel'): de cel is niet duidelijk.** De zoomcirkel met de cel hangt los boven het keukenwerkblad (er is geen bron), de kleurstof is hier oranje bolletjes in plaats van de vorm uit punt 6, en er gebeurt niets dat 'snel' laat zien. Ernst **laag**. Voorstel: haal het werkblad weg achter dit zijbeeld (schema-navy) en gebruik dezelfde kleurstofvorm. Laat de deeltjes zichtbaar in ± 1 s door de hele cel uitwaaieren, eventueel met de meta '1 µm · KORTE AFSTAND'.
+
+9. **s11, 2,6–6,5 s ('plasje vocht … plakjes zijn slap'): één plakje zweeft en 'slap' is niet te zien.** Het plakje rechts hangt naast de rand van de kom in de lucht. Dat blijft zo in s12 en in het inzetje in s17. Alle plakjes zijn vlakke, stijve ellipsen. Het label 'vocht' staat buiten de kom, links naast de rand. Ernst **midden**. Voorstel: laat het rechterplakje over de rand hangen en echt doorbuigen (gebogen vorm, punt omlaag). Geef de andere plakjes een lichte knik of golf op 'slap' (6,3 s). Zet 'vocht' op het vochtvlak in de kom.
+
+10. **s12, 11–13 s en s12 vanaf ± 8 s: de membraanzoom komt van de verkeerde plek en zout komt te laat.** De tweede zoomcirkel komt uit de wand tussen twee cellen, dus 'buiten' is daar de buurcel en niet het zoute vocht. Op 'zoals zout' (8,9 s) staan er nog geen zoutblokjes in de cirkel (s12 8,35); ze verschijnen pas bij ± 10 s. Ernst **midden**. Voorstel: neem de zoom vanaf een cel aan de buitenrand van het plakje die aan het vocht grenst (geef die cel dan aan de buitenkant wat grijze blokjes). Laat de blokjes in de membraancirkel verschijnen op 'zout' (8,9 s) en afketsen op 'bijna niet door' (9,8–10,5 s).
+
+11. **s12, s13 en s17–s19: de opgeloste stof in de cel ziet er precies zo uit als zout.** In de vacuole liggen dezelfde lichtgrijze blokjes als het zout buiten. In s17 (in zout) lijkt het daardoor alsof er zout in de cel zit, terwijl de stem zegt dat zout er niet door gaat. Ernst **midden** (vakinhoud). Voorstel: geef de eigen opgeloste stof van de cel een andere vorm en kleur, bv. kleine lichtblauwe of lila rondjes, en laat het zout grijze blokjes blijven. Gebruik dat in s12, s13 ('weinig opgeloste stof'), s16, s17, s18 en s19. Dat helpt ook bij het raadsel: de rozijn heeft 'eigen' opgeloste stof (suiker), geen zout.
+
+12. **s13–s16 (membraanStuk): het membraan buigt de verkeerde kant op.** Rechts staat 'IN DE CEL', maar de boog bolt naar rechts (de uiteinden op x ≈ 580, het midden op x ≈ 615). Daardoor ligt het midden van de cel links, aan de kant van 'BUITEN DE CEL'. Ernst **midden** (BEELDAFSPRAKEN: een cel is rond, en de boog moet dat goed laten zien). Voorstel: spiegel de boog zodat hij naar links (naar buiten) bolt: uiteinden rechts, midden links.
+
+13. **s16, 0–11 s: tags en pijl overlappen.** 'antwoord c: water gaat de cel uit' (2,95 s) en later 'osmose' staan op het bovenste puntje van het membraan. De blauwe osmosepijl (y ≈ 103) loopt door dat puntje en zijn punt valt op een watermolecuul (s16 10,86). Ernst **laag**. Voorstel: zet de tag en de pijl ± 40 px lager, of laat het membraan pas op y ≈ 130 beginnen. Laat de pijl eindigen in een leeg vlak links van het membraan.
+
+14. **s17, 10–12 s ('Zo ontstaat het plasje in je kom'): het inzetje met de kom ligt over de rechtercel.** De rechteronderhoek van de cel en de waterpijl omlaag worden bedekt. Ernst **midden** (overlap over een belangrijk deel). Voorstel: maak het inzetje kleiner (± 180 × 130 px) en zet het rechtsonder onder de cellenrij (y > 450, boven de ondertitels). Of schuif de cellenrij ± 80 px naar links.
+
+15. **s17–s18: de Micro-achtergrond heeft korrels buiten de cellen.** Buiten de cellen staan fijne stippen over het hele donkere vlak. Onderin s18 staat ook een donkere band (y ≈ 535 → onderrand) die nergens bij hoort. Ernst **laag** (BEELDAFSPRAKEN: geen korrels op de achtergrond; textuur alleen in het cytoplasma). Voorstel: zet de stippen buiten de cellen uit en haal de band onderin s18 weg (of laat hem gelijk lopen met s17).
+
+16. **s18, 3,2–12 s: het icoon van de dierlijke cel en het label 'DIERLIJKE CEL' plakken tegen de rechterrand.** De tekst eindigt ± 10 px van de rand (bij 1920 px breed). Het script vroeg om het icoon zonder tekst. Ernst **laag/midden**. Voorstel: zet het icoon ± 120 px naar links, of rechtsboven onder de meta. Als er een label blijft, dan minstens 40 px van de rand. Kamiel beslist of er tekst bij mag; ik vind het label nuttig.
+
+17. **s18 en s19: de volle vacuole ligt over de mitochondriën.** In gewoon water raakt de rand van de vacuole het rechter mitochondrion (s18 bij ± 395/665/935, 378; s19 de rechtercel). Ernst **laag**. Voorstel: zet de mitochondriën in de hoeken (bv. linksonder en rechtsboven, naast de kern), zodat de gezwollen vacuole er niet overheen valt.
+
+18. **s18, 0–3 s en 7,6 s: de waterpijlen zijn erg vaag.** 'In gewoon water gaat er juist water de cel in' (0–2,6 s): de pijlen naar binnen zijn half doorzichtig, en bij 7,65 s nauwelijks te zien. Ernst **laag** (BEELDAFSPRAKEN: wat de stem noemt, is nooit gedimd). Voorstel: pijlen op volle sterkte van 'water' (1,8 s) tot 'in' (2,6 s), daarna mogen ze zachter.
+
+19. **s20, 1,5–11 s: het label van de rozijn valt over de glaswand.** 'rozijn ± 1 CM' loopt over de rechterwand van het glas. Ernst **laag**. Voorstel: zet het label links van de rozijn, in het glas boven de bodem, of buiten het glas met de tekst helemaal vrij van de wand.
+
+20. **Vragen uit (s08, s10, s14, s16): even controleren.** De antwoordtags zijn goed geschreven ('antwoord b: zonder plan', 'antwoord c: water gaat de cel uit'). Bij Vragen uit blijft dan 'zonder plan' over, wat op zich te volgen is. Controleer met `?vragen=uit` dat de bevroren deeltjes met het gele '?' (s08 2,5 s) en het '?' op het membraan (s14 3,3 s) helemaal wegvallen met de geknipte vraagalinea. Ernst **laag** (niet zelf afgespeeld). Voorstel: als ze blijven staan, hang ze aan de vraagalinea (s08/s14) zodat de speler ze meeknipt.
+
+## Volgorde van aanpak
+Hoog: 1. Midden: 2, 3, 6, 7, 9, 10, 11, 12, 14. Laag: 4, 5, 8, 13, 15–20.
+Elk punt hoort volgens C10 ook in `films/logboek/fouten.jsonl` (dat heb ik niet gedaan: alleen rapport).

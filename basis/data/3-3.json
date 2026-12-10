@@ -1,0 +1,297 @@
+{
+ "id": "3-3",
+ "code": "3.3",
+ "blok": 3,
+ "blokTitel": "Stoffen van het leven",
+ "titel": "Diffusie en osmose",
+ "intro": "Waarom verspreidt een stof zich vanzelf, en waarom wordt komkommer met zout slap?",
+ "film": {
+  "href": "films/basis/3-3-diffusie-en-osmose.html",
+  "titel": "Diffusie en osmose",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Alles is cel",
+   "href": "films/onderbouw/32a/1-alles-is-cel/index.html",
+   "tekst": "Waarom wordt sla slap, en weer stevig in koud water?"
+  },
+  {
+   "titel": "Diffusie en osmose (havo 4 / vwo 4)",
+   "href": "films/cellen/diffusie-osmose/index.html",
+   "tekst": "De film uit het thema Cellen: verder dan de basis, met rode bloedcellen en transport door het membraan."
+  }
+ ],
+ "begrippen": [
+  "diffusie",
+  "concentratie",
+  "halfdoorlatend",
+  "osmose"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Je laat een druppel ranja in water vallen en roert niet. Waarom wordt toch het hele glas oranje?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "De kleurstof wil zich graag over het glas verspreiden",
+     "uitleg": "Deeltjes willen niets. Ze botsen toevallig alle kanten op."
+    },
+    {
+     "t": "Het water trekt de kleurstof naar alle kanten",
+     "uitleg": "Er trekt niets. De deeltjes bewegen vanzelf, zonder doel."
+    },
+    {
+     "t": "Deeltjes botsen kriskras, van veel naar weinig",
+     "uitleg": "Goed. Zo gaan ze vanzelf van hoge naar lage concentratie: diffusie."
+    }
+   ]
+  },
+  {
+   "vraag": "Glas A: één schepje zout in een glas water. Glas B: drie schepjes zout in een even groot glas water. Wat klopt over de concentratie zout?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "In glas B is hij het hoogst",
+     "uitleg": "Goed. Meer zout in evenveel water: een hogere concentratie."
+    },
+    {
+     "t": "In glas A is hij het hoogst",
+     "uitleg": "In A zit minder zout in evenveel water. De concentratie is daar lager."
+    },
+    {
+     "t": "Hij is in allebei de glazen even hoog",
+     "uitleg": "Er is evenveel water, maar niet evenveel zout. Dan verschilt de concentratie."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat betekent het dat een celmembraan halfdoorlatend is?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Er gaat maar de helft door",
+     "uitleg": "\"Half\" slaat niet op de hoeveelheid water, maar op wat er wel en niet door kan."
+    },
+    {
+     "t": "Water kan erdoor, veel opgeloste stoffen niet",
+     "uitleg": "Goed. Water gaat er makkelijk door, zout bijvoorbeeld bijna niet."
+    },
+    {
+     "t": "Er kan niets door, want het is helemaal dicht",
+     "uitleg": "Water gaat er juist makkelijk door."
+    }
+   ]
+  },
+  {
+   "vraag": "Je strooit zout op plakjes komkommer. Ze worden slap. Wat is er door de celmembranen gegaan?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Er is zout de cellen in gegaan",
+     "uitleg": "Het zout komt bijna niet door het membraan. Het blijft buiten."
+    },
+    {
+     "t": "Er is water de cellen in gegaan",
+     "uitleg": "Dan zou de komkommer juist stevig worden. Kijk welke kant de meeste opgeloste stof heeft."
+    },
+    {
+     "t": "Water ging de cellen uit",
+     "uitleg": "Goed. Buiten zit nu de meeste opgeloste stof. Water gaat die kant op: osmose."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "33-laag1",
+   "soort": "puzzel",
+   "titel": "Kaart 1 · bijna alles voorgedaan",
+   "svg": "<rect x=\"40\" y=\"60\" width=\"560\" height=\"300\" rx=\"14\" style=\"fill:rgba(91,164,201,.12);stroke:var(--oe-lijn);stroke-width:2.6\"/><line x1=\"320\" y1=\"64\" x2=\"320\" y2=\"76\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"86\" x2=\"320\" y2=\"98\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"108\" x2=\"320\" y2=\"120\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"130\" x2=\"320\" y2=\"142\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"152\" x2=\"320\" y2=\"164\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"174\" x2=\"320\" y2=\"186\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"196\" x2=\"320\" y2=\"208\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"218\" x2=\"320\" y2=\"230\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"240\" x2=\"320\" y2=\"252\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"262\" x2=\"320\" y2=\"274\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"284\" x2=\"320\" y2=\"296\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"306\" x2=\"320\" y2=\"318\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"328\" x2=\"320\" y2=\"340\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"350\" x2=\"320\" y2=\"362\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><circle cx=\"216.5\" cy=\"261.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"215.1\" cy=\"276.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"210.2\" cy=\"268.0\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"248.1\" cy=\"325.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"240.1\" cy=\"313.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"248.9\" cy=\"316.2\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"84.1\" cy=\"196.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"79.8\" cy=\"210.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"76.5\" cy=\"201.7\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"282.7\" cy=\"255.1\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"273.1\" cy=\"243.7\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"282.3\" cy=\"245.8\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"271.0\" cy=\"108.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"282.0\" cy=\"117.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"272.7\" cy=\"117.2\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"176.7\" cy=\"158.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"166.3\" cy=\"147.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"175.5\" cy=\"149.2\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"199.7\" cy=\"233.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"184.9\" cy=\"233.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"192.3\" cy=\"227.7\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"82.2\" cy=\"140.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"71.9\" cy=\"151.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"73.0\" cy=\"142.0\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"129.2\" cy=\"318.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"125.5\" cy=\"304.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"132.9\" cy=\"309.9\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"395.4\" cy=\"316.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"401.8\" cy=\"330.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"393.5\" cy=\"325.8\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"532.6\" cy=\"162.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"540.3\" cy=\"150.1\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"541.3\" cy=\"159.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"553.3\" cy=\"224.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"558.8\" cy=\"210.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"561.3\" cy=\"219.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"505.8\" cy=\"134.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"499.6\" cy=\"148.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"497.5\" cy=\"139.1\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"554.4\" cy=\"299.7\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"569.2\" cy=\"298.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"562.5\" cy=\"304.5\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"404.0\" cy=\"181.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"410.0\" cy=\"167.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"412.2\" cy=\"176.7\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"374.3\" cy=\"120.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"389.0\" cy=\"118.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"382.3\" cy=\"125.0\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"363.0\" cy=\"153.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"367.2\" cy=\"167.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"359.7\" cy=\"162.3\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"485.7\" cy=\"98.7\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"471.8\" cy=\"93.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"480.7\" cy=\"90.8\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><rect x=\"66.6\" y=\"271.6\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(34.638636292092855 74.1 279.1)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"64.5\" y=\"93.7\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(31.089733036006525 72.0 101.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"106.7\" y=\"263.9\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(13.223342061488655 114.2 271.4)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"199.9\" y=\"302.8\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(42.54963990526871 207.4 310.3)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"165.0\" y=\"183.7\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(29.236146718555855 172.5 191.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"287.3\" y=\"287.0\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(26.129737185925165 294.8 294.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"282.1\" y=\"191.3\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(0.5211295660113757 289.6 198.8)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"125.7\" y=\"199.1\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(24.614590144286048 133.2 206.6)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"393.9\" y=\"243.7\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(29.134662488950163 401.4 251.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"441.7\" y=\"278.5\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(35.893167600375996 449.2 286.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><text x=\"180\" y=\"392\" text-anchor=\"middle\" style=\"font:700 18px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">LINKS</text><text x=\"460\" y=\"392\" text-anchor=\"middle\" style=\"font:700 18px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">RECHTS</text>",
+   "breed": 640,
+   "hoog": 410,
+   "opdracht": "Een bak met in het midden een halfdoorlatend membraan (gele stippellijn). Grijs blokje = zout, V-vormpje = watermolecuul. Je weet al: links is de concentratie zout het hoogst, en alleen het water kan door het membraan. Maak de laatste stap.",
+   "stappen": [
+    {
+     "vraag": "Welke kant gaat het water vooral op?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "naar rechts",
+        "naar links",
+        "geen kant op"
+       ],
+       "antwoord": "naar links"
+      }
+     ],
+     "uitleg": "Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose."
+    }
+   ]
+  },
+  {
+   "id": "33-laag2",
+   "soort": "puzzel",
+   "titel": "Kaart 2 · de helft zelf",
+   "svg": "<rect x=\"40\" y=\"60\" width=\"560\" height=\"300\" rx=\"14\" style=\"fill:rgba(91,164,201,.12);stroke:var(--oe-lijn);stroke-width:2.6\"/><line x1=\"320\" y1=\"64\" x2=\"320\" y2=\"76\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"86\" x2=\"320\" y2=\"98\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"108\" x2=\"320\" y2=\"120\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"130\" x2=\"320\" y2=\"142\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"152\" x2=\"320\" y2=\"164\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"174\" x2=\"320\" y2=\"186\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"196\" x2=\"320\" y2=\"208\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"218\" x2=\"320\" y2=\"230\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"240\" x2=\"320\" y2=\"252\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"262\" x2=\"320\" y2=\"274\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"284\" x2=\"320\" y2=\"296\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"306\" x2=\"320\" y2=\"318\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"328\" x2=\"320\" y2=\"340\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><line x1=\"320\" y1=\"350\" x2=\"320\" y2=\"362\" style=\"stroke:#E0B64A;stroke-width:5;stroke-linecap:round\"/><circle cx=\"112.3\" cy=\"324.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"120.1\" cy=\"311.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"121.0\" cy=\"321.0\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"101.1\" cy=\"250.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"106.4\" cy=\"264.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"98.4\" cy=\"259.2\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"81.7\" cy=\"143.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"96.5\" cy=\"143.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"89.2\" cy=\"149.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"295.0\" cy=\"130.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"303.8\" cy=\"142.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"294.8\" cy=\"140.3\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"223.8\" cy=\"200.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"211.7\" cy=\"209.1\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"214.4\" cy=\"200.2\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"168.3\" cy=\"200.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"181.2\" cy=\"207.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"172.0\" cy=\"208.8\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"161.9\" cy=\"315.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"152.6\" cy=\"304.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"161.7\" cy=\"306.5\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"159.9\" cy=\"125.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"146.2\" cy=\"119.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"155.3\" cy=\"117.3\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"163.8\" cy=\"251.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"149.8\" cy=\"256.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"154.9\" cy=\"248.6\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"449.5\" cy=\"144.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"449.0\" cy=\"129.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"455.0\" cy=\"136.5\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"564.8\" cy=\"235.2\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"550.0\" cy=\"234.1\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"557.9\" cy=\"229.0\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"500.2\" cy=\"304.5\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"508.4\" cy=\"292.1\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"509.0\" cy=\"301.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"402.8\" cy=\"182.4\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"404.4\" cy=\"167.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"409.3\" cy=\"175.6\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"533.4\" cy=\"120.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"546.5\" cy=\"113.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"542.6\" cy=\"122.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"491.0\" cy=\"259.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"501.6\" cy=\"249.3\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"500.3\" cy=\"258.5\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"567.4\" cy=\"288.9\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"559.9\" cy=\"301.7\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"558.7\" cy=\"292.4\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"388.1\" cy=\"216.6\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"376.6\" cy=\"226.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"378.8\" cy=\"216.9\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"501.1\" cy=\"152.0\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"494.4\" cy=\"138.8\" r=\"4.7\" style=\"fill:#DDE4EE;stroke:rgba(0,0,0,.25);stroke-width:1\"/><circle cx=\"502.8\" cy=\"142.8\" r=\"7.2\" style=\"fill:#D88E7A;stroke:rgba(0,0,0,.25);stroke-width:1\"/><rect x=\"211.7\" y=\"316.5\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(10.427366541748702 219.2 324.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"100.8\" y=\"187.0\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(18.454544025509637 108.3 194.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"358.9\" y=\"103.0\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(12.189753498835103 366.4 110.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"418.5\" y=\"276.3\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(18.8880923398051 426.0 283.8)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"451.1\" y=\"252.5\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(5.2669118948648554 458.6 260.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"424.4\" y=\"220.2\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(37.31999935301602 431.9 227.7)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"377.5\" y=\"315.3\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(12.327465149782288 385.0 322.8)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"473.7\" y=\"201.8\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(13.124080988276107 481.2 209.3)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"475.1\" y=\"87.9\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(36.19009533628395 482.6 95.4)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"460.7\" y=\"316.9\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(22.690643795484828 468.2 324.4)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"352.9\" y=\"258.5\" width=\"15\" height=\"15\" rx=\"1.5\" transform=\"rotate(12.479810266101023 360.4 266.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><text x=\"180\" y=\"392\" text-anchor=\"middle\" style=\"font:700 18px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">LINKS</text><text x=\"460\" y=\"392\" text-anchor=\"middle\" style=\"font:700 18px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">RECHTS</text>",
+   "breed": 640,
+   "hoog": 410,
+   "opdracht": "Weer een bak met een halfdoorlatend membraan. Kijk goed waar het zout zit. Je weet al: alleen het water kan door het membraan.",
+   "stappen": [
+    {
+     "vraag": "Waar is de concentratie zout het hoogst?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "rechts",
+        "links",
+        "overal even hoog"
+       ],
+       "antwoord": "rechts"
+      }
+     ],
+     "uitleg": "Rechts zitten de meeste zoutdeeltjes in evenveel water."
+    },
+    {
+     "vraag": "Welke kant gaat het water vooral op?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "naar links",
+        "geen kant op",
+        "naar rechts"
+       ],
+       "antwoord": "naar rechts"
+      }
+     ],
+     "uitleg": "Water gaat naar de kant met de meeste opgeloste stof. Dat heet osmose."
+    }
+   ]
+  },
+  {
+   "id": "33-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "svg": "<rect x=\"30\" y=\"40\" width=\"580\" height=\"330\" rx=\"16\" style=\"fill:rgba(91,164,201,.12);stroke:var(--oe-lijn);stroke-width:2.4\"/><rect x=\"200\" y=\"110\" width=\"240\" height=\"190\" rx=\"26\" style=\"fill:rgba(127,196,143,.10);stroke:#7FC48F;stroke-width:7\"/><rect x=\"212\" y=\"122\" width=\"216\" height=\"166\" rx=\"20\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><rect x=\"250\" y=\"145\" width=\"150\" height=\"118\" rx=\"36\" style=\"fill:rgba(91,164,201,.25);stroke:#5BA4C9;stroke-width:2\"/><circle cx=\"235\" cy=\"160\" r=\"15\" style=\"fill:rgba(140,123,191,.4);stroke:#8C7BBF;stroke-width:2\"/><rect x=\"293.5\" y=\"183.5\" width=\"13\" height=\"13\" rx=\"1.5\" transform=\"rotate(20.835331101675965 300.0 190.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"343.5\" y=\"223.5\" width=\"13\" height=\"13\" rx=\"1.5\" transform=\"rotate(16.79903691277689 350.0 230.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"119.3\" y=\"304.6\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(0.28957743365054966 126.3 311.6)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"314.5\" y=\"313.7\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(3.636659123235046 321.5 320.7)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"66.9\" y=\"164.2\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(31.656617653218618 73.9 171.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"129.2\" y=\"123.5\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(4.99263875901066 136.2 130.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"271.1\" y=\"80.3\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(12.003010705203321 278.1 87.3)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"478.9\" y=\"112.5\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(39.88798789856748 485.9 119.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"516.3\" y=\"70.8\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(17.046738103488764 523.3 77.8)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"105.1\" y=\"226.9\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(5.455459836098115 112.1 233.9)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"153.8\" y=\"57.4\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(3.7576618864629605 160.8 64.4)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"334.3\" y=\"60.0\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(3.817645279944064 341.3 67.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"387.4\" y=\"81.9\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(26.09100685671772 394.4 88.9)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"558.7\" y=\"70.6\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(24.977732380815773 565.7 77.6)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"188.8\" y=\"341.5\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(44.90839218006072 195.8 348.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"554.7\" y=\"123.2\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(27.50073513180771 561.7 130.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"260.6\" y=\"339.0\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(25.849616628560934 267.6 346.0)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"54.8\" y=\"285.2\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(14.792046770659622 61.8 292.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"477.8\" y=\"198.2\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(31.92515600472864 484.8 205.2)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><rect x=\"561.7\" y=\"170.5\" width=\"14\" height=\"14\" rx=\"1.5\" transform=\"rotate(16.78362483540813 568.7 177.5)\" style=\"fill:#B8C2D0;stroke:#8C97A8;stroke-width:1\"/><text x=\"320\" y=\"395\" text-anchor=\"middle\" style=\"font:700 17px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">EEN PLANTENCEL IN ZEEWATER</text>",
+   "breed": 640,
+   "hoog": 410,
+   "opdracht": "Een plantje uit zoet water komt in zout zeewater terecht. Kijk naar de grijze blokjes (zout) binnen en buiten de cel. Wat gebeurt er? Werk het stap voor stap uit.",
+   "stappen": [
+    {
+     "vraag": "Waar is de concentratie opgeloste stof het hoogst?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "in de cel",
+        "buiten de cel",
+        "overal even hoog"
+       ],
+       "antwoord": "buiten de cel"
+      }
+     ],
+     "uitleg": "In het zeewater zit veel meer zout dan er opgeloste stof in de cel zit.",
+     "tip": "Tel de grijze blokjes binnen en buiten."
+    },
+    {
+     "vraag": "Wat gaat er vooral door het celmembraan?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "water",
+        "zout",
+        "allebei evenveel"
+       ],
+       "antwoord": "water"
+      }
+     ],
+     "uitleg": "Het celmembraan is halfdoorlatend: water wel, zout bijna niet."
+    },
+    {
+     "vraag": "Welke kant gaat het water vooral op?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de cel in",
+        "geen kant op",
+        "de cel uit"
+       ],
+       "antwoord": "de cel uit"
+      }
+     ],
+     "uitleg": "Water gaat naar de kant met de meeste opgeloste stof: hier is dat buiten de cel."
+    },
+    {
+     "vraag": "Wat gebeurt er met de cel?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hij wordt stevig",
+        "hij wordt slap",
+        "hij knapt"
+       ],
+       "antwoord": "hij wordt slap"
+      }
+     ],
+     "uitleg": "De cel verliest water. De vacuole krimpt en de cel wordt slap. Knappen kan hier niet: de cel wordt juist kleiner."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Een rozijn is een gedroogde druif, vol suiker. Je legt een rozijn een nacht in een glas gewoon water. De volgende ochtend is hij dik en rond. Hoe kan dat?",
+  "zinsstarters": [
+   "In de rozijn …",
+   "In het glas …",
+   "Het water …"
+  ],
+  "oefening": {
+   "id": "33-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik de begrippen hieronder. Klik daarna op Bekijk je uitleg en vergelijk met het voorbeeld.",
+   "begrippen": [
+    {
+     "naam": "concentratie",
+     "varianten": [
+      "concentratie",
+      "veel suiker",
+      "meeste suiker",
+      "meer suiker",
+      "opgeloste stof"
+     ]
+    },
+    {
+     "naam": "membraan",
+     "varianten": [
+      "membraan",
+      "halfdoorlatend",
+      "vel",
+      "schil"
+     ]
+    },
+    {
+     "naam": "osmose",
+     "varianten": [
+      "osmose"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg aan welke kant de meeste opgeloste stof zit.",
+    "Ik zeg wat er door het membraan gaat en wat niet.",
+    "Ik leg uit waarom de rozijn dik wordt."
+   ],
+   "model": [
+    "In de rozijn zit veel suiker: daar is de concentratie opgeloste stof hoog. In het glas gewoon water is die concentratie heel laag.",
+    "De membranen van de cellen in de rozijn laten water door, maar de suiker bijna niet. Water gaat naar de kant met de meeste opgeloste stof: de rozijn in. Dat is osmose.",
+    "Zo neemt de rozijn water op. Hij wordt dik en rond."
+   ]
+  }
+ }
+}
