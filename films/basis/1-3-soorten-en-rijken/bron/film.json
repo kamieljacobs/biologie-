@@ -1,0 +1,62 @@
+{
+ "slug": "1-3-soorten-en-rijken",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=1-3",
+ "title": "Ordenen: soorten en rijken",
+ "sub": "soort, wetenschappelijke naam, steeds grotere groepen en de vijf rijken",
+ "puzzle": "Er leven miljoenen soorten. Hoe breng je daar orde in? Jij bent nu de bioloog.",
+ "meta": "blok 1 wat is leven? · 1.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 1 Wat is leven?",
+ "lead": "Je sorteert zelf kaartjes met organismen. Eerst paren: horen ze bij één soort? Daarvoor moeten ze samen jongen kunnen krijgen, en die jongen moeten zelf ook weer jongen kunnen krijgen. Elke soort krijgt een wetenschappelijke naam uit twee delen, zoals Homo sapiens. Daarna gaan soorten in steeds grotere groepen, tot de vijf rijken: dieren, planten, schimmels, bacteriën en protisten.",
+ "endHaak": "horen het paard en de ezel bij dezelfde soort?",
+ "minis": {
+  "Hoofdstuk 1 — Eén soort of twee?": "Wanneer horen twee organismen bij één soort?",
+  "Hoofdstuk 2 — Sorteren in rijken": "In welk rijk hoort een paddenstoel?",
+  "Samenvatting": "Wat zijn de vijf rijken?",
+  "Raadsel": "Paard en ezel: één soort?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling (16) en de docent biologie. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q06": {
+   "q": "Een chihuahua en een Duitse herder: één soort of twee?",
+   "correct": 1,
+   "explain": "Het is één soort. Ze kunnen samen pups krijgen, en die pups kunnen later zelf ook pups krijgen. Hoe een dier eruitziet, beslist niet welke soort het is. 'Het zijn allebei honden' is ook geen goede reden: soorten die op elkaar lijken, kunnen best verschillende soorten zijn."
+  },
+  "q13": {
+   "q": "In welke bak hoort de paddenstoel?",
+   "correct": 0,
+   "explain": "Een paddenstoel hoort bij de schimmels. Hij heeft geen bladgroen en maakt dus geen voedsel met licht. Hij haalt zijn voedsel uit wat hij afbreekt, zoals dood blad. Dat hij stilstaat in de grond, maakt hem nog geen plant."
+  }
+ },
+ "glossary": [
+  {
+   "t": "soort",
+   "d": "Een groep organismen die samen vruchtbare nakomelingen kunnen krijgen."
+  },
+  {
+   "t": "vruchtbaar",
+   "d": "Kan zelf ook nakomelingen krijgen."
+  },
+  {
+   "t": "wetenschappelijke naam",
+   "d": "Naam uit twee delen (geslachtsnaam + soortnaam), overal ter wereld hetzelfde. Bijvoorbeeld Homo sapiens."
+  },
+  {
+   "t": "geslacht",
+   "d": "Een groepje soorten die erg op elkaar lijken. Het eerste deel van de wetenschappelijke naam is de naam van het geslacht."
+  },
+  {
+   "t": "rijk",
+   "d": "Een van de grote hoofdgroepen waarin biologen organismen indelen: dieren, planten, schimmels, bacteriën en protisten."
+  },
+  {
+   "t": "schimmel",
+   "d": "Organisme zonder bladgroen dat voedsel opneemt uit wat het afbreekt. Bijvoorbeeld paddenstoel, gist en schimmel op brood."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Een gist zit in brooddeeg. Gist heeft geen bladgroen en haalt zijn voedsel uit wat hij afbreekt. In welk rijk hoort gist? <span class=\"pts\">(1p)</span><br>A planten<br>B schimmels<br>C bacteriën</p>\n<details><summary>Antwoord</summary><p>B. Gist is een schimmel: geen bladgroen, en hij haalt zijn voedsel uit wat hij afbreekt (1p).</p></details></div>\n<div class=\"q\"><p><b>2.</b> Een merel heet in Engeland blackbird en in Duitsland Amsel. Waarom geven biologen elke soort ook een wetenschappelijke naam? <span class=\"pts\">(1p)</span><br>A Die naam is overal ter wereld hetzelfde.<br>B Die naam zegt hoe groot het dier is.<br>C Die naam is korter dan de gewone naam.</p>\n<details><summary>Antwoord</summary><p>A. Gewone namen verschillen per taal; de wetenschappelijke naam (voor de merel Turdus merula) is overal hetzelfde (1p).</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een leerling zegt: 'Een pantoffeldiertje zwemt rond, dus het is een dier.' Leg uit waarom dat niet klopt. Gebruik in je antwoord het rijk waar het pantoffeldiertje wel bij hoort. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Bewegen zegt niet in welk rijk een organisme hoort (1p). Het pantoffeldiertje bestaat uit één cel en hoort bij de protisten (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 1 Wat is leven?, bouwsteen 1.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie (ook bruikbaar in de onderbouw of als herhaling). Taal B1. Voorkennis: organisme en populatie (1.1 en 1.2). Geen evolutie, stambomen of soortvorming (blok 7.3), geen celbouw van bacteriën (blok 2.2), geen determineertabel.</p>\n<p><b>Raadsel.</b> De film eindigt met een open raadsel: paard en ezel kunnen samen een jong krijgen (een muilezel), maar een muilezel kan zelf geen jongen krijgen. Horen paard en ezel bij dezelfde soort? Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar. De film geeft de bouwstenen (soort = samen jongen die zelf ook jongen kunnen krijgen), niet het antwoord. Strikt taalgebruik: een muilezel is een kruising van een paardenhengst en een ezelin, een muildier van een ezelhengst en een paardenmerrie; voor het raadsel maakt dat niet uit. Muilezels en muildieren zijn (op zeldzame uitzonderingen na) onvruchtbaar.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>Vertelvorm 'kijker speelt mee': jij bent de bioloog en sorteert kaartjes. Look Schema (tafel met kaartjes en vijf bakken van boven), Micro alleen in het microscoopvak. Rijkkleuren: dieren koraal, planten groen, schimmels oker, bacteriën teal, protisten paars.</p>\n<ul><li><b>Cold open</b> Een stapel kaartjes waaiert uit over de tafel; vijf lege bakken.</li>\n<li><b>H1 Eén soort of twee?</b> De sorteerregel met twee voorwaarden (samen jongen; die jongen ook jongen), getoond met een merelpaar en de volgende generatie. Voorspelvraag: chihuahua en Duitse herder (op schaal naast de leerling): één soort of twee (misconceptie M2)? Daarna de sorteerregel op een bordje. Drie namen voor de merel (M3) en de wetenschappelijke naam; Homo sapiens met geslachtsnaam en soortnaam; een geslacht als groepje lijsters (merel, zanglijster, koperwiek: geslacht Turdus).</li>\n<li><b>H2 Sorteren in rijken</b> Uitzoom van het geslacht naar steeds grotere cirkels (gedeelde kenmerken: veren en snavel, ruggengraat) tot 'dieren', zonder namen van tussenrangen. De vijf bakken; mens en merel bij de dieren, eik bij de planten. Voorspelvraag: de paddenstoel (M1, M4). De leerling legt hem in de plantenbak, de docent haalt hem eruit ('geen bladgroen!'); schimmeldraden in dood blad; gist en broodschimmel erbij. Microscoopvak op dezelfde schaal: bacteriën (± 2 µm) en een pantoffeldiertje (± 0,2 mm); het pantoffeldiertje zwemt, maar is geen dier (M4).</li>\n<li><b>Samenvatting</b> Alle kaartjes gesorteerd, onder elke bak één kenmerk.</li>\n<li><b>Raadsel</b> Kaartjes van een paard en een ezel op dezelfde schaal; blijft staan.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Definitie soort</td><td>samen vruchtbare nakomelingen</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Chihuahua en Duitse herder één soort</td><td>honden verschillen sterk in bouw, maar kunnen samen pups krijgen</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Schofthoogte</td><td>chihuahua ± 18 cm, Duitse herder ± 60 cm</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Wetenschappelijke naam</td><td>twee delen, overal ter wereld hetzelfde; merel = Turdus merula, mens = Homo sapiens</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Rijken</td><td>vijf: dieren, planten, schimmels, bacteriën, protisten</td><td>≈</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Paddenstoel</td><td>schimmel, geen bladgroen, voedsel uit wat hij afbreekt</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n<tr><td>Maten eencelligen</td><td>bacterie ± 2 µm, pantoffeldiertje ± 0,2 mm</td><td>✓</td><td>zie bron/bronnen.md</td></tr>\n</table>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Het rijk is in de film de grootste groep die leerlingen leren. Boven het rijk staat in de wetenschap het domein (bacteriën, archaea en eukaryoten); Biologie voor jou (gt) gebruikt dat ook. Archaea en virussen komen niet voor.</li>\n<li>Vijf rijken: zo deelt ook Biologie voor jou in (bacteriën als eigen groep, daarnaast protisten, schimmels, planten en dieren). Protisten zijn in de wetenschap een verzamelbak: alle eukaryoten die geen dier, plant of schimmel zijn.</li>\n<li>'Kenmerken die ze delen': tegenwoordig volgt de indeling de verwantschap (gemeenschappelijke voorouder). Dat komt in blok 7.3.</li>\n<li>Het soortbegrip (samen vruchtbare nakomelingen) is het biologische soortbegrip. Voor bacteriën en voor organismen die zich ongeslachtelijk voortplanten werkt het niet; dat noemt de film niet.</li>\n<li>De hond heeft geen Latijnse naam in de film: Canis lupus familiaris is een ondersoort van de wolf en heeft drie delen.</li>\n<li>Het tweede deel van de wetenschappelijke naam heet strikt 'soortaanduiding'; de film volgt de schoolterm 'soortnaam'.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Laat leerlingen na de film de ophaalvragen en aanvulkaarten op de bouwsteenpagina doen (stap 2 en 3), daarna het raadsel (stap 4).</li>\n<li>Gebruik het werkblad van bouwsteen 1.3: leerlingen sorteren zelf soortenkaartjes in de vijf rijken en schrijven bij elk rijk één kenmerk.</li>\n<li>Neem een paddenstoel, een sneetje beschimmeld brood (in een dicht zakje) en gist mee: waarom zijn dit geen planten?</li></ul>\n</section>\n"
+}

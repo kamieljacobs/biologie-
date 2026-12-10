@@ -1,0 +1,290 @@
+{
+ "id": "1-1",
+ "code": "1.1",
+ "blok": 1,
+ "blokTitel": "Wat is leven?",
+ "titel": "Kenmerken van leven",
+ "intro": "Hoe weet je of iets leeft? Zes kenmerken, en waarom één kenmerk niet genoeg is.",
+ "film": {
+  "href": "films/basis/1-1-kenmerken-van-leven.html",
+  "titel": "Kenmerken van leven",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Leeft een griepvirus eigenlijk?",
+   "href": "films/cellen/van-molecuul-tot-biosfeer.html",
+   "tekst": "Een langere film uit het thema Cellen (havo en vwo), over leven en de grensgevallen."
+  }
+ ],
+ "begrippen": [
+  "organisme",
+  "kenmerken van leven",
+  "stofwisseling",
+  "prikkel",
+  "voortplanting"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Een kristal in zout water wordt elke dag groter. Leeft het kristal?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Ja, het groeit, dus het leeft",
+     "uitleg": "Groeien is één kenmerk. Eén kenmerk is niet genoeg: iets leeft pas als het alle kenmerken heeft."
+    },
+    {
+     "t": "Nee, het mist de andere kenmerken",
+     "uitleg": "Goed. Een kristal bestaat niet uit cellen, heeft geen stofwisseling en plant zich niet voort."
+    },
+    {
+     "t": "Nee, want het staat stil in het glas",
+     "uitleg": "Stilstaan zegt niet zoveel: een plant staat ook stil, en leeft wel. Het kristal mist de meeste kenmerken van leven."
+    }
+   ]
+  },
+  {
+   "vraag": "Een plant loopt niet weg en eet niets. Leeft een plant echt?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Nee, want een plant beweegt niet",
+     "uitleg": "Een plant beweegt wel, alleen heel traag: zijn blaadjes draaien naar het licht."
+    },
+    {
+     "t": "Ja, want een plant is groen",
+     "uitleg": "Groen zijn is geen kenmerk van leven. Een plant leeft omdat hij alle zes de kenmerken heeft."
+    },
+    {
+     "t": "Ja, hij heeft alle zes de kenmerken",
+     "uitleg": "Goed. Cellen, stofwisseling, groei, voortplanting, reageren en (trage) beweging: een plant heeft ze allemaal."
+    }
+   ]
+  },
+  {
+   "vraag": "Een houten tafel. Leeft hij, leefde hij of heeft hij nooit geleefd?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Hij leefde: hout komt van een boom",
+     "uitleg": "Goed. De boom leefde. Het hout bestaat nog uit de cellen van die boom, maar die leven niet meer."
+    },
+    {
+     "t": "Hij leeft: hout bestaat uit cellen",
+     "uitleg": "Er zitten cellen in het hout, maar ze leven niet meer: geen stofwisseling, geen groei."
+    },
+    {
+     "t": "Nooit geleefd: een tafel is een ding",
+     "uitleg": "Het hout van de tafel kwam van een boom, en die leefde wel."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat betekent stofwisseling?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Van de ene plek naar de andere gaan",
+     "uitleg": "Dat is beweging."
+    },
+    {
+     "t": "Stoffen opnemen, omzetten en afgeven",
+     "uitleg": "Goed. Eten, ademen en afvalstoffen kwijtraken horen er allemaal bij."
+    },
+    {
+     "t": "Nieuwe organismen maken die op je lijken",
+     "uitleg": "Dat is voortplanting."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "11-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Rond het organisme staan de zes kenmerken van leven. Vijf namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<defs><marker id=\"kp-11-laag1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><circle cx=\"350\" cy=\"225\" r=\"70\" style=\"fill:rgba(95,168,110,.10);stroke:#5FA86E;stroke-width:2.4\"/><path d=\"M328,263 C326,239.8 330,222.4 328,205\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"317.56\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(-25 317.56 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"338.44\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(25 338.44 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><g transform=\"translate(376,223) scale(0.55)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><text x=\"350\" y=\"283\" text-anchor=\"middle\">ORGANISME</text><circle cx=\"350\" cy=\"64\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,64)\"><circle cx=\"-14\" cy=\"-8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-12\" cy=\"-8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"6\" cy=\"-12\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"8\" cy=\"-12\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-6\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-4\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"14\" cy=\"8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"16\" cy=\"8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-20\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-18\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"22\" cy=\"-6\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"24\" cy=\"-6\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/></g><circle cx=\"539\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,144)\"><path d=\"M-32,-6 L-10,-6\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\" marker-end=\"url(#kp-11-laag1)\"/><circle cx=\"-24\" cy=\"-16\" r=\"5\" style=\"fill:#C9A24A;stroke:none\"/><circle cx=\"0\" cy=\"0\" r=\"12\" style=\"fill:rgba(216,142,122,.25);stroke:#D88E7A;stroke-width:2\"/><path d=\"M12,8 L32,8\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\"/><circle cx=\"24\" cy=\"18\" r=\"4\" style=\"fill:var(--oe-zacht);stroke:none\"/><circle cx=\"30\" cy=\"20\" r=\"3\" style=\"fill:var(--oe-zacht);stroke:none\"/></g><circle cx=\"539\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,306)\"><path d=\"M-20,22 C-22,16.4 -18,12.200000000000001 -20,8\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-22.52\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(-25 -22.52 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"-17.48\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(25 -17.48 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M0,22 C-2,11.6 2,3.8000000000000007 0,-4\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(-25 -4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(25 4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M22,22 C20,6.799999999999999 24,-4.599999999999998 22,-16\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"15.16\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(-25 15.16 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"28.84\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(25 28.84 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/></g><circle cx=\"350\" cy=\"386\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,386)\"><g transform=\"translate(-6,-2) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(20,14) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(26,-6) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g></g><circle cx=\"161\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,306)\"><path d=\"M-6,-16 C10,-20 16,-4 8,6 C4,12 4,18 -2,20 C-8,22 -12,16 -8,12\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-18,-10 C-24,-2 -24,6 -18,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-25,-10 C-31,-2 -31,6 -25,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-32,-10 C-38,-2 -38,6 -32,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/></g><circle cx=\"161\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,144)\"><g transform=\"translate(6,4) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><path d=\"M24,-14 L36,-14 M26,-4 L38,-4 M24,6 L34,6\" style=\"fill:none;stroke:var(--oe-goud,#E0B64A);stroke-width:2\"/></g><line x1=\"460\" y1=\"30\" x2=\"392.0\" y2=\"51.0\" class=\"wijs\"/><circle cx=\"392.0\" cy=\"51.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"414.0\" y=\"13\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"460.0\" y=\"36\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">cellen</text><line x1=\"590\" y1=\"76\" x2=\"565.6\" y2=\"109.1\" class=\"wijs\"/><circle cx=\"565.6\" cy=\"109.1\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"505.5\" y=\"59\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"590.0\" y=\"82\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">stofwisseling</text><line x1=\"565\" y1=\"405\" x2=\"550.4\" y2=\"348.1\" class=\"wijs\"/><circle cx=\"550.4\" cy=\"348.1\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"436.5\" y=\"388\" width=\"257\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"565.0\" y=\"411\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">groei en ontwikkeling</text><line x1=\"118\" y1=\"232\" x2=\"138.5\" y2=\"267.4\" class=\"wijs\"/><circle cx=\"138.5\" cy=\"267.4\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"-5.0\" y=\"215\" width=\"246\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"118.0\" y=\"238\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">reageren op prikkels</text><line x1=\"130\" y1=\"76\" x2=\"142.6\" y2=\"104.3\" class=\"wijs\"/><circle cx=\"142.6\" cy=\"104.3\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"73.0\" y=\"59\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"130.0\" y=\"82\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">beweging</text>",
+   "breed": 700,
+   "hoog": 460,
+   "vakbreed": 185,
+   "vakjes": [
+    {
+     "naam": "voortplanting",
+     "x": 225,
+     "y": 422,
+     "punt": [
+      307.7,
+      398.2
+     ],
+     "uitleg": "nakomelingen maken die op de ouders lijken"
+    }
+   ],
+   "afleiders": [
+    "organisme"
+   ]
+  },
+  {
+   "id": "11-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Drie namen staan er al. Zet de andere drie op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<defs><marker id=\"kp-11-laag2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><circle cx=\"350\" cy=\"225\" r=\"70\" style=\"fill:rgba(95,168,110,.10);stroke:#5FA86E;stroke-width:2.4\"/><path d=\"M328,263 C326,239.8 330,222.4 328,205\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"317.56\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(-25 317.56 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"338.44\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(25 338.44 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><g transform=\"translate(376,223) scale(0.55)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><text x=\"350\" y=\"283\" text-anchor=\"middle\">ORGANISME</text><circle cx=\"350\" cy=\"64\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,64)\"><circle cx=\"-14\" cy=\"-8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-12\" cy=\"-8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"6\" cy=\"-12\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"8\" cy=\"-12\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-6\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-4\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"14\" cy=\"8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"16\" cy=\"8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-20\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-18\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"22\" cy=\"-6\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"24\" cy=\"-6\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/></g><circle cx=\"539\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,144)\"><path d=\"M-32,-6 L-10,-6\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\" marker-end=\"url(#kp-11-laag2)\"/><circle cx=\"-24\" cy=\"-16\" r=\"5\" style=\"fill:#C9A24A;stroke:none\"/><circle cx=\"0\" cy=\"0\" r=\"12\" style=\"fill:rgba(216,142,122,.25);stroke:#D88E7A;stroke-width:2\"/><path d=\"M12,8 L32,8\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\"/><circle cx=\"24\" cy=\"18\" r=\"4\" style=\"fill:var(--oe-zacht);stroke:none\"/><circle cx=\"30\" cy=\"20\" r=\"3\" style=\"fill:var(--oe-zacht);stroke:none\"/></g><circle cx=\"539\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,306)\"><path d=\"M-20,22 C-22,16.4 -18,12.200000000000001 -20,8\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-22.52\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(-25 -22.52 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"-17.48\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(25 -17.48 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M0,22 C-2,11.6 2,3.8000000000000007 0,-4\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(-25 -4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(25 4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M22,22 C20,6.799999999999999 24,-4.599999999999998 22,-16\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"15.16\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(-25 15.16 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"28.84\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(25 28.84 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/></g><circle cx=\"350\" cy=\"386\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,386)\"><g transform=\"translate(-6,-2) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(20,14) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(26,-6) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g></g><circle cx=\"161\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,306)\"><path d=\"M-6,-16 C10,-20 16,-4 8,6 C4,12 4,18 -2,20 C-8,22 -12,16 -8,12\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-18,-10 C-24,-2 -24,6 -18,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-25,-10 C-31,-2 -31,6 -25,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-32,-10 C-38,-2 -38,6 -32,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/></g><circle cx=\"161\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,144)\"><g transform=\"translate(6,4) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><path d=\"M24,-14 L36,-14 M26,-4 L38,-4 M24,6 L34,6\" style=\"fill:none;stroke:var(--oe-goud,#E0B64A);stroke-width:2\"/></g><line x1=\"565\" y1=\"405\" x2=\"550.4\" y2=\"348.1\" class=\"wijs\"/><circle cx=\"550.4\" cy=\"348.1\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"436.5\" y=\"388\" width=\"257\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"565.0\" y=\"411\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">groei en ontwikkeling</text><line x1=\"225\" y1=\"422\" x2=\"307.7\" y2=\"398.2\" class=\"wijs\"/><circle cx=\"307.7\" cy=\"398.2\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"140.5\" y=\"405\" width=\"169\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"225.0\" y=\"428\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">voortplanting</text><line x1=\"118\" y1=\"232\" x2=\"138.5\" y2=\"267.4\" class=\"wijs\"/><circle cx=\"138.5\" cy=\"267.4\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"-5.0\" y=\"215\" width=\"246\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"118.0\" y=\"238\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">reageren op prikkels</text>",
+   "breed": 700,
+   "hoog": 460,
+   "vakbreed": 185,
+   "vakjes": [
+    {
+     "naam": "cellen",
+     "x": 460,
+     "y": 30,
+     "punt": [
+      392.0,
+      51.0
+     ],
+     "uitleg": "alle organismen zijn opgebouwd uit heel kleine bouwsteentjes: cellen"
+    },
+    {
+     "naam": "beweging",
+     "x": 130,
+     "y": 76,
+     "punt": [
+      142.6,
+      104.3
+     ],
+     "uitleg": "een dier vliegt of loopt; ook een plant beweegt, heel traag: blaadjes draaien naar het licht"
+    },
+    {
+     "naam": "stofwisseling",
+     "x": 590,
+     "y": 76,
+     "punt": [
+      565.6,
+      109.1
+     ],
+     "uitleg": "stoffen opnemen, omzetten en afvalstoffen afgeven: eten (of zelf voedsel maken), ademen, uitscheiden"
+    }
+   ],
+   "afleiders": [
+    "afvalstoffen"
+   ]
+  },
+  {
+   "id": "11-laag3",
+   "soort": "schema",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Zet alle zes de kenmerken van leven bij het goede plaatje. Twee namen horen er niet bij.",
+   "svg": "<defs><marker id=\"kp-11-laag3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><circle cx=\"350\" cy=\"225\" r=\"70\" style=\"fill:rgba(95,168,110,.10);stroke:#5FA86E;stroke-width:2.4\"/><path d=\"M328,263 C326,239.8 330,222.4 328,205\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"317.56\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(-25 317.56 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"338.44\" cy=\"205\" rx=\"11.600000000000001\" ry=\"5.800000000000001\" transform=\"rotate(25 338.44 205)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><g transform=\"translate(376,223) scale(0.55)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><text x=\"350\" y=\"283\" text-anchor=\"middle\">ORGANISME</text><circle cx=\"350\" cy=\"64\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,64)\"><circle cx=\"-14\" cy=\"-8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-12\" cy=\"-8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"6\" cy=\"-12\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"8\" cy=\"-12\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-6\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-4\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"14\" cy=\"8\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"16\" cy=\"8\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"-20\" cy=\"10\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"-18\" cy=\"10\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/><circle cx=\"22\" cy=\"-6\" r=\"10\" style=\"fill:rgba(95,168,110,.2);stroke:#5FA86E;stroke-width:1.8\"/><circle cx=\"24\" cy=\"-6\" r=\"3\" style=\"fill:#A392D6;stroke:none\"/></g><circle cx=\"539\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,144)\"><path d=\"M-32,-6 L-10,-6\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\" marker-end=\"url(#kp-11-laag3)\"/><circle cx=\"-24\" cy=\"-16\" r=\"5\" style=\"fill:#C9A24A;stroke:none\"/><circle cx=\"0\" cy=\"0\" r=\"12\" style=\"fill:rgba(216,142,122,.25);stroke:#D88E7A;stroke-width:2\"/><path d=\"M12,8 L32,8\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4\"/><circle cx=\"24\" cy=\"18\" r=\"4\" style=\"fill:var(--oe-zacht);stroke:none\"/><circle cx=\"30\" cy=\"20\" r=\"3\" style=\"fill:var(--oe-zacht);stroke:none\"/></g><circle cx=\"539\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(539,306)\"><path d=\"M-20,22 C-22,16.4 -18,12.200000000000001 -20,8\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-22.52\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(-25 -22.52 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"-17.48\" cy=\"8\" rx=\"2.8000000000000003\" ry=\"1.4000000000000001\" transform=\"rotate(25 -17.48 8)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M0,22 C-2,11.6 2,3.8000000000000007 0,-4\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"-4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(-25 -4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"4.68\" cy=\"-4\" rx=\"5.2\" ry=\"2.6\" transform=\"rotate(25 4.68 -4)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><path d=\"M22,22 C20,6.799999999999999 24,-4.599999999999998 22,-16\" style=\"fill:none;stroke:#5FA86E;stroke-width:2.4\"/><ellipse cx=\"15.16\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(-25 15.16 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/><ellipse cx=\"28.84\" cy=\"-16\" rx=\"7.6000000000000005\" ry=\"3.8000000000000003\" transform=\"rotate(25 28.84 -16)\" style=\"fill:rgba(95,168,110,.35);stroke:#5FA86E;stroke-width:2\"/></g><circle cx=\"350\" cy=\"386\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(350,386)\"><g transform=\"translate(-6,-2) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(20,14) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(26,-6) scale(0.2)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g></g><circle cx=\"161\" cy=\"306\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,306)\"><path d=\"M-6,-16 C10,-20 16,-4 8,6 C4,12 4,18 -2,20 C-8,22 -12,16 -8,12\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-18,-10 C-24,-2 -24,6 -18,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-25,-10 C-31,-2 -31,6 -25,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/><path d=\"M-32,-10 C-38,-2 -38,6 -32,14\" style=\"fill:none;stroke:#5BA4C9;stroke-width:2\"/></g><circle cx=\"161\" cy=\"144\" r=\"42\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2\"/><g transform=\"translate(161,144)\"><g transform=\"translate(6,4) scale(0.42)\"><path d=\"M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-26,-8 C-30,-20 -34,-28 -40,-30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2.4;stroke-width:2.2\"/><circle cx=\"-42\" cy=\"-32\" r=\"6\" style=\"fill:rgba(201,162,74,.18);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-48,-32 L-78,-26\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M-4,14 L-8,40 M8,14 L10,40\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><path d=\"M24,-14 L36,-14 M26,-4 L38,-4 M24,6 L34,6\" style=\"fill:none;stroke:var(--oe-goud,#E0B64A);stroke-width:2\"/></g>",
+   "breed": 700,
+   "hoog": 460,
+   "vakbreed": 185,
+   "vakjes": [
+    {
+     "naam": "cellen",
+     "x": 460,
+     "y": 30,
+     "punt": [
+      392.0,
+      51.0
+     ],
+     "uitleg": "alle organismen zijn opgebouwd uit heel kleine bouwsteentjes: cellen"
+    },
+    {
+     "naam": "beweging",
+     "x": 130,
+     "y": 76,
+     "punt": [
+      142.6,
+      104.3
+     ],
+     "uitleg": "een dier vliegt of loopt; ook een plant beweegt, heel traag: blaadjes draaien naar het licht"
+    },
+    {
+     "naam": "stofwisseling",
+     "x": 590,
+     "y": 76,
+     "punt": [
+      565.6,
+      109.1
+     ],
+     "uitleg": "stoffen opnemen, omzetten en afvalstoffen afgeven: eten (of zelf voedsel maken), ademen, uitscheiden"
+    },
+    {
+     "naam": "reageren op prikkels",
+     "x": 118,
+     "y": 232,
+     "punt": [
+      138.5,
+      267.4
+     ],
+     "uitleg": "reageren op iets uit de omgeving, zoals licht of geluid"
+    },
+    {
+     "naam": "voortplanting",
+     "x": 225,
+     "y": 422,
+     "punt": [
+      307.7,
+      398.2
+     ],
+     "uitleg": "nakomelingen maken die op de ouders lijken"
+    },
+    {
+     "naam": "groei en ontwikkeling",
+     "x": 565,
+     "y": 405,
+     "punt": [
+      550.4,
+      348.1
+     ],
+     "uitleg": "een organisme wordt groter en verandert: een kuiken wordt een vogel"
+    }
+   ],
+   "afleiders": [
+    "organisme",
+    "afvalstoffen"
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Vuur groeit. Het gebruikt zuurstof en geeft afvalstoffen af: rook en as. Een vonk kan een nieuw vuurtje maken. Toch noemen biologen vuur niet levend. Waarom niet?",
+  "zinsstarters": [
+   "Vuur doet wel …",
+   "Kijk naar de zes kenmerken: …",
+   "Daarom …"
+  ],
+  "oefening": {
+   "id": "11-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik daarin de begrippen die bij de zinsstarters horen. Klik daarna op Bekijk je uitleg: je ziet dan welke begrippen je gebruikt hebt, en een voorbeelduitleg.",
+   "begrippen": [
+    {
+     "naam": "kenmerken van leven",
+     "varianten": [
+      "kenmerk"
+     ]
+    },
+    {
+     "naam": "organisme",
+     "varianten": [
+      "organisme",
+      "levend",
+      "leeft",
+      "leven"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik noem wat vuur wel doet.",
+    "Ik vergelijk vuur met de zes kenmerken van leven.",
+    "Ik geef antwoord op de vraag, met een reden."
+   ],
+   "model": [
+    "Vuur lijkt een paar kenmerken van leven te hebben: het groeit, het gebruikt zuurstof en het geeft afvalstoffen af.",
+    "Maar iets leeft pas als het alle kenmerken heeft. Vuur bestaat niet uit cellen. En een nieuw vuurtje is geen nakomeling die op het oude vuur lijkt: het is gewoon weer brandend hout of papier.",
+    "Daarom noemen biologen vuur niet levend."
+   ]
+  }
+ }
+}

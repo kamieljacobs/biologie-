@@ -41,6 +41,8 @@ def labelschema(teken, plekken, open_namen, id_, titel, opdracht, afleiders=(), 
     vakjes = [{'naam': n, 'x': plekken[n][0], 'y': plekken[n][1], 'punt': [round(ank[n][0], 1), round(ank[n][1], 1)]}
               for n in plekken if n in open_namen]
     vakjes.sort(key=lambda v: (round(v['y'] / 60), v['x']))  # nummering in leesvolgorde
+    for m in ('kp', 'lp'):  # pijlpunt-markers per laag een eigen id (een verborgen laag maakt url(#…) anders leeg)
+        svg = svg.replace(f'id="{m}"', f'id="{m}-{id_}"').replace(f'url(#{m})', f'url(#{m}-{id_})')
     o = {'id': id_, 'soort': 'schema', 'titel': titel, 'opdracht': opdracht, 'svg': svg + gegeven,
          'breed': breed, 'hoog': hoog, 'vakbreed': vakbreed, 'vakjes': vakjes}
     if afleiders:
@@ -69,6 +71,19 @@ def b21():
         lagen.append(o)
     return {
         'id': '2-1', 'code': '2.1', 'blok': 2, 'blokTitel': 'De cel', 'titel': 'De dierlijke cel',
+        'terugblik': {'titel': 'Even terug naar blok 1', 'tekst': 'Drie vragen over blok 1 Wat is leven?, als opwarmer. Ze tellen niet mee voor je niveau.', 'vragen': [
+            {'vraag': 'Iets leeft pas als het …', 'goed': 1, 'opties': [
+                {'t': 'één kenmerk van leven heeft', 'uitleg': 'Eén kenmerk is niet genoeg: ook een kristal groeit.'},
+                {'t': 'alle kenmerken van leven heeft', 'uitleg': 'Goed. Cellen, stofwisseling, groei, voortplanting, reageren en beweging.'},
+                {'t': 'zelf van plek kan veranderen', 'uitleg': 'Een robotstofzuiger beweegt ook, en leeft niet. En een plant leeft wel.'}]},
+            {'vraag': 'Wat is een weefsel?', 'goed': 0, 'opties': [
+                {'t': 'Cellen die samen één taak doen', 'uitleg': 'Goed. Bijvoorbeeld hartspierweefsel.'},
+                {'t': 'Eén grote cel met een taak', 'uitleg': 'Een weefsel bestaat uit heel veel cellen.'},
+                {'t': 'Alle organen van een lichaam', 'uitleg': 'Dat is het organisme. Een weefsel is veel kleiner.'}]},
+            {'vraag': 'Bij welk rijk hoort een paddenstoel?', 'goed': 2, 'opties': [
+                {'t': 'Bij de planten', 'uitleg': 'Een paddenstoel heeft geen bladgroen en maakt geen voedsel met licht.'},
+                {'t': 'Bij de dieren', 'uitleg': 'Hij eet geen andere organismen op, en loopt niet rond.'},
+                {'t': 'Bij de schimmels', 'uitleg': 'Goed. Hij haalt voedsel uit wat hij afbreekt.'}]}]},
         'intro': 'Waaruit bestaat je lichaam, en wat zit er in een cel?',
         'film': {'href': 'films/basis/2-1-de-dierlijke-cel.html', 'titel': 'De dierlijke cel', 'duur': '± 3½ min'},
         'meer': [{'titel': 'Alles is cel', 'href': 'films/onderbouw/32a/1-alles-is-cel/index.html', 'tekst': 'Een langere film over cellen in planten en dieren, met een raadsel over slappe sla.'}],
@@ -288,7 +303,7 @@ def blokkaart_svg(open_k, KNOPEN=KNOPEN, LINKS=LINKS, kfont=19, rand=False, lfon
         mx, my = x1 + (x2 - x1) * tm, y1 + (y2 - y1) * tm
         if rand and abs(uy) < 0.2: my -= 26  # label boven een liggende pijl, pijlpunt blijft zichtbaar
         if k in open_k:
-            vak.append({'naam': ww, 'x': round(mx), 'y': round(my), 'punt': [round(mx), round(my)], 'uitleg': f'{a} {ww} {b}'})
+            vak.append({'naam': ww, 'x': round(mx), 'y': round(my), 'punt': [round(mx), round(my)], 'uitleg': link[4] if len(link) > 4 else f'{a} {ww} {b}'})
             if rand: vak[-1].update({'van': a, 'naar': b})
         else:
             w = 9.5 * lfont / 16 * len(ww) + 22
@@ -310,6 +325,7 @@ def blok2():
         (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('eet', 'groeit')),
     ]):
         svg, vak = blokkaart_svg(open_k)
+        svg = svg.replace('bk-pijl', f'bk-pijl-2{k}')
         o = {'id': f'b2-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
              'breed': 1040, 'hoog': 620, 'vakbreed': 150, 'vakjes': vak}
         if afl:
@@ -566,6 +582,7 @@ def blok8():
         (alle, 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('rekent uit', 'groeit in')),
     ]):
         svg, vak = blokkaart_svg(open_k, KNOPEN8, LINKS8, kfont=22, rand=True, lfont=20)
+        svg = svg.replace('bk-pijl', f'bk-pijl-8{k}')  # eigen marker-id per laag
         o = {'id': f'b8-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
              'breed': 1200, 'hoog': 790, 'vakbreed': 170, 'vakjes': vak, 'afleiders': list(afl)}
         lagen.append(o)
@@ -588,8 +605,257 @@ def rouleer(d):
     return d
 
 
+
+# ================================================================== blok 1 Wat is leven? (10 dec 2026)
+import math as _m
+
+
+def _rand(c, r, naar):
+    """punt op de rand van een cirkel (c, r) in de richting van 'naar'"""
+    dx, dy = naar[0] - c[0], naar[1] - c[1]; d = _m.hypot(dx, dy) or 1
+    return (c[0] + dx / d * r, c[1] + dy / d * r)
+
+
+OPDR1 = 'Schrijf twee of drie zinnen. Gebruik daarin de begrippen die bij de zinsstarters horen. Klik daarna op Bekijk je uitleg: je ziet dan welke begrippen je gebruikt hebt, en een voorbeelduitleg.'
+
+
+P11 = {'cellen': (460, 30), 'stofwisseling': (590, 76), 'groei en ontwikkeling': (565, 405),
+       'voortplanting': (225, 422), 'reageren op prikkels': (118, 232), 'beweging': (130, 76)}
+UITLEG11 = {'cellen': 'alle organismen zijn opgebouwd uit heel kleine bouwsteentjes: cellen',
+            'stofwisseling': 'stoffen opnemen, omzetten en afvalstoffen afgeven: eten (of zelf voedsel maken), ademen, uitscheiden',
+            'groei en ontwikkeling': 'een organisme wordt groter en verandert: een kuiken wordt een vogel',
+            'voortplanting': 'nakomelingen maken die op de ouders lijken',
+            'reageren op prikkels': 'reageren op iets uit de omgeving, zoals licht of geluid',
+            'beweging': 'een dier vliegt of loopt; ook een plant beweegt, heel traag: blaadjes draaien naar het licht'}
+
+
+def _teken11():
+    svg, ank = T.kenmerken()
+    cx, cy, R = 350, 225, 175
+    hoek = {'cellen': -90, 'stofwisseling': -30, 'groei en ontwikkeling': 30, 'voortplanting': 90, 'reageren op prikkels': 150, 'beweging': 210}
+    mid = {n: (cx + _m.cos(_m.radians(a)) * R * 1.25, cy + _m.sin(_m.radians(a)) * R * 0.92) for n, a in hoek.items()}
+    return svg, {n: _rand(mid[n], 44, P11[n]) for n in mid}
+
+
+def b11():
+    lagen = []
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['voortplanting'], 'Kaart 1 · bijna alles gegeven', 'Rond het organisme staan de zes kenmerken van leven. Vijf namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('organisme',)),
+        (['cellen', 'stofwisseling', 'beweging'], 'Kaart 2 · de helft zelf', 'Drie namen staan er al. Zet de andere drie op de goede plek. Eén naam hoort er niet bij.', ('afvalstoffen',)),
+        (list(P11), 'Kaart 3 · helemaal zelf', 'Zet alle zes de kenmerken van leven bij het goede plaatje. Twee namen horen er niet bij.', ('organisme', 'afvalstoffen')),
+    ]):
+        o = labelschema(_teken11, P11, open_, f'11-laag{k+1}', titel, opdr, afl, breed=700, hoog=460, vakbreed=185)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG11[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '1-1', 'code': '1.1', 'blok': 1, 'blokTitel': 'Wat is leven?', 'titel': 'Kenmerken van leven',
+        'intro': 'Hoe weet je of iets leeft? Zes kenmerken, en waarom één kenmerk niet genoeg is.',
+        'film': {'href': 'films/basis/1-1-kenmerken-van-leven.html', 'titel': 'Kenmerken van leven', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Leeft een griepvirus eigenlijk?', 'href': 'films/cellen/van-molecuul-tot-biosfeer.html', 'tekst': 'Een langere film uit het thema Cellen (havo en vwo), over leven en de grensgevallen.'}],
+        'begrippen': ['organisme', 'kenmerken van leven', 'stofwisseling', 'prikkel', 'voortplanting'],
+        'ophalen': [
+            {'vraag': 'Een kristal in zout water wordt elke dag groter. Leeft het kristal?', 'goed': 1, 'opties': [
+                {'t': 'Ja, het groeit, dus het leeft', 'uitleg': 'Groeien is één kenmerk. Eén kenmerk is niet genoeg: iets leeft pas als het alle kenmerken heeft.'},
+                {'t': 'Nee, het mist de andere kenmerken', 'uitleg': 'Goed. Een kristal bestaat niet uit cellen, heeft geen stofwisseling en plant zich niet voort.'},
+                {'t': 'Nee, want het staat stil in het glas', 'uitleg': 'Stilstaan zegt niet zoveel: een plant staat ook stil, en leeft wel. Het kristal mist de meeste kenmerken van leven.'}]},
+            {'vraag': 'Een plant loopt niet weg en eet niets. Leeft een plant echt?', 'goed': 2, 'opties': [
+                {'t': 'Nee, want een plant beweegt niet', 'uitleg': 'Een plant beweegt wel, alleen heel traag: zijn blaadjes draaien naar het licht.'},
+                {'t': 'Ja, want een plant is groen', 'uitleg': 'Groen zijn is geen kenmerk van leven. Een plant leeft omdat hij alle zes de kenmerken heeft.'},
+                {'t': 'Ja, hij heeft alle zes de kenmerken', 'uitleg': 'Goed. Cellen, stofwisseling, groei, voortplanting, reageren en (trage) beweging: een plant heeft ze allemaal.'}]},
+            {'vraag': 'Een houten tafel. Leeft hij, leefde hij of heeft hij nooit geleefd?', 'goed': 0, 'opties': [
+                {'t': 'Hij leefde: hout komt van een boom', 'uitleg': 'Goed. De boom leefde. Het hout bestaat nog uit de cellen van die boom, maar die leven niet meer.'},
+                {'t': 'Hij leeft: hout bestaat uit cellen', 'uitleg': 'Er zitten cellen in het hout, maar ze leven niet meer: geen stofwisseling, geen groei.'},
+                {'t': 'Nooit geleefd: een tafel is een ding', 'uitleg': 'Het hout van de tafel kwam van een boom, en die leefde wel.'}]},
+            {'vraag': 'Wat betekent stofwisseling?', 'goed': 1, 'opties': [
+                {'t': 'Van de ene plek naar de andere gaan', 'uitleg': 'Dat is beweging.'},
+                {'t': 'Stoffen opnemen, omzetten en afgeven', 'uitleg': 'Goed. Eten, ademen en afvalstoffen kwijtraken horen er allemaal bij.'},
+                {'t': 'Nieuwe organismen maken die op je lijken', 'uitleg': 'Dat is voortplanting.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Vuur groeit. Het gebruikt zuurstof en geeft afvalstoffen af: rook en as. Een vonk kan een nieuw vuurtje maken. Toch noemen biologen vuur niet levend. Waarom niet?',
+            'zinsstarters': ['Vuur doet wel …', 'Kijk naar de zes kenmerken: …', 'Daarom …'],
+            'oefening': {'id': '11-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': OPDR1,
+                         'begrippen': [{'naam': 'kenmerken van leven', 'varianten': ['kenmerk']},
+                                       {'naam': 'organisme', 'varianten': ['organisme', 'levend', 'leeft', 'leven']}],
+                         'checklist': ['Ik noem wat vuur wel doet.', 'Ik vergelijk vuur met de zes kenmerken van leven.', 'Ik geef antwoord op de vraag, met een reden.'],
+                         'model': ['Vuur lijkt een paar kenmerken van leven te hebben: het groeit, het gebruikt zuurstof en het geeft afvalstoffen af.',
+                                   'Maar iets leeft pas als het alle kenmerken heeft. Vuur bestaat niet uit cellen. En een nieuw vuurtje is geen nakomeling die op het oude vuur lijkt: het is gewoon weer brandend hout of papier.',
+                                   'Daarom noemen biologen vuur niet levend.']}},
+    }
+
+
+P12 = None  # wordt gevuld uit de ladder
+UITLEG12 = {'molecuul': 'piepklein deeltje, zoals water; leeft zelf niet',
+            'organel': 'onderdeel in een cel',
+            'cel': 'het kleinste stukje dat leeft',
+            'weefsel': 'cellen die op elkaar lijken en samen één taak doen',
+            'orgaan': 'verschillende weefsels samen, met een eigen taak (hart)',
+            'orgaanstelsel': 'organen die samen één grote taak doen (bloedsomloop)',
+            'organisme': 'één levend wezen',
+            'populatie': 'alle organismen van één soort in één gebied',
+            'levensgemeenschap': 'alle populaties in een gebied samen',
+            'ecosysteem': 'alle populaties in een gebied, met water, bodem en licht erbij',
+            'biosfeer': 'alle plekken op aarde waar leven is'}
+
+
+def b12():
+    lagen = []
+    svg0, ank, H = T.ladder()
+    P = {n: (340, y) for n, (x, y) in ank.items()}
+    for k, (open_, titel, opdr, afl) in enumerate([
+        (['weefsel'], 'Kaart 1 · bijna alles gegeven', 'De ladder gaat van klein (onder) naar groot (boven). Tien niveaus staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('stad',)),
+        (['cel', 'orgaan', 'populatie', 'ecosysteem', 'biosfeer'], 'Kaart 2 · de helft zelf', 'Zes niveaus staan er al. Zet de andere vijf op de goede tree. Eén naam hoort er niet bij.', ('kaartapp',)),
+        (list(P), 'Kaart 3 · helemaal zelf', 'Zet alle elf niveaus op de goede tree, van klein (onder) naar groot (boven). De plaatjes helpen je. Twee namen horen er niet bij.', ('stad', 'kaartapp')),
+    ]):
+        o = labelschema(lambda: (svg0, ank), P, open_, f'12-laag{k+1}', titel, opdr, afl, breed=640, hoog=H, vakbreed=190)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG12[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '1-2', 'code': '1.2', 'blok': 1, 'blokTitel': 'Wat is leven?', 'titel': 'Van molecuul tot biosfeer',
+        'intro': 'Van een molecuul tot de hele aarde: de niveaus waarop biologen naar het leven kijken.',
+        'film': {'href': 'films/basis/1-2-van-molecuul-tot-biosfeer.html', 'titel': 'Van molecuul tot biosfeer', 'duur': '± 3 min'},
+        'meer': [{'titel': 'Van cel tot lichaam', 'href': 'films/onderbouw/32a/2-van-cel-tot-lichaam/index.html', 'tekst': 'Je sprint in de gymles. Waarom doet de rest van je lichaam mee?'}],
+        'begrippen': ['weefsel', 'orgaan', 'orgaanstelsel', 'populatie', 'ecosysteem', 'biosfeer'],
+        'ophalen': [
+            {'vraag': 'Welke groep is een populatie?', 'goed': 2, 'opties': [
+                {'t': 'Alle dieren en planten in een park', 'uitleg': 'Dat zijn veel soorten door elkaar. Een populatie is maar één soort.'},
+                {'t': 'Alle eekhoorns op de hele aarde', 'uitleg': 'Een populatie hoort bij één gebied, niet bij de hele aarde.'},
+                {'t': 'Alle eekhoorns in één bos', 'uitleg': 'Goed. Eén soort, in één gebied.'}]},
+            {'vraag': 'Wat hoort bij een ecosysteem?', 'goed': 0, 'opties': [
+                {'t': 'Levende dingen plus water, bodem en licht', 'uitleg': 'Goed. De levenloze omgeving hoort er ook bij.'},
+                {'t': 'Alleen alle planten en dieren die er leven', 'uitleg': 'Water, bodem en licht horen er ook bij. Zonder vijver geen vissen.'},
+                {'t': 'Alleen water, bodem en licht, zonder leven', 'uitleg': 'Het levende hoort er juist bij: alle populaties in het gebied.'}]},
+            {'vraag': 'Waaruit bestaat een orgaan, zoals je hart?', 'goed': 1, 'opties': [
+                {'t': 'Uit één hele grote hartcel', 'uitleg': 'Een hartspiercel is maar een tiende millimeter. Je hart bestaat uit heel veel cellen.'},
+                {'t': 'Uit verschillende weefsels', 'uitleg': 'Goed. Hartspierweefsel, en binnen en buiten een dun vlies.'},
+                {'t': 'Uit heel veel dezelfde cellen', 'uitleg': 'Er zitten verschillende soorten cellen in, in verschillende weefsels.'}]},
+            {'vraag': 'Welke rij gaat van klein naar groot?', 'goed': 2, 'opties': [
+                {'t': 'weefsel – cel – orgaan – organisme', 'uitleg': 'Een weefsel bestaat uit cellen, dus de cel komt eerst.'},
+                {'t': 'cel – orgaan – weefsel – organisme', 'uitleg': 'Een orgaan bestaat uit weefsels, dus het weefsel komt vóór het orgaan.'},
+                {'t': 'cel – weefsel – orgaan – organisme', 'uitleg': 'Goed. Elk niveau is gemaakt van het niveau ervoor.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'In een laboratorium kun je hartspiercellen los in een schaaltje houden. Elke cel trekt dan vanzelf samen, maar ieder op zijn eigen moment. Bloed rondpompen lukt zo niet. In je hart lukt dat wel, met dezelfde soort cellen. Hoe kan dat?',
+            'zinsstarters': ['In je hart liggen de cellen …', 'Een weefsel …', 'Het hart is een orgaan: …'],
+            'oefening': {'id': '12-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': OPDR1,
+                         'begrippen': [{'naam': 'weefsel', 'varianten': ['weefsel']},
+                                       {'naam': 'orgaan', 'varianten': ['orgaan', 'organen']},
+                                       {'naam': 'cel', 'varianten': ['cel', 'cellen']}],
+                         'checklist': ['Ik zeg wat er anders is tussen het schaaltje en het hart.', 'Ik gebruik het woord weefsel.', 'Ik gebruik het woord orgaan.'],
+                         'model': ['In het schaaltje liggen de hartspiercellen los. Elke cel trekt samen wanneer hij wil, en zo komt er geen pompbeweging.',
+                                   'In je hart zitten de cellen aan elkaar vast in een weefsel: hartspierweefsel. Die cellen werken samen en trekken tegelijk samen.',
+                                   'Het hart is een orgaan: hartspierweefsel en andere weefsels samen. Samen kunnen ze pompen. Eén losse cel kan dat niet.',
+                                   'Extra: hartspiercellen zijn met elkaar verbonden, zodat een signaal van cel naar cel gaat. Een klein stukje van het hart geeft het ritme aan.']}},
+    }
+
+
+P13 = {'dieren': (110, 205), 'planten': (350, 205), 'schimmels': (590, 222), 'bacteriën': (200, 380), 'protisten': (500, 380),
+       'geslachtsnaam': (240, 500), 'soortnaam': (460, 500)}
+UITLEG13 = {'dieren': 'eten andere organismen; de meeste kunnen zich verplaatsen',
+            'planten': 'maken zelf voedsel met licht; ze zijn groen',
+            'schimmels': 'geen bladgroen; halen voedsel uit wat ze afbreken (paddenstoel, gist)',
+            'bacteriën': 'heel klein, met maar één cel',
+            'protisten': 'één cel, vaak veel groter dan een bacterie (pantoffeldiertje)',
+            'geslachtsnaam': 'het eerste deel van de wetenschappelijke naam: Homo',
+            'soortnaam': 'het tweede deel van de wetenschappelijke naam: sapiens'}
+
+
+def b13():
+    lagen = []
+    rijk = ['dieren', 'planten', 'schimmels', 'bacteriën', 'protisten']
+    for k, (open_, titel, opdr, afl, naam) in enumerate([
+        (['schimmels'], 'Kaart 1 · bijna alles gegeven', 'Elk organisme hoort bij een rijk. Vier rijken staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.', ('soort',), False),
+        (['schimmels', 'bacteriën', 'protisten'], 'Kaart 2 · de helft zelf', 'Twee rijken staan er al. Zet de andere drie bij het goede organisme. Eén naam hoort er niet bij.', ('organisme',), False),
+        (rijk + ['geslachtsnaam', 'soortnaam'], 'Kaart 3 · helemaal zelf', 'Zet bij elk organisme zijn rijk. Benoem onderaan ook de twee delen van de wetenschappelijke naam van de mens. Twee namen horen er niet bij.', ('organisme', 'rijk'), True),
+    ]):
+        plek = {n: P13[n] for n in (rijk + (['geslachtsnaam', 'soortnaam'] if naam else []))}
+        o = labelschema(lambda naam=naam: T.rijken(naam), plek, open_, f'13-laag{k+1}', titel, opdr, afl, breed=700, hoog=520 if naam else 420, vakbreed=150)
+        for v in o['vakjes']:
+            v['uitleg'] = UITLEG13[v['naam']]
+        lagen.append(o)
+    return {
+        'id': '1-3', 'code': '1.3', 'blok': 1, 'blokTitel': 'Wat is leven?', 'titel': 'Ordenen: soorten en rijken',
+        'intro': 'Wat is een soort, waarom een wetenschappelijke naam, en in welke rijken delen biologen het leven in?',
+        'film': {'href': 'films/basis/1-3-soorten-en-rijken.html', 'titel': 'Ordenen: soorten en rijken', 'duur': '± 3½ min'},
+        'meer': [{'titel': 'Organismen aan het werk', 'href': 'films/onderbouw/32a/9-organismen-aan-het-werk/index.html', 'tekst': 'Gist in het deeg en bacteriën in yoghurt: wat doen schimmels en bacteriën voor ons?'}],
+        'begrippen': ['soort', 'vruchtbare nakomelingen', 'wetenschappelijke naam', 'rijk', 'schimmel'],
+        'ophalen': [
+            {'vraag': 'Een kikkermannetje en een kikkervrouwtje lijken precies op elkaar. Toch krijgen ze samen nooit jongen. Wat zegt dat?', 'goed': 0, 'opties': [
+                {'t': 'Ze horen bij twee verschillende soorten', 'uitleg': 'Goed. Alleen organismen die samen vruchtbare jongen krijgen, zijn één soort. Hoe ze eruitzien, beslist dat niet.'},
+                {'t': 'Ze horen bij één soort: ze lijken op elkaar', 'uitleg': 'Uiterlijk beslist niet welke soort het is. Een chihuahua en een Duitse herder lijken niet op elkaar en zijn toch één soort.'},
+                {'t': 'Dat zegt niets over de soort', 'uitleg': 'Het zegt juist veel: alleen organismen die samen vruchtbare jongen krijgen, zijn één soort.'}]},
+            {'vraag': 'Waarom heeft elke soort een wetenschappelijke naam?', 'goed': 2, 'opties': [
+                {'t': 'Omdat gewone namen vaak te lang zijn', 'uitleg': 'Het gaat niet om de lengte. Merel, blackbird en Amsel: drie talen, drie namen, één soort.'},
+                {'t': 'Omdat alleen biologen hem mogen weten', 'uitleg': 'Iedereen mag hem gebruiken. Het is juist een naam voor de hele wereld.'},
+                {'t': 'Omdat hij overal ter wereld hetzelfde is', 'uitleg': 'Goed. In elk land en elke taal betekent Homo sapiens hetzelfde: de mens.'}]},
+            {'vraag': 'Bij welk rijk hoort gist, waarmee je brood bakt?', 'goed': 1, 'opties': [
+                {'t': 'Bij de planten', 'uitleg': 'Gist heeft geen bladgroen en maakt geen voedsel met licht.'},
+                {'t': 'Bij de schimmels', 'uitleg': 'Goed. Gist, schimmel op brood en paddenstoelen horen allemaal bij de schimmels.'},
+                {'t': 'Bij de bacteriën', 'uitleg': 'Gist is ook klein, maar het is een schimmel.'}]},
+            {'vraag': 'Een pantoffeldiertje zwemt rond. Bij welk rijk hoort het?', 'goed': 2, 'opties': [
+                {'t': 'Bij de dieren: het zwemt', 'uitleg': 'Bewegen is geen goede sorteerregel. Een pantoffeldiertje is één cel en geen dier.'},
+                {'t': 'Bij de bacteriën: één cel', 'uitleg': 'Het is wel één cel, maar veel groter dan een bacterie.'},
+                {'t': 'Bij de protisten: één cel', 'uitleg': 'Goed. Eén cel, en veel groter dan een bacterie.'}]},
+        ],
+        'lagen': lagen,
+        'raadsel': {
+            'tekst': 'Een paard en een ezel kunnen samen een jong krijgen: een muilezel. Een muilezel kan zelf geen jongen krijgen. Horen het paard en de ezel bij dezelfde soort?',
+            'zinsstarters': ['Bij één soort …', 'Een muilezel …', 'Het paard en de ezel …'],
+            'oefening': {'id': '13-raadsel', 'soort': 'uitleg', 'titel': 'Los het raadsel op',
+                         'opdracht': OPDR1,
+                         'begrippen': [{'naam': 'soort', 'varianten': ['soort', 'soorten']},
+                                       {'naam': 'vruchtbaar', 'varianten': ['vruchtba', 'onvruchtba']},
+                                       {'naam': 'jongen', 'varianten': ['jong', 'nakomeling']}],
+                         'checklist': ['Ik zeg wanneer organismen bij één soort horen.', 'Ik zeg wat ik weet over de muilezel.', 'Ik geef antwoord op de vraag, met een reden.'],
+                         'model': ['Organismen horen bij één soort als ze samen jongen krijgen die zelf ook weer jongen kunnen krijgen: vruchtbare nakomelingen.',
+                                   'Een paard en een ezel krijgen samen wel een jong, maar die muilezel kan zelf geen jongen krijgen. Hij is niet vruchtbaar.',
+                                   'Dus horen het paard en de ezel niet bij dezelfde soort: het zijn twee soorten. Extra: ze lijken wel veel op elkaar, en horen bij hetzelfde geslacht, Equus.']}},
+    }
+
+
+# ------------------------------------------------------------------ blokkaart 1
+KNOPEN1 = {'kenmerken van leven': (170, 70), 'organisme': (570, 70), 'ecosysteem': (880, 70),
+           'weefsel': (190, 250), 'orgaan': (570, 250), 'populatie': (880, 250),
+           'cel': (190, 430), 'soort': (880, 420),
+           'rijk': (520, 570), 'wetenschappelijke naam': (880, 570)}
+LINKS1 = [  # werkwoorden passen alleen op hun eigen pijl (controleur 10 dec 2026)
+          ('organisme', 'kenmerken van leven', 'heeft alle zes', 0.5, 'Een organisme heeft alle zes de kenmerken van leven.'),
+          ('orgaan', 'organisme', 'is een deel van', 0.5, 'Een orgaan is een deel van een organisme.'),
+          ('orgaan', 'weefsel', 'bestaat uit verschillende', 0.5, 'Een orgaan bestaat uit verschillende weefsels.'),
+          ('weefsel', 'cel', 'is een groep gelijke', 0.5, 'Een weefsel is een groep gelijke cellen.'),
+          ('populatie', 'ecosysteem', 'leeft met andere populaties in een', 0.5, 'Een populatie leeft met andere populaties in een ecosysteem (met water, bodem en licht).'),
+          ('populatie', 'soort', 'bevat maar één', 0.5, 'Een populatie bevat maar één soort.'),
+          ('rijk', 'soort', 'bevat heel veel', 0.5, 'Een rijk bevat heel veel soorten.'),
+          ('soort', 'wetenschappelijke naam', 'heeft een', 0.5, 'Een soort heeft een wetenschappelijke naam.')]
+
+
+def blok1():
+    lagen = []
+    for k, (open_k, titel, opdr, afl) in enumerate([
+        ([6], 'Laag 1 · bijna alles gegeven', 'Op deze begrippenkaart staan de begrippen van blok 1 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.', ('groeit',)),
+        ([0, 3, 4, 7], 'Laag 2 · de helft zelf', 'Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: een orgaan is een deel van een organisme. Eén werkwoord past nergens.', ('groeit',)),
+        (list(range(len(LINKS1))), 'Laag 3 · helemaal zelf', 'Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.', ('groeit', 'eet')),
+    ]):
+        svg, vak = blokkaart_svg(open_k, KNOPEN=KNOPEN1, LINKS=LINKS1, rand=True)
+        svg = svg.replace('bk-pijl', f'bk-pijl-1{k}')
+        o = {'id': f'b1-laag{k+1}', 'soort': 'schema', 'titel': titel, 'opdracht': opdr, 'svg': svg,
+             'breed': 1040, 'hoog': 620, 'vakbreed': 150, 'vakjes': vak}
+        if afl:
+            o['afleiders'] = list(afl)
+        lagen.append(o)
+    return {'id': 'blok-1', 'blok': 1, 'titel': 'Blokkaart Wat is leven?',
+            'intro': 'Alle begrippen van blok 1 op één kaart. Een pijl met een werkwoord maakt er een zin van: orgaan → is een deel van → organisme.',
+            'bouwstenen': ['1-1', '1-2', '1-3'], 'lagen': lagen}
+
+
 if __name__ == '__main__':
-    for d in (b21(), b22(), b23(), blok2(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
+    for d in (b11(), b12(), b13(), blok1(), b21(), b22(), b23(), blok2(), rouleer(b81()), rouleer(b82()), rouleer(b83()), blok8()):
         p = os.path.join(UIT, d['id'] + '.json')
         json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(p)

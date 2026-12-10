@@ -334,3 +334,166 @@ def ademteug():
         s += f'<text x="{x0+60}" y="{top+hh+30}" text-anchor="middle">{lab}</text>'
     s += '<text x="320" y="36" text-anchor="middle">ÉÉN ADEMTEUG = 500 mL · BLAUW = ZUURSTOF</text>'
     return s
+
+# ================================================================== blok 1 Wat is leven? (10 dec 2026)
+LIJN = 'fill:none;stroke:var(--oe-lijn);stroke-width:2.4'
+B1_GROEN, B1_KORAAL, B1_OKER, B1_TEAL, B1_PAARS = '#5FA86E', '#D88E7A', '#C9A24A', '#5BA4C9', '#A392D6'
+
+
+def _vogel(x, y, s=1.0, kleur=None):
+    """Grutto-achtige weidevogel in profiel (kop naar links), x,y = midden lijf."""
+    st = f'fill:rgba(201,162,74,.18);stroke:{kleur or "var(--oe-lijn)"};stroke-width:2.2'
+    g = f'<g transform="translate({x},{y}) scale({s})">'
+    g += f'<path d="M-30,-6 C-24,-22 8,-24 26,-10 C38,-2 44,6 40,10 C26,14 -6,16 -22,8 C-30,4 -32,-2 -30,-6 Z" style="{st}"/>'  # lijf
+    g += f'<path d="M-26,-8 C-30,-20 -34,-28 -40,-30" style="{LIJN};stroke-width:2.2"/>'  # hals
+    g += f'<circle cx="-42" cy="-32" r="6" style="{st}"/>'
+    g += '<path d="M-48,-32 L-78,-26" style="fill:none;stroke:var(--oe-lijn);stroke-width:2"/>'  # lange snavel
+    g += '<path d="M-4,14 L-8,40 M8,14 L10,40" style="fill:none;stroke:var(--oe-lijn);stroke-width:2"/>'  # poten
+    return g + '</g>'
+
+
+def _plantje(x, y, h, kleur=B1_GROEN):
+    """Kiemplantje met twee blaadjes; x,y = voet op de grond, h = hoogte."""
+    return (f'<path d="M{x},{y} C{x-2},{y-h*0.4} {x+2},{y-h*0.7} {x},{y-h}" style="fill:none;stroke:{kleur};stroke-width:2.4"/>'
+            f'<ellipse cx="{x-h*0.18}" cy="{y-h}" rx="{h*0.2}" ry="{h*0.1}" transform="rotate(-25 {x-h*0.18} {y-h})" style="fill:rgba(95,168,110,.35);stroke:{kleur};stroke-width:2"/>'
+            f'<ellipse cx="{x+h*0.18}" cy="{y-h}" rx="{h*0.2}" ry="{h*0.1}" transform="rotate(25 {x+h*0.18} {y-h})" style="fill:rgba(95,168,110,.35);stroke:{kleur};stroke-width:2"/>')
+
+
+def kenmerken():
+    """1.1: zes kenmerken van leven als pictogrammen rond een organisme, 700 × 460. Ankers = rand van elk pictogram."""
+    cx, cy = 350, 225
+    s = f'<circle cx="{cx}" cy="{cy}" r="70" style="fill:rgba(95,168,110,.10);stroke:{B1_GROEN};stroke-width:2.4"/>'
+    s += _plantje(cx - 22, cy + 38, 58) + _vogel(cx + 26, cy - 2, 0.55)
+    s += f'<text x="{cx}" y="{cy+58}" text-anchor="middle">ORGANISME</text>'
+    R, r = 175, 42
+    plek = {}
+    namen = ['cellen', 'stofwisseling', 'groei en ontwikkeling', 'voortplanting', 'reageren op prikkels', 'beweging']
+    hoeken = [-90, -30, 30, 90, 150, 210]
+    for naam, a in zip(namen, hoeken):
+        ax, ay = cx + math.cos(math.radians(a)) * R * 1.25, cy + math.sin(math.radians(a)) * R * 0.92
+        plek[naam] = (ax, ay)
+        s += f'<circle cx="{ax:.0f}" cy="{ay:.0f}" r="{r}" style="fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:2"/>'
+        g = f'<g transform="translate({ax:.0f},{ay:.0f})">'
+        if naam == 'cellen':
+            for dx, dy in [(-14, -8), (6, -12), (-6, 10), (14, 8), (-20, 10), (22, -6)]:
+                g += f'<circle cx="{dx}" cy="{dy}" r="10" style="fill:rgba(95,168,110,.2);stroke:{B1_GROEN};stroke-width:1.8"/><circle cx="{dx+2}" cy="{dy}" r="3" style="fill:{B1_PAARS};stroke:none"/>'
+        elif naam == 'stofwisseling':
+            g += f'<path d="M-32,-6 L-10,-6" style="{LIJN}" marker-end="url(#kp)"/><circle cx="-24" cy="-16" r="5" style="fill:{B1_OKER};stroke:none"/>'
+            g += f'<circle cx="0" cy="0" r="12" style="fill:rgba(216,142,122,.25);stroke:{B1_KORAAL};stroke-width:2"/>'
+            g += f'<path d="M12,8 L32,8" style="{LIJN}"/><circle cx="24" cy="18" r="4" style="fill:var(--oe-zacht);stroke:none"/><circle cx="30" cy="20" r="3" style="fill:var(--oe-zacht);stroke:none"/>'
+        elif naam == 'groei en ontwikkeling':
+            g += _plantje(-20, 22, 14) + _plantje(0, 22, 26) + _plantje(22, 22, 38)
+        elif naam == 'voortplanting':
+            g += _vogel(-6, -2, 0.42) + _vogel(20, 14, 0.2) + _vogel(26, -6, 0.2)
+        elif naam == 'reageren op prikkels':
+            g += '<path d="M-6,-16 C10,-20 16,-4 8,6 C4,12 4,18 -2,20 C-8,22 -12,16 -8,12" style="fill:none;stroke:var(--oe-lijn);stroke-width:2.2"/>'  # oor
+            for k in range(3):
+                g += f'<path d="M{-18-k*7},-10 C{-24-k*7},-2 {-24-k*7},6 {-18-k*7},14" style="fill:none;stroke:{B1_TEAL};stroke-width:2"/>'
+        elif naam == 'beweging':
+            g += _vogel(6, 4, 0.42)
+            g += '<path d="M24,-14 L36,-14 M26,-4 L38,-4 M24,6 L34,6" style="fill:none;stroke:var(--oe-goud,#E0B64A);stroke-width:2"/>'
+        s += g + '</g>'
+    s = '<defs><marker id="kp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--oe-lijn);stroke:none"/></marker></defs>' + s
+    ank = {n: (x + (r if x > cx + 5 else -r if x < cx - 5 else 0), y + (r if abs(x - cx) <= 5 and y > cy else -r if abs(x - cx) <= 5 else 0)) for n, (x, y) in plek.items()}
+    return s, ank
+
+
+NIVEAUS = ['molecuul', 'organel', 'cel', 'weefsel', 'orgaan', 'orgaanstelsel', 'organisme', 'populatie', 'levensgemeenschap', 'ecosysteem', 'biosfeer']
+
+
+def ladder(niveaus=NIVEAUS):
+    """1.2: ladder van organisatieniveaus, klein onder → groot boven, 640 × (60 + 58·n). Pictogram links, ankers rechts van het pictogram."""
+    n = len(niveaus); stap = 58; H = 40 + stap * n
+    s = f'<path d="M150,{H-20} L150,22" style="fill:none;stroke:var(--oe-goud,#E0B64A);stroke-width:2.5" marker-end="url(#lp)"/>'
+    s = '<defs><marker id="lp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--oe-goud,#E0B64A);stroke:none"/></marker></defs>' + s
+    s += f'<text x="150" y="{H-2}" text-anchor="middle">KLEIN</text><text x="196" y="30">GROOT</text>'
+    ank = {}
+    for i, nv in enumerate(niveaus):
+        y = H - 40 - i * stap
+        t = i / max(1, n - 1)
+        kl = B1_TEAL if t < 0.5 else B1_OKER
+        g = f'<g transform="translate(70,{y})">'
+        if nv == 'molecuul':
+            g += f'<circle cx="0" cy="0" r="11" style="fill:rgba(91,164,201,.3);stroke:{B1_TEAL};stroke-width:2"/><circle cx="-12" cy="9" r="6" style="fill:none;stroke:{B1_TEAL};stroke-width:2"/><circle cx="12" cy="9" r="6" style="fill:none;stroke:{B1_TEAL};stroke-width:2"/>'
+        elif nv == 'organel':
+            g += f'<rect x="-22" y="-10" width="44" height="20" rx="10" style="fill:rgba(216,142,122,.25);stroke:{B1_KORAAL};stroke-width:2"/><path d="M-10,-9 V3 M0,9 V-3 M10,-9 V3" style="fill:none;stroke:{B1_KORAAL};stroke-width:1.6"/>'
+        elif nv == 'cel':
+            g += f'<ellipse cx="0" cy="0" rx="24" ry="18" style="fill:rgba(140,160,190,.12);stroke:var(--oe-lijn);stroke-width:2"/><circle cx="4" cy="-2" r="7" style="fill:rgba(110,90,158,.35);stroke:{B1_PAARS};stroke-width:1.8"/>'
+        elif nv == 'weefsel':
+            for k in range(4):
+                g += f'<rect x="{-28+k*14}" y="-12" width="13" height="24" rx="5" style="fill:rgba(216,142,122,.18);stroke:{B1_KORAAL};stroke-width:1.6"/>'
+        elif nv == 'orgaan':
+            g += f'<path d="M0,16 C-26,-2 -20,-20 -8,-18 C-3,-17 0,-12 0,-9 C0,-12 3,-17 8,-18 C20,-20 26,-2 0,16 Z" style="fill:rgba(216,142,122,.3);stroke:{B1_KORAAL};stroke-width:2"/>'
+        elif nv == 'orgaanstelsel':
+            g += f'<path d="M0,8 C-14,-2 -11,-12 -4,-11 C-1,-10 0,-7 0,-5 C0,-7 1,-10 4,-11 C11,-12 14,-2 0,8 Z" style="fill:rgba(216,142,122,.3);stroke:{B1_KORAAL};stroke-width:1.8"/>'
+            g += f'<path d="M-6,-10 C-30,-20 -30,18 -6,6 M6,-10 C30,-20 30,18 6,6" style="fill:none;stroke:{B1_KORAAL};stroke-width:1.8"/>'
+        elif nv == 'organisme':
+            g += _vogel(4, -2, 0.42)
+        elif nv == 'populatie':
+            g += _vogel(-18, -2, 0.26) + _vogel(2, 4, 0.26) + _vogel(22, -4, 0.26)
+        elif nv == 'levensgemeenschap':
+            g += _vogel(-14, -2, 0.26) + _plantje(14, 14, 24) + f'<path d="M22,14 C26,8 30,16 34,10" style="fill:none;stroke:{B1_KORAAL};stroke-width:2"/>'
+        elif nv == 'ecosysteem':
+            g += f'<rect x="-34" y="-20" width="68" height="40" rx="6" style="fill:none;stroke:var(--oe-lijn);stroke-width:1.6;stroke-dasharray:4 3"/>'
+            g += _vogel(-12, -2, 0.22) + _plantje(10, 14, 20) + f'<circle cx="24" cy="-11" r="5" style="fill:{B1_OKER};stroke:none"/><path d="M-30,15 C-24,11 -18,19 -12,15" style="fill:none;stroke:{B1_TEAL};stroke-width:2"/>'
+        elif nv == 'biosfeer':
+            g += f'<circle cx="0" cy="0" r="20" style="fill:rgba(91,164,201,.25);stroke:{B1_TEAL};stroke-width:2"/><circle cx="0" cy="0" r="23" style="fill:none;stroke:{B1_GROEN};stroke-width:2.5"/><path d="M-12,-6 C-4,-12 4,-4 10,-10 M-8,8 C0,4 6,12 12,6" style="fill:none;stroke:{B1_GROEN};stroke-width:2"/>'
+        g += '</g>'
+        s += g + f'<circle cx="150" cy="{y}" r="5" style="fill:{kl};stroke:none"/>'
+        ank[nv] = (150, y)
+    return s, ank, H
+
+
+def _paddenstoel(x, y, s=1.0):
+    return (f'<g transform="translate({x},{y}) scale({s})"><path d="M-40,0 C-38,-34 38,-34 40,0 Z" style="fill:rgba(201,162,74,.3);stroke:{B1_OKER};stroke-width:2.4"/>'
+            f'<path d="M-10,0 L-12,44 L12,44 L10,0" style="fill:rgba(240,230,210,.15);stroke:var(--oe-lijn);stroke-width:2.2"/>'
+            f'<path d="M-12,44 C-30,52 -44,48 -56,56 M12,44 C30,52 44,48 58,58 M0,44 C2,54 -4,60 0,68" style="fill:none;stroke:var(--oe-zacht);stroke-width:1.4"/></g>')
+
+
+def _eikenblad(x, y, s=1.0):
+    d = 'M0,-46 C10,-40 18,-38 14,-28 C26,-26 28,-16 18,-10 C30,-6 30,6 18,10 C28,16 24,28 12,26 C14,38 6,42 0,46 C-6,42 -14,38 -12,26 C-24,28 -28,16 -18,10 C-30,6 -30,-6 -18,-10 C-28,-16 -26,-26 -14,-28 C-18,-38 -10,-40 0,-46 Z'
+    return (f'<g transform="translate({x},{y}) scale({s})"><path d="{d}" style="fill:rgba(95,168,110,.3);stroke:{B1_GROEN};stroke-width:2.2"/>'
+            f'<path d="M0,-40 L0,60" style="fill:none;stroke:{B1_GROEN};stroke-width:2"/></g>')
+
+
+def _pantoffel(x, y, s=1.0):
+    g = f'<g transform="translate({x},{y}) scale({s}) rotate(-15)"><path d="M-44,-4 C-40,-24 30,-26 44,-8 C50,2 40,20 20,18 C4,16 -6,26 -26,22 C-44,18 -48,8 -44,-4 Z" style="fill:rgba(163,146,214,.22);stroke:{B1_PAARS};stroke-width:2.2"/>'
+    for k in range(18):
+        a = k / 18 * 6.283; g += f'<path d="M{math.cos(a)*46:.0f},{math.sin(a)*21:.0f} l{math.cos(a)*7:.0f},{math.sin(a)*5:.0f}" style="fill:none;stroke:{B1_PAARS};stroke-width:1.2"/>'
+    return g + f'<circle cx="2" cy="0" r="8" style="fill:rgba(110,90,158,.45);stroke:none"/></g>'
+
+
+def _bacterien(x, y):
+    s = ''
+    for dx, dy, r in [(-26, -8, 20), (4, 10, -15), (26, -14, 40), (-6, -24, 5)]:
+        s += f'<rect x="{x+dx-16}" y="{y+dy-6}" width="32" height="12" rx="6" transform="rotate({r} {x+dx} {y+dy})" style="fill:rgba(91,164,201,.22);stroke:{B1_TEAL};stroke-width:2"/>'
+    return s
+
+
+def _merel(x, y, s=1.0):
+    g = f'<g transform="translate({x},{y}) scale({s})">'
+    g += '<path d="M-30,0 C-26,-20 10,-22 24,-8 L48,-14 L44,-2 C40,10 10,18 -14,12 C-26,10 -32,6 -30,0 Z" style="fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2"/>'
+    g += '<circle cx="-24" cy="-14" r="11" style="fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2"/><path d="M-35,-14 L-46,-11 L-35,-9" style="fill:#E0A23A;stroke:none"/><circle cx="-26" cy="-17" r="2" style="fill:var(--oe-lijn);stroke:none"/>'
+    g += '<path d="M-4,14 L-6,30 M6,14 L6,30" style="fill:none;stroke:var(--oe-lijn);stroke-width:2"/></g>'
+    return g
+
+
+def rijken(met_naam=False):
+    """1.3: vijf organismen, elk met een plek voor het rijk; 700 × 440 (met_naam: + Homo sapiens onderaan, 700 × 520)."""
+    s = ''
+    org = [('dieren', 110, 120, _merel(110, 110, 1.0), (110, 150)),
+           ('planten', 350, 120, _eikenblad(350, 100, 0.95), (350, 160)),
+           ('schimmels', 590, 120, _paddenstoel(590, 100, 0.95), (590, 172)),
+           ('bacteriën', 200, 320, _bacterien(200, 300), (200, 330)),
+           ('protisten', 500, 320, _pantoffel(500, 300, 0.95), (500, 330))]
+    ank = {}
+    for naam, x, y, teken, a in org:
+        s += teken; ank[naam] = a
+    s += '<text x="200" y="262" text-anchor="middle" style="font-size:12px">± 2 µm</text><text x="500" y="262" text-anchor="middle" style="font-size:12px">± 0,2 mm</text>'
+    if met_naam:
+        s += ('<rect x="200" y="420" width="300" height="56" rx="10" style="fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:1.6"/>'
+              '<text x="292" y="456" text-anchor="middle" style="font:italic 700 26px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">Homo</text>'
+              '<text x="404" y="456" text-anchor="middle" style="font:italic 700 26px \'Source Sans 3\',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none">sapiens</text>'
+              '<text x="350" y="410" text-anchor="middle">DE MENS</text>')
+        ank['geslachtsnaam'] = (292, 466); ank['soortnaam'] = (404, 466)
+    return s, ank

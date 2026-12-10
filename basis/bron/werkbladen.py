@@ -6,7 +6,7 @@ python3 basis/bron/werkbladen.py --png DIR  → ook een png per pagina (om na te
 Leest basis/data/*.json (maak.py). Lettertypes ingebed via fonts.css (Fraunces, Source Sans 3, IBM Plex Mono).
 Licentie CC BY-NC-SA 4.0 onderaan elke pagina. Een QR-code verwijst naar de bouwsteenpagina met de film.
 """
-import base64, glob, html, io, json, os, sys
+import base64, glob, html, io, json, os, re, sys
 import qrcode
 from playwright.sync_api import sync_playwright
 
@@ -52,6 +52,7 @@ ol.mc .bol.vol{background:#2C7A43;border-color:#2C7A43}
 .teken.klein svg{height:72mm}
 .teken.mini svg{height:38mm}
 .teken.groot svg{height:118mm}
+.teken.hoog svg{height:118mm}
 .raster{display:block;margin:2mm auto 0;width:120mm;height:80mm}
 .klad{border:1px dashed #9AA3B2;border-radius:2mm;height:18mm;margin-top:2mm;padding:1mm 2mm;font-size:8.5pt;color:#6B7687}
 .bank{display:flex;flex-wrap:wrap;gap:2mm;margin-top:2mm;font-size:10.5pt}
@@ -94,7 +95,7 @@ def schema_svg(o, antwoorden=False):
         s += f'<text x="{v["x"]-w/2+10:.0f}" y="{v["y"]+5}" style="font:700 13px \'IBM Plex Mono\';fill:#8A650C">{k+1}</text>'
         if antwoorden:
             s += f'<text x="{v["x"]+8:.0f}" y="{v["y"]+6}" text-anchor="middle" style="font:700 16px \'Source Sans 3\';fill:#2C7A43">{E(v["naam"])}</text>'
-    return f'<div class="teken"><svg viewBox="0 0 {W} {H}">{s}</svg></div>'
+    return f'<div class="teken{" hoog" if H > W else ""}"><svg viewBox="0 0 {W} {H}">{s}</svg></div>'
 
 
 def laag_html(o, antwoorden):

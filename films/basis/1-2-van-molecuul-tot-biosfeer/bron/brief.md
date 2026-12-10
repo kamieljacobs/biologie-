@@ -1,0 +1,26 @@
+# Filmbrief 1.2 Van molecuul tot biosfeer (Basis biologie, blok 1)
+
+Reeksbrief: `hw/REEKSBRIEF.md` (Basis biologie, blok 1). Niet gecontroleerd door Kamiel.
+
+| Veld | |
+|---|---|
+| TOPIC | Biologen kijken op verschillende niveaus naar het leven: van heel klein (molecuul) tot heel groot (de hele aarde). Elk niveau bestaat uit delen van het niveau eronder. En op elk niveau kunnen de delen samen iets wat één deel alleen niet kan. |
+| AUDIENCE | startende havo 4 / vwo 4 zonder onderbouwbiologie; taal B1; voorkennis: alleen film 1.1 (organisme, kenmerken, 'bestaat uit cellen') |
+| NIVEAU | één niveau |
+| LENGTH | 3–4 min (330–450 gesproken woorden) |
+| USE | zelfstandig (bouwsteen) |
+| LEERDOELEN | 1. Je kunt de organisatieniveaus in de goede volgorde zetten: molecuul · (organel) · cel · weefsel · orgaan · orgaanstelsel · organisme · populatie · ecosysteem · biosfeer (helper checkt deze ladder tegen Biologie voor jou / Nectar; neem de ladder van de methodes over, meld afwijkingen). 2. Je kunt van één voorbeeld zeggen op welk niveau het hoort (hartspierweefsel, hart, grutto's in een polder …). 3. Je weet dat een weefsel = groep cellen van dezelfde soort die samen één taak doen, een orgaan = verschillende weefsels samen met één taak, een populatie = alle organismen van één soort in een gebied. 4. Je weet dat de delen samen iets kunnen wat één deel alleen niet kan (zonder het woord 'emergent'). |
+| TERMS & DEFINITIONS | **organisatieniveau**: een niveau waarop je naar het leven kijkt, van klein naar groot. **weefsel**: een groep cellen die op elkaar lijken en samen één taak doen. **orgaan**: een deel van een organisme dat uit verschillende weefsels bestaat en een eigen taak heeft (hart, blad). **orgaanstelsel**: organen die samen één grote taak doen (bloedsomloop). **populatie**: alle organismen van één soort in een gebied. **ecosysteem**: alle populaties in een gebied samen met de levenloze omgeving (water, bodem, licht). **biosfeer**: alle plekken op aarde waar leven is. Molecuul, cel, organisme: kort in gewone woorden. Mag 7 begrippen tonen (de ladder), maar leg er hooguit 5 echt uit; de rest één zin. |
+| VOORBEELD (suggestie) | Eén rode draad: de **grutto** (beeldbank `grutto` in `bibliotheek/lib_bio.js`). Inzoomen: grutto → bloedsomloop → hart → hartspierweefsel → hartspiercel → molecuul (water of een eiwit). Uitzoomen: grutto's in een Hollandse polder (populatie) → polder met gras, regenwormen, sloot, licht, bodem (ecosysteem) → de aarde (biosfeer). Een variant met Noor (eigen hart, mensen in een stad) mag in B15. |
+| KNOWN MISCONCEPTIONS | M1 een orgaan is gewoon een grote cel / bestaat uit één soort cellen · M2 populatie = alle dieren in een gebied (soorten door elkaar) · M3 ecosysteem = alleen de levende dingen · M4 een groter niveau is gewoon 'meer van hetzelfde' (alleen optellen) |
+| DAILY-LIFE HOOK | inzoomen op een kaartapp: van de hele aarde tot één huis; biologen doen hetzelfde met het leven (of de grutto die opvliegt in het weiland) |
+| CENTRAL PUZZLE (eind, open) | In een laboratorium kun je hartspiercellen los in een schaaltje houden. Elke cel trekt dan vanzelf samen, maar ieder op zijn eigen moment. Bloed rondpompen lukt zo niet. In je hart lukt dat wel, met dezelfde soort cellen. Hoe kan dat? (Film geeft de bouwstenen: weefsel = cellen die samen één taak doen; orgaan = weefsels samen; samen kunnen ze iets wat één cel niet kan. Helper: feit 'losse hartspiercellen kloppen elk op hun eigen ritme' checken en in bronnen.md zetten; geen antwoord in de film.) |
+| LEAVE OUT | organellen uitleggen (blok 2), de tien orgaanstelsels (blok 5.1), voedselketens/kringlopen (blok 7.2), het woord emergentie, celdifferentiatie |
+| LOOKS | Macro voor het weiland en de polder (kort), Schema voor de ladder (de ladder blijft rechts groeien, het actieve niveau goud), Micro in zoomcirkels voor weefsel, cel, molecuul; doorlopende zoom (Part C) met zichtbare overgangen. Echte maten per stap (reeksbrief: grutto ± 40 cm, hart ± 2–3 cm, hartspiercel ± 100 µm, watermolecuul ± 0,3 nm). |
+| CAST | Noor of de docent mag kort in de cold open (bv. met een verrekijker bij het weiland); geen naam |
+| ANTWOORDLETTERS | vraag 1 = **a**, vraag 2 = **c** (blokverdeling) |
+| VOICE | Roos, eleven_v4 |
+
+## B15-trekking (scripts/dobbelsteen.py, 10 dec 2026)
+- Eerste trekking: A klassiek · B kleine mutaties rol van het personage + tempo · C grote mutatie **wedstrijd** (twee aanpakken tegen elkaar met een score). Geschrapt (één keer opnieuw getrokken): P1 noemt 'wedstrijd' uitdrukkelijk als lijstvorm die het concept niet naspeelt; en de enige wedstrijd die hier het concept wél naspeelt (losse hartspiercellen tegen een hart: wie pompt bloed rond?) is precies het raadsel, dus dat zou de slotbeat voorzeggen.
+- Tweede trekking (geldig): **A** klassiek · **B** kleine mutaties volgorde + voorbeeld · **C** grote mutatie geschiedenis-tijdlijn. Eerlijkheidsnoot: deze tweede trekking ontstond doordat ik het script per ongeluk nog eens aanriep (met `--help`, dat het script negeert) vóórdat ik de eerste had geschrapt. Ik heb hem als de ene toegestane hertrekking gebruikt en niet verder getrokken. Past de tijdlijn volgens P1? Ja, als vorm waarin de kijker zelf in- en uitzoomt: elk nieuw instrument (oog, microscoop, foto vanuit de ruimte) opent een nieuw niveau, dus de tijdlijn ís de zoom.

@@ -68,3 +68,7 @@
 .bs-paneel .oe-terug li.fout{display:none}
 .bs-paneel.toon-sleutel .oe-terug li.fout{display:list-item}
 .bs-sleutel{margin-left:4px}
+
+/* terugblik op het vorige blok (inklapbaar, telt niet mee) */
+.bs-terugblik>summary{list-style:none;cursor:pointer}.bs-terugblik>summary::-webkit-details-marker{display:none}
+.bs-terugblik .bs-stapnr{font-size:18px}.bs-terugblik:not([open]){opacity:.85}

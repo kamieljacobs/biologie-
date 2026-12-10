@@ -1,0 +1,306 @@
+{
+ "id": "1-3",
+ "code": "1.3",
+ "blok": 1,
+ "blokTitel": "Wat is leven?",
+ "titel": "Ordenen: soorten en rijken",
+ "intro": "Wat is een soort, waarom een wetenschappelijke naam, en in welke rijken delen biologen het leven in?",
+ "film": {
+  "href": "films/basis/1-3-soorten-en-rijken.html",
+  "titel": "Ordenen: soorten en rijken",
+  "duur": "± 3½ min"
+ },
+ "meer": [
+  {
+   "titel": "Organismen aan het werk",
+   "href": "films/onderbouw/32a/9-organismen-aan-het-werk/index.html",
+   "tekst": "Gist in het deeg en bacteriën in yoghurt: wat doen schimmels en bacteriën voor ons?"
+  }
+ ],
+ "begrippen": [
+  "soort",
+  "vruchtbare nakomelingen",
+  "wetenschappelijke naam",
+  "rijk",
+  "schimmel"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Een kikkermannetje en een kikkervrouwtje lijken precies op elkaar. Toch krijgen ze samen nooit jongen. Wat zegt dat?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Ze horen bij twee verschillende soorten",
+     "uitleg": "Goed. Alleen organismen die samen vruchtbare jongen krijgen, zijn één soort. Hoe ze eruitzien, beslist dat niet."
+    },
+    {
+     "t": "Ze horen bij één soort: ze lijken op elkaar",
+     "uitleg": "Uiterlijk beslist niet welke soort het is. Een chihuahua en een Duitse herder lijken niet op elkaar en zijn toch één soort."
+    },
+    {
+     "t": "Dat zegt niets over de soort",
+     "uitleg": "Het zegt juist veel: alleen organismen die samen vruchtbare jongen krijgen, zijn één soort."
+    }
+   ]
+  },
+  {
+   "vraag": "Waarom heeft elke soort een wetenschappelijke naam?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Omdat gewone namen vaak te lang zijn",
+     "uitleg": "Het gaat niet om de lengte. Merel, blackbird en Amsel: drie talen, drie namen, één soort."
+    },
+    {
+     "t": "Omdat alleen biologen hem mogen weten",
+     "uitleg": "Iedereen mag hem gebruiken. Het is juist een naam voor de hele wereld."
+    },
+    {
+     "t": "Omdat hij overal ter wereld hetzelfde is",
+     "uitleg": "Goed. In elk land en elke taal betekent Homo sapiens hetzelfde: de mens."
+    }
+   ]
+  },
+  {
+   "vraag": "Bij welk rijk hoort gist, waarmee je brood bakt?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Bij de planten",
+     "uitleg": "Gist heeft geen bladgroen en maakt geen voedsel met licht."
+    },
+    {
+     "t": "Bij de schimmels",
+     "uitleg": "Goed. Gist, schimmel op brood en paddenstoelen horen allemaal bij de schimmels."
+    },
+    {
+     "t": "Bij de bacteriën",
+     "uitleg": "Gist is ook klein, maar het is een schimmel."
+    }
+   ]
+  },
+  {
+   "vraag": "Een pantoffeldiertje zwemt rond. Bij welk rijk hoort het?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Bij de dieren: het zwemt",
+     "uitleg": "Bewegen is geen goede sorteerregel. Een pantoffeldiertje is één cel en geen dier."
+    },
+    {
+     "t": "Bij de bacteriën: één cel",
+     "uitleg": "Het is wel één cel, maar veel groter dan een bacterie."
+    },
+    {
+     "t": "Bij de protisten: één cel",
+     "uitleg": "Goed. Eén cel, en veel groter dan een bacterie."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "13-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Elk organisme hoort bij een rijk. Vier rijken staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<g transform=\"translate(110,110) scale(1.0)\"><path d=\"M-30,0 C-26,-20 10,-22 24,-8 L48,-14 L44,-2 C40,10 10,18 -14,12 C-26,10 -32,6 -30,0 Z\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><circle cx=\"-24\" cy=\"-14\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-35,-14 L-46,-11 L-35,-9\" style=\"fill:#E0A23A;stroke:none\"/><circle cx=\"-26\" cy=\"-17\" r=\"2\" style=\"fill:var(--oe-lijn);stroke:none\"/><path d=\"M-4,14 L-6,30 M6,14 L6,30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(350,100) scale(0.95)\"><path d=\"M0,-46 C10,-40 18,-38 14,-28 C26,-26 28,-16 18,-10 C30,-6 30,6 18,10 C28,16 24,28 12,26 C14,38 6,42 0,46 C-6,42 -14,38 -12,26 C-24,28 -28,16 -18,10 C-30,6 -30,-6 -18,-10 C-28,-16 -26,-26 -14,-28 C-18,-38 -10,-40 0,-46 Z\" style=\"fill:rgba(95,168,110,.3);stroke:#5FA86E;stroke-width:2.2\"/><path d=\"M0,-40 L0,60\" style=\"fill:none;stroke:#5FA86E;stroke-width:2\"/></g><g transform=\"translate(590,100) scale(0.95)\"><path d=\"M-40,0 C-38,-34 38,-34 40,0 Z\" style=\"fill:rgba(201,162,74,.3);stroke:#C9A24A;stroke-width:2.4\"/><path d=\"M-10,0 L-12,44 L12,44 L10,0\" style=\"fill:rgba(240,230,210,.15);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-12,44 C-30,52 -44,48 -56,56 M12,44 C30,52 44,48 58,58 M0,44 C2,54 -4,60 0,68\" style=\"fill:none;stroke:var(--oe-zacht);stroke-width:1.4\"/></g><rect x=\"158\" y=\"286\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(20 174 292)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"188\" y=\"304\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(-15 204 310)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"210\" y=\"280\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(40 226 286)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"178\" y=\"270\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(5 194 276)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><g transform=\"translate(500,300) scale(0.95) rotate(-15)\"><path d=\"M-44,-4 C-40,-24 30,-26 44,-8 C50,2 40,20 20,18 C4,16 -6,26 -26,22 C-44,18 -48,8 -44,-4 Z\" style=\"fill:rgba(163,146,214,.22);stroke:#A392D6;stroke-width:2.2\"/><path d=\"M46,0 l7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,7 l7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,13 l5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,18 l4,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,21 l1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,21 l-1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,18 l-3,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,13 l-5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,7 l-7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-46,0 l-7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,-7 l-7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,-13 l-5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,-18 l-4,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,-21 l-1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,-21 l1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,-18 l3,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,-14 l5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,-7 l7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><circle cx=\"2\" cy=\"0\" r=\"8\" style=\"fill:rgba(110,90,158,.45);stroke:none\"/></g><text x=\"200\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 2 µm</text><text x=\"500\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 0,2 mm</text><line x1=\"110\" y1=\"205\" x2=\"110.0\" y2=\"150.0\" class=\"wijs\"/><circle cx=\"110.0\" cy=\"150.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"64.0\" y=\"188\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"110.0\" y=\"211\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">dieren</text><line x1=\"350\" y1=\"205\" x2=\"350.0\" y2=\"160.0\" class=\"wijs\"/><circle cx=\"350.0\" cy=\"160.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"298.5\" y=\"188\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"350.0\" y=\"211\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">planten</text><line x1=\"200\" y1=\"380\" x2=\"200.0\" y2=\"330.0\" class=\"wijs\"/><circle cx=\"200.0\" cy=\"330.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"137.5\" y=\"363\" width=\"125\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"200.0\" y=\"386\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">bacteriën</text><line x1=\"500\" y1=\"380\" x2=\"500.0\" y2=\"330.0\" class=\"wijs\"/><circle cx=\"500.0\" cy=\"330.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"437.5\" y=\"363\" width=\"125\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"500.0\" y=\"386\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">protisten</text>",
+   "breed": 700,
+   "hoog": 420,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "schimmels",
+     "x": 590,
+     "y": 222,
+     "punt": [
+      590,
+      172
+     ],
+     "uitleg": "geen bladgroen; halen voedsel uit wat ze afbreken (paddenstoel, gist)"
+    }
+   ],
+   "afleiders": [
+    "soort"
+   ]
+  },
+  {
+   "id": "13-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Twee rijken staan er al. Zet de andere drie bij het goede organisme. Eén naam hoort er niet bij.",
+   "svg": "<g transform=\"translate(110,110) scale(1.0)\"><path d=\"M-30,0 C-26,-20 10,-22 24,-8 L48,-14 L44,-2 C40,10 10,18 -14,12 C-26,10 -32,6 -30,0 Z\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><circle cx=\"-24\" cy=\"-14\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-35,-14 L-46,-11 L-35,-9\" style=\"fill:#E0A23A;stroke:none\"/><circle cx=\"-26\" cy=\"-17\" r=\"2\" style=\"fill:var(--oe-lijn);stroke:none\"/><path d=\"M-4,14 L-6,30 M6,14 L6,30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(350,100) scale(0.95)\"><path d=\"M0,-46 C10,-40 18,-38 14,-28 C26,-26 28,-16 18,-10 C30,-6 30,6 18,10 C28,16 24,28 12,26 C14,38 6,42 0,46 C-6,42 -14,38 -12,26 C-24,28 -28,16 -18,10 C-30,6 -30,-6 -18,-10 C-28,-16 -26,-26 -14,-28 C-18,-38 -10,-40 0,-46 Z\" style=\"fill:rgba(95,168,110,.3);stroke:#5FA86E;stroke-width:2.2\"/><path d=\"M0,-40 L0,60\" style=\"fill:none;stroke:#5FA86E;stroke-width:2\"/></g><g transform=\"translate(590,100) scale(0.95)\"><path d=\"M-40,0 C-38,-34 38,-34 40,0 Z\" style=\"fill:rgba(201,162,74,.3);stroke:#C9A24A;stroke-width:2.4\"/><path d=\"M-10,0 L-12,44 L12,44 L10,0\" style=\"fill:rgba(240,230,210,.15);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-12,44 C-30,52 -44,48 -56,56 M12,44 C30,52 44,48 58,58 M0,44 C2,54 -4,60 0,68\" style=\"fill:none;stroke:var(--oe-zacht);stroke-width:1.4\"/></g><rect x=\"158\" y=\"286\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(20 174 292)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"188\" y=\"304\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(-15 204 310)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"210\" y=\"280\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(40 226 286)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"178\" y=\"270\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(5 194 276)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><g transform=\"translate(500,300) scale(0.95) rotate(-15)\"><path d=\"M-44,-4 C-40,-24 30,-26 44,-8 C50,2 40,20 20,18 C4,16 -6,26 -26,22 C-44,18 -48,8 -44,-4 Z\" style=\"fill:rgba(163,146,214,.22);stroke:#A392D6;stroke-width:2.2\"/><path d=\"M46,0 l7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,7 l7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,13 l5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,18 l4,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,21 l1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,21 l-1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,18 l-3,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,13 l-5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,7 l-7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-46,0 l-7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,-7 l-7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,-13 l-5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,-18 l-4,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,-21 l-1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,-21 l1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,-18 l3,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,-14 l5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,-7 l7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><circle cx=\"2\" cy=\"0\" r=\"8\" style=\"fill:rgba(110,90,158,.45);stroke:none\"/></g><text x=\"200\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 2 µm</text><text x=\"500\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 0,2 mm</text><line x1=\"110\" y1=\"205\" x2=\"110.0\" y2=\"150.0\" class=\"wijs\"/><circle cx=\"110.0\" cy=\"150.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"64.0\" y=\"188\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"110.0\" y=\"211\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">dieren</text><line x1=\"350\" y1=\"205\" x2=\"350.0\" y2=\"160.0\" class=\"wijs\"/><circle cx=\"350.0\" cy=\"160.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"298.5\" y=\"188\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"350.0\" y=\"211\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">planten</text>",
+   "breed": 700,
+   "hoog": 420,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "schimmels",
+     "x": 590,
+     "y": 222,
+     "punt": [
+      590,
+      172
+     ],
+     "uitleg": "geen bladgroen; halen voedsel uit wat ze afbreken (paddenstoel, gist)"
+    },
+    {
+     "naam": "bacteriën",
+     "x": 200,
+     "y": 380,
+     "punt": [
+      200,
+      330
+     ],
+     "uitleg": "heel klein, met maar één cel"
+    },
+    {
+     "naam": "protisten",
+     "x": 500,
+     "y": 380,
+     "punt": [
+      500,
+      330
+     ],
+     "uitleg": "één cel, vaak veel groter dan een bacterie (pantoffeldiertje)"
+    }
+   ],
+   "afleiders": [
+    "organisme"
+   ]
+  },
+  {
+   "id": "13-laag3",
+   "soort": "schema",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Zet bij elk organisme zijn rijk. Benoem onderaan ook de twee delen van de wetenschappelijke naam van de mens. Twee namen horen er niet bij.",
+   "svg": "<g transform=\"translate(110,110) scale(1.0)\"><path d=\"M-30,0 C-26,-20 10,-22 24,-8 L48,-14 L44,-2 C40,10 10,18 -14,12 C-26,10 -32,6 -30,0 Z\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><circle cx=\"-24\" cy=\"-14\" r=\"11\" style=\"fill:rgba(140,160,190,.25);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-35,-14 L-46,-11 L-35,-9\" style=\"fill:#E0A23A;stroke:none\"/><circle cx=\"-26\" cy=\"-17\" r=\"2\" style=\"fill:var(--oe-lijn);stroke:none\"/><path d=\"M-4,14 L-6,30 M6,14 L6,30\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:2\"/></g><g transform=\"translate(350,100) scale(0.95)\"><path d=\"M0,-46 C10,-40 18,-38 14,-28 C26,-26 28,-16 18,-10 C30,-6 30,6 18,10 C28,16 24,28 12,26 C14,38 6,42 0,46 C-6,42 -14,38 -12,26 C-24,28 -28,16 -18,10 C-30,6 -30,-6 -18,-10 C-28,-16 -26,-26 -14,-28 C-18,-38 -10,-40 0,-46 Z\" style=\"fill:rgba(95,168,110,.3);stroke:#5FA86E;stroke-width:2.2\"/><path d=\"M0,-40 L0,60\" style=\"fill:none;stroke:#5FA86E;stroke-width:2\"/></g><g transform=\"translate(590,100) scale(0.95)\"><path d=\"M-40,0 C-38,-34 38,-34 40,0 Z\" style=\"fill:rgba(201,162,74,.3);stroke:#C9A24A;stroke-width:2.4\"/><path d=\"M-10,0 L-12,44 L12,44 L10,0\" style=\"fill:rgba(240,230,210,.15);stroke:var(--oe-lijn);stroke-width:2.2\"/><path d=\"M-12,44 C-30,52 -44,48 -56,56 M12,44 C30,52 44,48 58,58 M0,44 C2,54 -4,60 0,68\" style=\"fill:none;stroke:var(--oe-zacht);stroke-width:1.4\"/></g><rect x=\"158\" y=\"286\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(20 174 292)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"188\" y=\"304\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(-15 204 310)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"210\" y=\"280\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(40 226 286)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"178\" y=\"270\" width=\"32\" height=\"12\" rx=\"6\" transform=\"rotate(5 194 276)\" style=\"fill:rgba(91,164,201,.22);stroke:#5BA4C9;stroke-width:2\"/><g transform=\"translate(500,300) scale(0.95) rotate(-15)\"><path d=\"M-44,-4 C-40,-24 30,-26 44,-8 C50,2 40,20 20,18 C4,16 -6,26 -26,22 C-44,18 -48,8 -44,-4 Z\" style=\"fill:rgba(163,146,214,.22);stroke:#A392D6;stroke-width:2.2\"/><path d=\"M46,0 l7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,7 l7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,13 l5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,18 l4,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,21 l1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,21 l-1,5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,18 l-3,4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,13 l-5,3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,7 l-7,2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-46,0 l-7,0\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-43,-7 l-7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-35,-13 l-5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-23,-18 l-4,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M-8,-21 l-1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M8,-21 l1,-5\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M23,-18 l3,-4\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M35,-14 l5,-3\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><path d=\"M43,-7 l7,-2\" style=\"fill:none;stroke:#A392D6;stroke-width:1.2\"/><circle cx=\"2\" cy=\"0\" r=\"8\" style=\"fill:rgba(110,90,158,.45);stroke:none\"/></g><text x=\"200\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 2 µm</text><text x=\"500\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px\">± 0,2 mm</text><rect x=\"200\" y=\"420\" width=\"300\" height=\"56\" rx=\"10\" style=\"fill:rgba(140,160,190,.08);stroke:var(--oe-lijn);stroke-width:1.6\"/><text x=\"292\" y=\"456\" text-anchor=\"middle\" style=\"font:italic 700 26px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">Homo</text><text x=\"404\" y=\"456\" text-anchor=\"middle\" style=\"font:italic 700 26px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">sapiens</text><text x=\"350\" y=\"410\" text-anchor=\"middle\">DE MENS</text>",
+   "breed": 700,
+   "hoog": 520,
+   "vakbreed": 150,
+   "vakjes": [
+    {
+     "naam": "dieren",
+     "x": 110,
+     "y": 205,
+     "punt": [
+      110,
+      150
+     ],
+     "uitleg": "eten andere organismen; de meeste kunnen zich verplaatsen"
+    },
+    {
+     "naam": "planten",
+     "x": 350,
+     "y": 205,
+     "punt": [
+      350,
+      160
+     ],
+     "uitleg": "maken zelf voedsel met licht; ze zijn groen"
+    },
+    {
+     "naam": "schimmels",
+     "x": 590,
+     "y": 222,
+     "punt": [
+      590,
+      172
+     ],
+     "uitleg": "geen bladgroen; halen voedsel uit wat ze afbreken (paddenstoel, gist)"
+    },
+    {
+     "naam": "bacteriën",
+     "x": 200,
+     "y": 380,
+     "punt": [
+      200,
+      330
+     ],
+     "uitleg": "heel klein, met maar één cel"
+    },
+    {
+     "naam": "protisten",
+     "x": 500,
+     "y": 380,
+     "punt": [
+      500,
+      330
+     ],
+     "uitleg": "één cel, vaak veel groter dan een bacterie (pantoffeldiertje)"
+    },
+    {
+     "naam": "geslachtsnaam",
+     "x": 240,
+     "y": 500,
+     "punt": [
+      292,
+      466
+     ],
+     "uitleg": "het eerste deel van de wetenschappelijke naam: Homo"
+    },
+    {
+     "naam": "soortnaam",
+     "x": 460,
+     "y": 500,
+     "punt": [
+      404,
+      466
+     ],
+     "uitleg": "het tweede deel van de wetenschappelijke naam: sapiens"
+    }
+   ],
+   "afleiders": [
+    "organisme",
+    "rijk"
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Een paard en een ezel kunnen samen een jong krijgen: een muilezel. Een muilezel kan zelf geen jongen krijgen. Horen het paard en de ezel bij dezelfde soort?",
+  "zinsstarters": [
+   "Bij één soort …",
+   "Een muilezel …",
+   "Het paard en de ezel …"
+  ],
+  "oefening": {
+   "id": "13-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Gebruik daarin de begrippen die bij de zinsstarters horen. Klik daarna op Bekijk je uitleg: je ziet dan welke begrippen je gebruikt hebt, en een voorbeelduitleg.",
+   "begrippen": [
+    {
+     "naam": "soort",
+     "varianten": [
+      "soort",
+      "soorten"
+     ]
+    },
+    {
+     "naam": "vruchtbaar",
+     "varianten": [
+      "vruchtba",
+      "onvruchtba"
+     ]
+    },
+    {
+     "naam": "jongen",
+     "varianten": [
+      "jong",
+      "nakomeling"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg wanneer organismen bij één soort horen.",
+    "Ik zeg wat ik weet over de muilezel.",
+    "Ik geef antwoord op de vraag, met een reden."
+   ],
+   "model": [
+    "Organismen horen bij één soort als ze samen jongen krijgen die zelf ook weer jongen kunnen krijgen: vruchtbare nakomelingen.",
+    "Een paard en een ezel krijgen samen wel een jong, maar die muilezel kan zelf geen jongen krijgen. Hij is niet vruchtbaar.",
+    "Dus horen het paard en de ezel niet bij dezelfde soort: het zijn twee soorten. Extra: ze lijken wel veel op elkaar, en horen bij hetzelfde geslacht, Equus."
+   ]
+  }
+ }
+}

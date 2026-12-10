@@ -4,6 +4,66 @@
  "blok": 2,
  "blokTitel": "De cel",
  "titel": "De dierlijke cel",
+ "terugblik": {
+  "titel": "Even terug naar blok 1",
+  "tekst": "Drie vragen over blok 1 Wat is leven?, als opwarmer. Ze tellen niet mee voor je niveau.",
+  "vragen": [
+   {
+    "vraag": "Iets leeft pas als het …",
+    "goed": 1,
+    "opties": [
+     {
+      "t": "één kenmerk van leven heeft",
+      "uitleg": "Eén kenmerk is niet genoeg: ook een kristal groeit."
+     },
+     {
+      "t": "alle kenmerken van leven heeft",
+      "uitleg": "Goed. Cellen, stofwisseling, groei, voortplanting, reageren en beweging."
+     },
+     {
+      "t": "zelf van plek kan veranderen",
+      "uitleg": "Een robotstofzuiger beweegt ook, en leeft niet. En een plant leeft wel."
+     }
+    ]
+   },
+   {
+    "vraag": "Wat is een weefsel?",
+    "goed": 0,
+    "opties": [
+     {
+      "t": "Cellen die samen één taak doen",
+      "uitleg": "Goed. Bijvoorbeeld hartspierweefsel."
+     },
+     {
+      "t": "Eén grote cel met een taak",
+      "uitleg": "Een weefsel bestaat uit heel veel cellen."
+     },
+     {
+      "t": "Alle organen van een lichaam",
+      "uitleg": "Dat is het organisme. Een weefsel is veel kleiner."
+     }
+    ]
+   },
+   {
+    "vraag": "Bij welk rijk hoort een paddenstoel?",
+    "goed": 2,
+    "opties": [
+     {
+      "t": "Bij de planten",
+      "uitleg": "Een paddenstoel heeft geen bladgroen en maakt geen voedsel met licht."
+     },
+     {
+      "t": "Bij de dieren",
+      "uitleg": "Hij eet geen andere organismen op, en loopt niet rond."
+     },
+     {
+      "t": "Bij de schimmels",
+      "uitleg": "Goed. Hij haalt voedsel uit wat hij afbreekt."
+     }
+    ]
+   }
+  ]
+ },
  "intro": "Waaruit bestaat je lichaam, en wat zit er in een cel?",
  "film": {
   "href": "films/basis/2-1-de-dierlijke-cel.html",

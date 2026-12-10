@@ -76,7 +76,16 @@ Bouwstenenkaart die oplicht van Basis naar Expert op beheersing (ophalen ≥ 3/4
 9. **Werkmap**: kopieer bij het opzetten ook `src/scenes.js` (de kop r. 1–32); zonder dat bestand pakten de helpers hem uit de bronmap van 2.3.
 10. **Werkbladen**: tekeningen bij puzzels groter (72 mm), blokkaart groot (118 mm); kaarten breken niet, dus 4–5 bladen per bouwsteen.
 
+## Lessen uit blok 1 (10 dec 2026)
+1. **Meteen een combinatie (les 2) werkt**: bij 1.1 won de combinatie W in ronde 1 duidelijk. Bij 1.2 en 1.3 bleef ronde 1 nipt; een korte tweede ronde (alleen v2 tegen de winnaar van ronde 1, `werk/blind2/`) gaf beide keren een duidelijke keuze voor v2. Leg vier varianten (A, B, C, W) blind naast elkaar, dan hoef je W niet apart te laten keuren.
+2. **Vraagopties blijven het zwakke punt**: in alle drie films vond de beoordelaar te raden opties (het goede antwoord de afwijkende of langste). Bij de ophaalvragen vond de controleur hetzelfde. Regel: minstens twee opties met dezelfde strekking (twee keer 'ja', twee keer 'één soort'), elk met een andere reden.
+3. **Dieren en handelingen tekenen blijft de grootste beeldfout** (frisse review): gele kippenkuikens bij 'jongen lijken op de ouders', honden met paalpoten, een stijve arm die niets vastpakt, een lollypop-boom. Zet in de bouwbrief: dieren volgens het C10-dierenrecept, en wat de stem zegt dat iemand doet (pakt, loopt, vliegt, eet) moet de tekening ook echt doen.
+4. **Opdrachten**: werkwoorden op de blokkaart moeten op precies één pijl passen (eerste versie had drie wisselbare paren); afleiders mogen geen voorbeeld van een goed antwoord zijn ('hartspiercel' bij de ladder, 'geslacht' bij Homo sapiens); de checklist en begrippen bij het raadsel neutraal ('Ik geef antwoord op de vraag, met een reden'), want die staan op het werkblad meteen zichtbaar. Pijlpunten (SVG-markers) hebben per laag een eigen id nodig, anders verdwijnen ze in laag 2 en 3 (ook in blok 2 hersteld).
+5. **Terugblik**: bouwsteen 2.1 opent nu met 'Even terug naar blok 1' (3 vragen, telt niet mee; veld `terugblik` in de data, ONTWERP 'Per blok'). Doe dat bij elk volgend blok.
+6. **Nog te doen**: de nieuwe tekeningen van blok 1 (kenmerkpictogrammen, beslisbord, ladder, wereldbol, honden, paard/ezel) staan nog in de eigen `teken_b1x.js` van elke film, niet in `teken_basis.js`.
+
 ## Stand
 - 9 dec 2026: ontwerp + pagina `basis/index.html` (leerlijn, alles 'komt nog').
 - 10 dec 2026: pilot blok 2 De cel af (3 films + handleidingfilm, opdrachten, blokkaart, werkbladen); Basis staat sinds 10 dec 2026 in het hoofdmenu (Kamiel: 'het mag er al gewoon op'). Volgende blokken volgens `basis/WERKPROMPT.md`.
 - 10 dec 2026 (avond): blok 8 Werken als bioloog af (8.1 Onderzoek opzetten, 8.2 Grafieken en tabellen lezen, 8.3 Binas en rekenen, blokkaart, werkbladen); één doorlopende gistproef als rode draad; nog niet door Kamiel bekeken.
+- 10 dec 2026 (avond): blok 1 Wat is leven? af (1.1 Kenmerken van leven, 1.2 Van molecuul tot biosfeer, 1.3 Ordenen: soorten en rijken; opdrachten, blokkaart, werkbladen), autonoom gebouwd volgens `WERKPROMPT.md`; nog niet door Kamiel bekeken. Volgende: blok 8 Werken als bioloog.

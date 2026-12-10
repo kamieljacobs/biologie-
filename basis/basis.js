@@ -74,14 +74,14 @@
     doos.appendChild(lijst);
     var score = el('p', 'bs-score'); doos.appendChild(score);
     var wis = el('button', 'knop stil klein', 'Opnieuw'); wis.type = 'button';
-    wis.addEventListener('click', function () { zet(d.id, function (v) { delete v.gekozen; delete v.ophalen; }); doos.innerHTML = ''; BIJWERK = BIJWERK.filter(function (f) { return !f.ophalen; }); ophalen(d, doos); bijwerken(); });
+    wis.addEventListener('click', function () { zet(d.id, function (v) { delete v.gekozen; delete v.ophalen; }); doos.innerHTML = ''; BIJWERK = BIJWERK.filter(function (f) { return f.ophalen !== d.id; }); ophalen(d, doos); bijwerken(); });
     doos.appendChild(wis);
     var bw = function () {
       var o = stand(d.id).ophalen || {}, n = Object.keys(o).length, g = Object.keys(o).filter(function (k) { return o[k]; }).length;
       score.textContent = n < d.ophalen.length ? 'Beantwoord: ' + n + ' van ' + d.ophalen.length + '.' :
         g + ' van de ' + d.ophalen.length + ' in één keer goed. ' + (g >= 3 ? 'Mooi: je hebt de basis te pakken.' : 'Lees de uitleg bij de fouten, of kijk de film nog eens. Klik daarna op Opnieuw om het nog een keer te proberen.');
     };
-    bw.ophalen = true; BIJWERK.push(bw);
+    bw.ophalen = d.id; BIJWERK.push(bw);
   }
 
   /* ---------- stap 3: aanvulkaarten in lagen ---------- */
@@ -190,6 +190,11 @@
       '<h1>' + esc(d.titel) + '</h1><p>' + esc(d.intro) + '</p><div class="bs-stand" data-stand></div>';
     hier.appendChild(kop);
 
+    if (d.terugblik) { // ONTWERP: het volgende blok start met 3 ophaalvragen uit het vorige (telt niet mee)
+      var tb = el('details', 'bs-stap bs-terugblik', '<summary>' + stapKop('↺', d.terugblik.titel, d.terugblik.tekst) + '</summary>');
+      var dt = el('div', 'bs-inhoud oe-blok'); tb.appendChild(dt); hier.appendChild(tb);
+      ophalen({ id: d.id + '-terugblik', ophalen: d.terugblik.vragen }, dt);
+    }
     var s1 = el('section', 'bs-stap', stapKop(1, 'Kijken', 'Een film van ' + d.film.duur.replace('± ', 'ongeveer ') + '. Aan het eind krijg je een raadsel. Dat los je in stap 4 op.'));
     var f = el('div', 'bs-film');
     f.innerHTML = '<a class="knop" href="' + esc(filmHref) + '" data-film>▶ Bekijk de film</a><span class="bs-filmtitel">' + esc(d.film.titel) + '</span>';
