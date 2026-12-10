@@ -1,0 +1,49 @@
+# Publiceert de site op GitHub Pages (Kamiel 10 dec 2026: de standaard 'deploy from branch' liep vast op de
+# time-out van 10 minuten, de site is te groot geworden). Settings → Pages → Source staat op 'GitHub Actions'.
+# Laat de werkmappen van de films (bron/) weg: die gebruikt de site niet, alleen proefpagina's in bibliotheek/.
+# Mag langer duren dan 10 minuten.
+name: Site publiceren
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  bouwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Werkmappen weglaten
+        run: |
+          find . -type d -name bron -not -path './.git/*' -prune -exec rm -rf {} +
+          rm -rf .git .github
+          touch .nojekyll
+          du -sh .
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  publiceren:
+    needs: bouwen
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 2400000
