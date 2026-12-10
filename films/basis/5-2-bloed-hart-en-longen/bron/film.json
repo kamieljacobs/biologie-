@@ -1,0 +1,67 @@
+{
+ "slug": "5-2-bloed-hart-en-longen",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=5-2",
+ "title": "Bloed, hart en longen",
+ "sub": "de reis van een rode bloedcel",
+ "puzzle": "Je fietst een heuvel op. Waarom gaan je longen en je hart dan harder werken?",
+ "meta": "blok 5 je lichaam als systeem · 5.2",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 5 Je lichaam als systeem",
+ "lead": "Je volgt één rode bloedcel door je lichaam. In een beenspier geeft hij zuurstof af in een haarvat. Via een ader gaat hij terug naar de rechterhelft van je hart, dan naar je longen. In de longblaasjes neemt het bloed nieuwe zuurstof op en geeft het koolstofdioxide af. De linkerhelft pompt het bloed weer naar je lichaam. Zo snap je waarom je hijgt en je hart bonkt als je een heuvel op fietst.",
+ "endHaak": "waarom is het handig om meer rode bloedcellen te hebben als er in elke hap lucht minder zuurstof zit?",
+ "minis": {
+  "Hoofdstuk 1 — Volg een rode bloedcel": "Welke kleur heeft het bloed in je aders?",
+  "Hoofdstuk 2 — Via de longen terug": "Wat zit er in de lucht die je uitademt?",
+  "Terug op de heuvel": "Waarom adem je sneller als je hard fietst?",
+  "Samenvatting": "Welke drie soorten bloedvaten zijn er?",
+  "Raadsel": "Waarom meer rode bloedcellen hoog in de bergen?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling (op de fiets en in de klas), de docent bij het bord en twee figuranten in het raadsel. Kleurtaal van blok 5: rood = bloed met veel zuurstof, donkerrood = bloed met weinig zuurstof (nooit blauw), teal = zuurstof, grijs = koolstofdioxide, oker = voedingsstoffen, goud = focus. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q08": {
+   "q": "Bij je pols lijken aders blauw. Welke kleur heeft het bloed in je aders?",
+   "correct": 2,
+   "explain": "c. Donkerrood. Bloed met weinig zuurstof is donkerrood, nooit blauw. Een ader lijkt alleen blauw doordat je er door je huid heen naar kijkt. Het bloed in een ader komt niet net uit het hart: het stroomt juist naar het hart toe."
+  },
+  "q15": {
+   "q": "Wat zit er in de lucht die je uitademt?",
+   "correct": 1,
+   "explain": "b. Nog veel zuurstof, en meer koolstofdioxide. Maar een deel van de zuurstof gaat in je longblaasjes je bloed in; de rest adem je weer uit. Koolstofdioxide gaat van je bloed naar de lucht, dus daar zit meer van in."
+  }
+ },
+ "glossary": [
+  {
+   "t": "longblaasje",
+   "d": "Piepklein blaasje in je longen. Hier gaat zuurstof je bloed in en koolstofdioxide eruit."
+  },
+  {
+   "t": "rode bloedcel",
+   "d": "Cel in je bloed die zuurstof vervoert."
+  },
+  {
+   "t": "bloedplasma",
+   "d": "Het vocht van je bloed. Het vervoert voedingsstoffen en afvalstoffen."
+  },
+  {
+   "t": "slagader",
+   "d": "Bloedvat dat bloed van het hart af voert."
+  },
+  {
+   "t": "ader",
+   "d": "Bloedvat dat bloed naar het hart toe voert."
+  },
+  {
+   "t": "haarvat",
+   "d": "Heel dun bloedvat. Hier wisselt het bloed stoffen uit met de cellen."
+  },
+  {
+   "t": "middenrif",
+   "d": "Spier onder je longen. Als hij samentrekt, adem je in."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Welk bloedvat voert bloed van het hart af?<br>a. een ader<br>b. een haarvat<br>c. een slagader <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>c. Een slagader voert bloed van het hart af. Een ader voert bloed naar het hart toe. In een haarvat wisselt het bloed stoffen uit met de cellen.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Welke helft van je hart pompt bloed naar je longen?<br>a. de rechterhelft<br>b. de linkerhelft<br>c. allebei de helften <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>a. De rechterhelft pompt bloed naar je longen. De linkerhelft pompt het bloed naar de rest van je lichaam.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Je doet twintig kniebuigingen. Daarna adem je sneller en klopt je hart sneller. Leg uit waarom. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Je beenspieren werken harder en hebben meer zuurstof nodig (1p). Door sneller te ademen en sneller te pompen komt er per minuut meer zuurstof via je bloed bij je spieren (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 5 Je lichaam als systeem, bouwsteen 5.2. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis uit blok 4: cellen maken met zuurstof energie uit voedingsstoffen, daarbij ontstaat koolstofdioxide. Niet in deze film: hartkleppen, boezems en kamers bij naam, bloeddruk, kransslagaders, hemoglobine bij naam, bloedgroepen en afweer.</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>De film volgt één rode bloedcel (met een gouden rand) door de dubbele bloedsomloop. Look Schema; Macro kort op de fiets (begin en eind) en in de klas; Micro alleen in zoomcirkels. Kleurtaal: rood = bloed met veel zuurstof, donkerrood = bloed met weinig zuurstof (nooit blauw), teal = zuurstof, grijs = koolstofdioxide, oker = voedingsstoffen.</p>\n<ul><li><b>Cold open</b> De leerling fietst een heuvel op, hijgt, haar hart bonkt. Waarom werken je longen en je hart mee?</li>\n<li><b>H1 Volg een rode bloedcel</b> De docent laat de pols voelen (± 70 per minuut in rust). Slagader = van het hart af, ader = naar het hart toe. Een rode bloedcel in bloedplasma (voedingsstoffen en afval). In een haarvat in de beenspier gaat zuurstof de spiercellen in en koolstofdioxide het bloed in. Vraag: welke kleur heeft het bloed in je aders? Antwoord c: donkerrood; een ader lijkt alleen blauw door de huid.</li>\n<li><b>H2 Via de longen terug</b> Het hart (vuist, midden in de borst, punt iets naar links) met twee helften. De rechterhelft pompt via een slagader met weinig zuurstof naar de longen. In de longblaasjes gaat zuurstof het bloed in en koolstofdioxide eruit. Het middenrif zorgt voor inademen. Vraag: wat zit er in uitgeademde lucht? Antwoord b: nog veel zuurstof en meer koolstofdioxide. De linkerhelft pompt het bloed naar het lichaam.</li>\n<li><b>Terug op de heuvel</b> Spieren hebben meer zuurstof nodig: sneller en dieper ademen, hartslag tot ± 150 per minuut.</li>\n<li><b>Raadsel</b> Mensen in de Andes (± 4000 m) hebben meer rode bloedcellen dan mensen in Nederland. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Hartslag</td><td>rust zo'n 70 per minuut, bij inspanning tot ± 150</td><td>≈</td><td>OpenStax Anatomy and Physiology 19.4 (rust 60–100)</td></tr>\n<tr><td>Hart</td><td>zo groot als een vuist (± 12 cm), midden in de borst, punt iets naar links</td><td>✓</td><td>OpenStax Biology 40.3; StatPearls Anatomy, Thorax, Heart; Textbook of Cardiology</td></tr>\n<tr><td>Uitgeademde lucht</td><td>nog veel zuurstof (± 16 % tegen 21 % ingeademd), meer koolstofdioxide (± 4 % tegen 0,04 %)</td><td>≈</td><td>LibreTexts BIO 50 11.04; OpenStax A&amp;P 22.4 (alveolaire lucht)</td></tr>\n<tr><td>Longblaasje</td><td>± 0,2–0,3 mm; honderden miljoenen (± 480 miljoen)</td><td>✓</td><td>Ochs e.a. 2004; Britannica</td></tr>\n<tr><td>Rode bloedcel, haarvat</td><td>7–8 µm; haarvat 5–10 µm, cellen één voor één</td><td>✓</td><td>OpenStax Biology 40.2 en 40.3; OpenStax A&amp;P 18.3</td></tr>\n<tr><td>Raadsel</td><td>Andes-bewoners hebben meer hemoglobine (± 3,5 g/dl hoger dan op zeeniveau); per hap lucht minder zuurstof</td><td>≈</td><td>Beall e.a. 2002 (PNAS); Villafuerte e.a. 2022</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Alleen het middenrif wordt genoemd bij inademen; de ribspieren helpen ook.</li>\n<li>Koolstofdioxide gaat 'het bloed in'; dat het grotendeels in het plasma wordt vervoerd, blijft weg.</li>\n<li>De gemarkeerde rode bloedcel maakt in de film één ronde; in het echt duurt een ronde in rust ongeveer een minuut.</li>\n<li>'Meer rode bloedcellen' in het raadsel is een vereenvoudiging van een hogere hemoglobineconcentratie. Tibetanen hebben die extra hemoglobine juist niet; te veel rode bloedcellen maakt bloed stroperig (chronische bergziekte).</li>\n<li>Witte bloedcellen en bloedplaatjes komen niet aan bod in de film.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 5.2 (stap 1–4) en het werkblad van blok 5: in stap 4 lossen leerlingen het raadsel van de Andes op.</li>\n<li>Laat leerlingen hun hartslag tellen in rust (15 seconden × 4) en na 20 kniebuigingen, en ook hun ademhalingen per minuut. Bespreek: waarom gaan beide omhoog?</li>\n<li>Laat leerlingen de route van de rode bloedcel tekenen of naleggen op een groot schema op de vloer: beenspier → ader → rechterhelft → longen → linkerhelft → slagader → beenspier.</li></ul>\n</section>\n"
+}

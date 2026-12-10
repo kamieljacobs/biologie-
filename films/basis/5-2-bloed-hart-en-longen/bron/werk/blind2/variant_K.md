@@ -1,0 +1,53 @@
+# Bloed, hart en longen — variant K
+
+Basis biologie · blok 5 · bouwsteen 5.2. Voice Roos (eleven_v4), één take per alinea. Look: Macro kort (fiets op de heuvel, begin en eind; de klas bij de docentbeurt), verder Schema (`lichaamOrganen` met hart en longen, `hartSchema`, `bloedbaan`, `longenSchema`); Micro alleen in een zoomcirkel (haarvat in een beenspier, `longblaasje` met haarvat). Kleuren: bloed met zuurstof koraal-rood, met weinig zuurstof donkerrood/paarsrood (nooit blauw), zuurstof teal, koolstofdioxide grijs, voedingsstoffen oker. Cast: de leerling = Noor (gewone kleding, fiets), de docent = mevrouw Visser (bij het bord), figuranten daan en lotte in de klas, geen namen.
+Schaal: leerling 1,65 m, fiets 1,8 m; hart ± 12 cm (vuist), midden in de borst achter het borstbeen, punt iets naar links; longen van sleutelbeen tot middenrif (± 25 cm); longblaasje ± 0,25 mm; rode bloedcel ± 7–8 µm; haarvat ± 5–10 µm.
+
+**Misconcepties**: M1 bloed in aders is blauw (vraag 1) · M3 alleen CO₂ uitademen (vraag 2) · M2 slagader altijd zuurstofrijk (twee zinnen + beeld donkerrode longslagader) · M4 hart ligt links (zin + beeld) · M5 longen pompen zelf (zin + beeld middenrif). M2, M4 en M5 krijgen een ophaalvraag in de opdrachten (P2).
+**Antwoordletters**: c, b.
+**Raadsel**: open. Bouwstenen: rode bloedcellen vervoeren zuurstof; zuurstof gaat in de longblaasjes het bloed in. De film noemt bergen, hoogte en 'meer rode bloedcellen' niet.
+**Docent (P2)**: eigen beurt aan het begin van H1 ('zegt de docent bij het bord').
+
+---
+## Cold open [Macro: de leerling fietst een heuvel op (zijaanzicht en schuin van voren), staat op de trappers; ademwolkjes sneller; een gouden puls in de hals; puzzelkaart 'WAAROM WERKEN JE LONGEN EN HART MEE?']
+Een heuvel op, op de fiets. Je benen trappen hard. Maar je gaat ook hijgen. En je hart bonkt tot in je keel. Waarom werken je longen en je hart mee?
+
+## Titel
+Bloed, hart en longen
+
+## Hoofdstuk 1 — Volg een rode bloedcel [Macro → Schema: in de klas de docent bij het bord met twee vingers op haar pols, de leerling doet het na; teller '± 70 per minuut' (rust). Dan `lichaamOrganen`: het hart licht op midden in de borst, achter het borstbeen, punt iets naar links (stippellijn middellijn), ± 12 cm naast een vuist; label 'slagader' bij een pijl van het hart af, 'ader' bij een pijl naar het hart toe, elk ≥ 5 s. Zoomcirkel in het bloed (Micro): één rode bloedcel gemarkeerd met een gouden rand (focus), label 'rode bloedcel', met teal stipjes; het plasma eromheen met oker stipjes (voedingsstoffen) en grijze stipjes (afval), label 'bloedplasma'. Dan de zoomcirkel in de bovenbeenspier: het `haarvat` ± 8 µm, rode bloedcellen één voor één, label 'haarvat'; teal stipjes gaan de spiercellen in, grijze het bloed in; de gemarkeerde cel wordt donkerrood en gaat een ader in richting het hart. Tijdens vraag 1: alleen een pols in close-up met blauw lijkende aders onder de huid; de bloedbaan en de gemarkeerde cel zijn weg (geen rood of donkerrood in beeld). Na het antwoord: zoomcirkel door de huid, het bloed in de ader is donkerrood; label 'nooit blauw']
+Leg twee vingers op je pols, zegt de docent bij het bord. Elke tik is een hartslag. In rust zo'n zeventig per minuut.
+
+Je hart is een spier, zo groot als je vuist. Het ligt midden in je borst, achter je borstbeen. Alleen de punt wijst iets naar links. Bloed van het hart af stroomt door slagaders. Bloed naar het hart toe stroomt door aders.
+
+Volg één rode bloedcel. Rode bloedcellen vervoeren zuurstof. Het vocht eromheen heet bloedplasma. Plasma vervoert voedingsstoffen en afval.
+
+In je beenspier zijn de bloedvaten heel dun: haarvaten. De rode bloedcellen gaan er één voor één door. Zuurstof gaat de spiercellen in. Koolstofdioxide gaat het bloed in.
+
+Dan gaat de cel door een ader terug naar je hart. Bij je pols lijken aders blauw. Welke kleur heeft het bloed erin? Wat denk je?
+[VRAAG] (a) Blauw, want er zit weinig zuurstof in. · (b) Felrood, want rode bloedcellen zijn rood. · (c) Donkerrood, want er zit weinig zuurstof in.
+
+Antwoord c. Bloed met weinig zuurstof is donkerrood. Bloed is nooit blauw. Een ader lijkt alleen blauw door je huid heen.
+
+## Hoofdstuk 2 — Via de longen terug [Schema: `bloedbaan` (hart midden, longen boven, lichaam onder); de gemarkeerde cel komt in de rechterhelft (label 'rechts' vanuit de persoon gezien, met klein vooraanzicht-icoon), gaat door een donkerrode slagader omhoog naar de longen; label 'slagader' knippert even bij dit donkerrode vat. `longenSchema` in het lichaam, van sleutelbeen tot middenrif. Zoomcirkel (Micro): `longblaasje` ± 0,25 mm met schaalbalk en haarvat, label 'longblaasje' ≥ 5 s; teal stipjes het bloed in, de gemarkeerde cel wordt koraal-rood; grijze stipjes het blaasje in. Daarna het middenrif (koepel onder de longen) dat samentrekt en platter wordt, de longen zetten uit, label 'middenrif'. Tijdens vraag 2: alleen het longblaasje in rust, zonder stipjes en pijlen (niets dat de samenstelling van uitgeademde lucht toont). Na het antwoord: uitademwolk met veel teal en meer grijze stipjes dan de inademwolk. Dan de cel door de linkerhelft en een koraal-rode slagader omlaag naar het been; tweede rondje compleet]
+Je rode bloedcel komt in de rechterhelft van je hart. Die pompt het bloed naar je longen. Door een slagader, want het gaat van het hart af. Deze slagader heeft dus bloed met weinig zuurstof.
+
+In je longen zitten piepkleine blaasjes: longblaasjes. Om elk blaasje liggen haarvaten. Zuurstof gaat door de dunne wand je bloed in. Koolstofdioxide gaat het blaasje in, en dat adem je uit.
+
+Inademen doen je longen niet zelf. Een spier eronder trekt samen: je middenrif.
+
+Wat zit er in de lucht die je uitademt? Wat denk je?
+[VRAAG] (a) Geen zuurstof meer, en alleen koolstofdioxide. · (b) Nog veel zuurstof, en meer koolstofdioxide. · (c) Evenveel zuurstof, en evenveel koolstofdioxide.
+
+Antwoord b. Uitgeademde lucht bevat nog veel zuurstof. Alleen een deel ging je bloed in. En er zit meer koolstofdioxide in.
+
+Je rode bloedcel gaat naar de linkerhelft van je hart. Die pompt het bloed naar de rest van je lichaam.
+
+## Terug op de heuvel [Macro: de leerling fietst weer de heuvel op; kleine inzet (Schema): beenspieren goud, hartslagteller loopt op van 70 naar 150, de rode bloedcellen in de bloedbaan gaan sneller rond, ademwolkjes sneller en groter]
+Op de heuvel hebben je beenspieren veel meer zuurstof nodig. Daarom adem je sneller en dieper. En je hart klopt sneller, wel honderdvijftig keer per minuut. Zo krijgen je benen elke minuut veel meer zuurstof.
+
+## Samenvatting [Schema: `bloedbaan` met de route van de gemarkeerde cel als lus; vijf labels verschijnen één voor één: haarvat · ader · longblaasje · slagader · rode bloedcel]
+Rode bloedcellen vervoeren zuurstof. In je longblaasjes gaat zuurstof je bloed in en koolstofdioxide eruit. Je hart pompt: rechts naar je longen, links naar je lichaam. Slagaders gaan van het hart af, aders erheen. In de haarvaten wisselt het bloed stoffen uit.
+
+## Raadsel [Schema, één kaart (geen vergelijkingsbeeld): een dorp met lemen huizen en lama's onder een strakblauwe lucht, een vrouw (figurant yasmin) en een jongen (figurant bilal) in dikke kleding; klein kaartje met een Nederlands fietspad; GEEN rode bloedcellen, geen getallen, geen pijlen; puzzelkaart 'RAADSEL'; blijft staan]
+Nu een raadsel. Sommige mensen wonen hun hele leven hoog in de Andes, op zo'n vierduizend meter. Zij hebben meer rode bloedcellen dan mensen in Nederland. Daar boven zit in elke hap lucht minder zuurstof. Waarom is het handig om dan meer rode bloedcellen te hebben? Denk er maar even over na.

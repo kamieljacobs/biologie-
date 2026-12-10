@@ -1,0 +1,327 @@
+{
+ "id": "5-3",
+ "code": "5.3",
+ "blok": 5,
+ "blokTitel": "Je lichaam als systeem",
+ "titel": "Regelen: zenuwen en hormonen",
+ "intro": "Je hand schiet terug van een hete pan, en na het eten regelt een hormoon de suiker in je bloed. Twee manieren van regelen.",
+ "film": {
+  "href": "films/basis/5-3-zenuwen-en-hormonen.html",
+  "titel": "Regelen: zenuwen en hormonen",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Zenuw- en hormoonstelsel",
+   "href": "films/onderbouw/32a/7-zenuw-en-hormoonstelsel/index.html",
+   "tekst": "Een langere film: het brandalarm gaat. Hoe weten je benen en je hart dat?"
+  }
+ ],
+ "begrippen": [
+  "zenuw",
+  "impuls",
+  "reflex",
+  "hormoon",
+  "hormoonklier"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat is een impuls?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Een stof die je bloed meeneemt",
+     "uitleg": "Dat is een hormoon. Een impuls is een elektrisch signaal in een zenuw."
+    },
+    {
+     "t": "Een elektrisch signaal in een zenuw",
+     "uitleg": "Goed. Een impuls gaat heel snel."
+    },
+    {
+     "t": "Een snelle gedachte in je hoofd",
+     "uitleg": "Een impuls hoeft niet naar je hersenen. Het is het signaal in een zenuw."
+    }
+   ]
+  },
+  {
+   "vraag": "Je hand schiet terug van iets heets. Waar gaat het signaal dan meteen terug naar je spier?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "In je hersenen, als je de pijn voelt",
+     "uitleg": "De pijn voel je pas daarna. Bij een reflex gaat het signaal al eerder terug."
+    },
+    {
+     "t": "In je huid, die trekt je hand terug",
+     "uitleg": "De huid is het zintuig: die voelt het alleen."
+    },
+    {
+     "t": "In je ruggenmerg, zonder nadenken",
+     "uitleg": "Goed. Dat heet een reflex. Je hersenen krijgen het signaal pas daarna."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat is een hormoon?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Een stof die een klier aan het bloed afgeeft",
+     "uitleg": "Goed. Het bloed brengt het naar organen die erop reageren."
+    },
+    {
+     "t": "Een signaal dat door een zenuw gaat",
+     "uitleg": "Dat is een impuls. Een hormoon reist via het bloed."
+    },
+    {
+     "t": "Een stof die je alleen in de puberteit hebt",
+     "uitleg": "Je maakt je hele leven hormonen, bijvoorbeeld insuline na elke maaltijd."
+    }
+   ]
+  },
+  {
+   "vraag": "Welke hormoonklier geeft na het eten insuline af?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Je maag",
+     "uitleg": "De maag verteert je eten. Insuline komt uit de alvleesklier, achter je maag."
+    },
+    {
+     "t": "Je alvleesklier",
+     "uitleg": "Goed. Daardoor nemen je cellen suiker op uit het bloed."
+    },
+    {
+     "t": "Je hersenen",
+     "uitleg": "Je hersenen sturen vooral via zenuwen. Insuline komt uit de alvleesklier."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "53-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Je pakt een hete pan en je hand schiet terug. Vier namen staan er al. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<ellipse cx=\"540\" cy=\"70\" rx=\"66\" ry=\"46\" style=\"fill:rgba(224,182,74,.18);stroke:#E0B64A;stroke-width:2\"/><path d=\"M494,64 q23,-20 46,0 t46,0\" style=\"fill:none;stroke:#E0B64A;stroke-width:1.5;opacity:.8\"/><rect x=\"526\" y=\"116\" width=\"28\" height=\"320\" rx=\"14\" style=\"fill:rgba(224,182,74,.18);stroke:#E0B64A;stroke-width:2\"/><path d=\"M540,116 V100\" style=\"stroke:#E0B64A;stroke-width:3\"/><path d=\"M500,250 L320,300 L130,330\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:46;stroke-linecap:round;stroke-linejoin:round;opacity:.16\"/><ellipse cx=\"405\" cy=\"270\" rx=\"58\" ry=\"20\" transform=\"rotate(-15 405 270)\" style=\"fill:rgba(216,142,122,.35);stroke:#E07A5F;stroke-width:2\"/><rect x=\"20\" y=\"360\" width=\"90\" height=\"36\" rx=\"8\" style=\"fill:rgba(140,160,190,.18);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M110,368 h46\" style=\"stroke:var(--oe-lijn);stroke-width:8;stroke-linecap:round\"/><path d=\"M40,350 q6,-14 0,-28 M65,350 q6,-14 0,-28 M90,350 q6,-14 0,-28\" style=\"fill:none;stroke:#D8574A;stroke-width:2\"/><path d=\"M140,338 C260,320 420,300 526,300\" style=\"fill:none;stroke:#E0B64A;stroke-width:3\"/><path d=\"M526,236 C490,234 460,240 440,256\" style=\"fill:none;stroke:#E0B64A;stroke-width:3;stroke-dasharray:8 5\"/><line x1=\"90\" y1=\"270\" x2=\"140.0\" y2=\"338.0\" class=\"wijs\"/><circle cx=\"140.0\" cy=\"338.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"38.5\" y=\"253\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"90.0\" y=\"276\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">zintuig</text><line x1=\"250\" y1=\"400\" x2=\"300.0\" y2=\"322.0\" class=\"wijs\"/><circle cx=\"300.0\" cy=\"322.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"209.5\" y=\"383\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"250.0\" y=\"406\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">zenuw</text><line x1=\"350\" y1=\"200\" x2=\"400.0\" y2=\"272.0\" class=\"wijs\"/><circle cx=\"400.0\" cy=\"272.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"309.5\" y=\"183\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"350.0\" y=\"206\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">spier</text><line x1=\"390\" y1=\"60\" x2=\"540.0\" y2=\"70.0\" class=\"wijs\"/><circle cx=\"540.0\" cy=\"70.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"333.0\" y=\"43\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"390.0\" y=\"66\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hersenen</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 130,
+   "vakjes": [
+    {
+     "naam": "ruggenmerg",
+     "x": 420,
+     "y": 440,
+     "punt": [
+      540,
+      360
+     ],
+     "uitleg": "bij een reflex gaat het signaal hier meteen terug naar de spier"
+    }
+   ],
+   "afleiders": [
+    "hormoonklier"
+   ]
+  },
+  {
+   "id": "53-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Twee namen staan er al. Zet de andere drie op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<ellipse cx=\"540\" cy=\"70\" rx=\"66\" ry=\"46\" style=\"fill:rgba(224,182,74,.18);stroke:#E0B64A;stroke-width:2\"/><path d=\"M494,64 q23,-20 46,0 t46,0\" style=\"fill:none;stroke:#E0B64A;stroke-width:1.5;opacity:.8\"/><rect x=\"526\" y=\"116\" width=\"28\" height=\"320\" rx=\"14\" style=\"fill:rgba(224,182,74,.18);stroke:#E0B64A;stroke-width:2\"/><path d=\"M540,116 V100\" style=\"stroke:#E0B64A;stroke-width:3\"/><path d=\"M500,250 L320,300 L130,330\" style=\"fill:none;stroke:var(--oe-lijn);stroke-width:46;stroke-linecap:round;stroke-linejoin:round;opacity:.16\"/><ellipse cx=\"405\" cy=\"270\" rx=\"58\" ry=\"20\" transform=\"rotate(-15 405 270)\" style=\"fill:rgba(216,142,122,.35);stroke:#E07A5F;stroke-width:2\"/><rect x=\"20\" y=\"360\" width=\"90\" height=\"36\" rx=\"8\" style=\"fill:rgba(140,160,190,.18);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M110,368 h46\" style=\"stroke:var(--oe-lijn);stroke-width:8;stroke-linecap:round\"/><path d=\"M40,350 q6,-14 0,-28 M65,350 q6,-14 0,-28 M90,350 q6,-14 0,-28\" style=\"fill:none;stroke:#D8574A;stroke-width:2\"/><path d=\"M140,338 C260,320 420,300 526,300\" style=\"fill:none;stroke:#E0B64A;stroke-width:3\"/><path d=\"M526,236 C490,234 460,240 440,256\" style=\"fill:none;stroke:#E0B64A;stroke-width:3;stroke-dasharray:8 5\"/><line x1=\"350\" y1=\"200\" x2=\"400.0\" y2=\"272.0\" class=\"wijs\"/><circle cx=\"400.0\" cy=\"272.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"309.5\" y=\"183\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"350.0\" y=\"206\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">spier</text><line x1=\"420\" y1=\"440\" x2=\"540.0\" y2=\"360.0\" class=\"wijs\"/><circle cx=\"540.0\" cy=\"360.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"352.0\" y=\"423\" width=\"136\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"420.0\" y=\"446\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">ruggenmerg</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 130,
+   "vakjes": [
+    {
+     "naam": "hersenen",
+     "x": 390,
+     "y": 60,
+     "punt": [
+      540,
+      70
+     ],
+     "uitleg": "krijgen het signaal pas daarna: dan voel je de pijn"
+    },
+    {
+     "naam": "zintuig",
+     "x": 90,
+     "y": 270,
+     "punt": [
+      140,
+      338
+     ],
+     "uitleg": "de huid van je hand voelt de hitte"
+    },
+    {
+     "naam": "zenuw",
+     "x": 250,
+     "y": 400,
+     "punt": [
+      300,
+      322
+     ],
+     "uitleg": "geeft het signaal door als elektrische impuls"
+    }
+   ],
+   "afleiders": [
+    "hormoonklier"
+   ]
+  },
+  {
+   "id": "53-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Wordt dit vooral geregeld door zenuwen of door hormonen? Kies steeds.",
+   "stappen": [
+    {
+     "vraag": "Er vliegt iets naar je oog en je knippert meteen.",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hormonen",
+        "zenuwen"
+       ],
+       "antwoord": "zenuwen"
+      }
+     ],
+     "uitleg": "Een snelle reactie zonder nadenken: een reflex, via zenuwen."
+    },
+    {
+     "vraag": "Je trapt op een punaise en trekt je voet terug.",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zenuwen",
+        "hormonen"
+       ],
+       "antwoord": "zenuwen"
+      }
+     ],
+     "uitleg": "Weer een reflex: via een zenuw naar je ruggenmerg en terug naar je beenspier."
+    },
+    {
+     "vraag": "Na je boterham nemen de spieren in je been suiker op.",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hormonen",
+        "zenuwen"
+       ],
+       "antwoord": "hormonen"
+      }
+     ],
+     "uitleg": "De alvleesklier geeft insuline af aan het bloed; het bloed brengt dit hormoon naar je spieren."
+    },
+    {
+     "vraag": "Je raakt een brandnetel en je hand schiet weg, nog voor je pijn voelt.",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hormonen",
+        "zenuwen"
+       ],
+       "antwoord": "zenuwen"
+      }
+     ],
+     "uitleg": "Via een zenuw naar je ruggenmerg en meteen terug naar je armspier: een reflex."
+    },
+    {
+     "vraag": "Een uur na het eten is de suiker in je bloed weer gedaald.",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zenuwen",
+        "hormonen"
+       ],
+       "antwoord": "hormonen"
+      }
+     ],
+     "uitleg": "Insuline in je bloed zorgt dat cellen suiker opnemen. Zo daalt de suiker weer."
+    },
+    {
+     "vraag": "Hoe reist een hormoon door je lichaam?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "via een zenuw",
+        "via het ruggenmerg",
+        "via het bloed"
+       ],
+       "antwoord": "via het bloed"
+      }
+     ],
+     "uitleg": "Een hormoonklier geeft het hormoon af aan het bloed. Het bloed brengt het overal heen."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Je fietst naar school. Ineens komt er een auto. In een flits stuur je opzij. Een tel later is het gevaar voorbij. Toch bonkt je hart nog minutenlang. Tip: bij schrik maakt je lichaam ook het hormoon adrenaline; dat laat je hart sneller kloppen. (1) Waarom reageer je in een flits? (2) Waarom blijft je hart daarna zo lang bonken?",
+  "zinsstarters": [
+   "Opzij sturen gaat via …",
+   "Adrenaline is …",
+   "Daarom …"
+  ],
+  "oefening": {
+   "id": "53-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "snel signaal",
+     "varianten": [
+      "zenuw",
+      "elektrisch",
+      "impuls"
+     ]
+    },
+    {
+     "naam": "weg van de adrenaline",
+     "varianten": [
+      "via het bloed",
+      "in het bloed",
+      "met het bloed",
+      "in je bloed",
+      "via je bloed",
+      "door het bloed",
+      "door je bloed",
+      "bloedbaan"
+     ]
+    },
+    {
+     "naam": "werkduur",
+     "varianten": [
+      "langer",
+      "werkt door",
+      "werkt nog",
+      "nog een tijd in",
+      "blijft in je bloed",
+      "blijft in het bloed",
+      "langzaam afgebroken",
+      "langzaam weg",
+      "blijft werken"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik leg uit waarom je zo snel reageert.",
+    "Ik zeg hoe de adrenaline bij je hart komt.",
+    "Ik leg uit waarom je hart nog zo lang bonkt."
+   ],
+   "model": [
+    "Opzij sturen gaat via je zenuwen. Een impuls is een elektrisch signaal en gaat heel snel. Zo reageer je in een flits.",
+    "Adrenaline is een hormoon. Een hormoonklier geeft het af aan het bloed, en het bloed brengt het naar je hart.",
+    "Een hormoon werkt langzamer, maar langer door. De adrenaline blijft nog een tijd in je bloed. Daardoor bonkt je hart nog minuten, ook als het gevaar al voorbij is."
+   ]
+  }
+ }
+}

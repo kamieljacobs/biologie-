@@ -1,0 +1,59 @@
+{
+ "slug": "5-3-zenuwen-en-hormonen",
+ "hoofdstuk": "basis",
+ "hoofdstukNaam": "Basis biologie",
+ "terugHref": "../../basis/bouwsteen.html?b=5-3",
+ "title": "Regelen: zenuwen en hormonen",
+ "sub": "snel met zenuwen, langer met hormonen",
+ "puzzle": "Je hand schiet weg van een hete pan, nog voordat je au denkt. Hoe kan dat?",
+ "meta": "blok 5 je lichaam als systeem · 5.3",
+ "alleen": "basis",
+ "version": "1.0 · december 2026",
+ "titleLook": "schema",
+ "seriesline": "Biologie bij Kamiel · Basis biologie · Blok 5 Je lichaam als systeem",
+ "lead": "Je lichaam regelt zichzelf op twee manieren. We rijden mee met een impuls: van de huid van je vingers door een zenuw naar je ruggenmerg en terug naar je armspier. Zo werkt een reflex, zonder nadenken. Daarna volgen we het hormoon insuline: de alvleesklier geeft het na het eten af aan het bloed, en het bloed brengt het naar je cellen. Tot slot zet je de twee ritten naast elkaar.",
+ "endHaak": "waarom reageer je in een flits op een auto, maar bonkt je hart daarna nog zo lang?",
+ "minis": {
+  "Hoofdstuk 1 — Mee met de impuls": "Wie stuurt je hand terug van de hete pan?",
+  "Hoofdstuk 2 — Mee met het bloed": "Hoe komt insuline bij een spier in je been?",
+  "Hoofdstuk 3 — Twee ritten": "Wat is sneller, en wat werkt langer?",
+  "Samenvatting": "Welke twee manieren van regelen ken je nu?",
+  "Raadsel": "Waarom bonkt je hart nog zo lang?"
+ },
+ "footer": "Stem: Roos (ElevenLabs, model eleven_v4). Script, animatie en speler: Kamiel met Claude. Personages uit het castboek, zonder naam: de leerling, de biologiedocent en een klasgenoot. De zenuwbaan, het lichaam en de cellen zijn schema's, niet op schaal. Kleurtaal: goud = impuls, paars = hormoon, oker = suiker, rood = bloed. Stijl: Stijlkaart biologiefilms (Part C). Versie 1.0 · december 2026.",
+ "questions": {
+  "q07": {
+   "q": "De impuls komt aan in je ruggenmerg. Wat doet de impuls nu?",
+   "correct": 0,
+   "explain": "a. In je ruggenmerg begint meteen een nieuwe impuls naar je armspier. Je hand schiet weg zonder nadenken: een reflex. Pas daarna komt er een signaal in je hersenen en voel je de pijn. Je hersenen beslissen hier dus niet (b), en je huid kan je hand niet zelf bewegen (c): daar is een spier voor nodig, en die krijgt een signaal via een zenuw."
+  },
+  "q13": {
+   "q": "Hoe komt insuline bij een spier in je been?",
+   "correct": 2,
+   "explain": "c. De alvleesklier geeft insuline af aan het bloed. Het bloed brengt het hormoon door je hele lichaam, ook naar de spier in je been. Dat gaat langzamer dan een impuls door een zenuw. Hormonen gaan niet via zenuwen (a) of via het ruggenmerg (b)."
+  }
+ },
+ "glossary": [
+  {
+   "t": "zenuw",
+   "d": "Bundel van zenuwcellen die signalen doorgeeft."
+  },
+  {
+   "t": "impuls",
+   "d": "Het elektrische signaal in een zenuw."
+  },
+  {
+   "t": "reflex",
+   "d": "Snelle reactie zonder nadenken, via het ruggenmerg."
+  },
+  {
+   "t": "hormoon",
+   "d": "Stof die een hormoonklier aan het bloed afgeeft, en die een orgaan laat reageren."
+  },
+  {
+   "t": "hormoonklier",
+   "d": "Orgaan dat hormonen maakt en afgeeft aan het bloed (bijvoorbeeld de alvleesklier)."
+  }
+ ],
+ "sections": "<section id=\"checkvragen\"><h2>Checkvragen</h2>\n<div class=\"q\"><p><b>1.</b> Je stapt met je blote voet op een punaise. Welke weg volgt het signaal bij de reflex?<br>a. huid → zenuw → ruggenmerg → zenuw → beenspier<br>b. huid → zenuw → hersenen → bloed → beenspier<br>c. huid → bloed → ruggenmerg → zenuw → beenspier <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>a. Het zintuig (je huid) stuurt een impuls door een zenuw naar je ruggenmerg. Daar begint een nieuwe impuls die via een andere zenuw naar de beenspier gaat. Je voet gaat omhoog zonder nadenken; de pijn voel je pas daarna. Bij een reflex gaat het signaal niet via het bloed.</p></details></div>\n<div class=\"q\"><p><b>2.</b> Wat is een hormoon?<br>a. een elektrisch signaal dat door een zenuw gaat<br>b. een stof die een hormoonklier aan het bloed afgeeft<br>c. een stof die alleen in de puberteit gemaakt wordt <span class=\"pts\">(1p)</span></p>\n<details><summary>Antwoord</summary><p>b. Een hormoonklier, zoals de alvleesklier, geeft een hormoon af aan het bloed. Het bloed brengt het naar organen die erop reageren. a is een impuls. c klopt niet: insuline maak je bijvoorbeeld elke dag, na elke maaltijd.</p></details></div>\n<div class=\"q\"><p><b>3.</b> Een klasgenoot zegt: 'Zenuwen en hormonen werken allebei even snel.' Leg uit waarom dat niet klopt. Noem bij allebei hoe het signaal reist. <span class=\"pts\">(2p)</span></p>\n<details><summary>Antwoord</summary><p>Een zenuw stuurt een elektrisch signaal (impuls) door zenuwcellen: dat is heel snel en kort (1p). Een hormoon reist met het bloed door het hele lichaam: dat gaat langzamer, maar het werkt ook langer (1p).</p></details></div>\n</section>\n<section id=\"docent\"><h2>Voor de docent</h2>\n<h3>Plaats</h3>\n<p>Basis biologie, blok 5 Je lichaam als systeem, bouwsteen 5.3. Voor startende havo 4- en vwo 4-leerlingen zonder onderbouwbiologie; ook bruikbaar in de onderbouw en als herhaling. Voorkennis: 5.1 (orgaanstelsels, waaronder zenuwstelsel en hormoonstelsel) en 4.3 (voedingsstoffen komen na de vertering in het bloed). Niet in deze film: synaps, neurotransmitter, sensorisch/motorisch als begrip, regelkring of terugkoppeling als begrip, hersengebieden, geslachtshormonen, diabetes, adrenaline (die zit in het raadsel).</p>\n<h3>Hoe de film het uitlegt</h3>\n<p>De camera rijdt mee: eerst met een impuls door de zenuwen, daarna met een hormoonstipje door het bloed. Daarna staan de twee ritten naast elkaar. Look Schema; Macro kort in de keuken, de kantine en op straat; Micro alleen in zoomcirkels (zenuwcellen, bloed, spiercellen). Kleurtaal: goud = impuls, paars = hormoon, oker = suiker, rood = bloed.</p>\n<ul><li><b>Cold open</b> Half acht in de keuken: de hand van de leerling is al weg van de hete pan, pas dan zegt ze 'au'. Het beeld spoelt terug. Puzzelkaart: wat ging er eerst?</li>\n<li><b>H1 Mee met de impuls</b> De huid van de vingers is het zintuig. Een zoomcirkel toont dat een zenuw een bundel lange zenuwcellen is; de impuls is een elektrisch signaal. De camera rijdt mee door de arm naar het ruggenmerg. Vraag: wat doet de impuls nu? Antwoord a: in het ruggenmerg begint een nieuwe impuls naar de armspier; de hand schiet weg (reflex). Pas daarna gaat er een flits naar de hersenen: 'au'.</li>\n<li><b>H2 Mee met het bloed</b> In de pauze eet de leerling een boterham; suiker komt in het bloed. De alvleesklier (achter de maag) geeft insuline af: een hormoon, de alvleesklier is een hormoonklier. Een klasgenoot denkt dat hormonen bij de puberteit horen; de biologiedocent weerlegt dat. Vraag: hoe komt insuline bij een spier in je been? Antwoord c: via het bloed. Eén paars stipje drijft mee naar de beenspier; in een zoomcirkel nemen spiercellen suiker op.</li>\n<li><b>H3 Twee ritten</b> Split screen zonder tijdas: links de zenuw (snel, kort, één plek), rechts het hormoon (langzamer, langer, overal).</li>\n<li><b>Samenvatting</b> De twee routes in kleur: zintuig → zenuw → ruggenmerg of hersenen → zenuw → spier, en hormoonklier → bloed → orgaan.</li>\n<li><b>Raadsel</b> Op de fiets komt ineens een auto; de leerling stuurt in een flits opzij, maar haar hart bonkt nog minutenlang. Het raadsel wordt opgelost in stap 4 van de bouwsteen; modeluitleg daar (zenuwen sturen je in een flits opzij; bij gevaar geeft de bijnier ook het hormoon adrenaline af aan het bloed, dat het hart sneller laat kloppen en langer doorwerkt). Het raadselbeeld toont geen klier, stipjes of flits.</li></ul>\n<h3>Getallen en bronnen</h3>\n<table><tr><th>Wat</th><th>In de film</th><th>Status</th><th>Bron</th></tr>\n<tr><td>Weg van een signaal</td><td>zintuig → zenuw → ruggenmerg of hersenen → zenuw → spier</td><td>≈</td><td>Neuroscience Online (UTHealth Houston); Anatomy &amp; Physiology (OpenStax-bewerking, Indiana University); vereenvoudigd zonder schakelneuron</td></tr>\n<tr><td>Impuls</td><td>een elektrisch signaal, heel snel (geen getal)</td><td>✓</td><td>OpenStax A&amp;P 2e 17.1 ('within milliseconds'); University of Minnesota (naar OpenStax 12.2); LibreTexts</td></tr>\n<tr><td>Reflex</td><td>via het ruggenmerg, de hand is weg voordat je de pijn voelt</td><td>✓</td><td>Neuroscience Online (UTHealth); Anatomy &amp; Physiology (Indiana University)</td></tr>\n<tr><td>Hormoon</td><td>stof van een hormoonklier, via het bloed door het hele lichaam</td><td>✓</td><td>OpenStax A&amp;P 2e 17.1; UZ Gent folder alvleesklier; LibreTexts</td></tr>\n<tr><td>Insuline</td><td>na het eten geeft de alvleesklier (achter de maag) insuline af; cellen nemen suiker op</td><td>≈</td><td>OpenStax A&amp;P 2e 17.9; Gezondheid en Wetenschap; UZ Gent</td></tr>\n<tr><td>Snel en kort tegen langzamer en langer</td><td>geen getallen; het split screen heeft geen tijdas</td><td>≈</td><td>OpenStax A&amp;P 2e 17.1; LibreTexts (Boundless)</td></tr>\n<tr><td>Raadsel (modeluitleg, niet in de film)</td><td>adrenaline uit de bijnier via het bloed; hart klopt sneller; werkt langer door</td><td>✓</td><td>OpenStax A&amp;P 2e 17.6; Colorado State University (Bowen); Harvard Health</td></tr>\n</table>\n<p>Volledig bronnenlogboek: zie bron/bronnen.md.</p>\n<h3>Vereenvoudigingen</h3>\n<ul><li>Het schakelneuron in het ruggenmerg en de synaps worden niet genoemd: de film zegt 'in je ruggenmerg begint een nieuwe impuls'.</li>\n<li>'Een zenuw is een bundel lange zenuwcellen': strikt is een zenuw een bundel uitlopers van zenuwcellen.</li>\n<li>Insuline: de afgifte begint al tijdens de maaltijd, en insuline laat ook suiker opslaan (lever, spieren). 'Suiker' is glucose.</li>\n<li>De zenuwbaan, het lichaam met organen en de zoomcirkels zijn schema's, niet op schaal. De beenspier staat als één ovaal in het bovenbeen.</li>\n<li>'Hormonen werken langer' geldt in het algemeen; per hormoon verschilt dat.</li></ul>\n<h3>Lessuggesties</h3>\n<ul><li>Gebruik de bouwsteenpagina 5.3 (stap 1–4) en het werkblad van blok 5: in stap 4 lossen leerlingen het fietsraadsel op.</li>\n<li>Doe de kniepeesreflex in de klas: een leerling zit met het ene been losjes over het andere; tik met de zijkant van de hand net onder de knieschijf. Laat leerlingen beschrijven welke weg het signaal volgt en waarom ze het been niet 'expres' bewegen.</li>\n<li>Laat leerlingen de twee routes uit de samenvatting zelf tekenen, in goud en paars, en er 'snel en kort' en 'langzamer en langer' bij zetten.</li></ul>\n</section>\n"
+}

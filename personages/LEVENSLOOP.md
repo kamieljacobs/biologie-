@@ -69,9 +69,9 @@
 Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `films/**/bron/**/*.js` en de naam in `bron/script.md`; films die een personage alleen via een variabele aanroepen ontbreken mogelijk).
 
 <!-- AUTO:start -->
-### Noor (`noor`) — 104 films
+### Noor (`noor`) — 109 films
 - `afweer`: 1-de-eerste-verdediging, 2-antistoffen-op-maat, 3-t-cellen-en-virussen, 4-vaccins-allergie-en-bloedgroepen
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 3-1-atomen-moleculen-en-water, 3-2-koolhydraten-vetten-eiwitten, 3-3-diffusie-en-osmose, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: celorganellen, diffusie-osmose, microben, stamcellen, van-molecuul-tot-biosfeer
 - `dna`: 1-wat-is-dna, 2-dna-kopieren, 7-dna-lezen
 - `dna-technieken`: 2-op-lengte-gesorteerd
@@ -92,9 +92,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voortplanting`: 2-geslachtsorganen-puberteit, 4-sekse-gender-diversiteit, bevruchting, celdeling
 - `zenuwstelsel`: 2-het-kabelnetwerk, 4-knoeien-met-de-spleet, 5-het-hoofdkantoor, 6-leren-en-onthouden, 7-slaap, 8-zintuigen, 9-spieren-en-beweging
 
-### Sam (`sam`) — 60 films
+### Sam (`sam`) — 61 films
 - `afweer`: 3-t-cellen-en-virussen
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 5-3-zenuwen-en-hormonen, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `evolutie`: 4-de-mens-als-selectiefactor
 - `gedrag`: 1-waarom-doet-een-dier-wat-het-doet, 6-attributie, 9-mierenkolonie
 - `onderbouw/32a`: 2-van-cel-tot-lichaam, 6-skelet-en-spieren, 7-zenuw-en-hormoonstelsel, 9-organismen-aan-het-werk
@@ -105,7 +105,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voortplanting`: 2-geslachtsorganen-puberteit, 3-anticonceptie-soa-voortplantingstechniek, 4-sekse-gender-diversiteit
 - `zenuwstelsel`: 5-het-hoofdkantoor, 7-slaap, 9-spieren-en-beweging
 
-### Daan (`daan`) — 36 films
+### Daan (`daan`) — 37 films
+- `basis`: 5-1-de-orgaanstelsels
 - `dna`: 7-dna-lezen
 - `ecologie`: 3-een-aarde
 - `evolutie`: 1-wat-is-evolutie, 4-de-mens-als-selectiefactor
@@ -120,7 +121,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voortplanting`: 2-geslachtsorganen-puberteit
 - `zenuwstelsel`: 1-een-seconde, 3-de-spleet, 4-knoeien-met-de-spleet
 
-### Yasmin (`yasmin`) — 28 films
+### Yasmin (`yasmin`) — 30 films
+- `basis`: 5-1-de-orgaanstelsels, 5-2-bloed-hart-en-longen
 - `cellen`: onderzoek-doen
 - `ecologie`: 7-stikstof-gaat-rond
 - `evolutie`: 1-wat-is-evolutie
@@ -129,9 +131,9 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `onderbouw/32c`: 2-slaap-natuur-en-hygiene, 5-stress-en-rust
 - `vervolg`: farmacie-2-sleutel-slot-en-dosis, fysiotherapie-4-welke-oefening-helpt, gezondheidswetenschappen-1-hoe-een-epidemie-groeit, gezondheidswetenschappen-2-screenen-of-niet, gezondheidswetenschappen-3-roken-en-longkanker, labtechniek-1-preparaat-en-microscoop, labtechniek-2-van-buisje-tot-uitslag, labtechniek-3-wat-staat-er-op-je-bloeduitslag, labtechniek-4-antibioticaresistentie, landbouw-1-meer-oogst, landbouw-2-wat-zit-er-in-de-bodem, landbouw-3-fokken, leraar-2-een-practicum-dat-werkt, neurowetenschappen-1-je-brein-vult-het-in, neurowetenschappen-3-als-hersencellen-uitvallen, psychologie-2-kijken-in-een-denkend-brein, psychologie-3-aanleg-of-opvoeding, psychologie-6-kun-je-je-geheugen-vertrouwen, sport-7-na-de-race
 
-### Bilal (`bilal`) — 29 films
+### Bilal (`bilal`) — 30 films
 - `afweer`: 4-vaccins-allergie-en-bloedgroepen
-- `basis`: 2-3-hoe-klein, 8-1-onderzoek-opzetten
+- `basis`: 2-3-hoe-klein, 5-2-bloed-hart-en-longen, 8-1-onderzoek-opzetten
 - `cellen`: onderzoek-doen
 - `ecologie`: 7-stikstof-gaat-rond
 - `evolutie`: 1-wat-is-evolutie
@@ -190,8 +192,8 @@ Gemaakt door `scripts/levensloop.py` (zoekt `persoon(ctx,'id'`/`pers('id'` in `f
 - `voeding`: 1-wat-zit-er-in-je-eten, 4-van-darm-naar-bloed, 5-de-lever-als-fabriek, 6-je-darmbewoners
 - `voortplanting`: 4-sekse-gender-diversiteit, zwanger
 
-### Mevrouw Visser (`visser`) — 31 films
-- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
+### Mevrouw Visser (`visser`) — 33 films
+- `basis`: 0-zo-werkt-basis-biologie, 1-1-kenmerken-van-leven, 1-2-van-molecuul-tot-biosfeer, 1-3-soorten-en-rijken, 2-1-de-dierlijke-cel, 2-2-plantencel-dierencel-bacterie, 2-3-hoe-klein, 4-1-fotosynthese, 4-2-verbranding-in-je-cellen, 4-3-voeding-en-vertering, 5-1-de-orgaanstelsels, 5-3-zenuwen-en-hormonen, 8-1-onderzoek-opzetten, 8-2-grafieken-en-tabellen-lezen, 8-3-binas-en-rekenen
 - `cellen`: microben
 - `dna`: 2-dna-kopieren, 7-dna-lezen
 - `erfelijkheid`: 1-chromosomen, 2-monohybride-kruisingen, 4-dihybride-kruising-en-gekoppelde-overerving, 5-overerving-via-x-chromosomen-en-mitochondrien, 6-stambomen-en-kansrekenen

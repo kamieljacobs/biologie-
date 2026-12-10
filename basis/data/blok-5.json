@@ -1,0 +1,268 @@
+{
+ "id": "blok-5",
+ "blok": 5,
+ "titel": "Blokkaart Je lichaam als systeem",
+ "intro": "De kernbegrippen van blok 5 op één kaart. Een pijl met een werkwoord maakt er een zin van, zoals: je maag → verteert → je eten.",
+ "bouwstenen": [
+  "5-1",
+  "5-2",
+  "5-3"
+ ],
+ "voorbeeld": "je maag → verteert → je eten",
+ "lagen": [
+  {
+   "id": "b5-laag1",
+   "soort": "schema",
+   "titel": "Laag 1 · bijna alles gegeven",
+   "opdracht": "Op deze begrippenkaart staan de kernbegrippen van blok 5 met pijlen ertussen. Bij één pijl ontbreekt het werkwoord. Sleep het goede werkwoord naar het vakje. Eén past er niet.",
+   "svg": "<defs><marker id=\"bk-pijl1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"313\" y1=\"60\" x2=\"530\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"289\" y=\"16\" width=\"212\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een groep van</text><line x1=\"955\" y1=\"60\" x2=\"670\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"758\" y=\"16\" width=\"93\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"805\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een</text><line x1=\"955\" y1=\"83\" x2=\"663\" y2=\"204\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><line x1=\"190\" y1=\"262\" x2=\"190\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"66\" y=\"298\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"190\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">zijn de ingang voor</text><line x1=\"600\" y1=\"262\" x2=\"600\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"559\" y=\"298\" width=\"81\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat</text><line x1=\"477\" y1=\"400\" x2=\"275\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"336\" y=\"356\" width=\"117\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"380\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">vervoert</text><line x1=\"940\" y1=\"230\" x2=\"663\" y2=\"230\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"681\" y=\"186\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"805\" y=\"210\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">halen afval uit het</text><line x1=\"933\" y1=\"368\" x2=\"663\" y2=\"256\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"778\" y=\"323\" width=\"176\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"866\" y=\"346\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">reist via het</text><line x1=\"1010\" y1=\"538\" x2=\"1010\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"946\" y=\"468\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"1010\" y=\"491\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">maakt een</text><line x1=\"537\" y1=\"570\" x2=\"260\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"319\" y=\"526\" width=\"153\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"550\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">geleidt een</text><line x1=\"260\" y1=\"740\" x2=\"500\" y2=\"740\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl1)\"/><rect x=\"313\" y=\"696\" width=\"164\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"720\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">gaat via het</text><rect x=\"75\" y=\"36\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaanstelsel</text><rect x=\"538\" y=\"36\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaan</text><rect x=\"963\" y=\"36\" width=\"94\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hart</text><rect x=\"128\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">longen</text><rect x=\"545\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bloed</text><rect x=\"948\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">nieren</text><rect x=\"113\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zuurstof</text><rect x=\"485\" y=\"376\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">rode bloedcel</text><rect x=\"940\" y=\"376\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoon</text><rect x=\"128\" y=\"546\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">impuls</text><rect x=\"545\" y=\"546\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zenuw</text><rect x=\"903\" y=\"546\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoonklier</text><rect x=\"128\" y=\"716\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reflex</text><rect x=\"508\" y=\"716\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ruggenmerg</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 170,
+   "vakjes": [
+    {
+     "naam": "pompt het",
+     "x": 866,
+     "y": 120,
+     "punt": [
+      866,
+      120
+     ],
+     "uitleg": "hart pompt het bloed",
+     "van": "hart",
+     "naar": "bloed",
+     "zin": "hart → … → bloed"
+    }
+   ],
+   "afleiders": [
+    "ademt"
+   ]
+  },
+  {
+   "id": "b5-laag2",
+   "soort": "schema",
+   "titel": "Laag 2 · de helft zelf",
+   "opdracht": "Bij vier pijlen ontbreekt het werkwoord. Lees elke pijl als een zin, bijvoorbeeld: het hart pompt het bloed. Eén werkwoord past nergens.",
+   "svg": "<defs><marker id=\"bk-pijl2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"313\" y1=\"60\" x2=\"530\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><line x1=\"955\" y1=\"60\" x2=\"670\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"758\" y=\"16\" width=\"93\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"805\" y=\"40\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">is een</text><line x1=\"955\" y1=\"83\" x2=\"663\" y2=\"204\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"802\" y=\"102\" width=\"129\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"866\" y=\"126\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">pompt het</text><line x1=\"190\" y1=\"262\" x2=\"190\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"66\" y=\"298\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"190\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">zijn de ingang voor</text><line x1=\"600\" y1=\"262\" x2=\"600\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"559\" y=\"298\" width=\"81\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"600\" y=\"321\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">bevat</text><line x1=\"477\" y1=\"400\" x2=\"275\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><line x1=\"940\" y1=\"230\" x2=\"663\" y2=\"230\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"681\" y=\"186\" width=\"248\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"805\" y=\"210\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">halen afval uit het</text><line x1=\"933\" y1=\"368\" x2=\"663\" y2=\"256\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"778\" y=\"323\" width=\"176\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"866\" y=\"346\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">reist via het</text><line x1=\"1010\" y1=\"538\" x2=\"1010\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><line x1=\"537\" y1=\"570\" x2=\"260\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><line x1=\"260\" y1=\"740\" x2=\"500\" y2=\"740\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl2)\"/><rect x=\"313\" y=\"696\" width=\"164\" height=\"35\" rx=\"6\" style=\"fill:var(--oe-veld,#121A26);stroke:none\"/><text x=\"395\" y=\"720\" text-anchor=\"middle\" style=\"font:italic 600 20px 'Source Sans 3',sans-serif;fill:var(--oe-zacht,#A9B5C6);stroke:none\">gaat via het</text><rect x=\"75\" y=\"36\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaanstelsel</text><rect x=\"538\" y=\"36\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaan</text><rect x=\"963\" y=\"36\" width=\"94\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hart</text><rect x=\"128\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">longen</text><rect x=\"545\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bloed</text><rect x=\"948\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">nieren</text><rect x=\"113\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zuurstof</text><rect x=\"485\" y=\"376\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">rode bloedcel</text><rect x=\"940\" y=\"376\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoon</text><rect x=\"128\" y=\"546\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">impuls</text><rect x=\"545\" y=\"546\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zenuw</text><rect x=\"903\" y=\"546\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoonklier</text><rect x=\"128\" y=\"716\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reflex</text><rect x=\"508\" y=\"716\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ruggenmerg</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 170,
+   "vakjes": [
+    {
+     "naam": "is een groep van",
+     "x": 395,
+     "y": 34,
+     "punt": [
+      395,
+      34
+     ],
+     "uitleg": "orgaanstelsel is een groep van orgaan",
+     "van": "orgaanstelsel",
+     "naar": "orgaan",
+     "zin": "orgaanstelsel → … → orgaan"
+    },
+    {
+     "naam": "vervoert",
+     "x": 395,
+     "y": 374,
+     "punt": [
+      395,
+      374
+     ],
+     "uitleg": "rode bloedcel vervoert zuurstof",
+     "van": "rode bloedcel",
+     "naar": "zuurstof",
+     "zin": "rode bloedcel → … → zuurstof"
+    },
+    {
+     "naam": "maakt een",
+     "x": 1010,
+     "y": 485,
+     "punt": [
+      1010,
+      485
+     ],
+     "uitleg": "hormoonklier maakt een hormoon",
+     "van": "hormoonklier",
+     "naar": "hormoon",
+     "zin": "hormoonklier → … → hormoon"
+    },
+    {
+     "naam": "geleidt een",
+     "x": 395,
+     "y": 544,
+     "punt": [
+      395,
+      544
+     ],
+     "uitleg": "zenuw geleidt een impuls",
+     "van": "zenuw",
+     "naar": "impuls",
+     "zin": "zenuw → … → impuls"
+    }
+   ],
+   "afleiders": [
+    "groeit"
+   ]
+  },
+  {
+   "id": "b5-laag3",
+   "soort": "schema",
+   "titel": "Laag 3 · helemaal zelf",
+   "opdracht": "Zet bij elke pijl het goede werkwoord. Lees elke pijl als een zin. Twee werkwoorden passen nergens.",
+   "svg": "<defs><marker id=\"bk-pijl3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"8\" markerHeight=\"8\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" style=\"fill:var(--oe-lijn);stroke:none\"/></marker></defs><line x1=\"313\" y1=\"60\" x2=\"530\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"955\" y1=\"60\" x2=\"670\" y2=\"60\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"955\" y1=\"83\" x2=\"663\" y2=\"204\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"190\" y1=\"262\" x2=\"190\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"600\" y1=\"262\" x2=\"600\" y2=\"368\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"477\" y1=\"400\" x2=\"275\" y2=\"400\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"940\" y1=\"230\" x2=\"663\" y2=\"230\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"933\" y1=\"368\" x2=\"663\" y2=\"256\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"1010\" y1=\"538\" x2=\"1010\" y2=\"432\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"537\" y1=\"570\" x2=\"260\" y2=\"570\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><line x1=\"260\" y1=\"740\" x2=\"500\" y2=\"740\" style=\"stroke-width:2\" marker-end=\"url(#bk-pijl3)\"/><rect x=\"75\" y=\"36\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaanstelsel</text><rect x=\"538\" y=\"36\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">orgaan</text><rect x=\"963\" y=\"36\" width=\"94\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"67\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hart</text><rect x=\"128\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">longen</text><rect x=\"545\" y=\"206\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">bloed</text><rect x=\"948\" y=\"206\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"237\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">nieren</text><rect x=\"113\" y=\"376\" width=\"154\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zuurstof</text><rect x=\"485\" y=\"376\" width=\"230\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">rode bloedcel</text><rect x=\"940\" y=\"376\" width=\"139\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"407\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoon</text><rect x=\"128\" y=\"546\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">impuls</text><rect x=\"545\" y=\"546\" width=\"109\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">zenuw</text><rect x=\"903\" y=\"546\" width=\"215\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"1010\" y=\"577\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">hormoonklier</text><rect x=\"128\" y=\"716\" width=\"124\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"190\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">reflex</text><rect x=\"508\" y=\"716\" width=\"185\" height=\"48\" rx=\"12\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-goud,#E0B64A);stroke-width:1.6\"/><text x=\"600\" y=\"747\" text-anchor=\"middle\" style=\"font:700 22px 'Source Sans 3',sans-serif;fill:var(--oe-tekst,#EEF2F7);stroke:none\">ruggenmerg</text>",
+   "breed": 1200,
+   "hoog": 790,
+   "vakbreed": 170,
+   "vakjes": [
+    {
+     "naam": "is een groep van",
+     "x": 395,
+     "y": 34,
+     "punt": [
+      395,
+      34
+     ],
+     "uitleg": "orgaanstelsel is een groep van orgaan",
+     "van": "orgaanstelsel",
+     "naar": "orgaan",
+     "zin": "orgaanstelsel → … → orgaan"
+    },
+    {
+     "naam": "is een",
+     "x": 805,
+     "y": 34,
+     "punt": [
+      805,
+      34
+     ],
+     "uitleg": "hart is een orgaan",
+     "van": "hart",
+     "naar": "orgaan",
+     "zin": "hart → … → orgaan"
+    },
+    {
+     "naam": "pompt het",
+     "x": 866,
+     "y": 120,
+     "punt": [
+      866,
+      120
+     ],
+     "uitleg": "hart pompt het bloed",
+     "van": "hart",
+     "naar": "bloed",
+     "zin": "hart → … → bloed"
+    },
+    {
+     "naam": "zijn de ingang voor",
+     "x": 190,
+     "y": 315,
+     "punt": [
+      190,
+      315
+     ],
+     "uitleg": "longen zijn de ingang voor zuurstof",
+     "van": "longen",
+     "naar": "zuurstof",
+     "zin": "longen → … → zuurstof"
+    },
+    {
+     "naam": "bevat",
+     "x": 600,
+     "y": 315,
+     "punt": [
+      600,
+      315
+     ],
+     "uitleg": "bloed bevat rode bloedcel",
+     "van": "bloed",
+     "naar": "rode bloedcel",
+     "zin": "bloed → … → rode bloedcel"
+    },
+    {
+     "naam": "vervoert",
+     "x": 395,
+     "y": 374,
+     "punt": [
+      395,
+      374
+     ],
+     "uitleg": "rode bloedcel vervoert zuurstof",
+     "van": "rode bloedcel",
+     "naar": "zuurstof",
+     "zin": "rode bloedcel → … → zuurstof"
+    },
+    {
+     "naam": "halen afval uit het",
+     "x": 805,
+     "y": 204,
+     "punt": [
+      805,
+      204
+     ],
+     "uitleg": "nieren halen afval uit het bloed",
+     "van": "nieren",
+     "naar": "bloed",
+     "zin": "nieren → … → bloed"
+    },
+    {
+     "naam": "reist via het",
+     "x": 866,
+     "y": 340,
+     "punt": [
+      866,
+      340
+     ],
+     "uitleg": "hormoon reist via het bloed",
+     "van": "hormoon",
+     "naar": "bloed",
+     "zin": "hormoon → … → bloed"
+    },
+    {
+     "naam": "maakt een",
+     "x": 1010,
+     "y": 485,
+     "punt": [
+      1010,
+      485
+     ],
+     "uitleg": "hormoonklier maakt een hormoon",
+     "van": "hormoonklier",
+     "naar": "hormoon",
+     "zin": "hormoonklier → … → hormoon"
+    },
+    {
+     "naam": "geleidt een",
+     "x": 395,
+     "y": 544,
+     "punt": [
+      395,
+      544
+     ],
+     "uitleg": "zenuw geleidt een impuls",
+     "van": "zenuw",
+     "naar": "impuls",
+     "zin": "zenuw → … → impuls"
+    },
+    {
+     "naam": "gaat via het",
+     "x": 395,
+     "y": 714,
+     "punt": [
+      395,
+      714
+     ],
+     "uitleg": "reflex gaat via het ruggenmerg",
+     "van": "reflex",
+     "naar": "ruggenmerg",
+     "zin": "reflex → … → ruggenmerg"
+    }
+   ],
+   "afleiders": [
+    "ademt",
+    "groeit"
+   ]
+  }
+ ]
+}

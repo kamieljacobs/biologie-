@@ -1,0 +1,331 @@
+{
+ "id": "5-2",
+ "code": "5.2",
+ "blok": 5,
+ "blokTitel": "Je lichaam als systeem",
+ "titel": "Bloed, hart en longen",
+ "intro": "Hoe komt zuurstof uit de lucht in je beenspier? Volg één rode bloedcel.",
+ "film": {
+  "href": "films/basis/5-2-bloed-hart-en-longen.html",
+  "titel": "Bloed, hart en longen",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Ademhaling en bloedsomloop",
+   "href": "films/onderbouw/32a/4-ademhaling-en-bloedsomloop/index.html",
+   "tekst": "Een langere film: de reis van een zuurstofdeeltje, van je neus tot in je spier."
+  }
+ ],
+ "begrippen": [
+  "longblaasje",
+  "rode bloedcel",
+  "slagader",
+  "ader",
+  "haarvat"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat vervoeren rode bloedcellen?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Voedingsstoffen uit je darmen",
+     "uitleg": "Die worden vervoerd door het bloedplasma, het vocht waarin de cellen drijven."
+    },
+    {
+     "t": "Afval naar je nieren toe",
+     "uitleg": "Afval gaat vooral mee in het bloedplasma."
+    },
+    {
+     "t": "Zuurstof naar je cellen",
+     "uitleg": "Goed. Het plasma eromheen vervoert voedingsstoffen en afval."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat is een slagader?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Een bloedvat dat van het hart af gaat",
+     "uitleg": "Goed. Ook de slagader naar je longen, en die heeft juist weinig zuurstof."
+    },
+    {
+     "t": "Een bloedvat met altijd veel zuurstof",
+     "uitleg": "Niet altijd: de slagader naar je longen heeft weinig zuurstof. Slagader = van het hart af."
+    },
+    {
+     "t": "Een heel dun bloedvat in je spieren",
+     "uitleg": "Dat is een haarvat. Een slagader gaat van het hart af."
+    }
+   ]
+  },
+  {
+   "vraag": "Welke kleur heeft het bloed in een ader bij je pols?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Blauw, want er zit weinig zuurstof in",
+     "uitleg": "Bloed is nooit blauw. Een ader lijkt alleen blauw door je huid heen."
+    },
+    {
+     "t": "Donkerrood, met weinig zuurstof",
+     "uitleg": "Goed. Bloed met weinig zuurstof is donkerrood. Door je huid heen lijkt de ader blauw."
+    },
+    {
+     "t": "Felrood, want het komt uit het hart",
+     "uitleg": "Een ader gaat juist naar het hart toe. Het bloed erin heeft weinig zuurstof en is donkerrood."
+    }
+   ]
+  },
+  {
+   "vraag": "Wat zit er in de lucht die je uitademt?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Alleen koolstofdioxide, geen zuurstof",
+     "uitleg": "Maar een deel van de zuurstof gaat je bloed in. Er zit nog veel zuurstof in."
+    },
+    {
+     "t": "Precies hetzelfde als je inademde",
+     "uitleg": "Er gaat zuurstof je bloed in en koolstofdioxide eruit. De lucht is dus veranderd."
+    },
+    {
+     "t": "Nog veel zuurstof en meer koolstofdioxide",
+     "uitleg": "Goed. Maar een deel van de zuurstof ging je bloed in."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "52-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "De bloedsomloop als schema: longen boven, hart in het midden, lichaam onder. Je kijkt van voren: de rechterhelft van het hart staat links in de tekening. Sleep de goede naam naar het vakje. Eén naam hoort er niet bij.",
+   "svg": "<rect x=\"210.0\" y=\"36\" width=\"220\" height=\"68\" rx=\"34\" style=\"fill:rgba(91,164,201,.14);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"180.0\" y=\"352\" width=\"280\" height=\"76\" rx=\"22\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M240.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M220.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M272.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M260.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M304.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M300.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M336.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M340.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M368.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M380.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M400.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M420.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M262.0,194.0 h116 v72 h-116 z\" style=\"fill:rgba(216,87,74,.12);stroke:var(--oe-lijn);stroke-width:2.4\"/><rect x=\"264.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(142,47,60,.40);stroke:none;stroke-width:0\"/><rect x=\"322.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(216,87,74,.40);stroke:none;stroke-width:0\"/><path d=\"M320.0,194.0 V266.0\" style=\"stroke:var(--oe-lijn);stroke-width:4\"/><path d=\"M290,194 L290,160 L210,160 L210,76 L208,76\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M222,69 L208,76 L222,83\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/><path d=\"M432,76 L430,76 L430,160 L350,160 L350,192\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M343,178 L350,192 L357,178\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M350,266 L350,300 L470,300 L470,384 L462,384\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M476,377 L462,384 L476,391\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M178,384 L170,384 L170,300 L290,300 L290,268\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M297,282 L290,268 L283,282\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/><text x=\"140\" y=\"292\" text-anchor=\"middle\" style=\"font-size:13px;fill:#B85B66;stroke:none\">weinig zuurstof</text><text x=\"500\" y=\"292\" text-anchor=\"middle\" style=\"font-size:13px;fill:#D8574A;stroke:none\">veel zuurstof</text><line x1=\"470\" y1=\"40\" x2=\"320.0\" y2=\"70.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"70.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"424.0\" y=\"23\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"470.0\" y=\"46\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">longen</text><line x1=\"470\" y1=\"230\" x2=\"320.0\" y2=\"230.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"230.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"435.0\" y=\"213\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"470.0\" y=\"236\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hart</text><line x1=\"320\" y1=\"455\" x2=\"320.0\" y2=\"410.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"410.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"268.5\" y=\"438\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"320.0\" y=\"461\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">lichaam</text><line x1=\"80\" y1=\"140\" x2=\"170.0\" y2=\"150.0\" class=\"wijs\"/><circle cx=\"170.0\" cy=\"150.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"23.0\" y=\"123\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"80.0\" y=\"146\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">slagader</text><line x1=\"110\" y1=\"425\" x2=\"260.0\" y2=\"390.0\" class=\"wijs\"/><circle cx=\"260.0\" cy=\"390.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"47.5\" y=\"408\" width=\"125\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"110.0\" y=\"431\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">haarvaten</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 120,
+   "vakjes": [
+    {
+     "naam": "ader",
+     "x": 80,
+     "y": 330,
+     "punt": [
+      170.0,
+      345.0
+     ],
+     "uitleg": "bloedvat naar het hart toe; bloed met weinig zuurstof is donkerrood"
+    }
+   ],
+   "afleiders": [
+    "middenrif"
+   ]
+  },
+  {
+   "id": "52-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Drie namen staan er al. Zet de andere drie op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<rect x=\"210.0\" y=\"36\" width=\"220\" height=\"68\" rx=\"34\" style=\"fill:rgba(91,164,201,.14);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"180.0\" y=\"352\" width=\"280\" height=\"76\" rx=\"22\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M240.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M220.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M272.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M260.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M304.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M300.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M336.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M340.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M368.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M380.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M400.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M420.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M262.0,194.0 h116 v72 h-116 z\" style=\"fill:rgba(216,87,74,.12);stroke:var(--oe-lijn);stroke-width:2.4\"/><rect x=\"264.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(142,47,60,.40);stroke:none;stroke-width:0\"/><rect x=\"322.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(216,87,74,.40);stroke:none;stroke-width:0\"/><path d=\"M320.0,194.0 V266.0\" style=\"stroke:var(--oe-lijn);stroke-width:4\"/><path d=\"M290,194 L290,160 L210,160 L210,76 L208,76\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M222,69 L208,76 L222,83\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/><path d=\"M432,76 L430,76 L430,160 L350,160 L350,192\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M343,178 L350,192 L357,178\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M350,266 L350,300 L470,300 L470,384 L462,384\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M476,377 L462,384 L476,391\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M178,384 L170,384 L170,300 L290,300 L290,268\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M297,282 L290,268 L283,282\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/><text x=\"140\" y=\"292\" text-anchor=\"middle\" style=\"font-size:13px;fill:#B85B66;stroke:none\">weinig zuurstof</text><text x=\"500\" y=\"292\" text-anchor=\"middle\" style=\"font-size:13px;fill:#D8574A;stroke:none\">veel zuurstof</text><line x1=\"470\" y1=\"230\" x2=\"320.0\" y2=\"230.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"230.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"435.0\" y=\"213\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"470.0\" y=\"236\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hart</text><line x1=\"320\" y1=\"455\" x2=\"320.0\" y2=\"410.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"410.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"268.5\" y=\"438\" width=\"103\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"320.0\" y=\"461\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">lichaam</text><line x1=\"80\" y1=\"330\" x2=\"170.0\" y2=\"345.0\" class=\"wijs\"/><circle cx=\"170.0\" cy=\"345.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"45.0\" y=\"313\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"80.0\" y=\"336\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">ader</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 120,
+   "vakjes": [
+    {
+     "naam": "longen",
+     "x": 470,
+     "y": 40,
+     "punt": [
+      320.0,
+      70
+     ],
+     "uitleg": "hier gaat zuurstof het bloed in en koolstofdioxide eruit"
+    },
+    {
+     "naam": "slagader",
+     "x": 80,
+     "y": 140,
+     "punt": [
+      170,
+      150
+     ],
+     "uitleg": "bloedvat van het hart af; deze gaat naar de longen en heeft juist weinig zuurstof"
+    },
+    {
+     "naam": "haarvaten",
+     "x": 110,
+     "y": 425,
+     "punt": [
+      260.0,
+      390
+     ],
+     "uitleg": "heel dunne bloedvaten; hier wisselt het bloed stoffen uit met de cellen"
+    }
+   ],
+   "afleiders": [
+    "middenrif"
+   ]
+  },
+  {
+   "id": "52-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "svg": "<rect x=\"210.0\" y=\"36\" width=\"220\" height=\"68\" rx=\"34\" style=\"fill:rgba(91,164,201,.14);stroke:#5BA4C9;stroke-width:2\"/><rect x=\"180.0\" y=\"352\" width=\"280\" height=\"76\" rx=\"22\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2\"/><path d=\"M240.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M220.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M272.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M260.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M304.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M300.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M336.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M340.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M368.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M380.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M400.0,50 q8,20 0,40\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M420.0,366 q10,24 0,48\" style=\"fill:none;stroke:#D8574A;stroke-width:1.6;opacity:.8\"/><path d=\"M262.0,194.0 h116 v72 h-116 z\" style=\"fill:rgba(216,87,74,.12);stroke:var(--oe-lijn);stroke-width:2.4\"/><rect x=\"264.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(142,47,60,.40);stroke:none;stroke-width:0\"/><rect x=\"322.0\" y=\"196.0\" width=\"54\" height=\"68\" style=\"fill:rgba(216,87,74,.40);stroke:none;stroke-width:0\"/><path d=\"M320.0,194.0 V266.0\" style=\"stroke:var(--oe-lijn);stroke-width:4\"/><path d=\"M290,194 L290,160 L210,160 L210,76 L208,76\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M222,69 L208,76 L222,83\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/><path d=\"M432,76 L430,76 L430,160 L350,160 L350,192\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M343,178 L350,192 L357,178\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M350,266 L350,300 L470,300 L470,384 L462,384\" style=\"fill:none;stroke:#D8574A;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M476,377 L462,384 L476,391\" style=\"fill:none;stroke:#D8574A;stroke-width:4\"/><path d=\"M178,384 L170,384 L170,300 L290,300 L290,268\" style=\"fill:none;stroke:#8E2F3C;stroke-width:9;stroke-linejoin:round;opacity:.75\"/><path d=\"M297,282 L290,268 L283,282\" style=\"fill:none;stroke:#8E2F3C;stroke-width:4\"/>",
+   "breed": 640,
+   "hoog": 460,
+   "opdracht": "Volg één rode bloedcel. Hij vertrekt uit een haarvat in je beenspier. Waar gaat hij steeds naartoe?",
+   "stappen": [
+    {
+     "vraag": "Uit de beenspier gaat hij eerst door een …",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "slagader",
+        "ader",
+        "longblaasje"
+       ],
+       "antwoord": "ader"
+      }
+     ],
+     "uitleg": "Bloed dat naar het hart toe gaat, stroomt door een ader."
+    },
+    {
+     "vraag": "Hij komt in het hart. In welke helft van het hart? (In de tekening kijk je van voren: de rechterhelft staat links.)",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "de rechterhelft",
+        "de linkerhelft",
+        "maakt niet uit"
+       ],
+       "antwoord": "de rechterhelft"
+      }
+     ],
+     "uitleg": "Bloed met weinig zuurstof komt in de rechterhelft. Die pompt het naar de longen."
+    },
+    {
+     "vraag": "Van het hart naar de longen gaat hij door een …",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ader",
+        "haarvat",
+        "slagader"
+       ],
+       "antwoord": "slagader"
+      }
+     ],
+     "uitleg": "Van het hart af = slagader. Deze slagader heeft juist bloed met weinig zuurstof."
+    },
+    {
+     "vraag": "Wat gebeurt er bij een longblaasje?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "koolstofdioxide erin, zuurstof eruit",
+        "zuurstof erin, koolstofdioxide eruit",
+        "alleen lucht erin, niets eruit"
+       ],
+       "antwoord": "zuurstof erin, koolstofdioxide eruit"
+      }
+     ],
+     "uitleg": "Zuurstof gaat het bloed in, koolstofdioxide gaat het blaasje in en je ademt het uit."
+    },
+    {
+     "vraag": "Daarna komt hij terug in het hart. Waar pompt die helft hem heen?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "naar de rest van het lichaam",
+        "naar de rest van je lichaam",
+        "terug naar je longen toe",
+        "alleen naar je nieren"
+       ],
+       "antwoord": "naar de rest van het lichaam"
+      }
+     ],
+     "uitleg": "De linkerhelft pompt het bloed met veel zuurstof naar de rest van je lichaam, ook naar je beenspier."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Sommige mensen wonen hun hele leven hoog in de Andes, op zo'n 4000 meter. Zij hebben meer rode bloedcellen dan mensen in Nederland. Daar boven zit in elke hap lucht minder zuurstof. Waarom is het handig om dan meer rode bloedcellen te hebben?",
+  "zinsstarters": [
+   "Hoog in de bergen …",
+   "Rode bloedcellen …",
+   "Met meer rode bloedcellen …"
+  ],
+  "oefening": {
+   "id": "52-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "lucht in de bergen",
+     "varianten": [
+      "minder zuurstof",
+      "weinig zuurstof",
+      "minder o2",
+      "ijle",
+      "dunne lucht",
+      "ijl"
+     ]
+    },
+    {
+     "naam": "taak van een rode bloedcel",
+     "varianten": [
+      "neemt zuurstof",
+      "nemen zuurstof",
+      "zuurstof op",
+      "zuurstof mee",
+      "zuurstof vervoer",
+      "vervoeren zuurstof",
+      "vervoert zuurstof",
+      "vervoeren de zuurstof",
+      "brengen zuurstof",
+      "brengt zuurstof",
+      "zuurstof naar",
+      "zuurstof brengen",
+      "zuurstof dragen",
+      "dragen zuurstof"
+     ]
+    },
+    {
+     "naam": "meer cellen",
+     "varianten": [
+      "genoeg zuurstof",
+      "toch genoeg",
+      "toch veel zuurstof",
+      "evenveel zuurstof",
+      "meer zuurstof op",
+      "meer zuurstof mee",
+      "meer zuurstof vervoer",
+      "meer zuurstof naar",
+      "meer zuurstof brengen",
+      "meer zuurstof kunnen"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik zeg wat er hoog in de bergen anders is aan de lucht.",
+    "Ik zeg wat rode bloedcellen doen.",
+    "Ik leg uit waarom meer rode bloedcellen dan helpt."
+   ],
+   "model": [
+    "Hoog in de bergen zit in elke hap lucht minder zuurstof. Er komt dus per ademhaling minder zuurstof in je longblaasjes.",
+    "Rode bloedcellen nemen in de longen zuurstof op en vervoeren die naar je cellen.",
+    "Met meer rode bloedcellen kan het bloed toch veel zuurstof opnemen en vervoeren. Zo krijgen spieren en organen genoeg zuurstof, ook in de ijle lucht."
+   ]
+  }
+ }
+}

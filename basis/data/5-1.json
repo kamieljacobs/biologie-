@@ -1,0 +1,341 @@
+{
+ "id": "5-1",
+ "code": "5.1",
+ "blok": 5,
+ "blokTitel": "Je lichaam als systeem",
+ "titel": "De orgaanstelsels",
+ "intro": "Organen met een eigen taak, stelsels die samenwerken: wat gebeurt er in je lichaam bij één sprint?",
+ "film": {
+  "href": "films/basis/5-1-de-orgaanstelsels.html",
+  "titel": "De orgaanstelsels",
+  "duur": "± 3 min"
+ },
+ "meer": [
+  {
+   "titel": "Een rondleiding door je lichaam",
+   "href": "films/onderbouw/32a/2b-rondleiding-door-je-lichaam/index.html",
+   "tekst": "Een langere film: een dag uit je leven, met veel meer organen en bij welk stelsel ze horen."
+  }
+ ],
+ "begrippen": [
+  "orgaan",
+  "orgaanstelsel",
+  "spijsverteringsstelsel",
+  "ademhalingsstelsel",
+  "uitscheidingsstelsel"
+ ],
+ "ophalen": [
+  {
+   "vraag": "Wat is een orgaanstelsel?",
+   "goed": 1,
+   "opties": [
+    {
+     "t": "Eén orgaan met een heel grote taak",
+     "uitleg": "Eén orgaan is nog geen stelsel. Een stelsel is een groep organen."
+    },
+    {
+     "t": "Een groep organen met samen één taak",
+     "uitleg": "Goed. Bijvoorbeeld hart en bloedvaten samen: de bloedsomloop."
+    },
+    {
+     "t": "Alle cellen van één soort bij elkaar",
+     "uitleg": "Cellen van één soort samen vormen een weefsel. Organen samen vormen een stelsel."
+    }
+   ]
+  },
+  {
+   "vraag": "Je ademt diep in. Waar gaat de lucht naartoe?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Naar je longen, in je borst",
+     "uitleg": "Goed. Je buik bolt wel mee, maar de lucht blijft in je longen."
+    },
+    {
+     "t": "Naar je buik, onder je navel",
+     "uitleg": "Je buik bolt mee, maar er komt geen lucht in. De lucht blijft in je longen, in je borst."
+    },
+    {
+     "t": "Naar je maag, net als je eten",
+     "uitleg": "Je eten gaat naar je maag. Lucht gaat naar je longen, in je borst."
+    }
+   ]
+  },
+  {
+   "vraag": "Welk stelsel haalt afval uit je bloed?",
+   "goed": 2,
+   "opties": [
+    {
+     "t": "Het spijsverteringsstelsel",
+     "uitleg": "Dat maakt je eten klein en neemt het op. Afval uit het bloed halen doen de nieren."
+    },
+    {
+     "t": "Het ademhalingsstelsel",
+     "uitleg": "De longen geven wel koolstofdioxide af. Maar het afval waar urine van komt, halen de nieren eruit."
+    },
+    {
+     "t": "Het uitscheidingsstelsel",
+     "uitleg": "Goed. De nieren halen afval uit het bloed en maken er urine van. De blaas bewaart die."
+    }
+   ]
+  },
+  {
+   "vraag": "Het fluitje gaat. Welk stelsel geeft het startsein aan je beenspieren?",
+   "goed": 0,
+   "opties": [
+    {
+     "t": "Het zenuwstelsel",
+     "uitleg": "Goed. Je hersenen sturen een snel signaal via je zenuwen."
+    },
+    {
+     "t": "De bloedsomloop",
+     "uitleg": "Die vervoert stoffen. Het startsein is een snel signaal: dat gaat via je zenuwen."
+    },
+    {
+     "t": "Het hormoonstelsel",
+     "uitleg": "Hormonen regelen ook, maar langzamer. Een startsein moet snel: dat doen je zenuwen."
+    }
+   ]
+  }
+ ],
+ "lagen": [
+  {
+   "id": "51-laag1",
+   "soort": "schema",
+   "titel": "Kaart 1 · bijna alles gegeven",
+   "opdracht": "Je kijkt van voren naar het lichaam: links in het lichaam is rechts in de tekening. Zeven organen hebben al een naam. Sleep de goede naam naar het vakje. Twee namen horen er niet bij.",
+   "svg": "<path d=\"M320.0,14.0 C323.7,15.0 337.0,15.0 342.0,20.0 C347.0,25.0 349.3,35.3 350.0,44.0 C350.7,52.7 348.7,65.0 346.0,72.0 C343.3,79.0 336.0,81.7 334.0,86.0 C332.0,90.3 326.7,94.0 334.0,98.0 C341.3,102.0 368.3,105.3 378.0,110.0 C387.7,114.7 388.3,110.3 392.0,126.0 C395.7,141.7 397.7,181.7 400.0,204.0 C402.3,226.3 407.0,250.0 406.0,260.0 C405.0,270.0 397.7,272.3 394.0,264.0 C390.3,255.7 386.7,229.7 384.0,210.0 C381.3,190.3 379.3,143.7 378.0,146.0 C376.7,148.3 376.7,202.3 376.0,224.0 C375.3,245.7 375.3,251.0 374.0,276.0 C372.7,301.0 369.3,346.0 368.0,374.0 C366.7,402.0 371.3,432.0 366.0,444.0 C360.7,456.0 341.7,459.3 336.0,446.0 C330.3,432.7 333.7,392.3 332.0,364.0 C330.3,335.7 328.0,290.7 326.0,276.0 C324.0,261.3 323.0,261.3 320.0,276.0 C317.0,290.7 310.7,335.7 308.0,364.0 C305.3,392.3 309.7,432.7 304.0,446.0 C298.3,459.3 279.3,456.0 274.0,444.0 C268.7,432.0 273.3,402.0 272.0,374.0 C270.7,346.0 267.3,301.0 266.0,276.0 C264.7,251.0 264.7,245.7 264.0,224.0 C263.3,202.3 263.3,148.3 262.0,146.0 C260.7,143.7 258.7,190.3 256.0,210.0 C253.3,229.7 249.7,255.7 246.0,264.0 C242.3,272.3 235.0,270.0 234.0,260.0 C233.0,250.0 237.7,226.3 240.0,204.0 C242.3,181.7 244.3,141.7 248.0,126.0 C251.7,110.3 252.3,114.7 262.0,110.0 C271.7,105.3 298.7,102.0 306.0,98.0 C313.3,94.0 308.0,90.3 306.0,86.0 C304.0,81.7 296.7,79.0 294.0,72.0 C291.3,65.0 289.3,52.7 290.0,44.0 C290.7,35.3 293.0,25.0 298.0,20.0 C303.0,15.0 316.3,15.0 320.0,14.0 C323.7,13.0 316.3,13.0 320.0,14.0 Z\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><ellipse cx=\"320.0\" cy=\"40.0\" rx=\"20.0\" ry=\"15.0\" style=\"fill:rgba(224,182,74,.22);stroke:#E0B64A;stroke-width:1.8\"/><path d=\"M308.0,38.0 q6.0,-8.0 12.0,0 q6.0,8.0 12.0,0\" style=\"fill:none;stroke:#E0B64A;stroke-width:1.2;opacity:.8\"/><path d=\"M320.0,86.0 L320.0,122.0\" style=\"stroke:#5BA4C9;stroke-width:5;stroke-linecap:round\"/><path d=\"M312.0,120.0 C308.7,114.0 296.0,115.0 290.0,118.0 C284.0,121.0 279.0,127.0 276.0,138.0 C273.0,149.0 271.3,173.7 272.0,184.0 C272.7,194.3 274.3,198.7 280.0,200.0 C285.7,201.3 301.0,199.7 306.0,192.0 C311.0,184.3 309.0,166.0 310.0,154.0 C311.0,142.0 315.3,126.0 312.0,120.0 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M328.0,120.0 C331.3,114.0 344.0,115.0 350.0,118.0 C356.0,121.0 361.0,127.0 364.0,138.0 C367.0,149.0 368.7,173.7 368.0,184.0 C367.3,194.3 365.7,198.7 360.0,200.0 C354.3,201.3 339.0,199.7 334.0,192.0 C329.0,184.3 331.0,166.0 330.0,154.0 C329.0,142.0 324.7,126.0 328.0,120.0 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M318.0,148.0 C322.0,145.7 329.7,144.0 334.0,146.0 C338.3,148.0 343.3,154.7 344.0,160.0 C344.7,165.3 341.0,173.0 338.0,178.0 C335.0,183.0 330.0,190.3 326.0,190.0 C322.0,189.7 316.7,181.0 314.0,176.0 C311.3,171.0 309.3,164.7 310.0,160.0 C310.7,155.3 314.0,150.3 318.0,148.0 Z\" style=\"fill:rgba(216,87,74,.35);stroke:#D8574A;stroke-width:2.2\"/><path d=\"M274.0,204.0 C280.3,200.7 301.0,199.3 310.0,200.0 C319.0,200.7 327.7,204.0 328.0,208.0 C328.3,212.0 320.0,220.0 312.0,224.0 C304.0,228.0 286.7,232.7 280.0,232.0 C273.3,231.3 273.0,224.7 272.0,220.0 C271.0,215.3 267.7,207.3 274.0,204.0 Z\" style=\"fill:rgba(142,90,70,.35);stroke:#A9715A;stroke-width:2\"/><path d=\"M330.0,206.0 C332.3,202.7 346.3,200.7 352.0,202.0 C357.7,203.3 362.7,208.3 364.0,214.0 C365.3,219.7 363.7,231.0 360.0,236.0 C356.3,241.0 347.0,244.0 342.0,244.0 C337.0,244.0 330.7,239.7 330.0,236.0 C329.3,232.3 338.0,227.0 338.0,222.0 C338.0,217.0 327.7,209.3 330.0,206.0 Z\" style=\"fill:rgba(209,160,74,.30);stroke:#D1A04A;stroke-width:2\"/><path d=\"M282.0,300.0 C270.7,291.0 278.7,261.0 280.0,252.0 C281.3,243.0 278.3,247.0 290.0,246.0 C301.7,245.0 338.3,244.7 350.0,246.0 C361.7,247.3 358.3,245.0 360.0,254.0 C361.7,263.0 362.0,291.3 360.0,300.0 C358.0,308.7 361.0,306.0 348.0,306.0\" style=\"fill:none;stroke:#D1A04A;stroke-width:9.0;stroke-linecap:round;opacity:.55\"/><path d=\"M294.0,260.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,270.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,280.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,290.0 q13.0,-7.0 26.0,0 t26.0,0 \" style=\"fill:none;stroke:#D1A04A;stroke-width:2.2;opacity:.9\"/><ellipse cx=\"282.0\" cy=\"254.0\" rx=\"8.0\" ry=\"13.0\" style=\"fill:rgba(167,123,209,.18);stroke:#A77BD1;stroke-width:2;stroke-dasharray:4 3\"/><ellipse cx=\"358.0\" cy=\"254.0\" rx=\"8.0\" ry=\"13.0\" style=\"fill:rgba(167,123,209,.18);stroke:#A77BD1;stroke-width:2;stroke-dasharray:4 3\"/><ellipse cx=\"320.0\" cy=\"314.0\" rx=\"14.0\" ry=\"10.0\" style=\"fill:rgba(224,200,90,.25);stroke:#C9B04A;stroke-width:2\"/><line x1=\"95\" y1=\"45\" x2=\"320.0\" y2=\"40.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"40.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"38.0\" y=\"28\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"51\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hersenen</text><line x1=\"95\" y1=\"150\" x2=\"284.0\" y2=\"164.0\" class=\"wijs\"/><circle cx=\"284.0\" cy=\"164.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"49.0\" y=\"133\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"156\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">longen</text><line x1=\"95\" y1=\"245\" x2=\"292.0\" y2=\"216.0\" class=\"wijs\"/><circle cx=\"292.0\" cy=\"216.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"54.5\" y=\"228\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"251\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">lever</text><line x1=\"95\" y1=\"330\" x2=\"320.0\" y2=\"276.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"276.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"49.0\" y=\"313\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"336\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">darmen</text><line x1=\"545\" y1=\"135\" x2=\"328.0\" y2=\"164.0\" class=\"wijs\"/><circle cx=\"328.0\" cy=\"164.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"510.0\" y=\"118\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"141\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hart</text><line x1=\"545\" y1=\"300\" x2=\"358.0\" y2=\"254.0\" class=\"wijs\"/><circle cx=\"358.0\" cy=\"254.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"499.0\" y=\"283\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"306\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">nieren</text><line x1=\"545\" y1=\"385\" x2=\"320.0\" y2=\"314.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"314.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"504.5\" y=\"368\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"391\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">blaas</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 120,
+   "vakjes": [
+    {
+     "naam": "maag",
+     "x": 545,
+     "y": 225,
+     "punt": [
+      348.0,
+      224.0
+     ],
+     "uitleg": "links boven in je buik, onder je ribben (spijsverteringsstelsel)"
+    }
+   ],
+   "afleiders": [
+    "bloedvaten",
+    "spieren"
+   ]
+  },
+  {
+   "id": "51-laag2",
+   "soort": "schema",
+   "titel": "Kaart 2 · de helft zelf",
+   "opdracht": "Vier namen staan er al. Zet de andere vier op de goede plek. Eén naam hoort er niet bij.",
+   "svg": "<path d=\"M320.0,14.0 C323.7,15.0 337.0,15.0 342.0,20.0 C347.0,25.0 349.3,35.3 350.0,44.0 C350.7,52.7 348.7,65.0 346.0,72.0 C343.3,79.0 336.0,81.7 334.0,86.0 C332.0,90.3 326.7,94.0 334.0,98.0 C341.3,102.0 368.3,105.3 378.0,110.0 C387.7,114.7 388.3,110.3 392.0,126.0 C395.7,141.7 397.7,181.7 400.0,204.0 C402.3,226.3 407.0,250.0 406.0,260.0 C405.0,270.0 397.7,272.3 394.0,264.0 C390.3,255.7 386.7,229.7 384.0,210.0 C381.3,190.3 379.3,143.7 378.0,146.0 C376.7,148.3 376.7,202.3 376.0,224.0 C375.3,245.7 375.3,251.0 374.0,276.0 C372.7,301.0 369.3,346.0 368.0,374.0 C366.7,402.0 371.3,432.0 366.0,444.0 C360.7,456.0 341.7,459.3 336.0,446.0 C330.3,432.7 333.7,392.3 332.0,364.0 C330.3,335.7 328.0,290.7 326.0,276.0 C324.0,261.3 323.0,261.3 320.0,276.0 C317.0,290.7 310.7,335.7 308.0,364.0 C305.3,392.3 309.7,432.7 304.0,446.0 C298.3,459.3 279.3,456.0 274.0,444.0 C268.7,432.0 273.3,402.0 272.0,374.0 C270.7,346.0 267.3,301.0 266.0,276.0 C264.7,251.0 264.7,245.7 264.0,224.0 C263.3,202.3 263.3,148.3 262.0,146.0 C260.7,143.7 258.7,190.3 256.0,210.0 C253.3,229.7 249.7,255.7 246.0,264.0 C242.3,272.3 235.0,270.0 234.0,260.0 C233.0,250.0 237.7,226.3 240.0,204.0 C242.3,181.7 244.3,141.7 248.0,126.0 C251.7,110.3 252.3,114.7 262.0,110.0 C271.7,105.3 298.7,102.0 306.0,98.0 C313.3,94.0 308.0,90.3 306.0,86.0 C304.0,81.7 296.7,79.0 294.0,72.0 C291.3,65.0 289.3,52.7 290.0,44.0 C290.7,35.3 293.0,25.0 298.0,20.0 C303.0,15.0 316.3,15.0 320.0,14.0 C323.7,13.0 316.3,13.0 320.0,14.0 Z\" style=\"fill:rgba(140,160,190,.10);stroke:var(--oe-lijn);stroke-width:2.2\"/><ellipse cx=\"320.0\" cy=\"40.0\" rx=\"20.0\" ry=\"15.0\" style=\"fill:rgba(224,182,74,.22);stroke:#E0B64A;stroke-width:1.8\"/><path d=\"M308.0,38.0 q6.0,-8.0 12.0,0 q6.0,8.0 12.0,0\" style=\"fill:none;stroke:#E0B64A;stroke-width:1.2;opacity:.8\"/><path d=\"M320.0,86.0 L320.0,122.0\" style=\"stroke:#5BA4C9;stroke-width:5;stroke-linecap:round\"/><path d=\"M312.0,120.0 C308.7,114.0 296.0,115.0 290.0,118.0 C284.0,121.0 279.0,127.0 276.0,138.0 C273.0,149.0 271.3,173.7 272.0,184.0 C272.7,194.3 274.3,198.7 280.0,200.0 C285.7,201.3 301.0,199.7 306.0,192.0 C311.0,184.3 309.0,166.0 310.0,154.0 C311.0,142.0 315.3,126.0 312.0,120.0 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M328.0,120.0 C331.3,114.0 344.0,115.0 350.0,118.0 C356.0,121.0 361.0,127.0 364.0,138.0 C367.0,149.0 368.7,173.7 368.0,184.0 C367.3,194.3 365.7,198.7 360.0,200.0 C354.3,201.3 339.0,199.7 334.0,192.0 C329.0,184.3 331.0,166.0 330.0,154.0 C329.0,142.0 324.7,126.0 328.0,120.0 Z\" style=\"fill:rgba(91,164,201,.18);stroke:#5BA4C9;stroke-width:2\"/><path d=\"M318.0,148.0 C322.0,145.7 329.7,144.0 334.0,146.0 C338.3,148.0 343.3,154.7 344.0,160.0 C344.7,165.3 341.0,173.0 338.0,178.0 C335.0,183.0 330.0,190.3 326.0,190.0 C322.0,189.7 316.7,181.0 314.0,176.0 C311.3,171.0 309.3,164.7 310.0,160.0 C310.7,155.3 314.0,150.3 318.0,148.0 Z\" style=\"fill:rgba(216,87,74,.35);stroke:#D8574A;stroke-width:2.2\"/><path d=\"M274.0,204.0 C280.3,200.7 301.0,199.3 310.0,200.0 C319.0,200.7 327.7,204.0 328.0,208.0 C328.3,212.0 320.0,220.0 312.0,224.0 C304.0,228.0 286.7,232.7 280.0,232.0 C273.3,231.3 273.0,224.7 272.0,220.0 C271.0,215.3 267.7,207.3 274.0,204.0 Z\" style=\"fill:rgba(142,90,70,.35);stroke:#A9715A;stroke-width:2\"/><path d=\"M330.0,206.0 C332.3,202.7 346.3,200.7 352.0,202.0 C357.7,203.3 362.7,208.3 364.0,214.0 C365.3,219.7 363.7,231.0 360.0,236.0 C356.3,241.0 347.0,244.0 342.0,244.0 C337.0,244.0 330.7,239.7 330.0,236.0 C329.3,232.3 338.0,227.0 338.0,222.0 C338.0,217.0 327.7,209.3 330.0,206.0 Z\" style=\"fill:rgba(209,160,74,.30);stroke:#D1A04A;stroke-width:2\"/><path d=\"M282.0,300.0 C270.7,291.0 278.7,261.0 280.0,252.0 C281.3,243.0 278.3,247.0 290.0,246.0 C301.7,245.0 338.3,244.7 350.0,246.0 C361.7,247.3 358.3,245.0 360.0,254.0 C361.7,263.0 362.0,291.3 360.0,300.0 C358.0,308.7 361.0,306.0 348.0,306.0\" style=\"fill:none;stroke:#D1A04A;stroke-width:9.0;stroke-linecap:round;opacity:.55\"/><path d=\"M294.0,260.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,270.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,280.0 q13.0,-7.0 26.0,0 t26.0,0 M294.0,290.0 q13.0,-7.0 26.0,0 t26.0,0 \" style=\"fill:none;stroke:#D1A04A;stroke-width:2.2;opacity:.9\"/><ellipse cx=\"282.0\" cy=\"254.0\" rx=\"8.0\" ry=\"13.0\" style=\"fill:rgba(167,123,209,.18);stroke:#A77BD1;stroke-width:2;stroke-dasharray:4 3\"/><ellipse cx=\"358.0\" cy=\"254.0\" rx=\"8.0\" ry=\"13.0\" style=\"fill:rgba(167,123,209,.18);stroke:#A77BD1;stroke-width:2;stroke-dasharray:4 3\"/><ellipse cx=\"320.0\" cy=\"314.0\" rx=\"14.0\" ry=\"10.0\" style=\"fill:rgba(224,200,90,.25);stroke:#C9B04A;stroke-width:2\"/><line x1=\"95\" y1=\"45\" x2=\"320.0\" y2=\"40.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"40.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"38.0\" y=\"28\" width=\"114\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"51\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">hersenen</text><line x1=\"95\" y1=\"150\" x2=\"284.0\" y2=\"164.0\" class=\"wijs\"/><circle cx=\"284.0\" cy=\"164.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"49.0\" y=\"133\" width=\"92\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"95.0\" y=\"156\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">longen</text><line x1=\"545\" y1=\"225\" x2=\"348.0\" y2=\"224.0\" class=\"wijs\"/><circle cx=\"348.0\" cy=\"224.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"510.0\" y=\"208\" width=\"70\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"231\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">maag</text><line x1=\"545\" y1=\"385\" x2=\"320.0\" y2=\"314.0\" class=\"wijs\"/><circle cx=\"320.0\" cy=\"314.0\" r=\"4.5\" class=\"wijspunt\"/><rect x=\"504.5\" y=\"368\" width=\"81\" height=\"34\" rx=\"17\" style=\"fill:var(--oe-kaart2,#22314D);stroke:var(--oe-rand,rgba(143,160,181,.35));stroke-width:1\"/><text x=\"545.0\" y=\"391\" text-anchor=\"middle\" style=\"font:600 17px 'Source Sans 3',system-ui,sans-serif;fill:var(--oe-tekst,#1B2433);stroke:none\">blaas</text>",
+   "breed": 640,
+   "hoog": 470,
+   "vakbreed": 120,
+   "vakjes": [
+    {
+     "naam": "hart",
+     "x": 545,
+     "y": 135,
+     "punt": [
+      328.0,
+      164.0
+     ],
+     "uitleg": "midden in je borst, punt iets naar links; pompt bloed rond (bloedsomloop)"
+    },
+    {
+     "naam": "lever",
+     "x": 95,
+     "y": 245,
+     "punt": [
+      292.0,
+      216.0
+     ],
+     "uitleg": "rechts boven in je buik, onder je middenrif (spijsverteringsstelsel)"
+    },
+    {
+     "naam": "nieren",
+     "x": 545,
+     "y": 300,
+     "punt": [
+      358.0,
+      254.0
+     ],
+     "uitleg": "achter in je buik; halen afval uit je bloed (uitscheidingsstelsel)"
+    },
+    {
+     "naam": "darmen",
+     "x": 95,
+     "y": 330,
+     "punt": [
+      320.0,
+      276.0
+     ],
+     "uitleg": "rond je navel; nemen voedingsstoffen op (spijsverteringsstelsel)"
+    }
+   ],
+   "afleiders": [
+    "bloedvaten"
+   ]
+  },
+  {
+   "id": "51-laag3",
+   "soort": "puzzel",
+   "titel": "Kaart 3 · helemaal zelf",
+   "opdracht": "Bij welk orgaanstelsel hoort elk orgaan? Kies steeds het stelsel.",
+   "stappen": [
+    {
+     "vraag": "Bij welk stelsel hoort de maag?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "bloedsomloop",
+        "spijsverteringsstelsel",
+        "zenuwstelsel"
+       ],
+       "antwoord": "spijsverteringsstelsel"
+      }
+     ],
+     "uitleg": "De maag maakt je eten kleiner. Hij hoort bij het spijsverteringsstelsel, met mond, darmen en lever."
+    },
+    {
+     "vraag": "Bij welk stelsel hoort longen?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ademhalingsstelsel",
+        "uitscheidingsstelsel",
+        "hormoonstelsel"
+       ],
+       "antwoord": "ademhalingsstelsel"
+      }
+     ],
+     "uitleg": "In je longen gaat zuurstof je bloed in en koolstofdioxide eruit."
+    },
+    {
+     "vraag": "Bij welk stelsel hoort nieren?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zenuwstelsel",
+        "spijsverteringsstelsel",
+        "uitscheidingsstelsel"
+       ],
+       "antwoord": "uitscheidingsstelsel"
+      }
+     ],
+     "uitleg": "De nieren halen afval uit je bloed en maken er urine van."
+    },
+    {
+     "vraag": "Bij welk stelsel hoort hart?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "hormoonstelsel",
+        "bloedsomloop",
+        "ademhalingsstelsel"
+       ],
+       "antwoord": "bloedsomloop"
+      }
+     ],
+     "uitleg": "Het hart pompt het bloed door de bloedvaten: samen de bloedsomloop."
+    },
+    {
+     "vraag": "Bij welk stelsel hoort hersenen?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "zenuwstelsel",
+        "spijsverteringsstelsel",
+        "bloedsomloop"
+       ],
+       "antwoord": "zenuwstelsel"
+      }
+     ],
+     "uitleg": "De hersenen sturen snelle signalen via je zenuwen."
+    },
+    {
+     "vraag": "Bij welk stelsel hoort de blaas?",
+     "velden": [
+      {
+       "label": "kies",
+       "opties": [
+        "ademhalingsstelsel",
+        "zenuwstelsel",
+        "uitscheidingsstelsel"
+       ],
+       "antwoord": "uitscheidingsstelsel"
+      }
+     ],
+     "uitleg": "De blaas bewaart de urine die de nieren maken. Samen het uitscheidingsstelsel."
+    }
+   ]
+  }
+ ],
+ "raadsel": {
+  "tekst": "Na de gymles eet een leerling een banaan. Een uur later gebruikt een spier in haar been de suiker uit die banaan. (1) Langs welke stelsels reist die suiker, van haar mond naar die beenspier? (2) Welk stelsel brengt de zuurstof die de spier ook nodig heeft?",
+  "zinsstarters": [
+   "Eerst komt de banaan in …",
+   "Daarna …",
+   "De zuurstof …"
+  ],
+  "oefening": {
+   "id": "51-raadsel",
+   "soort": "uitleg",
+   "titel": "Los het raadsel op",
+   "opdracht": "Schrijf twee of drie zinnen. Klik daarna op Bekijk je uitleg: dan zie je welke kernbegrippen je gebruikte, en een voorbeelduitleg om mee te vergelijken.",
+   "begrippen": [
+    {
+     "naam": "verteren",
+     "varianten": [
+      "spijsvertering",
+      "maag",
+      "darm",
+      "verteer",
+      "verter"
+     ]
+    },
+    {
+     "naam": "vervoeren",
+     "varianten": [
+      "bloedsomloop",
+      "bloedvat",
+      "bloedbaan",
+      "via het bloed",
+      "in het bloed",
+      "met het bloed",
+      "in je bloed",
+      "via je bloed"
+     ]
+    },
+    {
+     "naam": "inademen",
+     "varianten": [
+      "ademhalingsstelsel",
+      "longen",
+      "in je long",
+      "via je long",
+      "via de long"
+     ]
+    }
+   ],
+   "checklist": [
+    "Ik beschrijf de weg van de suiker, stap voor stap.",
+    "Ik noem bij elke stap het stelsel.",
+    "Ik beschrijf ook de weg van de zuurstof."
+   ],
+   "model": [
+    "Eerst gaat de banaan door het spijsverteringsstelsel: mond, maag en darmen maken hem klein. In de darmen gaat de suiker het bloed in.",
+    "Daarna vervoert de bloedsomloop de suiker: het hart pompt het bloed door de bloedvaten naar de beenspier.",
+    "De zuurstof komt via het ademhalingsstelsel binnen, in de longen. Ook die zuurstof brengt de bloedsomloop naar de spier. Zo werken drie stelsels samen voor één spier."
+   ]
+  }
+ }
+}
