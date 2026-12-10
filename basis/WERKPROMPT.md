@@ -22,3 +22,16 @@ Per blok: **blokkaart** in 3 lagen (unieke werkwoorden op de pijlen) + werkblad.
 
 ## Volgorde van de blokken
 Aanbevolen: blok 1 (Wat is leven?) en blok 8 (Werken als bioloog), daarna 3 t/m 7. Na blok 8 de expertopdrachten. Eén blok per chat: dat houdt de chat goedkoop (CLAUDE.md 'Zuinig met tokens').
+
+## Plakprompts per blok
+Eén chat per blok. Gedeelde bestanden (`basis/bron/maak.py`, `werkbladen.py`, `basis/index.html`, `teken_basis.js`) worden door elk blok aangepast: werk daarom één blok tegelijk, of hooguit twee tegelijk met `git fetch` + rebase vlak voor de push.
+
+Vaste tekst (vul `<N>` en `<naam>` in):
+
+> Ga verder met Basis biologie op mijn site (repo kamieljacobs/biologie-). Haal de repo binnen volgens "Snelste start" in CLAUDE.md en volg basis/WERKPROMPT.md. Bouw blok <N> "<naam>" helemaal af (3 films, opdrachten online en als werkblad met antwoordblad, blokkaart), op dezelfde manier als de pilot blok 2. Werk zelfstandig met meerdere feedbackrondes en sluit af met commit + push en een korte lijst wat ik moet bekijken.
+
+Volgorde en namen: 1 Wat is leven? · 8 Werken als bioloog · 3 Stoffen van het leven · 4 Energie · 5 Je lichaam als systeem · 6 Doorgeven · 7 Samenleven.
+
+Als laatste, na alle acht blokken:
+
+> Ga verder met Basis biologie op mijn site (repo kamieljacobs/biologie-). Haal de repo binnen volgens "Snelste start" in CLAUDE.md en lees basis/ONTWERP.md en basis/WERKPROMPT.md. Alle acht blokken zijn af. Maak nu de expertopdrachten (toepassen in een nieuwe context, brug naar de havo 4/vwo 4-thema's) en de mini-proefjes bij een paar blokken, online en als werkblad met antwoordblad. Loop daarna de hele leerlijn na op samenhang (overlap, gaten, verwijzingen tussen blokken). Werk zelfstandig met meerdere feedbackrondes en sluit af met commit + push en een korte lijst wat ik moet bekijken.
