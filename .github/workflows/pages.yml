@@ -43,16 +43,18 @@ jobs:
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           python3 /tmp/site_audio_klein.py .
           du -sh .
+      # GitHub meet het ingepakte (gecomprimeerde) pakket; grens 1 GB (10^9 bytes). HTML krimpt bij inpakken, mp3/jpg niet.
       - name: Grootte controleren
         run: |
-          GROOTTE=$(du -sb . | cut -f1)
-          echo "Site: $((GROOTTE / 1048576)) MB"
-          if [ "$GROOTTE" -gt 1000000000 ]; then
-            echo "::error::De site is $((GROOTTE / 1048576)) MB; GitHub Pages publiceert maximaal ±1 GB. Tijd voor het project 'audio naar aparte opslag' (zie CLAUDE.md)."
+          echo "Uitgepakt: $(( $(du -sb . | cut -f1) / 1000000 )) MB"
+          GROOTTE=$(tar -cf - . | gzip -6 | wc -c)
+          echo "Ingepakt: $((GROOTTE / 1000000)) MB (grens 1000 MB)"
+          if [ "$GROOTTE" -gt 990000000 ]; then
+            echo "::error::De site is ingepakt $((GROOTTE / 1000000)) MB; GitHub Pages publiceert maximaal 1 GB. Tijd voor het project 'audio naar aparte opslag' (zie CLAUDE.md)."
             exit 1
           fi
           if [ "$GROOTTE" -gt 900000000 ]; then
-            echo "::warning::De site is $((GROOTTE / 1048576)) MB, dicht bij de grens van ±1 GB."
+            echo "::warning::De site is ingepakt $((GROOTTE / 1000000)) MB, dicht bij de grens van 1 GB."
           fi
       - uses: actions/upload-pages-artifact@v3
         with:

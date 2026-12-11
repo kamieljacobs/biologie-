@@ -55,6 +55,26 @@ def html_bestand(pad):
     return len(s) - len(t)
 
 
+FOTOMAP = os.path.join("tools", "virtuele-microscoop", "fotos")  # catalogus met originelen van 2560 px
+
+
+def foto(pad):
+    """Microscoopfoto's voor de site max. 1920 px (de tool zelf gebruikt fotos/klein/*.webp)."""
+    from PIL import Image
+    oud = os.path.getsize(pad)
+    with Image.open(pad) as im:
+        if max(im.size) <= 1920:
+            return 0
+        im = im.convert("RGB")
+        im.thumbnail((1920, 1920))
+        im.save(pad + ".tmp.jpg", "JPEG", quality=82, progressive=True)
+    if os.path.getsize(pad + ".tmp.jpg") < oud:
+        os.replace(pad + ".tmp.jpg", pad)
+    else:
+        os.remove(pad + ".tmp.jpg")
+    return oud - os.path.getsize(pad)
+
+
 def main(map_):
     mp3s, htmls = [], []
     for root, ds, fs in os.walk(map_):
@@ -69,6 +89,12 @@ def main(map_):
         a = sum(ex.map(mp3_bestand, mp3s))
         b = sum(ex.map(html_bestand, htmls))
     print(f"{len(mp3s)} mp3's: {a / 2**20:.0f} MB kleiner; {len(htmls)} grote HTML's: {b / 2**20:.0f} MB kleiner")
+    fm = os.path.join(map_, FOTOMAP)
+    if os.path.isdir(fm):
+        jpgs = [os.path.join(r, f) for r, _, fs in os.walk(fm) for f in fs if f.lower().endswith((".jpg", ".jpeg"))]
+        with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
+            c = sum(ex.map(foto, jpgs))
+        print(f"{len(jpgs)} microscoopfoto's: {c / 2**20:.0f} MB kleiner")
 
 
 if __name__ == "__main__":
