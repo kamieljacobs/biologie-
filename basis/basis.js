@@ -190,10 +190,13 @@
     var kop = el('header', 'tool-kop');
     kop.innerHTML = '<div class="mono">Basis biologie · Blok ' + d.blok + ' ' + esc(d.blokTitel) + ' · Bouwsteen ' + d.code + '</div>' +
       '<h1>' + esc(d.titel) + '</h1><p>' + esc(d.intro) + '</p><div class="bs-stand" data-stand></div>';
+    kop.classList.add('met-ico');
+    kop.insertAdjacentHTML('afterbegin', '<img class="bs-kopico" src="' + ROOT + 'img/kunst/basis/' + d.id + '.webp" alt="" onerror="this.remove()">');
     hier.appendChild(kop);
 
-    if (d.terugblik) { // ONTWERP: het volgende blok start met 3 ophaalvragen uit het vorige (telt niet mee)
-      var tb = el('details', 'bs-stap bs-terugblik', '<summary>' + stapKop('↺', d.terugblik.titel, d.terugblik.tekst) + '</summary>');
+    var tb = null;
+    if (d.terugblik) { // ONTWERP: het volgende blok start met 3 ophaalvragen uit een eerder blok (telt niet mee)
+      tb = el('section', 'bs-stap bs-terugblik', stapKop('↺', 'Opwarmen: ' + d.terugblik.titel.replace(/^Eerst even terug:\s*/i, 'terug naar '), d.terugblik.tekst));
       var dt = el('div', 'bs-inhoud oe-blok'); tb.appendChild(dt); hier.appendChild(tb);
       ophalen({ id: d.id + '-terugblik', terugblik: true, ophalen: d.terugblik.vragen }, dt);
     }
@@ -228,6 +231,31 @@
     function thema() { var licht = document.documentElement.getAttribute('data-theme') === 'light'; [d2, d3, d4].forEach(function (x) { x.classList.toggle('oe-licht', licht); }); }
     thema(); new MutationObserver(thema).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
+    // stappenbalk: één stap tegelijk in beeld (Kamiel 11 dec 2026: niet eerst de film en dan lang scrollen)
+    var stappen = (tb ? [{ s: tb, nr: '↺', naam: 'Opwarmen', kort: 'Opwarmen', id: 'opwarmen' }] : []).concat([
+      { s: s1, nr: '1', naam: 'Kijken', kort: 'Film', id: 'kijken' }, { s: s2, nr: '2', naam: 'Ophalen', kort: 'Ophalen', id: 'ophalen' },
+      { s: s3, nr: '3', naam: 'Aanvullen', kort: 'Kaarten', id: 'aanvullen' }, { s: s4, nr: '4', naam: 'Raadsel', kort: 'Raadsel', id: 'raadsel' }]);
+    var balk = el('nav', 'bs-tabs'); balk.setAttribute('aria-label', 'Stappen');
+    stappen.forEach(function (st, i) {
+      var b = el('button', 'bs-tab', '<span class="bs-tabnr">' + st.nr + '</span><span class="bs-tabnaam"><span class="lang">' + st.naam + '</span><span class="kort">' + st.kort + '</span></span><span class="bs-tabvink" aria-hidden="true">✓</span>');
+      b.type = 'button'; b.addEventListener('click', function () { toon(i, true); }); st.knop = b; balk.appendChild(b);
+      st.s.classList.add('bs-paneel');
+      if (i < stappen.length - 1) {
+        var vg = stappen[i + 1];
+        var nx = el('div', 'bs-volgende', '<button type="button" class="knop">Verder: ' + (vg.nr === '↺' ? '' : 'stap ' + vg.nr + ' ') + vg.naam + ' →</button>');
+        nx.querySelector('button').addEventListener('click', function () { toon(i + 1, true); });
+        st.s.appendChild(nx);
+      }
+    });
+    kop.after(balk);
+    var actief = -1;
+    function toon(i, scroll) {
+      actief = i;
+      stappen.forEach(function (st, k) { st.s.hidden = k !== i; st.knop.classList.toggle('aan', k === i); st.knop.setAttribute('aria-current', k === i ? 'step' : 'false'); });
+      try { history.replaceState(history.state, '', '#' + stappen[i].id); } catch (e) {}
+      window.dispatchEvent(new Event('resize'));
+      if (scroll) { var y = balk.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
+    }
     var verder = el('nav', 'bs-verder-nav');
     var volg = (function (m) { return m && m[2] !== '3' ? m[1] + '-' + (+m[2] + 1) : null; })(/^(\d+)-([12])$/.exec(d.id) && /^(\d+)-(\d)$/.exec(d.id));
     verder.innerHTML = (volg ? '<a class="knop" href="bouwsteen.html?b=' + volg + '">Volgende bouwsteen →</a>' : '<a class="knop" href="blok.html?b=' + d.blok + '">Naar de blokkaart →</a>') +
@@ -242,8 +270,13 @@
       s2.classList.toggle('af', Object.keys(o).filter(function (k) { return o[k]; }).length >= 3);
       s3.classList.toggle('af', !!l[3]);
       s4.classList.toggle('af', !!st.raadsel);
+      if (tb) { var ot = stand(d.id + '-terugblik').ophalen || {}; tb.classList.toggle('af', Object.keys(ot).length >= (d.terugblik.vragen || []).length); }
+      stappen.forEach(function (x) { x.knop.classList.toggle('af', x.s.classList.contains('af')); });
     });
     bijwerken();
+    var start = stappen.findIndex(function (x) { return '#' + x.id === location.hash; });
+    if (start < 0) { start = stappen.findIndex(function (x) { return !x.s.classList.contains('af'); }); if (start < 0) start = 0; }
+    toon(start, false);
   }
 
   function blokkaart(d, hier) {

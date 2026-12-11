@@ -94,3 +94,21 @@
 .bs-stappen{margin:10px 0 14px;padding-left:22px;line-height:1.55}
 .bs-stappen li{margin-bottom:4px}
 @media (max-width:640px){.bs-proef{grid-template-columns:1fr}}
+/* stappenbalk bouwsteen (11 dec 2026): één stap tegelijk */
+.bs-tabs{position:sticky;top:var(--kophoogte,58px);z-index:5;display:flex;gap:6px;margin:14px 0 4px;padding:6px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:14px}
+.bs-tab{flex:1;display:flex;align-items:center;gap:8px;min-width:0;padding:8px 10px;border:1px solid transparent;border-radius:10px;background:none;color:var(--text2);font:inherit;font-size:15px;cursor:pointer;text-align:left}
+.bs-tab:hover{background:var(--surface);color:var(--text)}
+.bs-tab.aan{background:var(--surface);border-color:var(--goud,#D4A84A);color:var(--text);font-weight:600}
+.bs-tabnr{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--surface2);color:var(--text2)}
+.bs-tab.aan .bs-tabnr{background:var(--goud,#D4A84A);color:#111}
+.bs-tab.af .bs-tabnr{background:color-mix(in srgb,var(--groen) 70%,transparent);color:#fff}
+.bs-tabnaam{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bs-tabnaam .kort{display:none}
+.bs-tabvink{margin-left:auto;color:var(--groen);opacity:0}.bs-tab.af .bs-tabvink{opacity:1}
+.bs-paneel{margin-top:10px}
+.bs-volgende{display:flex;justify-content:flex-end;margin-top:16px}
+.bs-terugblik .bs-stapnr{font-size:18px}
+@media (max-width:640px){.bs-tabs{gap:2px;padding:4px}.bs-tab{flex-direction:column;gap:3px;padding:6px 2px;font-size:12px;text-align:center}.bs-tabnaam .lang{display:none}.bs-tabnaam .kort{display:inline}.bs-tabvink{display:none}}
+.tool-kop.met-ico{position:relative;padding-right:150px}
+.bs-kopico{position:absolute;right:0;top:4px;width:128px;height:128px;border-radius:50%;box-shadow:0 0 0 1px color-mix(in srgb,var(--goud,#D4A84A) 40%,transparent),0 8px 30px rgba(0,0,0,.35)}
+@media (max-width:640px){.tool-kop.met-ico{padding-right:84px}.bs-kopico{width:72px;height:72px}}
