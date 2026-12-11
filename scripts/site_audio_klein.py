@@ -60,7 +60,10 @@ FOTOMAP = os.path.join("tools", "virtuele-microscoop", "fotos")  # catalogus met
 
 def foto(pad):
     """Microscoopfoto's voor de site max. 1920 px (de tool zelf gebruikt fotos/klein/*.webp)."""
-    from PIL import Image
+    try:
+        from PIL import Image
+    except ImportError:
+        return 0
     oud = os.path.getsize(pad)
     with Image.open(pad) as im:
         if max(im.size) <= 1920:
@@ -90,7 +93,12 @@ def main(map_):
         b = sum(ex.map(html_bestand, htmls))
     print(f"{len(mp3s)} mp3's: {a / 2**20:.0f} MB kleiner; {len(htmls)} grote HTML's: {b / 2**20:.0f} MB kleiner")
     fm = os.path.join(map_, FOTOMAP)
-    if os.path.isdir(fm):
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        print("Pillow ontbreekt: microscoopfoto's niet verkleind")
+        fm = ""
+    if fm and os.path.isdir(fm):
         jpgs = [os.path.join(r, f) for r, _, fs in os.walk(fm) for f in fs if f.lower().endswith((".jpg", ".jpeg"))]
         with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
             c = sum(ex.map(foto, jpgs))

@@ -40,7 +40,7 @@ jobs:
       # en alleen losse mp3's paste niet meer, 1,14 GB.)
       - name: Audio kleiner maken
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg python3-pil >/dev/null
           python3 /tmp/site_audio_klein.py .
           du -sh .
       # GitHub meet het ingepakte (gecomprimeerde) pakket; grens 1 GB (10^9 bytes). HTML krimpt bij inpakken, mp3/jpg niet.
