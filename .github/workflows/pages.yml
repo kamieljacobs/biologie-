@@ -29,16 +29,31 @@ jobs:
       - name: Werkmappen weglaten
         run: |
           find . -type d -name bron -not -path './.git/*' -prune -exec rm -rf {} +
+          find . -type d -name _bouw -not -path './.git/*' -prune -exec rm -rf {} +
+          mv scripts/site_audio_klein.py /tmp/
           rm -rf .git .github bibliotheek examens/bronnen img/kunst/varianten referentie
           touch .nojekyll
           du -sh .
-      # Pages kan ±1 GB aan; de spraak-mp3's (128 kbps, samen ±1,5 GB) gaan voor de site naar 48 kbps mono 24 kHz
-      # (±36 % van de grootte, spraak blijft goed verstaanbaar, lengte verschilt < 10 ms). De repo houdt de originelen.
+      # Pages kan ±1 GB aan. Alle spraak (losse mp3's én mp3's die als base64 in film-HTML's staan, samen ±1,7 GB)
+      # gaat voor de site naar 32 kbps mono 24 kHz (±25 % van de grootte, spraak blijft goed verstaanbaar,
+      # lengte verschilt < 0,05 s aan het eind van een fragment). De repo houdt de originelen. (11 dec 2026: 48 kbps
+      # en alleen losse mp3's paste niet meer, 1,14 GB.)
       - name: Audio kleiner maken
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          find . -name '*.mp3' -print0 | xargs -0 -P "$(nproc)" -I{} sh -c 'ffmpeg -v error -y -i "$1" -ac 1 -ar 24000 -codec:a libmp3lame -b:a 48k "$1.tmp.mp3" && mv "$1.tmp.mp3" "$1"' _ {}
+          python3 /tmp/site_audio_klein.py .
           du -sh .
+      - name: Grootte controleren
+        run: |
+          GROOTTE=$(du -sb . | cut -f1)
+          echo "Site: $((GROOTTE / 1048576)) MB"
+          if [ "$GROOTTE" -gt 1000000000 ]; then
+            echo "::error::De site is $((GROOTTE / 1048576)) MB; GitHub Pages publiceert maximaal ±1 GB. Tijd voor het project 'audio naar aparte opslag' (zie CLAUDE.md)."
+            exit 1
+          fi
+          if [ "$GROOTTE" -gt 900000000 ]; then
+            echo "::warning::De site is $((GROOTTE / 1048576)) MB, dicht bij de grens van ±1 GB."
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
@@ -53,4 +68,4 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
-          timeout: 2400000
+          timeout: 600000

@@ -2,11 +2,13 @@ name: Kijkcijfers ophalen
 
 # Haalt elke nacht de kijkcijfers op bij GoatCounter en zet de totalen in statistieken/data.json
 # (dashboard: statistieken/index.html). Handmatig starten kan via Actions → Kijkcijfers ophalen → Run workflow.
+# Kamiel 11 dec 2026: nachtelijk ophalen staat uit (faalde elke nacht, de cijfers zijn nu niet nodig).
+# Weer aanzetten: het schedule-blok hieronder terugzetten en het secret GOATCOUNTER_TOKEN instellen.
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 2 * * *"   # elke nacht rond 04:17 Nederlandse tijd (02:17 UTC)
+  # schedule:
+  #   - cron: "17 2 * * *"   # elke nacht rond 04:17 Nederlandse tijd (02:17 UTC)
 
 permissions:
   contents: write

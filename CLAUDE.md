@@ -4,7 +4,7 @@ Statische site (GitHub Pages, branch `main`, map `/`): `index.html` is de nieuwe
 
 ## Publiceren (sinds 10 dec 2026)
 
-GitHub Pages publiceert via de eigen workflow `.github/workflows/pages.yml` (Settings → Pages → Source = 'GitHub Actions'; Kamiel heeft dat omgezet). De standaard 'deploy from branch' liep vast op de time-out van 10 minuten (site ±2 GB, Pages kan ±1 GB aan). De workflow laat `bron/`, `bibliotheek/`, `examens/bronnen/`, `img/kunst/varianten/` en `referentie/` weg en zet alle mp3's voor de site om naar 48 kbps mono 24 kHz (±36 % van de grootte; de repo houdt de originelen). Linkt een pagina ooit naar een van die weggelaten mappen, haal hem dan uit de rm-regel. Groeit de site weer richting 1 GB, dan is het geplande project 'audio naar aparte opslag' aan de beurt.
+GitHub Pages publiceert via de eigen workflow `.github/workflows/pages.yml` (Settings → Pages → Source = 'GitHub Actions'; Kamiel heeft dat omgezet). De standaard 'deploy from branch' liep vast op de time-out van 10 minuten (site ±2 GB, Pages kan ±1 GB aan). De workflow laat `bron/`, `_bouw/`, `bibliotheek/`, `examens/bronnen/`, `img/kunst/varianten/` en `referentie/` weg en zet alle spraak voor de site om naar 32 kbps mono 24 kHz met `scripts/site_audio_klein.py`: losse mp3's én mp3's die als base64 in film-HTML's staan (±183 MB; de repo houdt de originelen). Sinds 11 dec 2026: met 48 kbps en alleen losse mp3's werd de site 1,14 GB en liep het publiceren vast op de time-out. De stap 'Grootte controleren' geeft een waarschuwing boven 900 MB en stopt boven 1 GB met een duidelijke melding. Linkt een pagina ooit naar een van die weggelaten mappen, haal hem dan uit de rm-regel. Groeit de site weer richting 1 GB, dan is het geplande project 'audio naar aparte opslag' aan de beurt.
 
 ## Repo slank binnenhalen (Kamiel 3 nov 2026)
 
@@ -135,7 +135,7 @@ Realistisch lichaam met organen (vooraanzicht, echte verhoudingen, organen op hu
 
 ## Kijkcijfers
 
-Elke pagina laadt `js/teller.js` (GoatCounter `biologiebijkamiel`, zonder cookies). Films tellen daarnaast `start/`, `halverwege/` (±45% van `duur` aan afgespeeld geluid) en `uitgekeken/` (±85%) als gebeurtenis; de duur komt uit `HOOFDSTUKKEN` en staat als `data-duur` op de scripttag. Draai `python3 scripts/teller.py` na het toevoegen van een nieuwe pagina, film of tool, of na het wijzigen van een filmduur (idempotent). Elke nacht haalt `.github/workflows/statistieken.yml` (secret `GOATCOUNTER_TOKEN`) de totalen op met `scripts/statistieken_ophalen.py` naar `statistieken/data.json`; het dashboard is `statistieken/index.html` (niet gelinkt, noindex).
+Elke pagina laadt `js/teller.js` (GoatCounter `biologiebijkamiel`, zonder cookies). Films tellen daarnaast `start/`, `halverwege/` (±45% van `duur` aan afgespeeld geluid) en `uitgekeken/` (±85%) als gebeurtenis; de duur komt uit `HOOFDSTUKKEN` en staat als `data-duur` op de scripttag. Draai `python3 scripts/teller.py` na het toevoegen van een nieuwe pagina, film of tool, of na het wijzigen van een filmduur (idempotent). Het nachtelijk ophalen staat sinds 11 dec 2026 uit (Kamiel: de kijkcijfers zijn nu niet nodig; alleen nog handmatig te starten). Stond het aan, dan haalde `.github/workflows/statistieken.yml` (secret `GOATCOUNTER_TOKEN`) elke nacht de totalen op met `scripts/statistieken_ophalen.py` naar `statistieken/data.json`; het dashboard is `statistieken/index.html` (niet gelinkt, noindex).
 
 
 ## Reviewtool
