@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<script src="../../js/teller.js" data-root="../../"></script>
+<link rel="icon" href="../../img/icoon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../img/icoon/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icoon/apple-touch-icon.png">
+<script>(function(){try{var t=localStorage.getItem('thema');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minitoetsen · Biologie bij Kamiel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../tools/huisstijl.css">
+<script src="../../tools/huisstijl.js"></script>
+<style>
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:26px}
+.top a{text-decoration:none;font-weight:600}
+.top .thema{background:none;border:1px solid var(--line2);border-radius:99px;padding:5px 12px;color:var(--text2)}
+h1{font-size:clamp(28px,4.5vw,40px);margin:6px 0 8px}
+.intro{color:var(--text2);max-width:640px}
+.kicker{font-family:var(--meta);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--goud-text)}
+.groep{margin-top:34px}
+.groep h2{font-size:22px;margin-bottom:12px}
+.kaart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.kaart .t{font-weight:700;font-size:18px}
+.kaart .m{color:var(--text3);font-size:14px}
+.kaart .stand{color:var(--groen);font-size:14px;font-weight:600}
+.knoppen{display:flex;flex-wrap:wrap;gap:8px}
+.k{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:7px 14px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line2);background:var(--surface2);color:var(--text)}
+.k.hoofd{background:var(--goud);border-color:var(--goud);color:var(--goud-ink)}
+.k:hover{border-color:var(--goud)}
+details.lees{background:var(--teal-soft);border:1px solid var(--teal);border-radius:var(--radius);padding:12px 16px;margin:20px 0}
+details.lees summary{font-weight:700;cursor:pointer;color:var(--teal)}
+details.lees table{border-collapse:collapse;margin-top:8px}
+details.lees td{padding:3px 14px 3px 0;vertical-align:top}
+details.lees td:first-child{font-weight:700;white-space:nowrap}
+.balk{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.balk .score{font-family:var(--meta);font-weight:600;font-size:14px}
+.balk label{font-size:14px;color:var(--text2);display:flex;gap:6px;align-items:center}
+h3.kop{font-size:20px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.vraag{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px}
+.context{background:var(--surface2);border-left:3px solid var(--text3);padding:10px 14px;border-radius:6px;margin-bottom:12px;color:var(--text)}
+.vr{display:flex;gap:12px}
+.nr{font-family:var(--meta);font-weight:600;color:var(--goud-text);flex:0 0 auto;padding-top:2px}
+.pt{font-family:var(--meta);font-size:12px;color:var(--text3);flex:0 0 auto;padding-top:4px;margin-left:auto}
+.tip{margin:12px 0 0;border:1px dashed var(--goud);background:var(--goud-soft);border-radius:10px;padding:8px 12px;font-size:15px}
+.tip b.l{color:var(--goud-text)}
+body.zonder-tips .tip{display:none}
+.opties{display:grid;gap:8px;margin-top:12px}
+.optie{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--surface2);border:1.5px solid var(--line2);border-radius:10px;padding:9px 12px}
+.optie .l{font-weight:700;width:18px}
+.optie.kies{border-color:var(--goud);background:var(--goud-soft)}
+.optie.goed{border-color:var(--groen);background:var(--groen-soft)}
+.optie.fout{border-color:var(--koraal);background:var(--koraal-soft)}
+textarea{width:100%;min-height:96px;margin-top:12px;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;resize:vertical}
+.acties{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center}
+.btn{border-radius:99px;padding:7px 16px;font-weight:600;border:1px solid var(--goud);background:var(--goud);color:var(--goud-ink)}
+.btn.zacht{background:transparent;color:var(--text);border-color:var(--line2)}
+.btn:disabled{opacity:.45;cursor:default}
+.nakijk{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.nakijk .ant{font-weight:600}
+.nakijk ul{margin:6px 0;padding-left:20px;color:var(--text2)}
+.nakijk .wil{margin-top:8px;color:var(--text2)}
+.nakijk .wil b{color:var(--text)}
+.oordeel{font-weight:700;margin-bottom:6px}
+.oordeel.goed{color:var(--groen)} .oordeel.fout{color:var(--koraal)}
+.punten{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.punten button{min-width:38px;border-radius:8px;padding:5px 10px;border:1px solid var(--line2);background:var(--surface2)}
+.punten button.aan{background:var(--groen);border-color:var(--groen);color:#0b1a10;font-weight:700}
+.eind{background:var(--surface);border:1px solid var(--goud);border-radius:var(--radius);padding:18px;margin-top:24px}
+.voet{margin-top:40px;color:var(--text3);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="../../index.html" id="terug">← Biologie bij Kamiel</a><button class="thema" type="button" data-thema-knop>licht / donker</button></div>
+  <main id="app"><p>Laden…</p></main>
+  <div class="voet">Biologie bij Kamiel · CC BY-NC-SA 4.0 © Kamiel Jacobs</div>
+</div>
+<script>
+const VRAAGWOORDEN=[["Noem","Alleen opschrijven, zonder uitleg. Let op het aantal dat gevraagd wordt."],["Beschrijf","Vertel wat er gebeurt of hoe iets eruitziet, in de goede volgorde."],["Leg uit","Laat zien hoe het ene tot het andere leidt: stap voor stap."],["Verklaar","Geef de oorzaak en de redenering: waardoor gebeurt dit?"],["Licht toe","Je antwoord én waarom. Zonder toelichting vaak geen punt."]];
+const app=document.getElementById('app');
+const par=new URLSearchParams(location.search);
+const id=par.get('toets');
+const L='ABCDEFG';
+const sleutel=t=>'minitoets-'+t;
+function lees(t){try{return JSON.parse(localStorage.getItem(sleutel(t)))||{}}catch(e){return{}}}
+function bewaar(t,s){try{localStorage.setItem(sleutel(t),JSON.stringify(s))}catch(e){}}
+const tot=d=>d.vragen.reduce((a,q)=>a+q.punten,0);
+
+fetch('lijst.json?v='+Date.now()).then(r=>r.json()).then(lijst=>{ id?toets(lijst):overzicht(lijst) });
+
+function overzicht(lijst){
+  document.title='Minitoetsen · Biologie bij Kamiel';
+  let h=`<div class="kicker">Oefenen met toetsen</div><h1>Minitoetsen bij de films</h1>
+  <p class="intro">Bij elke film een korte toets van ± 20 minuten. Je oefent niet alleen de stof, maar vooral het <b>lezen van toetsvragen</b>: bij elke vraag staat een leestip. Maak de toets online, of download hem en maak hem op papier. De antwoorden staan in een apart bestand.</p>`;
+  const groepen={};lijst.forEach(t=>{(groepen[t.thema]=groepen[t.thema]||[]).push(t)});
+  for(const [thema,ts] of Object.entries(groepen)){
+    h+=`<section class="groep"><h2>${thema}</h2>`;
+    ts.forEach(t=>{const s=lees(t.id);const n=Object.keys(s.na||{}).length;
+      h+=`<div class="kaart"><div><div class="t">${t.film}</div><div class="m">${t.niveau} · ${t.vragen} vragen · ${t.punten} punten · ± ${t.minuten} min</div>${n?`<div class="stand">${n} van ${t.vragen} nagekeken · ${score(s)} / ${t.punten} punten</div>`:''}</div>
+      <div class="knoppen"><a class="k hoofd" href="?toets=${t.id}">${n?'Verder':'Maak online'}</a><a class="k" href="${t.id}-toets.pdf" download>Toets (pdf)</a><a class="k" href="${t.id}-antwoorden.pdf" download>Antwoorden (pdf)</a></div></div>`});
+    h+=`</section>`;
+  }
+  app.innerHTML=h;
+}
+function score(s){return Object.values(s.pt||{}).reduce((a,b)=>a+b,0)}
+
+function toets(lijst){
+  const info=lijst.find(t=>t.id===id);
+  if(!info){app.innerHTML='<p>Deze toets bestaat niet. <a href="./">Naar alle minitoetsen</a></p>';return}
+  document.getElementById('terug').href='./';document.getElementById('terug').textContent='← Alle minitoetsen';
+  fetch(id+'.json?v='+Date.now()).then(r=>r.json()).then(d=>bouw(d,info));
+}
+
+function bouw(d,info){
+  document.title='Minitoets '+d.film+' · Biologie bij Kamiel';
+  const S=lees(id);S.antw=S.antw||{};S.na=S.na||{};S.pt=S.pt||{};
+  const T=tot(d);
+  let h=`<div class="kicker">${d.thema} · ${d.niveau} · minitoets</div><h1>${d.film}</h1>
+  <p class="intro">${d.vragen.length} vragen · ${T} punten · ± ${d.minuten} minuten. Hoort bij de film <a href="../../${d.href}">${d.film}</a>.</p>
+  <div class="knoppen"><a class="k" href="${id}-toets.pdf" download>Toets downloaden (pdf)</a><a class="k" href="${id}-antwoorden.pdf" download>Antwoorden downloaden (pdf)</a></div>
+  <details class="lees" open><summary>Zo lees je een toetsvraag</summary><table>${VRAAGWOORDEN.map(([w,u])=>`<tr><td>${w}</td><td>${u}</td></tr>`).join('')}</table>
+  <p style="margin:8px 0 0">Kijk ook naar het <b>aantal punten</b>: bij 2 punten verwacht de nakijker meestal twee dingen of twee stappen. Let op woorden als <i>twee</i>, <i>niet</i>, <i>minst</i> en <i>gebruik het begrip</i>.</p></details>
+  <div class="balk"><span class="score" id="score"></span><label><input type="checkbox" id="tips" checked> Leestips tonen</label><button class="btn zacht" id="opnieuw" type="button">Opnieuw beginnen</button></div>`;
+  let kop=null;
+  d.vragen.forEach((q,i)=>{
+    if(q.kop!==kop){kop=q.kop;h+=`<h3 class="kop">${kop}</h3>`}
+    h+=`<div class="vraag" id="v${i}">${q.context?`<div class="context">${q.context}</div>`:''}
+      <div class="vr"><span class="nr">${i+1}</span><div>${q.tekst}</div><span class="pt">${q.punten}p</span></div>`;
+    if(q.soort==='mc') h+=`<div class="opties">${q.opties.map((o,j)=>`<button type="button" class="optie" data-j="${j}"><span class="l">${L[j]}</span><span>${o}</span></button>`).join('')}</div>`;
+    else h+=`<textarea placeholder="Typ hier je antwoord…" aria-label="Antwoord vraag ${i+1}"></textarea>`;
+    h+=`<div class="tip"><b class="l">Leestip</b> ${q.tip}</div>
+      <div class="acties"><button class="btn" type="button" data-na>${q.soort==='mc'?'Controleer':'Bekijk het antwoord'}</button></div><div class="nakijk" hidden></div></div>`;
+  });
+  h+=`<div class="eind" id="eind" hidden></div>`;
+  app.innerHTML=h;
+
+  const tips=document.getElementById('tips');
+  tips.checked=S.tips!==false;document.body.classList.toggle('zonder-tips',!tips.checked);
+  tips.onchange=()=>{S.tips=tips.checked;document.body.classList.toggle('zonder-tips',!tips.checked);bewaar(id,S)};
+  document.getElementById('opnieuw').onclick=()=>{if(confirm('Alle antwoorden van deze toets wissen?')){localStorage.removeItem(sleutel(id));location.reload()}};
+
+  function stand(){
+    const n=Object.keys(S.na).length, sc=score(S);
+    document.getElementById('score').textContent=`Nagekeken ${n} / ${d.vragen.length} · Score ${sc} / ${T}`;
+    const e=document.getElementById('eind');
+    if(n===d.vragen.length){
+      const cijfer=Math.round((sc/T*9+1)*10)/10;
+      e.hidden=false;e.innerHTML=`<h3 style="font-size:22px;margin-bottom:6px">Klaar: ${sc} van de ${T} punten</h3><p style="margin:0">Dat is ongeveer een <b>${String(cijfer).replace('.',',')}</b>. Kijk nog eens naar de vragen waar je punten miste: lees bij elke vraag <b>wat de vraag wilde</b>. Daar zit meestal de les in, meer dan in de stof.</p>`;
+    } else e.hidden=true;
+  }
+
+  d.vragen.forEach((q,i)=>{
+    const v=document.getElementById('v'+i), nk=v.querySelector('.nakijk'), knop=v.querySelector('[data-na]');
+    if(q.soort==='mc'){
+      const opts=[...v.querySelectorAll('.optie')];
+      const zet=()=>opts.forEach((o,j)=>o.classList.toggle('kies',S.antw[i]===j));
+      opts.forEach((o,j)=>o.onclick=()=>{if(S.na[i])return;S.antw[i]=j;zet();bewaar(id,S)});
+      zet();
+      knop.onclick=()=>{if(S.antw[i]==null){alert('Kies eerst een antwoord.');return}S.na[i]=1;S.pt[i]=S.antw[i]===q.juist?q.punten:0;bewaar(id,S);toonMC()};
+      function toonMC(){
+        opts.forEach((o,j)=>{o.classList.remove('kies');if(j===q.juist)o.classList.add('goed');else if(j===S.antw[i])o.classList.add('fout');o.disabled=true});
+        const goed=S.antw[i]===q.juist;
+        nk.hidden=false;knop.disabled=true;
+        nk.innerHTML=`<div class="oordeel ${goed?'goed':'fout'}">${goed?'Goed!':'Helaas, het goede antwoord is '+L[q.juist]+'.'} (${S.pt[i]} / ${q.punten})</div><div class="wil"><b>Wat de vraag wilde:</b> ${q.uitleg}</div>`;
+        stand();
+      }
+      if(S.na[i])toonMC();
+    } else {
+      const ta=v.querySelector('textarea');ta.value=S.antw[i]||'';
+      ta.oninput=()=>{S.antw[i]=ta.value;bewaar(id,S)};
+      knop.onclick=()=>{if(!ta.value.trim()&&!confirm('Je hebt nog niets ingevuld. Toch het antwoord bekijken?'))return;S.na[i]=1;if(S.pt[i]==null)S.pt[i]=0;bewaar(id,S);toonOpen()};
+      function toonOpen(){
+        nk.hidden=false;knop.disabled=true;
+        let p='';for(let n=0;n<=q.punten;n++)p+=`<button type="button" data-p="${n}">${n}</button>`;
+        nk.innerHTML=`<div class="ant">Modelantwoord: ${q.antwoord}</div>${q.score?`<ul>${q.score.map(s=>`<li>${s}</li>`).join('')}</ul>`:''}
+          <div class="wil"><b>Wat de vraag wilde:</b> ${q.uitleg}</div>
+          <div class="punten">Kijk je antwoord eerlijk na. Hoeveel punten geef je jezelf? ${p}</div>`;
+        const bs=[...nk.querySelectorAll('[data-p]')];
+        const zet=()=>bs.forEach(b=>b.classList.toggle('aan',+b.dataset.p===S.pt[i]));
+        bs.forEach(b=>b.onclick=()=>{S.pt[i]=+b.dataset.p;zet();bewaar(id,S);stand()});
+        zet();stand();
+      }
+      if(S.na[i])toonOpen();
+    }
+  });
+  stand();
+}
+</script>
+</body>
+</html>

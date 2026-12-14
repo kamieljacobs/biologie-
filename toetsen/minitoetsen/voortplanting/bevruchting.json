@@ -1,0 +1,128 @@
+{
+  "thema": "Voortplanting",
+  "film": "Bevruchting",
+  "href": "films/voortplanting/bevruchting/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Eicel en zaadcel",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Wat brengt een eicel bij de bevruchting mee dat een zaadcel <b>niet</b> meebrengt?",
+      "opties": [
+        "een grote voorraad voedingsstoffen in het cytoplasma",
+        "een set chromosomen",
+        "een celmembraan",
+        "een kern"
+      ],
+      "juist": 0,
+      "tip": "Er staat <b>niet</b>: je zoekt iets wat <u>alleen</u> de eicel heeft. Streep eerst de opties door die allebei de cellen hebben.",
+      "antwoord": "A",
+      "uitleg": "Beide cellen hebben een set chromosomen en een celmembraan. Ook een zaadcel heeft een kern: in zijn kop (D fout). Alleen de eicel brengt een voorraad voedingsstoffen mee voor de eerste dagen van het embryo."
+    },
+    {
+      "kop": "Eicel en zaadcel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Bij het maken van een eicel ontstaat ook een poollichaampje.<br>a) Beschrijf wat een poollichaampje is.<br>b) Leg uit waarom het voor het embryo handig is dat bijna al het cytoplasma naar de eicel gaat.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden, elk met de letter ervoor. Bij a staat <b>beschrijf</b> (wat is het), bij b <b>leg uit</b> (waarom is het handig): dat zijn twee verschillende soorten antwoorden.",
+      "antwoord": "a) Een heel kleine cel met alleen een set chromosomen en bijna geen cytoplasma, die afsterft (1).<br>b) Het embryo leeft de eerste dagen van wat de eicel meebrengt (voedingsstoffen, mitochondriën, ribosomen), dus de eicel moet veel cytoplasma hebben (1).",
+      "score": [
+        "a) kleine cel met (alleen) een set chromosomen / bijna geen cytoplasma: 1 punt",
+        "b) het embryo leeft de eerste dagen van het cytoplasma van de eicel: 1 punt"
+      ],
+      "uitleg": "Bij b is 'dan is de eicel groter' geen uitleg: dat zegt niet <i>waarom</i> dat handig is. Het punt zit in wie het cytoplasma gebruikt: het jonge embryo."
+    },
+    {
+      "kop": "De weg naar de eicel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "tekst": "Na een zaadlozing komen maar een paar honderd zaadcellen bij de eicel aan. Noem <b>twee</b> oorzaken waardoor zoveel zaadcellen onderweg afvallen.",
+      "tip": "<b>Noem</b> = alleen opschrijven, geen uitleg nodig. Er staat <b>twee</b> en de vraag is 2 punten: schrijf precies twee oorzaken op, niet meer.",
+      "antwoord": "Twee van: het zuur in de vagina · het taaie slijm in de baarmoederhals · afweercellen · de helft zwemt de verkeerde eileider in.",
+      "score": [
+        "per juiste oorzaak 1 punt"
+      ],
+      "uitleg": "'De weg is lang' is te vaag: de vraag wil weten <i>wat</i> onderweg zaadcellen tegenhoudt of doodt."
+    },
+    {
+      "kop": "De weg naar de eicel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een stel wil graag een kind. Bij de vrouw vindt de eisprong plaats op dag 14 van haar cyclus. Een eicel kan na de eisprong ongeveer 1 dag bevrucht worden. Zaadcellen blijven in de eileider ongeveer 5 dagen in leven.<br><table><tr><th>Dag van de cyclus</th><td>7</td><td>12</td><td>16</td></tr><tr><th>Seks?</th><td>ja</td><td>ja</td><td>ja</td></tr></table>",
+      "tekst": "Op welke van deze drie dagen kan de seks tot een bevruchting leiden? Licht je antwoord toe.",
+      "tip": "<b>Licht toe</b> = je antwoord <u>en</u> waarom. Gebruik de getallen uit de tekst en reken per dag even uit hoeveel dagen het vóór of na de eisprong is.",
+      "antwoord": "Alleen dag 12 (1). Dag 12 is 2 dagen vóór de eisprong: de zaadcellen leven nog als de eicel vrijkomt. Dag 7 is 7 dagen ervoor: de zaadcellen zijn dan al dood. Dag 16 is 2 dagen erna: de eicel kan dan niet meer bevrucht worden (1).",
+      "score": [
+        "alleen dag 12: 1 punt",
+        "toelichting met de levensduur van zaadcellen (dag 7) én van de eicel (dag 16): 1 punt"
+      ],
+      "uitleg": "Veel leerlingen vergeten dag 16: ná de eisprong is er wel een eicel, maar die kan maar ongeveer een dag bevrucht worden. Je moet dus naar <i>beide</i> getallen kijken."
+    },
+    {
+      "kop": "Door de mantel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bij een man worden zijn zaadcellen onderzocht. Ze zwemmen normaal en zijn goed gevormd. Alleen ontbreekt het acrosoom in de kop van de zaadcellen.",
+      "tekst": "Leg uit waarom deze zaadcellen een eicel niet kunnen bevruchten. Gebruik in je antwoord het begrip zona pellucida.",
+      "tip": "<b>Gebruik het begrip</b>: <i>zona pellucida</i> moet echt in je antwoord staan. Bij <b>leg uit</b> en 2 punten: eerst wat het acrosoom normaal doet, dan wat er nu dus niet kan.",
+      "antwoord": "In het acrosoom zitten enzymen die een tunneltje door de zona pellucida verteren (1). Zonder acrosoom komt de zaadcel niet door de zona pellucida, dus kan hij het membraan van de eicel niet bereiken en niet versmelten (1).",
+      "score": [
+        "acrosoom bevat enzymen die de zona pellucida (gedeeltelijk) verteren: 1 punt",
+        "zonder acrosoom niet door de zona pellucida / geen versmelting met de eicel: 1 punt"
+      ],
+      "uitleg": "'Ze kunnen niet naar binnen' is te kort: de nakijker wil zien <i>waarom</i> niet. Het punt zit in de enzymen van het acrosoom en de mantel die ze moeten verteren."
+    },
+    {
+      "kop": "Door de mantel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "In een ivf-laboratorium bekijkt een laborant een eicel onder de microscoop, een dag nadat er zaadcellen bij zijn gedaan. Ze ziet dat er twee zaadcellen in de eicel zijn gekomen.",
+      "tekst": "a) Hoeveel sets chromosomen heeft deze cel?<br>b) Beschrijf wat er normaal gebeurt direct nadat de eerste zaadcel binnen is, waardoor dit wordt voorkomen.",
+      "tip": "Twee vragen, dus twee antwoorden met <b>a)</b> en <b>b)</b> ervoor. Bij a is één getal genoeg. Let bij b op het woord <b>direct</b>: het gaat om wat er meteen na de eerste zaadcel gebeurt.",
+      "antwoord": "a) Drie sets (1).<br>b) De eicel verandert haar mantel, zodat andere zaadcellen zich er niet meer aan kunnen vastmaken en er niet meer door komen (1).",
+      "score": [
+        "a) drie: 1 punt",
+        "b) de mantel (zona pellucida) verandert, waardoor er geen zaadcel meer bij kan: 1 punt"
+      ],
+      "uitleg": "Bij a tellen leerlingen vaak 'twee', omdat er twee zaadcellen zijn. Maar de eicel heeft zelf ook een set: 1 + 1 + 1 = 3."
+    },
+    {
+      "kop": "De eerste dagen",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Na de bevruchting deelt de zygote zich in klievingsdelingen. Welke uitspraak over deze delingen is <b>onjuist</b>?",
+      "opties": [
+        "Na elke deling zijn er twee keer zoveel cellen.",
+        "Tussen de delingen groeien de cellen niet.",
+        "Het embryo leeft in deze fase van het cytoplasma van de eicel.",
+        "Bij elke deling halveert het aantal chromosomen per cel."
+      ],
+      "juist": 3,
+      "tip": "Er staat <b>onjuist</b>: drie zinnen kloppen, je zoekt de ene die fout is. Zet een vinkje achter elke zin die klopt; de zin zonder vinkje is je antwoord.",
+      "antwoord": "D",
+      "uitleg": "Klievingsdelingen zijn gewone delingen (mitose): elke cel krijgt weer twee sets chromosomen. Halveren gebeurt alleen bij de meiose, bij het maken van ei- en zaadcellen."
+    },
+    {
+      "kop": "De eerste dagen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Na ongeveer vijf dagen is het embryo een holle bal van zo'n honderd cellen, met binnenin een klompje cellen. Heel soms valt dat klompje in twee delen uiteen. Elk deel groeit uit tot een kind: er ontstaat een eeneiige tweeling.",
+      "tekst": "Beschrijf hoe het DNA van de twee kinderen van deze tweeling zich tot elkaar verhoudt, en verklaar dat.",
+      "tip": "Deze vraag vraagt <b>twee</b> dingen: eerst <b>beschrijf</b> (hoe is het?), dan <b>verklaar</b> (waardoor komt dat?). Twee punten = één punt per deel. Begin bij de cel waar alles mee begon.",
+      "antwoord": "Het DNA van de twee kinderen is (vrijwel) gelijk (1). Alle cellen van het embryo zijn door gewone delingen (klievingsdelingen, mitose) uit één zygote ontstaan, dus ze hebben allemaal hetzelfde DNA (1).",
+      "score": [
+        "DNA (vrijwel) gelijk: 1 punt",
+        "alle cellen komen door mitose/klievingsdelingen uit één zygote (één eicel en één zaadcel): 1 punt"
+      ],
+      "uitleg": "Een antwoord als 'omdat het een tweeling is' verklaart niets. Het punt zit in <i>één zygote → gewone delingen → hetzelfde DNA</i>. Een twee-eiige tweeling ontstaat juist uit twee eicellen en twee zaadcellen."
+    }
+  ]
+}

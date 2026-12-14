@@ -1,0 +1,129 @@
+{
+  "thema": "Voortplanting",
+  "film": "Celdeling",
+  "href": "films/voortplanting/celdeling/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Waarom en wanneer een cel deelt",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "tekst": "In je lichaam delen elke dag miljoenen cellen door mitose.<br>Noem <b>twee</b> redenen waarom een mens celdeling nodig heeft.",
+      "tip": "<b>Noem</b> = alleen opschrijven, geen uitleg. Er staat <b>twee</b> en de vraag is 2 punten: schrijf precies twee redenen op, elk op een eigen regel.",
+      "antwoord": "Twee van: groei · herstel (bijvoorbeeld van een wond) · vervanging van cellen die afslijten of doodgaan (zoals huidcellen of bloedcellen).",
+      "score": [
+        "per juiste reden 1 punt"
+      ],
+      "uitleg": "'Om nieuwe cellen te maken' is geen reden: dat is wat celdeling <i>doet</i>. De vraag is <i>waarvoor</i> die nieuwe cellen nodig zijn."
+    },
+    {
+      "kop": "Waarom en wanneer een cel deelt",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over de celcyclus is <b>juist</b>?",
+      "opties": [
+        "In de interfase rust de cel: hij groeit niet en maakt niets.",
+        "Mitose is de deling van de hele cel, ook van het cytoplasma.",
+        "In de S-fase wordt het DNA gekopieerd.",
+        "Na de cytokinese begint meteen de volgende mitose."
+      ],
+      "juist": 2,
+      "tip": "Lees <u>alle</u> opties voordat je kiest. Let op woorden als <i>rust</i>, <i>hele</i> en <i>meteen</i>: zulke woorden maken een zin vaak net fout.",
+      "antwoord": "C",
+      "uitleg": "De interfase is geen rustfase: de cel groeit en maakt eiwitten en organellen (A fout). Mitose is alleen de <i>kern</i>deling; de rest van de cel deelt bij de cytokinese (B fout). Na de cytokinese volgt eerst weer een interfase (D fout)."
+    },
+    {
+      "kop": "Chromosomen tellen",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "In een lichaamscel liggen chromosoom 7 van vaderskant en chromosoom 7 van moederskant. Dit zijn homologe chromosomen.<br>Welke uitspraak over deze twee chromosomen is <b>onjuist</b>?",
+      "opties": [
+        "Ze zijn even lang.",
+        "Ze dragen op dezelfde plekken dezelfde genen.",
+        "Eén komt van de vader en één van de moeder.",
+        "Ze zijn ontstaan doordat het DNA in de S-fase gekopieerd is."
+      ],
+      "juist": 3,
+      "tip": "Er staat <b>onjuist</b>: je zoekt de enige zin die <i>niet</i> klopt. Zet bij elke optie een ✓ of ✗ en kies de ✗.",
+      "antwoord": "D",
+      "uitleg": "Door het kopiëren in de S-fase ontstaan twee gelijke <i>chromatiden</i> van één chromosoom, geen homologe chromosomen. Homologe chromosomen heb je al sinds de bevruchting: één van elke ouder."
+    },
+    {
+      "kop": "Chromosomen tellen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "context": "Een lichaamscel van een kat heeft 38 chromosomen (2n = 38).",
+      "tekst": "a) Hoeveel chromatiden heeft een lichaamscel van een kat in de metafase van de mitose?<br>b) Hoeveel chromosomen heeft een eicel van een kat?",
+      "tip": "Twee vragen: <b>a)</b> en <b>b)</b>. Schrijf ze apart op, met de letter ervoor. Lees goed of er naar <i>chromosomen</i> of naar <i>chromatiden</i> gevraagd wordt: dat is niet hetzelfde.",
+      "antwoord": "a) 76 (1)<br>b) 19 (1)",
+      "score": [
+        "a) 76: 1 punt",
+        "b) 19: 1 punt"
+      ],
+      "uitleg": "In de metafase is het DNA al gekopieerd: 38 chromosomen met elk twee chromatiden, dus 76 chromatiden. Een eicel is haploïd: van elk paar één, dus n = 19."
+    },
+    {
+      "kop": "DNA meten",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een onderzoeker meet de hoeveelheid DNA in de kernen van cellen. Een kern van een lichaamscel die net door mitose is ontstaan, heeft hoeveelheid p.<br>In cellen uit een zaadbal vindt hij kernen met ½ p, p en 2 p. In cellen uit de huid vindt hij alleen kernen met p en 2 p.",
+      "tekst": "Verklaar waarom er in de zaadbal wel kernen met ½ p zijn, en in de huid niet.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak. Er worden twee plekken genoemd (zaadbal en huid): je antwoord moet over <u>allebei</u> iets zeggen.",
+      "antwoord": "In de zaadbal vindt meiose plaats: daarbij ontstaan haploïde zaadcellen met de helft van het DNA, ½ p (1). In de huid delen cellen alleen door mitose: het DNA verdubbelt eerst tot 2 p en wordt dan eerlijk verdeeld, dus nooit minder dan p (1).",
+      "score": [
+        "zaadbal: meiose / zaadcellen zijn haploïd: 1 punt",
+        "huid: alleen mitose, dus kernen hebben p of (na kopiëren) 2 p: 1 punt"
+      ],
+      "uitleg": "Alleen 'in de zaadbal worden zaadcellen gemaakt' is te weinig: je moet het verband leggen met de <i>meiose</i>, waarbij de hoeveelheid DNA halveert."
+    },
+    {
+      "kop": "Bananen zonder zaad",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bijna alle bananen in de supermarkt komen van één ras. Deze bananenplanten maken geen zaden. Telers halen scheuten van een plant af en planten die apart. Zo groeien er nieuwe planten. Op plantages in verschillende werelddelen verspreidt zich nu een schimmelziekte die deze bananenplanten doodt.",
+      "tekst": "Leg uit waarom één ziekte bijna alle planten van dit bananenras kan treffen.",
+      "tip": "<b>Leg uit</b> = laat de stappen zien. Begin bij hoe de planten ontstaan (lees de context nog eens) en eindig bij de ziekte. 2 punten = twee stappen.",
+      "antwoord": "De nieuwe planten ontstaan door ongeslachtelijke voortplanting (mitose), dus ze zijn genetisch gelijk: het zijn klonen (1). Er is geen variatie: is één plant vatbaar voor de schimmel, dan zijn ze dat allemaal (1).",
+      "score": [
+        "planten zijn genetisch gelijk / klonen door ongeslachtelijke voortplanting: 1 punt",
+        "geen variatie, dus geen planten die de ziekte kunnen weerstaan: 1 punt"
+      ],
+      "uitleg": "'Omdat de ziekte zich snel verspreidt' herhaalt de context. Het punt zit in de keten: <i>ongeslachtelijk → genetisch gelijk → geen variatie → allemaal even vatbaar</i>."
+    },
+    {
+      "kop": "Broers die verschillen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Twee broers hebben dezelfde vader en dezelfde moeder. Ze zijn geen tweeling. Toch lijken ze niet zo veel op elkaar.",
+      "tekst": "Verklaar dat de twee broers genetisch verschillen. Gebruik in je antwoord het begrip crossing-over.",
+      "tip": "Er staat <b>gebruik het begrip</b>: <i>crossing-over</i> moet echt in je antwoord staan. Bij 2 punten zijn er twee oorzaken te noemen: zoek naast crossing-over nog een tweede.",
+      "antwoord": "Bij de meiose wisselen homologe chromosomen stukken uit door crossing-over, zodat chromosomen een nieuwe mengeling van vaders- en moederskant zijn (1). Ook is het toeval welk chromosoom van elk paar naar welke kant gaat. Daardoor is bijna elke zaadcel en eicel anders, en kregen de broers andere combinaties (1).",
+      "score": [
+        "crossing-over: uitwisseling van stukken tussen homologe chromosomen: 1 punt",
+        "toevallige verdeling van de paren in meiose I / elke geslachtscel is anders: 1 punt"
+      ],
+      "uitleg": "Alleen het woord <i>crossing-over</i> noemen is niet genoeg: beschrijf wat er gebeurt (stukken uitwisselen). 'Ze krijgen genen van allebei hun ouders' verklaart niet waarom twee broers van elkaar verschillen."
+    },
+    {
+      "kop": "Een zaadcel met twee X-chromosomen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bij de meiose in de zaadbal van een man (XY) gaat iets mis: er ontstaat een zaadcel met twee X-chromosomen en geen Y-chromosoom. De twee X-chromosomen in deze zaadcel zijn precies gelijk.",
+      "tekst": "Ging het mis in meiose I of in meiose II? Licht je antwoord toe.",
+      "tip": "<b>Licht toe</b> = je keuze <u>en</u> waarom. Een kaal 'meiose II' levert hier geen punten op. Gebruik wat je weet: wat gaat er in meiose I uit elkaar, en wat in meiose II?",
+      "antwoord": "In meiose II (1). In meiose I gaan de X en de Y (het paar) uit elkaar. Was het daar misgegaan, dan had de zaadcel een X én een Y gekregen. Twee gelijke X-en zijn de twee chromatiden van één X-chromosoom, en die gaan pas in meiose II uit elkaar (1).",
+      "score": [
+        "meiose II: 1 punt (alleen met juiste toelichting)",
+        "toelichting: in meiose I gaan X en Y uit elkaar / twee gelijke X-en zijn chromatiden die in meiose II niet uit elkaar gingen: 1 punt"
+      ],
+      "uitleg": "Dit heet non-disjunctie. De sleutel zit in het woordje <i>gelijk</i>: twee gelijke chromosomen zijn chromatiden van één chromosoom. Homologe chromosomen (X en Y) gaan in meiose I uit elkaar."
+    }
+  ]
+}

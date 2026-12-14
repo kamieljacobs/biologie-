@@ -1,0 +1,131 @@
+{
+  "thema": "Cellen",
+  "film": "Stamcellen",
+  "href": "films/cellen/stamcellen.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Zelfde DNA, andere cel",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over de lichaamscellen van één persoon is <b>juist</b>?",
+      "opties": [
+        "Een spiercel bevat alleen de genen die een spiercel nodig heeft.",
+        "Een rijpe rode bloedcel bevat dezelfde genen als een witte bloedcel.",
+        "Bij differentiatie verandert de volgorde van de basen in het DNA.",
+        "Een spiercel en een zenuwcel hebben dezelfde genen, maar er staan andere genen aan."
+      ],
+      "juist": 3,
+      "tip": "Lees <u>alle</u> opties voordat je kiest. Let op woorden als <i>alleen</i> en <i>dezelfde</i>: die maken een zin vaak net fout of net goed.",
+      "antwoord": "D",
+      "uitleg": "Alle lichaamscellen zijn door mitose ontstaan uit één bevruchte eicel en hebben dus dezelfde genen (A fout). Een rijpe rode bloedcel heeft geen kern en dus geen DNA meer (B fout). Bij differentiatie verandert niet het DNA zelf, maar welke genen aan staan (C fout)."
+    },
+    {
+      "kop": "Zelfde DNA, andere cel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "De lens in je oog bestaat uit doorzichtige cellen. Die cellen maken grote hoeveelheden van het eiwit kristallijn. Huidcellen maken geen kristallijn. Een leerling schrijft: \"In een huidcel zit geen gen voor kristallijn.\"",
+      "tekst": "Verklaar waarom de uitspraak van de leerling niet klopt. Gebruik in je antwoord het begrip differentiatie.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak en de redenering. Er staat <b>gebruik het begrip</b>: het woord <i>differentiatie</i> moet echt in je antwoord staan. 2 punten = twee stappen.",
+      "antwoord": "Alle lichaamscellen zijn door mitose ontstaan uit dezelfde bevruchte eicel en hebben dus hetzelfde DNA, ook het gen voor kristallijn (1). Door differentiatie staat dat gen in een lenscel aan en in een huidcel uit (1).",
+      "score": [
+        "alle lichaamscellen hebben hetzelfde DNA / ontstaan door mitose uit één bevruchte eicel: 1 punt",
+        "door differentiatie staat het gen in de huidcel uit (en in de lenscel aan): 1 punt"
+      ],
+      "uitleg": "Alleen 'de huidcel heeft het niet nodig' is geen verklaring. Het punt zit in het verschil tussen een gen <i>hebben</i> en een gen <i>aan hebben staan</i>."
+    },
+    {
+      "kop": "Stamcellen in je lichaam",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over volwassen stamcellen is <b>onjuist</b>?",
+      "opties": [
+        "Ze kunnen zich blijven delen.",
+        "Ze zitten onder andere in het rode beenmerg en in de darmwand.",
+        "Een bloedstamcel kan alle celsoorten van het lichaam maken.",
+        "Bij een deling blijft er meestal één stamcel over."
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>onjuist</b>: je zoekt de <i>foute</i> uitspraak. Drie opties kloppen dus wél. Omcirkel dit woord voordat je begint.",
+      "antwoord": "C",
+      "uitleg": "Volwassen stamcellen maken alleen de celsoorten van hun eigen weefsel. Een bloedstamcel maakt bloedcellen, geen huid of hartspier. Wie <i>onjuist</i> over het hoofd ziet, kiest een van de andere opties: die zijn alle drie juist."
+    },
+    {
+      "kop": "Stamcellen in je lichaam",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Chemotherapie tegen kanker doodt vooral cellen die zich delen. Patiënten krijgen tijdens zo'n behandeling vaak darmklachten en een tekort aan witte bloedcellen. Hun zenuwcellen worden veel minder beschadigd.",
+      "tekst": "Verklaar waarom vooral de darm en het bloed last hebben van chemotherapie, en de zenuwcellen veel minder.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak. De vraag noemt <u>twee</u> kanten: darm en bloed én zenuwcellen. Bij 2 punten verwacht de nakijker over elke kant één stap.",
+      "antwoord": "In de darmwand en in het beenmerg delen stamcellen en hun dochtercellen zich voortdurend, om de darmwand en het bloed steeds te vernieuwen; die cellen worden gedood (1). Zenuwcellen zijn gedifferentieerd en delen zich niet, dus de chemo raakt ze veel minder (1).",
+      "score": [
+        "in darm(wand) en (been)merg delen (stam)cellen zich voortdurend / snel: 1 punt",
+        "zenuwcellen delen zich niet (meer): 1 punt"
+      ],
+      "uitleg": "Een antwoord als 'darm en bloed zijn gevoeliger' herhaalt alleen de vraag. Je moet de koppeling maken met het gegeven uit de context: chemo raakt cellen <i>die zich delen</i>."
+    },
+    {
+      "kop": "Stamcellen in het lab",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Een onderzoeker wil in het lab levercellen maken. Hij heeft twee kweekjes:<br>Kweekje 1: cellen uit het klompje binnenin een embryo van vijf dagen.<br>Kweekje 2: stamcellen uit de darmwand van een volwassene.",
+      "tekst": "a) Met welk kweekje kan hij levercellen maken? Leg je antwoord uit.<br>b) Een collega zegt: \"Kweekje 1 mag je niet gebruiken, want een embryo is het begin van een mens.\" Is dit een biologisch of een ethisch argument? Licht je antwoord toe.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden, elk met de letter ervoor. Bij allebei staat er <i>uitleggen</i> of <i>toelichten</i>: alleen 'kweekje 1' of 'ethisch' levert geen punt op.",
+      "antwoord": "a) Met kweekje 1: dat zijn embryonale stamcellen, die kunnen nog elke celsoort worden. Stamcellen uit de darm maken alleen celsoorten van hun eigen weefsel (1).<br>b) Een ethisch argument: het gaat over normen en waarden (wat mag), niet over biologische feiten (1).",
+      "score": [
+        "a) kweekje 1 met uitleg: embryonale stamcellen kunnen elke celsoort worden / darmstamcellen alleen darmcellen: 1 punt",
+        "b) ethisch, want het gaat over normen en waarden / wat je mag, niet over feiten: 1 punt"
+      ],
+      "uitleg": "Bij b gaat het niet om de vraag of je het eens bent met de collega. Je moet alleen herkennen <i>wat voor soort</i> argument het is: een biologisch argument gaat over hoe iets is, een ethisch argument over wat mag."
+    },
+    {
+      "kop": "Stamcellen in het lab",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Geïnduceerde stamcellen (iPS-cellen) worden gemaakt van gewone lichaamscellen van de patiënt zelf. Toch worden ze nog maar weinig bij patiënten gebruikt.<br>Wat is daarvan de belangrijkste reden?",
+      "opties": [
+        "Ze delen zich zo makkelijk dat er tumoren uit kunnen ontstaan.",
+        "Ze worden door het afweersysteem van de patiënt afgestoten.",
+        "Voor het maken ervan gaat een embryo verloren.",
+        "Ze kunnen alleen de celsoorten van het bloed maken."
+      ],
+      "juist": 0,
+      "tip": "Lees de zin vóór de vraag goed: daar staat al iets wat sommige opties uitsluit. Wat betekent <i>van de patiënt zelf</i>?",
+      "antwoord": "A",
+      "uitleg": "Omdat het de eigen cellen van de patiënt zijn, worden ze in principe niet afgestoten (B fout) en gaat er geen embryo verloren (C fout). Ze kunnen bijna elke celsoort worden (D fout). Het probleem is dat ze zich zo makkelijk delen."
+    },
+    {
+      "kop": "Hoeveel kan een cel nog worden?",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Hieronder staan vier soorten cellen.<br>1 een cel van een embryo dat uit twee cellen bestaat<br>2 een embryonale stamcel<br>3 een bloedstamcel uit het rode beenmerg<br>4 een stamcel uit de kiemlaag van de opperhuid<br>Schrijf bij elk nummer of de cel totipotent, pluripotent, multipotent of unipotent is.",
+      "tip": "Er zijn vier cellen en vier begrippen. Schrijf het als lijstje: <i>1 = …, 2 = …</i>. Zo kan de nakijker elk nummer apart goed rekenen.",
+      "antwoord": "1 totipotent · 2 pluripotent · 3 multipotent · 4 unipotent.",
+      "score": [
+        "alle vier goed: 2 punten",
+        "drie goed: 1 punt"
+      ],
+      "uitleg": "Het verschil tussen toti- en pluripotent zit in de placenta: een totipotente cel kan het hele lichaam én de placenta maken, een pluripotente cel elke celsoort van het lichaam, maar geen placenta."
+    },
+    {
+      "kop": "Genen aan en uit",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Na een beschadiging kan de lever zich herstellen: levercellen gaan zich dan weer delen. De dochtercellen worden opnieuw levercellen, en geen huidcellen of spiercellen.",
+      "tekst": "Leg uit hoe het komt dat de dochtercellen van een levercel ook levercellen zijn. Gebruik in je antwoord het begrip epigenetica.",
+      "tip": "<b>Leg uit</b> = stap voor stap van oorzaak naar gevolg. Twee stappen voor 2 punten: 1) wat bepaalt welke genen uit staan, 2) wat er daarmee gebeurt bij de deling. Vergeet het begrip niet.",
+      "antwoord": "Op het DNA en op de histonen zitten chemische markeringen, zoals methylgroepen op de promotor; die bepalen welke genen uit staan. Dat heet epigenetica (1). Die markeringen blijven bij de deling behouden, dus in de dochtercellen staan dezelfde genen aan en uit als in de levercel (1).",
+      "score": [
+        "markeringen (methylgroepen / histonen) bepalen welke genen aan of uit staan, met het begrip epigenetica: 1 punt",
+        "de markeringen worden bij de deling doorgegeven, dus dezelfde genen blijven aan / uit: 1 punt"
+      ],
+      "uitleg": "'De dochtercellen hebben hetzelfde DNA' is waar, maar geen antwoord: een huidcel heeft ook hetzelfde DNA. Het gaat om wat er <i>bovenop</i> het DNA zit en dat dat wordt doorgegeven."
+    }
+  ]
+}

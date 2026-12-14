@@ -1,0 +1,117 @@
+{
+  "thema": "Voortplanting",
+  "film": "Anticonceptie, soa's en voortplantingstechniek",
+  "href": "films/voortplanting/3-anticonceptie-soa-voortplantingstechniek.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Een schakel uit de keten",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke vorm van anticonceptie werkt <b>niet</b> doordat hij de eisprong remt?",
+      "opties": [
+        "de pil",
+        "de prikpil",
+        "het koperspiraaltje",
+        "het staafje in de arm"
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>niet</b>: je zoekt de methode die op een <i>andere</i> manier werkt. Omcirkel het woord <i>niet</i> voordat je de opties leest.",
+      "antwoord": "C",
+      "uitleg": "De pil, de prikpil en het staafje bevatten hormonen die de eisprong remmen. Het koperspiraaltje werkt anders: koper is giftig voor zaadcellen en het baarmoederslijmvlies wordt ongeschikt voor innesteling."
+    },
+    {
+      "kop": "Een schakel uit de keten",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Anouk en Bo hebben allebei gisteren onbeschermde seks gehad. Ze nemen vandaag allebei de morning-afterpil.<br>Bij Anouk was de eisprong een paar uur vóór de seks.<br>Bij Bo komt de eisprong pas over twee dagen.",
+      "tekst": "Bij wie van de twee kan de morning-afterpil een zwangerschap voorkomen? Licht je antwoord toe.",
+      "tip": "<b>Licht toe</b> = geef je antwoord <u>en</u> waarom. Een naam alleen levert geen punten op. Denk bij 2 punten aan twee stappen: wat doet de pil, en wat betekent dat voor elke vrouw?",
+      "antwoord": "Bij Bo (1). De morning-afterpil stelt de eisprong uit; bij Bo is er dan nog geen eicel als de zaadcellen er zijn. Bij Anouk is de eicel al vrijgekomen, dus uitstellen heeft geen zin meer (1).",
+      "score": ["Bo: 1 punt (alleen met een juiste toelichting)", "de pil stelt de eisprong uit / werkt niet als de eisprong al geweest is: 1 punt"],
+      "uitleg": "De valkuil: denken dat de morning-afterpil een bevruchte eicel weghaalt. Dat doet hij niet; het is geen abortuspil. Hij werkt alleen vóór de eisprong."
+    },
+    {
+      "kop": "Hoe betrouwbaar?",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "De tabel geeft voor drie methodes de Pearl-index: het aantal van de 100 vrouwen dat in een jaar toch zwanger wordt.<br><br><b>methode</b> · <b>perfect gebruik</b> · <b>normaal gebruik</b><br>pil · minder dan 1 · ongeveer 7<br>condoom · 2 · ongeveer 13<br>koperspiraaltje · minder dan 1 · minder dan 1",
+      "tekst": "a) 300 vrouwen gebruiken een jaar lang het condoom, op de normale manier. Hoeveel van hen worden naar verwachting in dat jaar zwanger? Schrijf je berekening op.<br>b) Verklaar waarom bij het koperspiraaltje perfect en normaal gebruik bijna hetzelfde zijn, en bij de pil niet.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden, elk met de letter ervoor. Bij a: kijk goed welke <u>kolom</u> je nodig hebt (perfect of normaal). Bij b staat <b>verklaar</b>: geef de oorzaak.",
+      "antwoord": "a) 3 × 13 = ongeveer 39 vrouwen (1).<br>b) Een pil moet je elke dag zelf slikken en die kun je vergeten; een spiraaltje zit in de baarmoeder en daar kun je niets aan vergeten (1).",
+      "score": ["a) 39 (met berekening): 1 punt", "b) bij de pil kun je fouten maken / vergeten, bij het spiraaltje niet: 1 punt"],
+      "uitleg": "Bij a gebruiken veel leerlingen de kolom 'perfect gebruik' (2 per 100). Er staat <i>op de normale manier</i>: dat is de andere kolom. Bij b is 'het spiraaltje is beter' geen verklaring; het gaat om het verschil tussen de twee kolommen."
+    },
+    {
+      "kop": "Soa's",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over soa's is <b>onjuist</b>?",
+      "opties": [
+        "Chlamydia wordt veroorzaakt door een bacterie.",
+        "Tegen HPV bestaat een vaccin.",
+        "Syfilis is te genezen met antibiotica.",
+        "Hiv is te genezen met een kuur antibiotica."
+      ],
+      "juist": 3,
+      "tip": "Er staat <b>onjuist</b>: drie zinnen kloppen, jij zoekt de ene die <i>niet</i> klopt. Zet bij elke optie een J of een O voordat je kiest.",
+      "antwoord": "D",
+      "uitleg": "Hiv is een virus. Antibiotica werken alleen tegen bacteriën, niet tegen virussen. Hiv is niet te genezen; met hiv-remmers kun je er wel goed mee leven."
+    },
+    {
+      "kop": "Soa's",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Op een poster van de GGD staat: <i>'Geen klachten? Laat je toch testen op chlamydia als je risico hebt gelopen.'</i>",
+      "tekst": "Noem <b>twee</b> redenen waarom het verstandig is om je op chlamydia te laten testen, ook als je geen klachten hebt.",
+      "tip": "<b>Noem</b> = kort opschrijven, geen lange uitleg nodig. Er staat <b>twee</b> en de vraag is 2 punten: schrijf twee verschillende redenen op, elk op een eigen regel.",
+      "antwoord": "1) Je kunt chlamydia hebben zonder het te merken en het toch doorgeven aan een ander (1). 2) Onbehandeld kan chlamydia de eileiders ontsteken, waardoor een vrouw onvruchtbaar kan worden (1).",
+      "score": ["je kunt het ongemerkt doorgeven: 1 punt", "onbehandeld kan het tot ontstoken / dichte eileiders en onvruchtbaarheid leiden: 1 punt"],
+      "uitleg": "'Omdat het gevaarlijk is' is te vaag voor een punt. Zeg <i>wat</i> er kan gebeuren: doorgeven, of schade aan de eileiders."
+    },
+    {
+      "kop": "Soa's",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "In een land wordt een bepaald antibioticum jarenlang veel gebruikt tegen gonorroe. Na een tijd werkt dit middel bij steeds meer patiënten niet meer.",
+      "tekst": "Beschrijf hoe dit kan gebeuren. Gebruik in je antwoord het begrip <i>mutatie</i>.",
+      "tip": "<b>Beschrijf</b> = vertel stap voor stap wat er gebeurt, in de goede volgorde. Er staat <b>gebruik het begrip</b>: het woord <i>mutatie</i> moet echt in je antwoord staan.",
+      "antwoord": "Door een toevallige mutatie zijn een paar bacteriën ongevoelig voor het antibioticum; zij overleven de kuur (1). Zij vermenigvuldigen zich en worden doorgegeven, zodat er steeds meer resistente bacteriën zijn (1).",
+      "score": ["enkele bacteriën hebben (toevallig) door een mutatie resistentie en overleven: 1 punt", "die vermenigvuldigen zich / worden doorgegeven, dus het aandeel resistente bacteriën neemt toe: 1 punt"],
+      "uitleg": "De valkuil: 'de bacteriën wennen aan het antibioticum' of 'de patiënt wordt resistent'. Het is de bacterie die resistent is, en de mutatie was er al vóór de kuur: het antibioticum kiest alleen uit."
+    },
+    {
+      "kop": "Een handje helpen",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Bij ivf ontstaan vaak meerdere embryo's. Toch plaatst de arts er meestal maar één terug in de baarmoeder.<br>Wat is daarvan de reden?",
+      "opties": [
+        "Zo voorkomt de arts een tweeling, want een tweelingzwangerschap is riskanter.",
+        "In de baarmoeder is maar plek voor één embryo.",
+        "Twee embryo's kunnen elkaar beschadigen.",
+        "Alleen het eerste embryo kan zich innestelen."
+      ],
+      "juist": 0,
+      "tip": "Bij meerkeuze: lees <u>alle</u> opties, ook als de eerste al goed klinkt. Streep opties weg die niet kunnen kloppen; denk aan een gewone tweeling.",
+      "antwoord": "A",
+      "uitleg": "Een tweeling past wel in een baarmoeder (B en D fout), en embryo's beschadigen elkaar niet (C fout). De reden is het risico van een tweelingzwangerschap voor moeder en kinderen. De andere goede embryo's gaan de vriezer in."
+    },
+    {
+      "kop": "Een handje helpen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Een man en een vrouw zijn allebei drager van een allel voor een ernstige erfelijke spierziekte. Ze kunnen gewoon samen zwanger worden. Toch kiezen ze voor ivf met embryoselectie (PGT).",
+      "tekst": "Leg uit waarom dit stel voor embryoselectie eerst ivf moet doen, ook al zijn ze allebei vruchtbaar.",
+      "tip": "<b>Leg uit</b> = laat zien hoe het ene tot het andere leidt. De vraag draait om het woord <b>eerst</b>: wat moet er gebeuren vóórdat je een embryo kunt testen? Twee punten = twee stappen.",
+      "antwoord": "Om een embryo te testen moet het buiten het lichaam, in het lab, ontstaan (1). Dan kan de arts op dag vijf een paar cellen weghalen en het DNA onderzoeken, en alleen een embryo zonder de ziekte terugplaatsen (1).",
+      "score": ["het embryo moet buiten het lichaam / in het lab ontstaan om erbij te kunnen: 1 punt", "dan kun je cellen van het embryo op DNA testen vóór het terugplaatsen: 1 punt"],
+      "uitleg": "'Omdat dat nu eenmaal zo moet' is geen uitleg. Het punt zit in de koppeling: <i>testen kan alleen als het embryo in het lab is</i> → <i>dus eerst bevruchting buiten het lichaam</i>."
+    }
+  ]
+}

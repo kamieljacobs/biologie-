@@ -1,0 +1,113 @@
+{
+  "thema": "Voortplanting",
+  "film": "Zwanger",
+  "href": "films/voortplanting/zwanger/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Het eerste signaal",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over het hormoon hCG is <b>onjuist</b>?",
+      "opties": [
+        "hCG wordt gemaakt door de buitenste cellen van het embryo.",
+        "hCG past op dezelfde receptoren als LH.",
+        "hCG wordt gemaakt door het gele lichaam.",
+        "hCG komt via het bloed van de moeder bij de eierstok."
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>onjuist</b>: drie zinnen kloppen, je zoekt de fout. Lees bij elke zin goed <i>wie</i> iets maakt en <i>wie</i> het ontvangt.",
+      "antwoord": "C",
+      "uitleg": "Het gele lichaam <i>ontvangt</i> hCG en maakt progesteron. hCG zelf komt van het embryo. Wie maakt wat en wie reageert erop, worden vaak omgedraaid."
+    },
+    {
+      "kop": "Het eerste signaal",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een vrouw is net zwanger: het embryo heeft zich een paar dagen geleden ingenesteld. Ze krijgt per ongeluk een medicijn dat de LH-receptoren op het gele lichaam blokkeert. Er kan dan niets meer aan die receptoren binden.",
+      "tekst": "Leg uit wat er daarna gebeurt met het baarmoederslijmvlies en het embryo.",
+      "tip": "<b>Leg uit</b> = laat de keten zien, stap voor stap. Lees in de vraag goed welke receptoren geblokkeerd zijn, en bedenk welk hormoon van het embryo daar normaal op past.",
+      "antwoord": "hCG van het embryo kan niet meer aan de receptoren van het gele lichaam binden, dus het gele lichaam sterft af en maakt geen progesteron meer (1). Zonder progesteron laat het baarmoederslijmvlies los, met het embryo erin (1).",
+      "score": ["hCG kan niet binden, dus het gele lichaam stopt / maakt geen progesteron meer: 1 punt", "het slijmvlies laat los en het embryo gaat verloren: 1 punt"],
+      "uitleg": "De valkuil: denken dat het medicijn alleen LH tegenhoudt. hCG past op <i>dezelfde</i> receptoren, dus ook het signaal van het embryo komt niet meer aan."
+    },
+    {
+      "kop": "De placenta",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "tekst": "Noem <b>twee</b> stoffen die in de placenta van het bloed van de moeder naar het bloed van het kind gaan.",
+      "tip": "<b>Noem</b> = alleen opschrijven. Let op de <b>richting</b>: van de moeder <u>naar</u> het kind. Een stof die de andere kant op gaat, telt niet.",
+      "antwoord": "Twee van: zuurstof · glucose / voedingsstoffen · aminozuren · antistoffen.",
+      "score": ["per juiste stof 1 punt"],
+      "uitleg": "Koolstofdioxide en afvalstoffen gaan juist van het kind naar de moeder. Wie de richting niet goed leest, schrijft die op en mist een punt."
+    },
+    {
+      "kop": "De placenta",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "In de navelstreng lopen drie bloedvaten. Een arts meet op een echo de bloedstroom in het bloedvat dat bloed van de placenta <u>naar</u> het kind brengt.",
+      "tekst": "a) Bevat dit bloed veel of weinig zuurstof?<br>b) Beschrijf waar in de placenta dit bloed zuurstof heeft opgenomen, en hoe die zuurstof daar in het bloed kwam.",
+      "tip": "Twee vragen: zet <b>a)</b> en <b>b)</b> apart. Bij b vraagt de zin <u>twee</u> dingen: <i>waar</i> en <i>hoe</i>. Geef ze allebei.",
+      "antwoord": "a) Veel zuurstof (1).<br>b) In de vlokken van de placenta, die in het bloed van de moeder hangen. Zuurstof diffundeert uit het bloed van de moeder door het dunne laagje cellen naar het bloed van het kind (1).",
+      "score": ["a) veel zuurstof: 1 punt", "b) in de vlokken én door diffusie uit het bloed van de moeder: 1 punt"],
+      "uitleg": "Bij b is 'het bloed mengt' fout: het bloed van moeder en kind mengt nooit. De zuurstof gaat door een dun laagje cellen heen."
+    },
+    {
+      "kop": "De placenta",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Onderzoekers meten de concentratie aminozuren aan beide kanten van het laagje cellen in de placenta. In het bloed van het kind is de concentratie aminozuren hoger dan in het bloed van de moeder.",
+      "tekst": "Leg uit welke vorm van transport nodig is om toch aminozuren naar het kind te krijgen.",
+      "tip": "<b>Leg uit</b> en 2 punten: noem eerst de vorm van transport, en gebruik dan de gegevens uit de tekst om te laten zien <i>waarom</i>. Kijk goed waar de concentratie hoger is.",
+      "antwoord": "Actief transport (1). De aminozuren moeten van een lage concentratie (moeder) naar een hoge concentratie (kind), dus tegen het concentratieverschil in; dat kan niet door diffusie en kost energie (ATP) (1).",
+      "score": ["actief transport: 1 punt", "tegen het concentratieverschil in (van laag naar hoog) / kost energie: 1 punt"],
+      "uitleg": "'Diffusie' krijgt geen punt: diffusie gaat altijd netto van hoog naar laag. Hier zou dat juist van het kind naar de moeder zijn."
+    },
+    {
+      "kop": "Groeien in de baarmoeder",
+      "soort": "mc",
+      "punten": 1,
+      "context": "Een zwangerschap wordt geteld vanaf de eerste dag van de laatste menstruatie. De bevruchting is ongeveer twee weken later. Tot ongeveer week 10 van de zwangerschap worden de organen aangelegd.",
+      "tekst": "Een vrouw is volgens deze telling 8 weken zwanger. Hoe lang is het geleden dat de bevruchting plaatsvond, en hoe heet het kind nu?",
+      "opties": [
+        "8 weken; het is een foetus",
+        "6 weken; het is een embryo",
+        "10 weken; het is een embryo",
+        "6 weken; het is een foetus"
+      ],
+      "juist": 1,
+      "tip": "In elke optie staan <u>twee</u> dingen. Een optie is alleen goed als <i>beide</i> delen kloppen. Reken eerst het getal uit met de tekst, en kies dan pas.",
+      "antwoord": "B",
+      "uitleg": "8 weken min de 2 weken vóór de bevruchting = 6 weken. In week 8 worden de organen nog aangelegd, dus het heet nog een embryo. Foetus heet het pas vanaf ongeveer week 10."
+    },
+    {
+      "kop": "Weeën en melk",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Komt een bevalling niet goed op gang, dan kan een arts de vrouw een infuus met oxytocine geven. Daarna worden de weeën vaak vanzelf steeds sterker, ook als de arts de hoeveelheid in het infuus niet verhoogt.",
+      "tekst": "Verklaar waarom de weeën vanzelf steeds sterker worden. Gebruik in je antwoord het begrip positieve terugkoppeling.",
+      "tip": "<b>Verklaar</b> + <b>gebruik het begrip</b>: het woord <i>positieve terugkoppeling</i> moet erin staan. Beschrijf de lus rond: van wee naar … en weer terug naar een wee.",
+      "antwoord": "Een wee duwt het hoofd van het kind harder tegen de baarmoederhals; zintuigcellen meten die rek en sturen impulsen naar de hersenen (1). De hypofyse geeft dan zelf meer oxytocine af, waardoor de volgende wee sterker wordt: dit is positieve terugkoppeling (1).",
+      "score": ["wee → meer druk / rek op de baarmoederhals → impulsen naar de hersenen: 1 punt", "hypofyse maakt meer oxytocine → sterkere wee, benoemd als positieve terugkoppeling: 1 punt"],
+      "uitleg": "Alleen 'oxytocine geeft weeën' verklaart niet waarom ze <i>sterker</i> worden. Het punt zit in de lus: de wee zorgt via de rek zelf voor nog meer oxytocine."
+    },
+    {
+      "kop": "Weeën en melk",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een moeder geeft haar pasgeboren baby borstvoeding. Tijdens het voeden voelt ze krampjes in haar buik: haar baarmoeder trekt samen.",
+      "tekst": "Verklaar hoe het drinken van de baby ervoor zorgt dat de baarmoeder samentrekt.",
+      "tip": "<b>Verklaar</b> = de hele keten, van oorzaak (de baby drinkt) tot gevolg (de baarmoeder trekt samen). Bij 2 punten verwacht de nakijker minstens twee schakels.",
+      "antwoord": "Het zuigen aan de tepel stuurt impulsen naar de hersenen, en de hypofyse geeft oxytocine af (1). Oxytocine laat niet alleen de spiertjes rond de melkklieren samentrekken, maar ook de spieren in de wand van de baarmoeder (1).",
+      "score": ["zuigen → impulsen naar de hersenen → hypofyse geeft oxytocine af: 1 punt", "oxytocine laat (ook) de spieren in de baarmoederwand samentrekken: 1 punt"],
+      "uitleg": "Prolactine is hier fout: dat zorgt voor het <i>maken</i> van melk, niet voor samentrekken. Je moet het hormoon kiezen dat spieren laat samentrekken."
+    }
+  ]
+}

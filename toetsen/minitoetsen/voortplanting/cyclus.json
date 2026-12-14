@@ -1,0 +1,130 @@
+{
+  "thema": "Voortplanting",
+  "film": "De cyclus",
+  "href": "films/voortplanting/cyclus/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "De rem",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Wat is negatieve terugkoppeling?",
+      "opties": [
+        "Een hormoon remt het signaal dat zijn eigen aanmaak veroorzaakt.",
+        "Een hormoon versterkt het signaal dat zijn eigen aanmaak veroorzaakt.",
+        "Een hormoon wordt in de darm afgebroken voordat het kan werken.",
+        "Een hormoon remt een orgaan dat niets met zijn eigen aanmaak te maken heeft."
+      ],
+      "juist": 0,
+      "tip": "Bij een definitievraag lijken de opties vaak op elkaar. Lees ze allemaal en let op het werkwoord (<i>remt</i> of <i>versterkt</i>) en op de woorden <i>eigen aanmaak</i>.",
+      "antwoord": "A",
+      "uitleg": "Bij negatieve terugkoppeling remt een signaal zijn eigen oorzaak, zoals testosteron dat de hypothalamus en hypofyse remt. B beschrijft positieve terugkoppeling."
+    },
+    {
+      "kop": "De rem",
+      "soort": "open",
+      "punten": 2,
+      "regels": 0,
+      "tekst": "Vul de tabel in: noem bij elk hormoon het orgaan of de structuur die het maakt bij een vrouw.<br><table style='border-collapse:collapse;margin-top:2mm;width:100%'><tr><th style='border:1px solid #8a93a8;padding:1.5mm 2mm;text-align:left;width:35%'>hormoon</th><th style='border:1px solid #8a93a8;padding:1.5mm 2mm;text-align:left'>gemaakt door</th></tr><tr><td style='border:1px solid #8a93a8;padding:2.5mm 2mm'>FSH</td><td style='border:1px solid #8a93a8'></td></tr><tr><td style='border:1px solid #8a93a8;padding:2.5mm 2mm'>LH</td><td style='border:1px solid #8a93a8'></td></tr><tr><td style='border:1px solid #8a93a8;padding:2.5mm 2mm'>oestrogeen</td><td style='border:1px solid #8a93a8'></td></tr><tr><td style='border:1px solid #8a93a8;padding:2.5mm 2mm'>progesteron (na de eisprong)</td><td style='border:1px solid #8a93a8'></td></tr></table>",
+      "tip": "Bij een tabel: vul <u>elk</u> vak in, ook als je twijfelt. Lees de kop van de kolom goed: er wordt gevraagd <i>waar</i> het hormoon gemaakt wordt, niet wat het doet.",
+      "antwoord": "FSH: hypofyse · LH: hypofyse · oestrogeen: (groeiende) follikels in de eierstok ('eierstok' ook goed) · progesteron: het gele lichaam (in de eierstok).",
+      "score": [
+        "4 goed: 2 punten",
+        "2 of 3 goed: 1 punt"
+      ],
+      "uitleg": "'Eierstok' bij progesteron is net te weinig: na de eisprong komt het uit het <i>gele lichaam</i>, wat er van de follikel overblijft. Schrijf niet wat het hormoon doet; daar werd niet naar gevraagd."
+    },
+    {
+      "kop": "De rem",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bij een man worden door een ziekte beide zaadballen verwijderd. Hij krijgt (nog) geen testosteron als medicijn. Een arts meet een paar weken later het LH in zijn bloed.",
+      "tekst": "Is het LH in zijn bloed gestegen, gelijk gebleven of gedaald? Leg je antwoord uit.",
+      "tip": "Eerst kiezen, dan uitleggen. Schrijf je keuze in de eerste zin. Vraag je daarna af: wat <i>doet</i> testosteron normaal met de hypofyse, en wat gebeurt er als het wegvalt?",
+      "antwoord": "Gestegen (1). Normaal remt testosteron de hypothalamus en de hypofyse (negatieve terugkoppeling). Zonder zaadballen is er geen testosteron meer, dus valt de rem weg en maakt de hypofyse meer LH (1).",
+      "score": [
+        "gestegen: 1 punt (alleen met juiste uitleg)",
+        "testosteron remt normaal hypothalamus/hypofyse; zonder testosteron valt de rem weg: 1 punt"
+      ],
+      "uitleg": "Veel leerlingen denken: geen zaadballen, dan ook geen LH nodig, dus het daalt. Maar de hypofyse 'weet' niet dat de zaadballen weg zijn: hij merkt alleen dat de rem weg is."
+    },
+    {
+      "kop": "Van rem naar gaspedaal",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Bij welk moment in de cyclus is er sprake van <b>positieve</b> terugkoppeling?",
+      "opties": [
+        "het dalen van het FSH als de follikels oestrogeen gaan maken",
+        "het stijgen van het FSH na het afsterven van het gele lichaam",
+        "het snel stijgen van het LH vlak voor de eisprong",
+        "het dalen van het LH en FSH door progesteron na de eisprong"
+      ],
+      "juist": 2,
+      "tip": "Het woord <b>positieve</b> is vetgedrukt: alle opties gaan over terugkoppeling, maar je zoekt die ene waarbij een signaal zichzelf <i>versterkt</i>.",
+      "antwoord": "C",
+      "uitleg": "Lang hoog oestrogeen zet de hypofyse juist aan tot meer LH, en LH jaagt de follikel weer aan: het signaal versterkt zichzelf tot de LH-piek. A en D zijn remmen (negatief); bij B valt een rem weg."
+    },
+    {
+      "kop": "Van rem naar gaspedaal",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Onderzoekers geven vrouwen aan het begin van de cyclus extra oestrogeen.<br>Proef 1: één keer een kleine hoeveelheid. Het LH in het bloed <b>daalt</b>.<br>Proef 2: drie dagen achter elkaar een grote hoeveelheid. Het LH in het bloed <b>stijgt sterk</b>.",
+      "tekst": "Verklaar het verschil tussen de uitkomst van proef 1 en proef 2.",
+      "tip": "<b>Verklaar het verschil</b> = zeg iets over <u>beide</u> proeven. Lees de context nog eens en onderstreep wat er per proef anders is (hoeveelheid en hoe lang).",
+      "antwoord": "Bij weinig oestrogeen remt oestrogeen de hypofyse (negatieve terugkoppeling), dus daalt het LH (1). Is het oestrogeen hoog genoeg en blijft het een tijdje hoog, dan slaat het effect om: oestrogeen zet de hypofyse juist aan tot LH maken (positieve terugkoppeling), dus stijgt het LH (1).",
+      "score": [
+        "proef 1: weinig oestrogeen remt de hypofyse / negatieve terugkoppeling: 1 punt",
+        "proef 2: hoog én lang genoeg oestrogeen zet de hypofyse aan / positieve terugkoppeling: 1 punt"
+      ],
+      "uitleg": "Alleen 'in proef 2 is er meer oestrogeen' is geen verklaring. Je moet laten zien dat hetzelfde hormoon de hypofyse óf remt óf aanzet, afhankelijk van hoeveel en hoe lang."
+    },
+    {
+      "kop": "Na de overgang",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Rond haar vijftigste komt een vrouw in de overgang. Dan zijn er geen follikels meer over in haar eierstokken. Bij vrouwen na de overgang is het FSH in het bloed veel hoger dan bij jonge vrouwen.",
+      "tekst": "Verklaar waardoor het FSH na de overgang zo hoog is. Gebruik in je antwoord het begrip negatieve terugkoppeling.",
+      "tip": "Er staat <b>gebruik het begrip</b>: <i>negatieve terugkoppeling</i> moet letterlijk in je antwoord staan. Begin bij wat de context zegt (geen follikels) en werk stap voor stap naar het FSH.",
+      "antwoord": "Zonder follikels maken de eierstokken (bijna) geen oestrogeen meer (1). Normaal remt oestrogeen de hypofyse door negatieve terugkoppeling; die rem valt nu weg, dus maakt de hypofyse veel FSH (1).",
+      "score": [
+        "geen follikels, dus (bijna) geen oestrogeen: 1 punt",
+        "de rem (negatieve terugkoppeling) op de hypofyse valt weg, dus FSH stijgt: 1 punt"
+      ],
+      "uitleg": "'Het lichaam probeert de eierstokken aan te zetten' is een doel, geen verklaring. Biologisch: de hypofyse merkt alleen dat er geen oestrogeen meer is dat hem remt."
+    },
+    {
+      "kop": "Een langere cyclus",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "De cyclus van Lotte duurt steeds 32 dagen. Na de eisprong leeft het gele lichaam bij haar steeds even lang. Van de eisprong tot de eerste dag van haar volgende menstruatie duurt het steeds 14 dagen.",
+      "tekst": "Op welke dag van haar cyclus heeft Lotte ongeveer haar eisprong? Licht je antwoord toe met een berekening.",
+      "tip": "<b>Licht toe met een berekening</b> = schrijf de som op, niet alleen de uitkomst. Lees goed welk getal over de héle cyclus gaat en welk getal over het stuk <i>na</i> de eisprong.",
+      "antwoord": "Rond dag 18 (1). Na de eisprong duurt het steeds 14 dagen tot de volgende menstruatie. Dus 32 − 14 = 18: de eisprong valt rond dag 18 (1).",
+      "score": [
+        "berekening met de vaste 14 dagen na de eisprong (32 − 14, of 33 − 14): 1 punt",
+        "rond dag 18 (18 of 19 goed): 1 punt"
+      ],
+      "uitleg": "De valkuil: de eisprong altijd 'in het midden' leggen (dag 16) of op dag 14 zoals in het schoolvoorbeeld. Het deel <i>na</i> de eisprong ligt vast; een langere cyclus betekent dat het deel <i>vóór</i> de eisprong langer duurt."
+    },
+    {
+      "kop": "Een pil met één hormoon",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Er bestaat een pil die alleen nagemaakt progesteron bevat, zonder oestrogeen. Een vrouw slikt deze pil elke dag, zonder stopweek.",
+      "tekst": "a) Leg uit hoe het nagemaakte progesteron de eisprong kan tegenhouden.<br>b) Soms komt er bij deze pil toch een eisprong. Beschrijf hoe het nagemaakte progesteron dan nog een zwangerschap kan voorkomen.",
+      "tip": "Twee vragen: <b>a)</b> en <b>b)</b>, elk 1 punt. Let op het verschil: bij a <i>wordt</i> de eisprong tegengehouden, bij b is er <i>wel</i> een eisprong. Je zoekt dus twee verschillende werkingen.",
+      "antwoord": "a) Het nagemaakte progesteron remt de hypofyse en houdt het omslaan naar positieve terugkoppeling tegen, zodat de LH-piek uitblijft, en dus ook de eisprong (1).<br>b) Het maakt het slijm in de baarmoederhals taai, zodat zaadcellen er moeilijk doorheen komen (1).",
+      "score": [
+        "a) remt de hypofyse / geen LH-piek, dus geen eisprong: 1 punt",
+        "b) taai slijm in de baarmoederhals houdt zaadcellen tegen: 1 punt"
+      ],
+      "uitleg": "Bij a is 'het remt de hormonen' te vaag: noem welke klier geremd wordt of welke piek uitblijft. Bij b helpt de werking van a niet meer, want er is al een eisprong: je hebt dus een tweede werking nodig."
+    }
+  ]
+}

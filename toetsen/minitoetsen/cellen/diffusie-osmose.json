@@ -1,0 +1,128 @@
+{
+  "thema": "Cellen",
+  "film": "Diffusie en osmose",
+  "href": "films/cellen/diffusie-osmose/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Deeltjes in beweging",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over diffusie is <b>juist</b>?",
+      "opties": [
+        "Bij diffusie bewegen alle deeltjes van een hoge naar een lage concentratie.",
+        "Bij diffusie verplaatsen zich netto meer deeltjes van een hoge naar een lage concentratie.",
+        "Bij evenwicht staan de deeltjes stil.",
+        "Diffusie gaat sneller bij een lagere temperatuur."
+      ],
+      "juist": 1,
+      "tip": "Bij meerkeuze: lees <u>alle</u> opties voordat je kiest. Let op kleine woorden als <i>alle</i>, <i>netto</i> en <i>stil</i>: die maken een zin vaak net fout of net goed.",
+      "antwoord": "B",
+      "uitleg": "Elk deeltje beweegt kriskras, dus niet <i>alle</i> deeltjes gaan van hoog naar laag (A fout). Het woord <i>netto</i> maakt B juist. Bij evenwicht bewegen de deeltjes gewoon door (C fout), en warmte maakt diffusie juist sneller (D fout)."
+    },
+    {
+      "kop": "Deeltjes in beweging",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "tekst": "Noem <b>twee</b> factoren waardoor diffusie sneller gaat.",
+      "tip": "<b>Noem</b> = alleen opschrijven, geen uitleg nodig. Er staat <b>twee</b>, en de vraag is 2 punten waard: schrijf precies twee dingen op. Schrijf je er drie en is één fout, dan kan dat een punt kosten.",
+      "antwoord": "Twee van: een hogere temperatuur · een groter concentratieverschil · een groter oppervlak · een kleinere afstand.",
+      "score": [
+        "per juiste factor 1 punt"
+      ],
+      "uitleg": "Je hoeft niet uit te leggen waarom. Let op dat je de richting noemt: niet 'de temperatuur', maar 'een <i>hogere</i> temperatuur'."
+    },
+    {
+      "kop": "Waarom zeesla zo dun is",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Zeesla is een groen zeewier dat in de Waddenzee groeit. Het blad is maar twee cellagen dik en heeft geen vaten. Elke cel neemt koolstofdioxide en mineralen rechtstreeks op uit het zeewater, door diffusie.",
+      "tekst": "Leg uit waarom een zeewier zonder vaten, zoals zeesla, zo dun moet zijn.",
+      "tip": "<b>Leg uit</b> = laat zien hoe het ene tot het andere leidt. Gebruik het woord uit de tekst dat over de stof gaat (<i>diffusie</i>). Bij 2 punten verwacht de nakijker twee stappen: 1) wat dun zijn doet, 2) waarom dat nodig is.",
+      "antwoord": "Doordat het blad zo dun is, is de afstand van het zeewater tot elke cel klein (1). Diffusie gaat alleen snel over korte afstanden, dus zo krijgen alle cellen op tijd genoeg koolstofdioxide en mineralen (1).",
+      "score": [
+        "afstand van zeewater tot de cellen is klein: 1 punt",
+        "diffusie is alleen over korte afstand snel genoeg / anders krijgen binnenste cellen te weinig: 1 punt"
+      ],
+      "uitleg": "Een antwoord als 'omdat het geen vaten heeft' herhaalt alleen de vraag. Het punt zit in de koppeling <i>dun → korte afstand → diffusie snel genoeg</i>."
+    },
+    {
+      "kop": "Door het membraan",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke stof kan het <b>minst</b> makkelijk zelf door de dubbele laag fosfolipiden van een celmembraan?",
+      "opties": [
+        "zuurstof (O<sub>2</sub>)",
+        "koolstofdioxide (CO<sub>2</sub>)",
+        "een kaliumion (K<sup>+</sup>)",
+        "een klein vetoplosbaar molecuul"
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>minst</b>: je zoekt de stof die er juist <i>niet</i> goed door komt. Omcirkel zulke woorden voordat je antwoordt.",
+      "antwoord": "C",
+      "uitleg": "Midden in het membraan zit een laag vet. Kleine stoffen die goed in vet oplossen (O<sub>2</sub>, CO<sub>2</sub>) gaan er zo doorheen. Een ion heeft een lading en komt niet door de vetlaag, hoe klein het ook is."
+    },
+    {
+      "kop": "Door het membraan",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Glucose komt een rode bloedcel binnen door gefaciliteerde diffusie. Een zenuwcel pompt natriumionen naar buiten door actief transport.<br>Beschrijf <b>twee</b> verschillen tussen gefaciliteerde diffusie en actief transport.",
+      "tip": "<b>Beschrijf een verschil</b> = noem bij elk verschil <u>beide</u> kanten. Dus niet alleen 'actief transport kost ATP', maar: 'actief transport kost ATP, gefaciliteerde diffusie niet'.",
+      "antwoord": "1) Gefaciliteerde diffusie gaat van hoge naar lage concentratie, actief transport kan tegen het concentratieverschil in (1). 2) Actief transport kost energie/ATP, gefaciliteerde diffusie niet (1).",
+      "score": [
+        "richting (met / tegen het concentratieverschil) met beide kanten: 1 punt",
+        "wel / geen ATP met beide kanten: 1 punt"
+      ],
+      "uitleg": "Een veelgemaakte fout: 'bij actief transport is een eiwit nodig'. Dat is waar, maar bij gefaciliteerde diffusie ook. Dat is dus geen verschil."
+    },
+    {
+      "kop": "Aardbeien met suiker",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Iemand snijdt aardbeien in stukjes en strooit er suiker over. Na een halfuur ligt er een laagje rood sap in de bak. Er is geen water toegevoegd.",
+      "tekst": "Verklaar waar het sap vandaan komt. Gebruik in je antwoord het begrip osmotische waarde.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak en de redenering. Er staat <b>gebruik het begrip</b>: dat woord moet echt in je antwoord staan, anders mis je een punt.",
+      "antwoord": "De suiker lost op in het vocht op de aardbeien, waardoor buiten de cellen de osmotische waarde hoger wordt dan in de cellen (1). Door osmose gaat water uit de cellen naar buiten; dat is het sap (1).",
+      "score": [
+        "buiten hogere osmotische waarde dan in de cellen: 1 punt",
+        "water gaat (door osmose) de cellen uit: 1 punt"
+      ],
+      "uitleg": "Schrijf niet 'de suiker trekt water aan': dat is geen biologische verklaring. Noem de vergelijking (buiten hoger dan binnen) en de richting van het water."
+    },
+    {
+      "kop": "Tellen in deeltjes",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een U-buis is in het midden afgesloten met een membraan dat water doorlaat, maar geen zout en geen glucose.<br>Links: een oplossing van 0,2 mol keukenzout (NaCl) per liter.<br>Rechts: een oplossing van 0,3 mol glucose per liter.",
+      "tekst": "Naar welke kant gaat netto water? Licht je antwoord toe.",
+      "tip": "<b>Licht toe</b> = geef je antwoord <u>en</u> waarom. Bij getallen: schrijf je tussenstap op. Een kale 'links' zonder toelichting levert hier geen punten op.",
+      "antwoord": "Naar links (1). NaCl valt uiteen in Na<sup>+</sup> en Cl<sup>&minus;</sup>: links 0,4 mol deeltjes per liter, rechts 0,3. Links is de osmotische waarde dus hoger (1).",
+      "score": [
+        "NaCl geeft twee deeltjes, dus links 0,4 tegen rechts 0,3: 1 punt",
+        "conclusie: water gaat naar links: 1 punt (alleen met juiste toelichting)"
+      ],
+      "uitleg": "De valkuil: alleen naar de getallen 0,2 en 0,3 kijken. Je telt <i>deeltjes</i>, niet moleculen."
+    },
+    {
+      "kop": "Een infuus",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een infuus bevat meestal 9 gram zout per liter. Dat heeft ongeveer dezelfde osmotische waarde als bloed. Stel dat een verpleegkundige per ongeluk een zak pakt met 4 gram zout per liter.",
+      "tekst": "a) Is deze oplossing isotonisch, hypotonisch of hypertonisch ten opzichte van bloed?<br>b) Beschrijf wat er gebeurt met rode bloedcellen die in deze oplossing komen.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden. Zet ze apart onder elkaar met de letter ervoor. Bij b staat <b>beschrijf</b>: zeg wat er met de cel gebeurt, in de goede volgorde.",
+      "antwoord": "a) Hypotonisch (1).<br>b) Water gaat de rode bloedcellen in, ze zwellen op en kunnen barsten, want ze hebben geen celwand (1).",
+      "score": [
+        "a) hypotonisch: 1 punt",
+        "b) water gaat de cel in én de cel zwelt / barst: 1 punt"
+      ],
+      "uitleg": "Hypo = lager (lagere osmotische waarde dan de cel), hyper = hoger. Een plantencel zou niet barsten: die heeft een celwand die terugduwt."
+    }
+  ]
+}

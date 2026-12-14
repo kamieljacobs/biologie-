@@ -1,0 +1,129 @@
+{
+  "thema": "Voortplanting",
+  "film": "Sekse, gender en diversiteit",
+  "href": "films/voortplanting/4-sekse-gender-diversiteit.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Laag voor laag",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Wat bepaalt bij de mens of de aanleg van de geslachtsklieren uitgroeit tot een zaadbal?",
+      "opties": [
+        "testosteron uit de bijnieren",
+        "het aantal X-chromosomen",
+        "de temperatuur in de baarmoeder",
+        "het SRY-gen"
+      ],
+      "juist": 3,
+      "tip": "Bij meerkeuze: lees <u>alle</u> opties voordat je kiest. Let op het woord <i>bepaalt</i>: je zoekt het allereerste startsein, niet iets wat later pas gebeurt.",
+      "antwoord": "D",
+      "uitleg": "Het SRY-gen op het Y-chromosoom zet de aanleg om tot een zaadbal. Testosteron komt pas daarna, uit de zaadballen zelf (A fout). Het aantal X-chromosomen bepaalt het niet: iemand met XXY krijgt ook zaadballen (B fout). De temperatuur beslist bij sommige reptielen, niet bij de mens (C fout)."
+    },
+    {
+      "kop": "Laag voor laag",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Leg uit waarom de zaadcel bepaalt of een kind XX of XY heeft, en niet de eicel.",
+      "tip": "<b>Leg uit</b> = laat zien hoe het werkt. De vraag noemt <u>twee</u> cellen (zaadcel én eicel): zeg bij allebei welk geslachtschromosoom erin kan zitten.",
+      "antwoord": "Een eicel bevat altijd een X-chromosoom (1). Een zaadcel bevat een X of een Y; welke zaadcel de eicel bevrucht, bepaalt dus of het kind XX of XY wordt (1).",
+      "score": [
+        "eicel heeft altijd een X: 1 punt",
+        "zaadcel heeft een X of een Y, dus die maakt het verschil: 1 punt"
+      ],
+      "uitleg": "Alleen 'de vader heeft een Y' is te weinig: je moet laten zien dat de eicel <i>geen</i> keuze geeft en de zaadcel <i>wel</i>."
+    },
+    {
+      "kop": "Laag voor laag",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welk kenmerk is <b>geen</b> secundair geslachtskenmerk?",
+      "opties": [
+        "baardgroei",
+        "borsten",
+        "zaadballen",
+        "een lage stem"
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>geen</b>: drie opties zijn wél een secundair geslachtskenmerk. Je zoekt de uitzondering.",
+      "antwoord": "C",
+      "uitleg": "Zaadballen zijn geslachtsorganen: een primair geslachtskenmerk, aangelegd vóór de geboorte. Baardgroei, borsten en een lage stem ontstaan pas in de puberteit: secundaire geslachtskenmerken."
+    },
+    {
+      "kop": "Als een laag anders loopt",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Bij een embryo met XY werken het SRY-gen en testosteron gewoon. Alleen het hormoon dat de aanleg van baarmoeder en eileiders laat verdwijnen, werkt niet.",
+      "tekst": "Leg uit welke inwendige en uitwendige geslachtsorganen dit kind krijgt.",
+      "tip": "Lees de context zin voor zin: wat werkt <u>wel</u>, wat werkt <u>niet</u>? Werk dan laag voor laag. De vraag noemt <b>inwendig</b> én <b>uitwendig</b>: zeg iets over allebei.",
+      "antwoord": "Door het SRY-gen ontstaan zaadballen, en door testosteron ontstaan een penis en balzak (1). Omdat het hormoon niet werkt, verdwijnt de aanleg van baarmoeder en eileiders niet: het kind heeft óók een baarmoeder en eileiders (1).",
+      "score": [
+        "zaadballen en mannelijke uitwendige geslachtsorganen, met reden (SRY / testosteron): 1 punt",
+        "ook baarmoeder en eileiders, want die aanleg verdwijnt niet: 1 punt"
+      ],
+      "uitleg": "De valkuil: denken dat het kind 'een meisje wordt' omdat er iets niet werkt. Alleen één hormoon valt uit; de andere lagen lopen gewoon door. Je moet dus beide dingen tegelijk noemen."
+    },
+    {
+      "kop": "Als een laag anders loopt",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "De tabel beschrijft vier personen.<br><br><b>persoon</b> · <b>chromosomen</b> · <b>bijzonderheid</b><br>1 · XY · alles werkt normaal<br>2 · XY · het SRY-gen werkt niet<br>3 · XX · een van de X-chromosomen draagt het SRY-gen<br>4 · XY · de receptor voor testosteron werkt niet",
+      "tekst": "a) Welke van deze personen hebben zaadballen? Noem de nummers.<br>b) Bij welke van deze personen ontwikkelen de uitwendige geslachtsorganen zich als die van een meisje? Noem de nummers.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden. Er kunnen bij elke vraag <u>meerdere</u> nummers goed zijn. Zoek bij a de laag van het SRY-gen, bij b de laag van de hormonen.",
+      "antwoord": "a) Persoon 1, 3 en 4 (1).<br>b) Persoon 2 en 4 (1).",
+      "score": [
+        "a) 1, 3 en 4 (alle drie, geen andere): 1 punt",
+        "b) 2 en 4 (allebei, geen andere): 1 punt"
+      ],
+      "uitleg": "Persoon 4 is de lastigste: die heeft wel zaadballen die testosteron maken, maar de cellen reageren er niet op. Daarom staat 4 bij a én bij b. Bij persoon 3 telt het SRY-gen, niet het aantal X-chromosomen."
+    },
+    {
+      "kop": "Als een laag anders loopt",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Onderzoekers brachten het SRY-gen van een muis in de bevruchte eicel van een vrouwelijk muizenembryo (XX). De muis die geboren werd, had zaadballen en gedroeg zich als een mannetje. Maar in de zaadballen werden geen zaadcellen gemaakt.",
+      "tekst": "Verklaar beide uitkomsten: waarom ontstonden er wél zaadballen, en waarom geen zaadcellen? Gebruik in je antwoord het begrip <i>cascade</i>.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak. De vraag vraagt naar <u>twee</u> uitkomsten: geef voor elke uitkomst een aparte zin. Het begrip <i>cascade</i> moet er echt in staan.",
+      "antwoord": "Het SRY-gen zet andere genen aan (zoals SOX9), die weer andere genen aanzetten: een cascade die de aanleg tot zaadbal laat uitgroeien (1). Voor het maken van zaadcellen zijn ook andere genen van het Y-chromosoom nodig, en die heeft deze XX-muis niet (1).",
+      "score": [
+        "SRY start een cascade van genen → zaadbal: 1 punt",
+        "zaadcelvorming heeft ook andere Y-genen nodig, die ontbreken: 1 punt"
+      ],
+      "uitleg": "Veel leerlingen schrijven alleen 'want SRY maakt een mannetje'. Dat verklaart de zaadballen, maar niet waarom er geen zaadcellen zijn. Daarvoor moet je weten dat SRY niet het enige belangrijke gen op het Y-chromosoom is."
+    },
+    {
+      "kop": "Sekse bij dieren",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bij de mississippialligator bepaalt de temperatuur in het nest of een ei een mannetje of een vrouwtje wordt. Uit eieren in een nest van rond de 33 °C komen vooral mannetjes, uit eieren in een nest van rond de 30 °C vooral vrouwtjes. Door klimaatverandering worden de nesten in sommige gebieden warmer: steeds vaker rond de 33 °C.",
+      "tekst": "Leg uit welk probleem dit op den duur kan geven voor de voortplanting van de alligators in die gebieden.",
+      "tip": "<b>Leg uit</b> = maak een ketting van oorzaak naar gevolg. Begin bij <i>warmer zand</i> en eindig bij <i>voortplanting</i>. Twee punten = twee schakels.",
+      "antwoord": "Uit warmere nesten komen vooral mannetjes (1). Er worden dan te weinig vrouwtjes geboren, en alleen vrouwtjes leggen eieren, dus er komen minder nakomelingen (1).",
+      "score": [
+        "warmer → vooral mannetjes: 1 punt",
+        "te weinig vrouwtjes → minder eieren / minder nakomelingen: 1 punt"
+      ],
+      "uitleg": "Stop niet bij 'er komen meer mannetjes'. De vraag gaat over de <i>voortplanting</i>: je moet nog één stap verder, naar het tekort aan vrouwtjes die eieren leggen."
+    },
+    {
+      "kop": "Sekse en gender",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Intersekse en transgender worden soms door elkaar gehaald.<br>Beschrijf het verschil tussen intersekse en transgender.",
+      "tip": "<b>Beschrijf het verschil</b> = zeg bij <u>beide</u> begrippen waar het over gaat. Een tip: het ene begrip gaat over het lichaam, het andere niet.",
+      "antwoord": "Intersekse: het lichaam (chromosomen, geslachtsklieren, hormonen of geslachtsorganen) past niet in het standaardplaatje van man of vrouw (1). Transgender: iemands genderidentiteit, hoe iemand zichzelf ervaart, past niet bij de sekse die bij de geboorte is vastgesteld (1).",
+      "score": [
+        "intersekse gaat over het lichaam / de biologische sekse: 1 punt",
+        "transgender gaat over genderidentiteit die niet past bij de sekse bij de geboorte: 1 punt"
+      ],
+      "uitleg": "Alleen 'bij transgender voel je je anders' is te vaag: noem het begrip <i>genderidentiteit</i> en waarmee die niet overeenkomt. En let op: seksuele oriëntatie (op wie je valt) is weer iets anders dan allebei."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "thema": "Cellen",
+  "film": "Celorganellen",
+  "href": "films/cellen/celorganellen/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Twee soorten cellen",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welk onderdeel vind je <b>zowel</b> in een bacterie <b>als</b> in een cel van je eigen lichaam?",
+      "opties": [
+        "een celkern",
+        "ribosomen",
+        "mitochondriën",
+        "een golgisysteem"
+      ],
+      "juist": 1,
+      "tip": "Er staat <b>zowel … als</b>: het onderdeel moet in <u>allebei</u> de cellen zitten. Kijk bij elke optie eerst: heeft een bacterie dit?",
+      "antwoord": "B",
+      "uitleg": "Een bacterie is een prokaryoot: geen kern en geen organellen met een membraan. Hij heeft wel losse ribosomen. Kern, mitochondriën en golgisysteem vind je alleen in eukaryote cellen."
+    },
+    {
+      "kop": "Plant en dier",
+      "soort": "open",
+      "punten": 2,
+      "regels": 3,
+      "tekst": "Noem <b>drie</b> onderdelen die een plantencel wel heeft en een dierlijke cel niet.",
+      "tip": "<b>Noem</b> = alleen opschrijven, geen uitleg. Er staat <b>drie</b>: schrijf er precies drie op, onder elkaar. Een onderdeel dat in <u>allebei</u> zit, telt niet.",
+      "antwoord": "Celwand · chloroplasten (bladgroenkorrels) · een grote vacuole.",
+      "score": [
+        "drie goed: 2 punten",
+        "twee goed: 1 punt"
+      ],
+      "uitleg": "Mitochondriën zijn een veelgemaakte fout: een plantencel heeft die ook, want elke plantencel verbrandt glucose. Ook een celmembraan heeft een plantencel gewoon, ónder de celwand."
+    },
+    {
+      "kop": "Van bouwtekening tot product",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Kliercellen in de borst maken bij een moeder die borstvoeding geeft melkeiwitten. Die eiwitten komen buiten de cel terecht, in de melk.",
+      "tekst": "Beschrijf de route van een melkeiwit vanaf het ribosoom tot buiten de cel. Noem de organellen in de goede volgorde en gebruik het begrip <i>exocytose</i>.",
+      "tip": "<b>Beschrijf een route</b> = schrijf de stappen in de goede volgorde op, bijvoorbeeld met pijlen (→). Er staat <b>gebruik het begrip</b>: dat woord moet in je antwoord staan.",
+      "antwoord": "Ribosoom op het ruw ER → het eiwit gaat het ruw ER in en wordt gevouwen → in een blaasje naar het golgisysteem, dat het bewerkt, sorteert en verpakt (1) → een blaasje versmelt met het celmembraan en de inhoud komt buiten: exocytose (1).",
+      "score": [
+        "ruw ER → golgisysteem in de goede volgorde: 1 punt",
+        "blaasje versmelt met het celmembraan = exocytose: 1 punt"
+      ],
+      "uitleg": "Een losse rij woorden zonder volgorde levert weinig op: de nakijker kijkt of het golgisysteem <i>na</i> het ER komt. 'Het eiwit gaat door het membraan heen' is fout: het blaasje <i>versmelt</i> met het membraan."
+    },
+    {
+      "kop": "Glad ER in de lever",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Artsen onderzochten levercellen van mensen die al lange tijd een bepaald medicijn slikken. In die levercellen zat veel meer glad ER dan bij mensen die het medicijn niet slikken.",
+      "tekst": "Verklaar waarom deze levercellen meer glad ER hebben.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak en de redenering. Bedenk eerst: welke taak van glad ER past bij de lever? Bij 2 punten: noem die taak (1) en koppel hem aan het medicijn (2).",
+      "antwoord": "Glad ER ontgift stoffen (1). Het medicijn moet steeds afgebroken/onschadelijk gemaakt worden; met meer glad ER kan de levercel meer van die stof ontgiften (1).",
+      "score": [
+        "glad ER ontgift stoffen: 1 punt",
+        "meer medicijn om te ontgiften → meer glad ER nodig: 1 punt"
+      ],
+      "uitleg": "Glad ER maakt ook vetten, maar dat verklaart deze situatie niet. Verwar het niet met ruw ER: dat heeft ribosomen en maakt eiwitten voor buiten de cel."
+    },
+    {
+      "kop": "Energie voor het vliegen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een bij slaat ongeveer 200 keer per seconde met haar vleugels. Onder de elektronenmicroscoop zie je dat haar vliegspiercellen vol mitochondriën zitten. Het binnenmembraan van die mitochondriën is sterk geplooid.",
+      "tekst": "Licht toe dat de bouw van deze mitochondriën past bij de functie van de vliegspiercellen.",
+      "tip": "<b>Licht toe</b> = maak de koppeling tussen <i>bouw</i> (de plooien) en <i>functie</i> (vliegen). Het getal 200 hoef je niet te gebruiken in een berekening: het vertelt hoe hard de spier werkt.",
+      "antwoord": "Vliegen kost veel energie, dus de cellen hebben veel ATP nodig (1). De plooien (cristae) vergroten het oppervlak van het binnenmembraan; daarop zitten de eiwitten die ATP maken, dus er kan meer ATP gemaakt worden (1).",
+      "score": [
+        "vliegspiercellen hebben veel ATP/energie nodig: 1 punt",
+        "cristae → groter oppervlak → meer ATP-makende eiwitten / meer ATP: 1 punt"
+      ],
+      "uitleg": "'Mitochondriën maken energie' is te kort en ook niet precies: er komt energie vrij uit de verbranding van glucose, en die wordt vastgelegd in ATP. Het punt zit in de stap <i>plooien → meer oppervlak</i>."
+    },
+    {
+      "kop": "Opruimen",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke uitspraak over lysosomen is <b>onjuist</b>?",
+      "opties": [
+        "Een lysosoom is een blaasje vol afbraakenzymen.",
+        "Binnenin een lysosoom is het zuur.",
+        "De cel gebruikt de bouwstenen van afgebroken afval opnieuw.",
+        "Een lysosoom maakt ATP voor de cel."
+      ],
+      "juist": 3,
+      "tip": "Er staat <b>onjuist</b>: drie zinnen kloppen, je zoekt de ene die niet klopt. Zet achter elke zin een ✓ of ✗.",
+      "antwoord": "D",
+      "uitleg": "ATP ontstaat in de mitochondriën. Een lysosoom breekt alleen af: versleten organellen, kapotte eiwitten en binnengehaalde bacteriën."
+    },
+    {
+      "kop": "Knapperige sla",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een krop sla ligt een paar dagen in de keuken en wordt slap. Iemand legt de blaadjes een halfuur in koud water. Daarna zijn ze weer stevig en knapperig.",
+      "tekst": "Leg uit hoe de blaadjes weer stevig worden. Gebruik de begrippen <i>vacuole</i> en <i>celwand</i>.",
+      "tip": "<b>Leg uit</b> = laat zien hoe het ene tot het andere leidt. Er staan <b>twee</b> begrippen: beide moeten in je antwoord staan. Werk in twee stappen: wat gebeurt er met het water, en wat doet dat met de cel?",
+      "antwoord": "Water komt de cellen in en stroomt de vacuole in, waardoor die groter wordt (1). De vacuole duwt dan van binnen tegen de stevige celwand; door die druk worden de cellen en dus het blad stevig (1).",
+      "score": [
+        "water gaat de vacuole in / vacuole zwelt: 1 punt",
+        "druk van de vacuole tegen de celwand maakt het blad stevig: 1 punt"
+      ],
+      "uitleg": "Vaak schrijven leerlingen alleen 'de cellen nemen water op'. Dat is stap 1. Het punt zit in stap 2: de celwand duwt terug, en die druk maakt de plant stevig. Zonder celwand (zoals bij een dierlijke cel) zou de cel alleen opzwellen."
+    },
+    {
+      "kop": "Drie cellen vergelijken",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Onderzoekers meten in drie soorten cellen welk deel van de cel bestaat uit ruw ER, glad ER en mitochondriën. De getallen zijn verzonnen, maar de verschillen kloppen.<br><table style=\"border-collapse:collapse;margin:6px 0\"><tr><th style=\"border:1px solid #999;padding:3px 8px;text-align:left\">cel</th><th style=\"border:1px solid #999;padding:3px 8px;text-align:center\">ruw ER</th><th style=\"border:1px solid #999;padding:3px 8px;text-align:center\">glad ER</th><th style=\"border:1px solid #999;padding:3px 8px;text-align:center\">mitochondriën</th></tr><tr><td style=\"border:1px solid #999;padding:3px 8px;text-align:left\">P</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">20%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">1%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">5%</td></tr><tr><td style=\"border:1px solid #999;padding:3px 8px;text-align:left\">Q</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">2%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">15%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">8%</td></tr><tr><td style=\"border:1px solid #999;padding:3px 8px;text-align:left\">R</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">1%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">1%</td><td style=\"border:1px solid #999;padding:3px 8px;text-align:center\">35%</td></tr></table>",
+      "tekst": "Eén cel is een hartspiercel, één cel maakt veel steroïdhormonen en één cel maakt veel verteringsenzymen.<br>Noem bij elke letter (P, Q en R) welke cel het is.",
+      "tip": "Bij een <b>tabel</b>: kijk per kolom welke cel er <u>uitspringt</u>. Bedenk bij elk organel wat het maakt. Schrijf drie regels op: P = …, Q = …, R = ….",
+      "antwoord": "P: maakt verteringsenzymen (veel ruw ER) · Q: maakt steroïdhormonen (veel glad ER) · R: hartspiercel (veel mitochondriën).",
+      "score": [
+        "alle drie goed: 2 punten",
+        "één of twee goed: 1 punt"
+      ],
+      "uitleg": "Verteringsenzymen zijn eiwitten voor buiten de cel: die worden op het ruw ER gemaakt. Steroïdhormonen zijn vetachtige stoffen: die maakt het glad ER. Een hartspiercel werkt dag en nacht en heeft veel ATP nodig, dus veel mitochondriën."
+    }
+  ]
+}

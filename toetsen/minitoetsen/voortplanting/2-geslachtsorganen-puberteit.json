@@ -1,0 +1,128 @@
+{
+  "thema": "Voortplanting",
+  "film": "Geslachtsorganen en puberteit",
+  "href": "films/voortplanting/2-geslachtsorganen-puberteit.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Kenmerken van de puberteit",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welk kenmerk is <b>geen</b> secundair geslachtskenmerk?",
+      "opties": [
+        "groei van de borsten",
+        "een lagere stem",
+        "de baarmoeder",
+        "haar onder de oksels"
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>geen</b>: je zoekt het kenmerk dat er <i>niet</i> bij hoort. Omcirkel het woord <i>geen</i> voordat je de opties leest.",
+      "antwoord": "C",
+      "uitleg": "Secundaire geslachtskenmerken ontstaan in de puberteit. De baarmoeder is een geslachtsorgaan dat je al bij je geboorte hebt: een primair geslachtskenmerk."
+    },
+    {
+      "kop": "Het startsein",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Beschrijf hoe de hypothalamus ervoor zorgt dat de zaadballen van een jongen testosteron gaan maken. Noem in je antwoord de hormonen die daarbij een rol spelen.",
+      "tip": "<b>Beschrijf</b> = vertel het in de goede volgorde, van begin tot eind. Begin bij de hypothalamus en eindig bij de zaadballen. Er staat ook <b>noem de hormonen</b>: schrijf hun namen erbij.",
+      "antwoord": "De hypothalamus geeft stoten GnRH af, die naar de hypofyse gaan (1). De hypofyse maakt dan meer FSH en LH; die gaan met het bloed naar de zaadballen en zetten daar cellen aan tot het maken van testosteron (1).",
+      "score": [
+        "hypothalamus → GnRH → hypofyse: 1 punt",
+        "hypofyse → FSH/LH → via het bloed naar de zaadballen → testosteron: 1 punt"
+      ],
+      "uitleg": "Een veelgemaakte fout is de hypofyse overslaan: de hypothalamus stuurt de zaadballen niet zelf aan. Het is een keten van drie stappen: hypothalamus → hypofyse → zaadballen."
+    },
+    {
+      "kop": "Het startsein",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een jongen heeft een aangeboren fout: de receptoren voor LH in zijn zaadballen werken veel minder goed dan normaal. Zijn hypofyse maakt wel gewoon LH. Als hij zeventien is, heeft hij nog geen baardgroei en is zijn stem nog hoog.",
+      "tekst": "Leg uit waardoor hij geen baardgroei en geen lage stem krijgt. Gebruik in je antwoord het begrip receptor.",
+      "tip": "Er staat <b>gebruik het begrip</b>: het woord <i>receptor</i> moet in je antwoord staan. <b>Leg uit</b> met 2 punten = twee stappen: wat gaat er mis in de zaadbal, en wat is daarvan het gevolg?",
+      "antwoord": "LH kan niet binden aan de receptoren in de zaadballen, dus worden de cellen niet aangezet en maken ze (bijna) geen testosteron (1). Testosteron is nodig voor de secundaire geslachtskenmerken zoals baardgroei en een lagere stem (1).",
+      "score": [
+        "LH kan niet aan de receptor binden, dus geen / weinig testosteron: 1 punt",
+        "zonder testosteron geen secundaire geslachtskenmerken (baard, lage stem): 1 punt"
+      ],
+      "uitleg": "Het gaat niet mis in de hersenen: er is gewoon LH. Het signaal komt alleen niet aan, omdat de 'ontvanger' (de receptor) niet werkt."
+    },
+    {
+      "kop": "De weg van een zaadcel",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke volgorde legt een zaadcel af van ontstaan tot zaadlozing?",
+      "opties": [
+        "zaadbal → zaadleider → bijbal → urinebuis",
+        "bijbal → zaadbal → zaadleider → urinebuis",
+        "zaadbal → bijbal → urinebuis → zaadleider",
+        "zaadbal → bijbal → zaadleider → urinebuis"
+      ],
+      "juist": 3,
+      "tip": "De opties lijken erg op elkaar. Vergelijk ze stap voor stap: kijk eerst welke opties goed beginnen, en streep dan af waar de volgorde fout gaat.",
+      "antwoord": "D",
+      "uitleg": "Zaadcellen ontstaan in de zaadbal, rijpen en worden bewaard in de bijbal, en gaan bij een zaadlozing door de zaadleider naar de urinebuis."
+    },
+    {
+      "kop": "De weg van een zaadcel",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Bij een sterilisatie van een man knipt een arts beide zaadleiders door, vlak boven de balzak. Na de ingreep heeft de man nog steeds zaadlozingen, met bijna evenveel sperma als ervoor.",
+      "tekst": "a) Leg uit waarom deze man geen kind meer kan verwekken.<br>b) Verklaar waarom hij toch nog bijna evenveel sperma heeft.",
+      "tip": "Twee vragen: <b>a)</b> en <b>b)</b>, elk 1 punt. Schrijf ze apart op. Bij b helpt het om in gedachten de weg van het sperma te volgen: wat komt er <i>na</i> de knip nog bij?",
+      "antwoord": "a) De zaadcellen uit de zaadballen kunnen niet meer langs de doorgeknipte zaadleiders, dus er zitten geen zaadcellen in het sperma (1).<br>b) Het meeste vocht van sperma komt uit de zaadblaasjes en de prostaat; die komen pas verderop (na de knip) bij de zaadleider en werken gewoon (1).",
+      "score": [
+        "a) zaadcellen kunnen niet langs de knip / geen zaadcellen in het sperma: 1 punt",
+        "b) vocht komt uit zaadblaasjes en prostaat, die na de knip liggen: 1 punt"
+      ],
+      "uitleg": "Bij b is 'zaadcellen zijn maar een klein deel van het sperma' half goed: je moet ook zeggen <i>waar</i> het vocht dan vandaan komt."
+    },
+    {
+      "kop": "Een zaadbal in de buik",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Bij sommige jongens zakt een zaadbal vóór de geboorte niet in de balzak, maar blijft hij in de buik liggen. Als dat niet behandeld wordt, maakt die zaadbal later weinig of geen zaadcellen.",
+      "tekst": "Verklaar waardoor zo'n zaadbal weinig zaadcellen maakt.",
+      "tip": "<b>Verklaar</b> = geef de oorzaak. Vergelijk de plek in de context (de buik) met de normale plek (de balzak): wat is het verschil, en waarom maakt dat uit?",
+      "antwoord": "In de buik is het een paar graden warmer dan in de balzak (1). Voor het maken van zaadcellen is een lagere temperatuur nodig (1).",
+      "score": [
+        "in de buik is het warmer (dan in de balzak): 1 punt",
+        "zaadcellen maken lukt alleen goed bij een lagere temperatuur: 1 punt"
+      ],
+      "uitleg": "'Hij zit op de verkeerde plek' is geen verklaring. Noem het verschil (temperatuur) én waarom dat belangrijk is."
+    },
+    {
+      "kop": "Zaadcellen en eicellen",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "Beschrijf <b>twee</b> verschillen tussen het ontstaan van zaadcellen bij een man en van eicellen bij een vrouw.",
+      "tip": "<b>Beschrijf een verschil</b> = noem bij elk verschil <u>beide</u> kanten. Dus niet alleen 'een man maakt steeds nieuwe zaadcellen', maar ook wat er bij een vrouw gebeurt.",
+      "antwoord": "Twee van:<br>· Een man maakt vanaf de puberteit steeds nieuwe zaadcellen; bij een vrouw zijn alle eicellen al vóór de geboorte aangelegd en komen er geen nieuwe bij (1).<br>· Een man maakt elke dag heel veel zaadcellen; bij een vrouw komt per cyclus meestal maar één eicel vrij (1).<br>· Zaadcellen ontstaan in de zaadballen, eicellen in de eierstokken (1).",
+      "score": [
+        "per verschil met beide kanten genoemd: 1 punt"
+      ],
+      "uitleg": "Een verschil met maar één kant ('eicellen zijn er al vanaf de geboorte') levert geen punt op: de nakijker moet kunnen zien wat er bij de ander anders is."
+    },
+    {
+      "kop": "Een dikke muis",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Onderzoekers hebben muizen die door een fout in hun DNA zelf geen leptine kunnen maken. Deze muizen eten veel en worden erg dik. Toch komen ze niet in de puberteit en krijgen ze geen jongen. Krijgen ze elke dag een injectie met leptine, dan worden ze wel vruchtbaar.",
+      "tekst": "Verklaar waarom deze muizen niet in de puberteit komen, terwijl ze juist heel veel vet hebben.",
+      "tip": "Er zit een tegenstelling in de vraag (<i>terwijl</i>): veel vet, en toch geen puberteit. Je antwoord moet die tegenstelling oplossen. Bedenk wat leptine normaal doorgeeft.",
+      "antwoord": "Normaal maakt vetweefsel leptine, en leptine geeft de hersenen het signaal dat er genoeg energie is opgeslagen: het geeft toestemming voor de puberteit (1). Deze muizen maken geen leptine, dus hun hersenen 'merken' het vet niet en reageren alsof er te weinig reserve is; het startsein (GnRH) komt niet op gang (1).",
+      "score": [
+        "leptine (uit vet) geeft de hersenen het signaal: er is genoeg reserve / toestemming: 1 punt",
+        "zonder leptine komt dat signaal niet aan, dus geen startsein / geen puberteit: 1 punt"
+      ],
+      "uitleg": "Het gaat niet om het vet zelf, maar om het <i>signaal</i> dat het vet maakt. De injectie werkt omdat die het ontbrekende signaal teruggeeft."
+    }
+  ]
+}

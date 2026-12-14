@@ -1,0 +1,117 @@
+{
+  "thema": "Cellen",
+  "film": "Onderzoek doen in de biologie",
+  "href": "films/cellen/onderzoek-doen/index.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "De onderzoekscyclus",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke stap van de onderzoekscyclus komt <b>direct na</b> het opstellen van de hypothese?",
+      "opties": [
+        "resultaten verzamelen",
+        "een conclusie trekken",
+        "een werkplan maken",
+        "een onderzoeksvraag stellen"
+      ],
+      "juist": 2,
+      "tip": "Let op <b>direct na</b>: er zijn meer stappen die later komen, maar je zoekt de eerstvolgende. Loop de cyclus in je hoofd stap voor stap af.",
+      "antwoord": "C",
+      "uitleg": "De volgorde is: waarneming → onderzoeksvraag → hypothese → werkplan → uitvoeren en resultaten → conclusie → discussie. Resultaten komen ook na de hypothese (A), maar niet <i>direct</i>: eerst schrijf je op hoe je gaat testen."
+    },
+    {
+      "kop": "Slakken in het donker",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Een leerling ziet dat slakken in de tuin vaak onder stenen zitten. Ze vraagt zich af of slakken donkere plekken opzoeken. Ze zet 20 slakken in het midden van een grote bak. Over de ene helft van de bak legt ze een zwarte doek, de andere helft blijft licht. Na een uur telt ze hoeveel slakken er in elke helft zitten.",
+      "tekst": "a) Noem de onafhankelijke en de afhankelijke variabele in dit onderzoek.<br>b) Schrijf een verwachting op die bij dit onderzoek past. Gebruik de vorm <i>als … dan …</i>.",
+      "tip": "Twee deelvragen: zet <b>a)</b> en <b>b)</b> apart. Bij a moet je er <u>twee</u> noemen, en zeggen welke welke is. Bij b gaat het om een <i>verwachting</i>: wat je in déze proef zult meten.",
+      "antwoord": "a) Onafhankelijk: licht of donker. Afhankelijk: het aantal slakken in elke helft (1).<br>b) Als slakken donkere plekken opzoeken, dan zitten er na een uur meer slakken onder de doek dan in de lichte helft (1).",
+      "score": ["a) beide variabelen goed en op de goede plek: 1 punt", "b) verwachting met als … dan, die zegt wat je in deze proef meet (meer slakken in de donkere helft): 1 punt"],
+      "uitleg": "Bij b is 'slakken houden van donker' een <i>hypothese</i>: het idee zelf. Een verwachting noemt wat je gaat zien of tellen in de proef."
+    },
+    {
+      "kop": "Slakken in het donker",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Onder de zwarte doek verdampt minder water. Na een uur is de bodem onder de doek vochtiger dan in de lichte helft.",
+      "tekst": "Leg uit waarom de leerling hierdoor geen goede conclusie kan trekken. Gebruik in je antwoord het begrip constante variabele.",
+      "tip": "<b>Leg uit</b> = laat zien hoe het ene tot het andere leidt. Er staat <b>gebruik het begrip</b>: dat woord moet in je antwoord staan. Stap 1: wat er misgaat in de proef. Stap 2: wat dat betekent voor de conclusie.",
+      "antwoord": "Vocht had een constante variabele moeten zijn, maar verschilt nu tussen de twee helften (1). Zitten er meer slakken onder de doek, dan weet je niet of dat komt door het donker of door het vocht (1).",
+      "score": ["vocht(igheid) is geen constante variabele meer / verschilt tussen de helften: 1 punt", "je weet niet of het verschil door licht of door vocht komt: 1 punt"],
+      "uitleg": "Een antwoord als 'de proef is niet eerlijk' is te vaag. Noem welke factor ook verschilt, en dat je het verschil daardoor niet aan het licht kunt toeschrijven. Dit gaat over validiteit: meer slakken nemen lost dit niet op."
+    },
+    {
+      "kop": "Een nieuwe pil tegen hoofdpijn",
+      "soort": "mc",
+      "punten": 1,
+      "context": "Een bedrijf test een nieuwe pil tegen hoofdpijn. Er doen 200 mensen met hoofdpijn mee. De helft krijgt de nieuwe pil. De andere helft, de controlegroep, krijgt een pil die er precies zo uitziet, maar zonder werkzame stof: een placebo.",
+      "tekst": "Waarom krijgt de controlegroep een placebo, en niet helemaal niets?",
+      "opties": [
+        "Zo krijgen de mensen in de controlegroep ook een beetje van het medicijn.",
+        "Zo kunnen de onderzoekers zien wie de echte pil heeft gekregen.",
+        "Zo is de steekproef groter.",
+        "Zo verwachten de mensen in beide groepen evenveel van de behandeling."
+      ],
+      "juist": 3,
+      "tip": "Lees eerst de context: wat is een placebo precies? Streep daarna de opties weg die niet kloppen met die beschrijving.",
+      "antwoord": "D",
+      "uitleg": "Alleen al het idee dat je een pil krijgt, kan hoofdpijn minder maken. Met een placebo geldt dat voor beide groepen, zodat alleen de werkzame stof verschilt. Een placebo bevat geen medicijn (A fout) en ziet er juist hetzelfde uit (B fout)."
+    },
+    {
+      "kop": "Een nieuwe pil tegen hoofdpijn",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "tekst": "De onderzoekers loten wie de nieuwe pil krijgt. Een student stelt voor: \"Geef de nieuwe pil aan de mensen met de ergste hoofdpijn. Die hebben hem het hardst nodig.\"<br>Leg uit waarom de onderzoekers dit voorstel <b>niet</b> overnemen.",
+      "tip": "Er staat <b>niet</b>: je legt uit wat er mis zou gaan als ze het wél deden. 2 punten = twee stappen: 1) wat er dan met de groepen gebeurt, 2) wat dat betekent voor de uitkomst.",
+      "antwoord": "Dan verschillen de twee groepen al vóór de proef: de ene groep heeft ergere hoofdpijn dan de andere (1). Een verschil na afloop kan dan ook door de ernst van de hoofdpijn komen, en je weet niet meer of de pil de oorzaak is (1).",
+      "score": ["de groepen verschillen dan vooraf (in ernst van de hoofdpijn): 1 punt", "je weet dan niet of een verschil door de pil komt: 1 punt"],
+      "uitleg": "'Dat is niet eerlijk tegenover de andere groep' is een ethisch antwoord; de vraag gaat over de proefopzet. Loten (randomiseren) zorgt dat de groepen vooraf zo gelijk mogelijk zijn."
+    },
+    {
+      "kop": "Betrouwbaar of valide?",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke aanpassing maakt een onderzoek <b>wel</b> betrouwbaarder, maar <b>niet</b> meer valide?",
+      "opties": [
+        "meer proefdieren per groep gebruiken",
+        "een controlegroep toevoegen die alleen in de onderzochte factor verschilt",
+        "een meetmethode kiezen die echt meet wat je wilt weten",
+        "nagaan of het resultaat ook geldt buiten het lab"
+      ],
+      "juist": 0,
+      "tip": "Deze vraag heeft <u>twee</u> voorwaarden: <b>wel</b> betrouwbaarder én <b>niet</b> meer valide. Controleer elke optie op allebei.",
+      "antwoord": "A",
+      "uitleg": "Betrouwbaarheid gaat over toeval: meer dieren of herhalen helpt daartegen. Maar meet je het verkeerde, dan wordt je conclusie niet beter, hoe vaak je ook meet. B, C en D gaan over validiteit: klopt je conclusie?"
+    },
+    {
+      "kop": "Muziek bij het leren",
+      "soort": "open",
+      "punten": 3,
+      "regels": 6,
+      "context": "Een leerling onderzoekt of muziek luisteren tijdens het leren invloed heeft op het leren van woordjes. 30 leerlingen leren 40 woordjes met muziek, 30 andere leerlingen leren dezelfde woordjes in stilte. Ze worden door loting verdeeld. Daarna maken ze allemaal dezelfde toets.<br><br><table style='border-collapse:collapse;font-size:10pt'><tr><th style='text-align:left;padding:1mm 4mm 1mm 0;border-bottom:1px solid #889'>groep</th><th style='padding:1mm 4mm;border-bottom:1px solid #889'>gemiddeld aantal goed</th><th style='padding:1mm 4mm;border-bottom:1px solid #889'>laagste score</th><th style='padding:1mm 4mm;border-bottom:1px solid #889'>hoogste score</th></tr><tr><td style='padding:1mm 4mm 1mm 0'>met muziek</td><td style='text-align:center'>27</td><td style='text-align:center'>12</td><td style='text-align:center'>38</td></tr><tr><td style='padding:1mm 4mm 1mm 0'>in stilte</td><td style='text-align:center'>29</td><td style='text-align:center'>13</td><td style='text-align:center'>39</td></tr></table><br>De leerling concludeert: \"Muziek maakt je slechter in woordjes leren.\"",
+      "tekst": "a) Leg met de getallen uit de tabel uit waarom deze conclusie niet uit de resultaten volgt.<br>b) Noem één manier om dit onderzoek betrouwbaarder te maken.",
+      "tip": "Bij a staat <b>met de getallen uit de tabel</b>: noem in je antwoord echte getallen en vergelijk ze. Bij a zijn 2 punten te halen, bij b 1. <b>Noem</b> bij b = één ding opschrijven, geen uitleg.",
+      "antwoord": "a) Het verschil tussen de gemiddelden is maar 2 woordjes (29 − 27) (1). De scores lopen in elke groep uiteen van ongeveer 12 tot 39: de spreiding is veel groter dan het verschil, dus het verschil kan toeval zijn (1).<br>b) Bijvoorbeeld: meer leerlingen per groep nemen, of de proef herhalen (1).",
+      "score": ["a) het verschil tussen de gemiddelden is klein (2 woordjes): 1 punt", "a) de spreiding (12–39) is veel groter dan het verschil, dus het kan toeval zijn: 1 punt", "b) meer proefpersonen / de proef herhalen: 1 punt"],
+      "uitleg": "De valkuil: alleen naar de gemiddelden kijken. Een lager gemiddelde is nog geen bewijs. Bij b is 'een controlegroep toevoegen' geen punt: die is er al (de groep in stilte), en die gaat over validiteit."
+    },
+    {
+      "kop": "Samen of oorzaak?",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Onderzoekers vergelijken de gezondheid van duizenden volwassenen. Mensen met een hond blijken gemiddeld gezonder te zijn dan mensen zonder hond. Een krant kopt: \"Een hond maakt je gezonder.\"",
+      "tekst": "a) Is dit onderzoek een experiment of observationeel onderzoek? Licht je antwoord toe.<br>b) Beschrijf een andere verklaring voor de uitkomst, waarbij sprake is van omgekeerde causaliteit.",
+      "tip": "Bij a is alleen het woord <i>experiment</i> of <i>observationeel</i> niet genoeg: <b>licht toe</b> = zeg ook waarom. Bij b moet je de pijl <u>omdraaien</u>: wat zou dan de oorzaak zijn, en wat het gevolg?",
+      "antwoord": "a) Observationeel onderzoek: de onderzoekers hebben niet zelf bepaald wie een hond kreeg, ze kijken alleen wat samengaat (1).<br>b) Mensen die gezond zijn, nemen eerder een hond, bijvoorbeeld omdat ze makkelijk elke dag kunnen wandelen. Dan is gezondheid de oorzaak en de hond het gevolg (1).",
+      "score": ["a) observationeel, met toelichting dat de onderzoekers de factor (hond) niet zelf veranderden: 1 punt", "b) gezondheid is de oorzaak van het hebben van een hond: 1 punt"],
+      "uitleg": "Bij b is 'mensen met meer geld hebben vaker een hond én zijn gezonder' geen omgekeerde causaliteit, maar een verstorende variabele: een derde factor. Lees goed <i>welke</i> soort verklaring gevraagd wordt."
+    }
+  ]
+}

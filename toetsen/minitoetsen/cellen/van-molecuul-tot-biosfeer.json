@@ -1,0 +1,132 @@
+{
+  "thema": "Cellen",
+  "film": "Van molecuul tot biosfeer",
+  "href": "films/cellen/van-molecuul-tot-biosfeer.html",
+  "niveau": "vwo",
+  "minuten": 20,
+  "vragen": [
+    {
+      "kop": "Van klein naar groot",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke rij organisatieniveaus staat in de goede volgorde, van <b>klein</b> naar <b>groot</b>?",
+      "opties": [
+        "cel – organel – weefsel – orgaan",
+        "molecuul – cel – organel – weefsel",
+        "cel – weefsel – orgaanstelsel – orgaan",
+        "organel – cel – weefsel – orgaan"
+      ],
+      "juist": 3,
+      "tip": "Lees eerst waar de rij moet beginnen: bij <b>klein</b>. Controleer dan elke optie stap voor stap, van links naar rechts. Eén verkeerde stap maakt de hele optie fout.",
+      "antwoord": "D",
+      "uitleg": "In A staat de cel vóór het organel, maar organellen zitten ín een cel. In B staat hetzelfde foutje verderop. In C komt het orgaanstelsel vóór het orgaan, maar een orgaanstelsel bestaat uit organen."
+    },
+    {
+      "kop": "Van klein naar groot",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke combinatie van niveau en voorbeeld is <b>onjuist</b>?",
+      "opties": [
+        "organel – de celkern",
+        "weefsel – spierweefsel",
+        "orgaanstelsel – het hart",
+        "organisme – een bacterie"
+      ],
+      "juist": 2,
+      "tip": "Er staat <b>onjuist</b>: je zoekt de ene combinatie die <i>niet</i> klopt. Zet bij elke optie een ✓ of ✗ en kies de ✗.",
+      "antwoord": "C",
+      "uitleg": "Het hart is een orgaan. Een orgaanstelsel is een groep organen die samenwerken, zoals het hart met de bloedvaten. D klopt wel: bij een bacterie is één cel meteen het hele organisme."
+    },
+    {
+      "kop": "Van klein naar groot",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Een leerling bekijkt onder de microscoop een levercel en een huidcel van dezelfde persoon. De cellen zien er heel anders uit. Hij zegt: <i>'Die cellen zijn verschillend, omdat er ander DNA in zit.'</i>",
+      "tekst": "a) Is de uitspraak van de leerling juist of onjuist?<br>b) Beschrijf hoe het komt dat een levercel en een huidcel verschillen. Gebruik het begrip <i>differentiatie</i>.",
+      "tip": "Een vraag met <b>a)</b> en <b>b)</b> = twee antwoorden, elk met de letter ervoor. Bij b staat <b>gebruik het begrip</b>: dat woord moet echt in je antwoord staan.",
+      "antwoord": "a) Onjuist: alle cellen komen uit één bevruchte eicel en hebben hetzelfde DNA (1).<br>b) In een levercel staan andere genen aan dan in een huidcel. Daardoor krijgt elke cel een eigen bouw en taak: dat heet differentiatie (1).",
+      "score": [
+        "a) onjuist, met: zelfde DNA in alle cellen: 1 punt",
+        "b) andere genen aan → andere bouw en taak, met het begrip differentiatie: 1 punt"
+      ],
+      "uitleg": "Alleen 'onjuist' zonder reden is te weinig: de nakijker wil zien dat je weet dat het DNA <i>hetzelfde</i> is. Bij b gaat het om het verschil tussen <i>hebben</i> en <i>gebruiken</i>: elke cel heeft alle genen, maar gebruikt er maar een deel van."
+    },
+    {
+      "kop": "Groeit het, dan leeft het?",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "Hang je een draadje in een bakje met heel zout water, dan groeit er na een paar dagen een zoutkristal aan. Het kristal wordt elke dag groter.",
+      "tekst": "Een kristal groeit, maar leeft niet. Leg dit uit met <b>twee</b> andere levenskenmerken.",
+      "tip": "<b>Leg uit</b> = niet alleen het kenmerk noemen, maar ook zeggen waarom het kristal er niet aan voldoet. Er staat <b>andere</b>: groei telt dus niet mee.",
+      "antwoord": "Twee van: een kristal bestaat niet uit cellen · het heeft geen stofwisseling: het neemt geen stoffen op om ze om te zetten · het reageert niet op prikkels · het houdt zijn binnenkant niet constant (geen homeostase) · het plant zich niet zelf voort. (per kenmerk 1)",
+      "score": [
+        "per juist levenskenmerk, met wat het kristal niet doet: 1 punt (maximaal 2)"
+      ],
+      "uitleg": "'Het groeit niet echt' levert geen punt op: de vraag zegt juist dat groei hier niet genoeg is. Een los woord als 'stofwisseling' is ook te kaal: zeg erbij dat het kristal dat <i>niet</i> heeft."
+    },
+    {
+      "kop": "Onderzoek in een sloot",
+      "soort": "open",
+      "punten": 3,
+      "regels": 4,
+      "context": "Drie groepen studenten doen onderzoek in een sloot.<br><b>Groep 1</b> telt alle driedoornige stekelbaarzen in de sloot.<br><b>Groep 2</b> maakt een lijst van alle soorten planten, dieren en micro-organismen in de sloot.<br><b>Groep 3</b> onderzoekt hoe de temperatuur en de hoeveelheid zuurstof in het water bepalen welke soorten er leven.",
+      "tekst": "Noem voor elke groep het organisatieniveau dat ze onderzoekt.",
+      "tip": "<b>Noem</b> = alleen het niveau opschrijven. Er zijn <b>drie</b> groepen en 3 punten: schrijf drie regels, met het nummer van de groep ervoor. Let bij elke groep op het woord dat het verschil maakt (<i>één soort</i>, <i>alle soorten</i>, <i>temperatuur en zuurstof</i>).",
+      "antwoord": "Groep 1: populatie (1).<br>Groep 2: levensgemeenschap (1).<br>Groep 3: ecosysteem (1).",
+      "score": [
+        "groep 1 populatie: 1 punt",
+        "groep 2 levensgemeenschap: 1 punt",
+        "groep 3 ecosysteem: 1 punt"
+      ],
+      "uitleg": "Groep 3 kijkt ook naar levenloze dingen: temperatuur en zuurstof in het water zijn abiotische factoren. Levensgemeenschap plus abiotische factoren = ecosysteem. 'Biosfeer' is fout: dat zijn alle ecosystemen op aarde samen."
+    },
+    {
+      "kop": "Kikkers in de sloot",
+      "soort": "open",
+      "punten": 2,
+      "regels": 4,
+      "context": "In een sloot leven 120 bruine kikkers en 80 groene kikkers. Bruine en groene kikkers zijn twee verschillende soorten.",
+      "tekst": "Een leerling zegt: <i>'Deze 200 kikkers vormen samen één populatie.'</i><br>Is dat juist? Licht je antwoord toe.",
+      "tip": "<b>Licht toe</b> = geef je antwoord <u>en</u> de reden. Een kaal 'ja' of 'nee' levert hier geen punt op. Lees de context nog eens: wat weet je over de kikkers, behalve hoeveel het er zijn?",
+      "antwoord": "Nee (1). Een populatie bestaat uit individuen van één soort in één gebied, die zich onderling kunnen voortplanten. Hier zijn het twee soorten, dus twee populaties (1).",
+      "score": [
+        "nee / twee populaties: 1 punt (alleen met toelichting)",
+        "een populatie is één soort in één gebied: 1 punt"
+      ],
+      "uitleg": "Dat de kikkers in hetzelfde gebied leven, is niet genoeg. Een populatie is altijd <i>één soort</i>. De twee populaties samen horen wel bij de levensgemeenschap van de sloot."
+    },
+    {
+      "kop": "Meer dan de optelsom",
+      "soort": "mc",
+      "punten": 1,
+      "tekst": "Welke eigenschap heeft een populatie wél, maar één organisme <b>niet</b>?",
+      "opties": [
+        "dichtheid",
+        "stofwisseling",
+        "groei",
+        "homeostase"
+      ],
+      "juist": 0,
+      "tip": "Lees de vraag in twee stukken: de eigenschap moet passen bij een <b>populatie</b> én <b>niet</b> bij één organisme. Streep eerst de opties weg die één dier of plant zelf ook heeft.",
+      "antwoord": "A",
+      "uitleg": "Dichtheid (hoeveel individuen per oppervlak) bestaat pas als er veel individuen samen zijn: een emergente eigenschap. Stofwisseling, groei en homeostase heeft elk organisme zelf al."
+    },
+    {
+      "kop": "Een virus dat bacteriën aanvalt",
+      "soort": "open",
+      "punten": 2,
+      "regels": 5,
+      "context": "Een bacteriofaag is een virus dat bacteriën aanvalt. De faag hecht zich aan een bacterie en spuit zijn erfelijk materiaal naar binnen. Een halfuur later barst de bacterie open en komen er honderd nieuwe faagjes uit.",
+      "tekst": "Er komen steeds meer faagjes bij. Toch noemen de meeste biologen een bacteriofaag niet levend, en de bacterie wel.<br>Verklaar dit verschil.",
+      "tip": "<b>Verklaar een verschil</b> = zeg iets over <u>allebei</u>: wat de bacterie wel kan en wat de faag niet kan. 2 punten = twee stappen in je redenering.",
+      "antwoord": "Een bacterie is een cel met een eigen stofwisseling: hij neemt stoffen op, groeit en deelt zich zelf (1). Een faag is geen cel en heeft geen eigen stofwisseling: de nieuwe faagjes worden gemaakt door de bacterie, met de stoffen en energie van de bacterie (1).",
+      "score": [
+        "bacterie is een cel / heeft eigen stofwisseling: 1 punt",
+        "faag heeft geen eigen stofwisseling; de bacterie maakt de nieuwe faagjes: 1 punt"
+      ],
+      "uitleg": "De valkuil: 'de faag plant zich voort, dus hij leeft'. Er komen wel faagjes bij, maar de faag maakt ze niet zelf. Ook 'de faag heeft erfelijk materiaal' helpt niet: erfelijk materiaal is een molecuul, en een los molecuul leeft niet."
+    }
+  ]
+}
